@@ -111,12 +111,12 @@ function periksa() {
         Periksa jawaban
       </button>
       <p v-if="sudahDiperiksa" class="w-full text-sm font-medium" :class="cocok ? 'text-benar' : 'text-salah'">
-        {{ cocok ? "Jawaban Anda sesuai rentang yang diharapkan." : "Coba periksa kembali perhitungan Anda." }}
+        {{ cocok ? "Jawabanmu sesuai rentang yang diharapkan." : "Coba periksa kembali perhitunganmu." }}
       </p>
     </div>
 
     <p v-if="blok.wajibSumber" class="mt-2 text-sm text-periksa">
-      Cantumkan minimal {{ blok.minSumber ?? 1 }} sumber yang Anda pakai.
+      Cantumkan minimal {{ blok.minSumber ?? 1 }} sumber yang kamu pakai.
     </p>
 
     <details v-if="blok.petunjuk" class="mt-2 text-sm text-ink-500">

@@ -121,7 +121,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan pedagang rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang memberi peringatan sebelum es di dalam kotak habis, sehingga ia masih sempat menambah es. Ingat, termometer di dalam kotak baru berubah ketika es hampir habis. Kedua, cara mengurangi energi yang masuk dari lingkungan ke dalam kotak. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Masyarakat Belajar."
+          "isi": "Tantangan untuk kelompokmu: misalkan pedagang rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang memberi peringatan sebelum es di dalam kotak habis, sehingga ia masih sempat menambah es. Ingat, termometer di dalam kotak baru berubah ketika es hampir habis. Kedua, cara mengurangi energi yang masuk dari lingkungan ke dalam kotak. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
@@ -269,7 +269,7 @@
           "tipe": "isian",
           "id": "lkpd-2-5",
           "format": "teks-panjang",
-          "pertanyaan": "Terapkan definisi pada tabel di atas. Bumi menerima dan memancarkan energi dalam bentuk radiasi. Jika pertukaran massa Bumi dengan antariksa dianggap dapat diabaikan, termasuk jenis sistem apakah Bumi? Tuliskan langkah penalaran Anda.",
+          "pertanyaan": "Terapkan definisi pada tabel di atas. Bumi menerima dan memancarkan energi dalam bentuk radiasi. Jika pertukaran massa Bumi dengan antariksa dianggap dapat diabaikan, termasuk jenis sistem apakah Bumi? Tuliskan langkah penalaranmu.",
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
@@ -279,8 +279,8 @@
           "tipe": "isian",
           "id": "lkpd-2-12",
           "format": "teks-panjang",
-          "pertanyaan": "Anda perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang jenis-jenis sistem termodinamika serta kalor, usaha, dan energi dalam. Sebelum membuka tautan di bawah, tentukan strategi penelusuran Anda. (1) Kata kunci apa yang akan Anda pakai? (2) Jenis sumber apa yang Anda cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan penggolongan sistem pada tabel di atas?",
-          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategi Anda akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
+          "pertanyaan": "Kamu perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang jenis-jenis sistem termodinamika serta kalor, usaha, dan energi dalam. Sebelum membuka tautan di bawah, tentukan strategi penelusuranmu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang kamu cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan penggolongan sistem pada tabel di atas?",
+          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategimu akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
           "baris": 5,
           "indikatorVariabel": [
             "LI2"
@@ -462,7 +462,7 @@
         ],
         "pertanyaanPemantik": [
           "Besaran apa yang berubah sejak awal perjalanan sampai es hampir habis: suhu di dalam kotak atau massa es?",
-          "Pertukaran apa yang dihambat oleh bahan pilihan kelompok Anda?",
+          "Pertukaran apa yang dihambat oleh bahan pilihan kelompokmu?",
           "Mengapa perlu wadah tanpa isolasi sebagai pembanding?"
         ],
         "antisipasi": [
@@ -510,7 +510,7 @@
             {
               "id": "r2-1",
               "tahap": "menetapkan-masalah",
-              "instruksi": "Tuliskan masalah yang akan diselesaikan dan tandai batas sistem pada rancangan Anda: apa yang termasuk sistem dan apa yang termasuk lingkungan? Jelaskan mengapa termometer saja tidak cukup sebagai indikator.",
+              "instruksi": "Tuliskan masalah yang akan diselesaikan dan tandai batas sistem pada rancanganmu: apa yang termasuk sistem dan apa yang termasuk lingkungan? Jelaskan mengapa termometer saja tidak cukup sebagai indikator.",
               "format": "teks-panjang"
             },
             {
@@ -529,7 +529,7 @@
             {
               "id": "r2-3",
               "tahap": "analisis-kelayakan",
-              "instruksi": "Lakukan uji singkat sekitar 30 menit pada kotak rancangan Anda dan pada wadah tanpa isolasi sebagai pembanding. Isi tabel di bawah. Berdasarkan laju mencair, perkirakan kapan es habis dan kapan indikator Anda harus memberi peringatan. Mengapa kotak Anda tetap tidak bisa menjadi sistem terisolasi sempurna?",
+              "instruksi": "Lakukan uji singkat sekitar 30 menit pada kotak rancanganmu dan pada wadah tanpa isolasi sebagai pembanding. Isi tabel di bawah. Berdasarkan laju mencair, perkirakan kapan es habis dan kapan indikatormu harus memberi peringatan. Mengapa kotakmu tetap tidak bisa menjadi sistem terisolasi sempurna?",
               "format": "teks-panjang"
             }
           ],
@@ -704,7 +704,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Uji yang sama dapat Anda lakukan sendiri dengan simulasi, tetapi ke arah sebaliknya: sistem diperbesar menjadi dua kali."
+          "isi": "Uji yang sama dapat kamu lakukan sendiri dengan simulasi, tetapi ke arah sebaliknya: sistem diperbesar menjadi dua kali."
         },
         {
           "tipe": "simulasi",
@@ -768,7 +768,7 @@
           "tipe": "isian",
           "id": "lkpd-2-8",
           "format": "pilih-kelompok",
-          "pertanyaan": "Gunakan uji pembagian sistem dan hasil simulasi Anda. Kelompokkan besaran berikut.",
+          "pertanyaan": "Gunakan uji pembagian sistem dan hasil simulasimu. Kelompokkan besaran berikut.",
           "butir": [
             "Tekanan",
             "Suhu",
@@ -861,7 +861,7 @@
           "tipe": "callout",
           "gaya": "ingat",
           "judul": "Kesepakatan tanda kalor dan usaha",
-          "isi": "$Q$ positif ketika kalor masuk ke sistem dan negatif ketika kalor keluar. $W$ positif ketika sistem melakukan usaha pada lingkungan, misalnya saat gas memuai, dan negatif ketika lingkungan melakukan usaha pada sistem. Sebagian buku memakai tanda $W$ yang berlawanan. Periksa selalu kesepakatan yang dipakai sumber Anda."
+          "isi": "$Q$ positif ketika kalor masuk ke sistem dan negatif ketika kalor keluar. $W$ positif ketika sistem melakukan usaha pada lingkungan, misalnya saat gas memuai, dan negatif ketika lingkungan melakukan usaha pada sistem. Sebagian buku memakai tanda $W$ yang berlawanan. Periksa selalu kesepakatan yang dipakai sumbermu."
         },
         {
           "tipe": "isian",
@@ -889,7 +889,7 @@
           "tipe": "isian",
           "id": "lkpd-2-13",
           "format": "teks-panjang",
-          "pertanyaan": "Rancangan indikator dan kotak pendingin Anda memadukan beberapa sumber informasi, yaitu tabel jenis sistem, data uji singkat kelompok, contoh perhitungan kalor lebur, dan hasil penilaian klaim botol vakum. Jelaskan peran setiap sumber dalam rancangan Anda. Adakah informasi yang saling bertentangan, dan bagaimana Anda menyikapinya?",
+          "pertanyaan": "Rancangan indikator dan kotak pendinginmu memadukan beberapa sumber informasi, yaitu tabel jenis sistem, data uji singkat kelompok, contoh perhitungan kalor lebur, dan hasil penilaian klaim botol vakum. Jelaskan peran setiap sumber dalam rancanganmu. Adakah informasi yang saling bertentangan, dan bagaimana kamu menyikapinya?",
           "baris": 6,
           "indikatorVariabel": [
             "BK4",
@@ -903,7 +903,7 @@
             {
               "id": "r2-4",
               "tahap": "menyajikan",
-              "instruksi": "Sajikan rancangan indikator dan kotak, tabel uji singkat, dan prediksi kelompok Anda. Gambarkan panah aliran energi antara sistem dan lingkungan pada rancangan.",
+              "instruksi": "Sajikan rancangan indikator dan kotak, tabel uji singkat, dan prediksi kelompokmu. Gambarkan panah aliran energi antara sistem dan lingkungan pada rancangan.",
               "format": "unggah-atau-teks"
             }
           ]
@@ -959,9 +959,9 @@
           "tipe": "refleksi",
           "id": "refleksi-2",
           "tinjauUlang": "lkpd-2-1",
-          "pengantar": "Ini dugaan awal Anda tentang apa yang keluar dan masuk pada kotak pendingin.",
+          "pengantar": "Ini dugaan awalmu tentang apa yang keluar dan masuk pada kotak pendingin.",
           "pertanyaan": [
-            "Golongkan kembali kotak pendingin saat tutupnya tertutup, saat tutupnya dibuka, dan kotak pendingin ideal yang sama sekali tidak bertukar energi. Bagian mana dari dugaan awal Anda yang perlu diperbaiki?",
+            "Golongkan kembali kotak pendingin saat tutupnya tertutup, saat tutupnya dibuka, dan kotak pendingin ideal yang sama sekali tidak bertukar energi. Bagian mana dari dugaan awalmu yang perlu diperbaiki?",
             "Dua orang memanaskan gas yang sama dari 300 K sampai 400 K dengan cara berbeda. Apakah perubahan energi dalamnya sama? Apakah kalor yang diberikan pasti sama? Jelaskan."
           ],
           "indikatorVariabel": [
@@ -984,7 +984,7 @@
           "tipe": "isian",
           "id": "lkpd-2-11",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulan Anda tentang jenis-jenis sistem, sifat intensif dan ekstensif, serta perbedaan energi dalam dengan kalor dan usaha. Jelaskan juga cara kerja indikator sisa es rancangan kelompok Anda. Cantumkan sumber yang Anda pakai.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang jenis-jenis sistem, sifat intensif dan ekstensif, serta perbedaan energi dalam dengan kalor dan usaha. Jelaskan juga cara kerja indikator sisa es rancangan kelompokmu. Cantumkan sumber yang kamu pakai.",
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
@@ -1028,7 +1028,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis formatif berumpan balik otomatis membantu Anda memeriksa pemahaman sendiri. Penilaian autentik dilakukan guru terhadap student e-worksheet dan laporan rancangan indikator sisa es dan kotak pendingin kelompok Anda dengan rubrik rancangan yang sudah Anda lihat pada tahap Masyarakat Belajar."
+          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan laporan rancangan indikator sisa es dan kotak pendingin kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

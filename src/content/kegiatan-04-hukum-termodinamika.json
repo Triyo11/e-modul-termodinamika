@@ -125,7 +125,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan keluarga rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, sensor suhu kabin yang memberi peringatan sebelum suhu kabin mencapai 45 °C. Tentukan juga di mana dan bagaimana sensor dipasang agar angka yang terbaca benar-benar suhu udara kabin. Kedua, cara mengurangi laju kenaikan suhu kabin tanpa menyalakan mesin atau AC. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Masyarakat Belajar."
+          "isi": "Tantangan untuk kelompokmu: misalkan keluarga rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, sensor suhu kabin yang memberi peringatan sebelum suhu kabin mencapai 45 °C. Tentukan juga di mana dan bagaimana sensor dipasang agar angka yang terbaca benar-benar suhu udara kabin. Kedua, cara mengurangi laju kenaikan suhu kabin tanpa menyalakan mesin atau AC. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
@@ -215,7 +215,7 @@
           "tipe": "tabel-isian",
           "id": "data-4-setimbang",
           "judul": "Pengamatan suhu besi dan bata",
-          "instruksi": "Catat suhu kedua balok setiap kali Anda mengamati perubahan yang jelas.",
+          "instruksi": "Catat suhu kedua balok setiap kali kamu mengamati perubahan yang jelas.",
           "kolom": [
             {
               "kunci": "t",
@@ -282,7 +282,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Pengamatan Anda sesuai dengan pernyataan Clausius: kalor mengalir secara spontan dari benda panas ke benda dingin, dan tidak pernah secara spontan dari benda dingin ke benda panas."
+          "isi": "Pengamatanmu sesuai dengan pernyataan Clausius: kalor mengalir secara spontan dari benda panas ke benda dingin, dan tidak pernah secara spontan dari benda dingin ke benda panas."
         },
         {
           "tipe": "teks",
@@ -324,8 +324,8 @@
           "tipe": "isian",
           "id": "lkpd-4-12",
           "format": "teks-panjang",
-          "pertanyaan": "Anda perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang Hukum Ke-Nol, Hukum Pertama, dan Hukum Kedua Termodinamika. Sebelum membuka tautan di bawah, tentukan strategi penelusuran Anda. (1) Kata kunci apa yang akan Anda pakai? (2) Jenis sumber apa yang Anda cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan arah aliran kalor yang Anda amati?",
-          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategi Anda akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
+          "pertanyaan": "Kamu perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang Hukum Ke-Nol, Hukum Pertama, dan Hukum Kedua Termodinamika. Sebelum membuka tautan di bawah, tentukan strategi penelusuranmu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang kamu cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan arah aliran kalor yang kamu amati?",
+          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategimu akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
           "baris": 5,
           "indikatorVariabel": [
             "LI2"
@@ -457,7 +457,7 @@
           "tipe": "isian",
           "id": "lkpd-4-7",
           "format": "teks-panjang",
-          "pertanyaan": "Misalkan alat itu bekerja dalam siklus dan menghasilkan usaha tanpa menerima energi dari luar. Gunakan Persamaan 4.1 untuk menunjukkan hukum mana yang dilanggar. Tuliskan argumen Anda langkah demi langkah.",
+          "pertanyaan": "Misalkan alat itu bekerja dalam siklus dan menghasilkan usaha tanpa menerima energi dari luar. Gunakan Persamaan 4.1 untuk menunjukkan hukum mana yang dilanggar. Tuliskan argumenmu langkah demi langkah.",
           "petunjuk": "Pada satu siklus penuh, sistem kembali ke keadaan awal, sehingga ΔU = 0.",
           "baris": 5,
           "indikatorVariabel": [
@@ -551,7 +551,7 @@
             {
               "id": "r4-1",
               "tahap": "menetapkan-masalah",
-              "instruksi": "Tuliskan masalah, batas sistem (kabin sebagai sistem), dan ukuran keberhasilan rancangan Anda.",
+              "instruksi": "Tuliskan masalah, batas sistem (kabin sebagai sistem), dan ukuran keberhasilan rancanganmu.",
               "format": "teks-panjang"
             },
             {
@@ -571,7 +571,7 @@
             {
               "id": "r4-3",
               "tahap": "analisis-kelayakan",
-              "instruksi": "Uji kotak pembanding dan kotak dengan rancangan Anda selama waktu yang sama, lalu isi tabel di bawah. Rancangan mana yang lebih layak berdasarkan laju kenaikan suhunya? Dapatkah suhu di dalam kotak turun di bawah suhu udara luar tanpa usaha dari luar? Jelaskan dengan rumusan Clausius.",
+              "instruksi": "Uji kotak pembanding dan kotak dengan rancanganmu selama waktu yang sama, lalu isi tabel di bawah. Rancangan mana yang lebih layak berdasarkan laju kenaikan suhunya? Dapatkah suhu di dalam kotak turun di bawah suhu udara luar tanpa usaha dari luar? Jelaskan dengan rumusan Clausius.",
               "format": "teks-panjang"
             }
           ],
@@ -824,7 +824,7 @@
           "tipe": "tabel-isian",
           "id": "data-4-entropi",
           "judul": "Hitung sendiri: entropi total untuk beberapa aliran kalor",
-          "instruksi": "Isilah suhu reservoir untuk tiga kasus pilihan Anda dengan Q = 500 J. Kolom terakhir dihitung otomatis.",
+          "instruksi": "Isilah suhu reservoir untuk tiga kasus pilihanmu dengan Q = 500 J. Kolom terakhir dihitung otomatis.",
           "kolom": [
             {
               "kunci": "Q",
@@ -858,7 +858,7 @@
           "tipe": "isian",
           "id": "lkpd-4-10",
           "format": "teks-panjang",
-          "pertanyaan": "Dari contoh soal dan tabel Anda, rumuskan pola umum: kapan entropi total bertambah, kapan tetap, dan kapan berkurang? Hubungkan dengan arah aliran kalor yang terjadi di alam.",
+          "pertanyaan": "Dari contoh soal dan tabelmu, rumuskan pola umum: kapan entropi total bertambah, kapan tetap, dan kapan berkurang? Hubungkan dengan arah aliran kalor yang terjadi di alam.",
           "baris": 5,
           "indikatorVariabel": [
             "BK4",
@@ -964,12 +964,12 @@
           "tipe": "refleksi",
           "id": "refleksi-4",
           "tinjauUlang": "lkpd-4-1",
-          "pengantar": "Ini dugaan awal Anda tentang kabin mobil yang panas.",
+          "pengantar": "Ini dugaan awalmu tentang kabin mobil yang panas.",
           "pertanyaan": [
-            "Bagian mana dari dugaan awal Anda yang kini terbukti, dan bagian mana yang perlu diperbaiki? Jelaskan dengan Hukum Pertama mengapa suhu kabin akhirnya berhenti naik.",
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki? Jelaskan dengan Hukum Pertama mengapa suhu kabin akhirnya berhenti naik.",
             "Jelaskan dengan rumusan Clausius mengapa cara pasif tidak dapat membuat kabin lebih dingin daripada udara luar, sedangkan AC dan lemari es dapat, tetapi memerlukan listrik.",
             "Golongkan menyebarnya parfum, mengalirnya kalor dari kabin panas ke udara luar, dan pemampatan gas yang sangat lambat ke dalam proses reversibel atau ireversibel. Gunakan tabel di atas.",
-            "Bagaimana kaitan neraca energi Bumi yang Anda amati dengan pemanasan global, dan apa artinya bagi kabin mobil pada hari-hari yang makin panas?"
+            "Bagaimana kaitan neraca energi Bumi yang kamu amati dengan pemanasan global, dan apa artinya bagi kabin mobil pada hari-hari yang makin panas?"
           ],
           "indikatorVariabel": [
             "BK5"
@@ -991,7 +991,7 @@
           "tipe": "isian",
           "id": "lkpd-4-11",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulan Anda tentang Hukum Ke-Nol, Hukum Pertama, dan Hukum Kedua, serta penerapannya pada kabin mobil yang diparkir dan klaim mesin energi gratis. Cantumkan sumber yang Anda pakai.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang Hukum Ke-Nol, Hukum Pertama, dan Hukum Kedua, serta penerapannya pada kabin mobil yang diparkir dan klaim mesin energi gratis. Cantumkan sumber yang kamu pakai.",
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
@@ -1035,7 +1035,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis formatif berumpan balik otomatis membantu Anda memeriksa pemahaman sendiri. Penilaian autentik dilakukan guru terhadap student e-worksheet dan laporan rancangan sensor suhu kabin dan penghambat kenaikan suhu kelompok Anda dengan rubrik rancangan yang sudah Anda lihat pada tahap Masyarakat Belajar."
+          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan laporan rancangan sensor suhu kabin dan penghambat kenaikan suhu kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

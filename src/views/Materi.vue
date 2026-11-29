@@ -8,7 +8,14 @@ import PanelKuis from "@/components/materi/PanelKuis.vue";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { hitungNomorWorksheet, nomorWorksheetKey } from "@/lib/worksheet";
-import { bacaTahapDibuka, bacaTahapTerakhir, catatTahapDibuka, kelompokkanTahap } from "@/lib/tahap";
+import {
+  bacaTahapDibuka,
+  bacaTahapTerakhir,
+  catatTahapDibuka,
+  kelompokkanTahap,
+  namaSintaks,
+  penjelasTahap,
+} from "@/lib/tahap";
 
 const KUNCI_KB_TERAKHIR = "materi:kb-terakhir";
 const route = useRoute();
@@ -249,8 +256,11 @@ const tujuan = computed(() =>
                 {{ i + 1 }}
               </span>
               <span class="flex flex-1 flex-col">
-                <span class="text-xs font-semibold uppercase tracking-wide text-ink-500">{{ t.label }}</span>
+                <span class="text-xs font-semibold uppercase tracking-wide text-ink-500">
+                  {{ t.label }}<template v-if="modeGuru && namaSintaks[t.id]"> · {{ namaSintaks[t.id] }}</template>
+                </span>
                 <span class="font-medium text-ink-900">{{ t.layar.map((l) => l.judul).join(" · ") }}</span>
+                <span v-if="penjelasTahap[t.id]" class="mt-0.5 text-sm text-ink-600">{{ penjelasTahap[t.id] }}</span>
               </span>
               <PhCheck
                 v-if="tahapDibuka.includes(t.id)"
@@ -290,7 +300,13 @@ const tujuan = computed(() =>
       :key="`${data.id}:${tahapAktif.id}`"
       class="flex w-full flex-col gap-16 px-5 py-8 pb-32 sm:px-8 lg:px-12 [&>section:first-child]:border-t-0 [&>section:first-child]:pt-0"
     >
-      <LayarSection v-for="l in tahapAktif.layar" :key="l.id" :layar="l" :kegiatan-id="data.id" />
+      <LayarSection
+        v-for="(l, i) in tahapAktif.layar"
+        :key="l.id"
+        :layar="l"
+        :kegiatan-id="data.id"
+        :penjelas="i === 0 ? penjelasTahap[tahapAktif.id] : undefined"
+      />
 
       <nav aria-label="Tahap sebelumnya dan berikutnya" class="grid grid-cols-2 gap-3">
         <button

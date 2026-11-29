@@ -115,7 +115,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan sekolah rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, sensor suhu udara masuk unit luar yang memberi peringatan ketika suhunya mendekati batas operasi AC. Kedua, penempatan dan peneduh unit luar yang menurunkan suhu udara masuk tanpa menghambat aliran udaranya. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Masyarakat Belajar."
+          "isi": "Tantangan untuk kelompokmu: misalkan sekolah rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, sensor suhu udara masuk unit luar yang memberi peringatan ketika suhunya mendekati batas operasi AC. Kedua, penempatan dan peneduh unit luar yang menurunkan suhu udara masuk tanpa menghambat aliran udaranya. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
@@ -218,7 +218,7 @@
           "tipe": "isian",
           "id": "lkpd-5-4",
           "format": "teks-panjang",
-          "pertanyaan": "Rumusan Kelvin-Planck (KB 4) menyatakan tidak ada mesin siklus yang mengubah seluruh kalor dari satu reservoir menjadi usaha. Turunkan dari rumusan ini apa yang dapat disimpulkan tentang $Q_C$ dan nilai efisiensi $e$. Tuliskan langkah penalaran Anda.",
+          "pertanyaan": "Rumusan Kelvin-Planck (KB 4) menyatakan tidak ada mesin siklus yang mengubah seluruh kalor dari satu reservoir menjadi usaha. Turunkan dari rumusan ini apa yang dapat disimpulkan tentang $Q_C$ dan nilai efisiensi $e$. Tuliskan langkah penalaranmu.",
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
@@ -290,7 +290,7 @@
           "tipe": "isian",
           "id": "lkpd-5-5",
           "format": "teks-panjang",
-          "pertanyaan": "Anda akan mencari label energi atau spesifikasi sebuah AC dari dua sumber, yaitu situs produsen dan sumber pemerintah atau lembaga independen. Sebelum mencari, tuliskan strategi Anda: kata kunci yang dipakai, jenis sumber yang dicari beserta alasannya, dan bagian dokumen yang perlu dibaca. Setelah itu, catat daya listrik, kapasitas pendinginan, dan nilai efisiensinya (misalnya EER atau CSPF) beserta alamat sumbernya.",
+          "pertanyaan": "Kamu akan mencari label energi atau spesifikasi sebuah AC dari dua sumber, yaitu situs produsen dan sumber pemerintah atau lembaga independen. Sebelum mencari, tuliskan strategimu: kata kunci yang dipakai, jenis sumber yang dicari beserta alasannya, dan bagian dokumen yang perlu dibaca. Setelah itu, catat daya listrik, kapasitas pendinginan, dan nilai efisiensinya (misalnya EER atau CSPF) beserta alamat sumbernya.",
           "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
@@ -477,7 +477,7 @@
           "tipe": "isian",
           "id": "lkpd-5-7",
           "format": "teks-panjang",
-          "pertanyaan": "Hasil hitungan Anda berbeda dengan angka 60 persen di s1. Sumber mana yang lebih dapat dipercaya untuk memperkirakan penghematan di rumah Anda? Susun argumen dengan daftar periksa sumber dan konsep koefisien performansi.",
+          "pertanyaan": "Hasil hitunganmu berbeda dengan angka 60 persen di s1. Sumber mana yang lebih dapat dipercaya untuk memperkirakan penghematan di rumahmu? Susun argumen dengan daftar periksa sumber dan konsep koefisien performansi.",
           "baris": 6,
           "indikatorVariabel": [
             "BK2",
@@ -525,7 +525,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Unit luar AC membuang kalor ke udara di sekitarnya. Udara yang masuk ke unit berperan sebagai reservoir panas $T_H$, sedangkan ruangan berperan sebagai reservoir dingin $T_C$. Widget siklus Carnot di tahap inkuiri menunjukkan bahwa koefisien performansi Carnot $K_C = T_C/(T_H - T_C)$ makin kecil ketika selisih kedua suhu makin besar. Penelitian menunjukkan penyebab utama unit luar kepanasan adalah udara panas yang diembuskan unit lalu terisap kembali ke lubang masuknya. Peneduh memang mengurangi sinar matahari, tetapi pengukuran lapangan menemukan penurunan suhu udara masuknya kecil, dan peneduh atau tanaman yang terlalu dekat justru dapat menghambat aliran udara sehingga konsumsi energi naik."
+          "isi": "Unit luar AC membuang kalor ke udara di sekitarnya. Udara yang masuk ke unit berperan sebagai reservoir panas $T_H$, sedangkan ruangan berperan sebagai reservoir dingin $T_C$. Widget siklus Carnot di tahap Penyelidikan menunjukkan bahwa koefisien performansi Carnot $K_C = T_C/(T_H - T_C)$ makin kecil ketika selisih kedua suhu makin besar. Penelitian menunjukkan penyebab utama unit luar kepanasan adalah udara panas yang diembuskan unit lalu terisap kembali ke lubang masuknya. Peneduh memang mengurangi sinar matahari, tetapi pengukuran lapangan menemukan penurunan suhu udara masuknya kecil, dan peneduh atau tanaman yang terlalu dekat justru dapat menghambat aliran udara sehingga konsumsi energi naik."
         },
         {
           "tipe": "gambar",
@@ -576,7 +576,7 @@
               "id": "r5-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalahnya dengan kata-kata kelompok Anda. Tandai sistem (ruangan, AC, dan udara luar), arah aliran kalor dan usaha listrik, serta dua kriteria utama rancangan."
+              "instruksi": "Tuliskan masalahnya dengan kata-kata kelompokmu. Tandai sistem (ruangan, AC, dan udara luar), arah aliran kalor dan usaha listrik, serta dua kriteria utama rancangan."
             },
             {
               "id": "r5-2",
@@ -588,7 +588,7 @@
               "id": "r5-3",
               "tahap": "analisis-kelayakan",
               "format": "teks-panjang",
-              "instruksi": "Ukur suhu udara di lokasi setiap alternatif dan isi Tabel uji suhu. Alternatif mana yang paling layak menurut kriteria? Perkirakan pengurangan energi dan emisinya dengan tabel kedua, lalu tuliskan semua asumsi Anda."
+              "instruksi": "Ukur suhu udara di lokasi setiap alternatif dan isi Tabel uji suhu. Alternatif mana yang paling layak menurut kriteria? Perkirakan pengurangan energi dan emisinya dengan tabel kedua, lalu tuliskan semua asumsimu."
             }
           ],
           "produk": "Rancangan satu halaman berisi sketsa alternatif, data suhu, perhitungan koefisien performansi, perkiraan energi dan emisi, serta daftar sumber",
@@ -696,7 +696,7 @@
           "tipe": "tabel-isian",
           "id": "data-5-emisi",
           "judul": "Perkiraan energi dan emisi sebelum dan sesudah rancangan",
-          "instruksi": "Baris pertama untuk lokasi semula, baris kedua untuk alternatif terpilih. Energi per hari lokasi semula dapat memakai data s2 yang disetarakan ke 8 jam per hari. Untuk alternatif terpilih, kalikan energi per hari semula dengan perbandingan usaha minimum kedua lokasi. Hasilnya adalah perkiraan batas atas penghematan, karena AC nyata tidak bekerja seperti mesin Carnot. Faktor emisi diambil dari sumber resmi yang Anda temukan.",
+          "instruksi": "Baris pertama untuk lokasi semula, baris kedua untuk alternatif terpilih. Energi per hari lokasi semula dapat memakai data s2 yang disetarakan ke 8 jam per hari. Untuk alternatif terpilih, kalikan energi per hari semula dengan perbandingan usaha minimum kedua lokasi. Hasilnya adalah perkiraan batas atas penghematan, karena AC nyata tidak bekerja seperti mesin Carnot. Faktor emisi diambil dari sumber resmi yang kamu temukan.",
           "kolom": [
             {
               "kunci": "skenario",
@@ -844,7 +844,7 @@
               "id": "r5-4",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Sajikan rancangan kelompok Anda. Muat letak dan batas peringatan sensor, sketsa berlabel alternatif terpilih, tabel uji suhu, satu baris perhitungan lengkap dari suhu udara sampai usaha minimum, serta perkiraan energi dan emisi beserta asumsinya."
+              "instruksi": "Sajikan rancangan kelompokmu. Muat letak dan batas peringatan sensor, sketsa berlabel alternatif terpilih, tabel uji suhu, satu baris perhitungan lengkap dari suhu udara sampai usaha minimum, serta perkiraan energi dan emisi beserta asumsinya."
             }
           ]
         }
@@ -877,7 +877,7 @@
         ],
         "pertanyaanPemantik": [
           "Mengapa AC nyata tidak mencapai koefisien performansi Carnot?",
-          "Bagaimana rancangan kelompok Anda berkaitan dengan pengurangan dampak perubahan iklim?"
+          "Bagaimana rancangan kelompokmu berkaitan dengan pengurangan dampak perubahan iklim?"
         ],
         "antisipasi": [
           "Rancangan hanya berisi sketsa tanpa angka. Minta kelompok menunjukkan data suhu dan perkiraan energinya."
@@ -888,12 +888,12 @@
           "tipe": "refleksi",
           "id": "refleksi-5",
           "tinjauUlang": "lkpd-5-1",
-          "pengantar": "Ini dugaan awal Anda tentang unit luar AC yang kepanasan.",
+          "pengantar": "Ini dugaan awalmu tentang unit luar AC yang kepanasan.",
           "pertanyaan": [
-            "Bagian mana dari dugaan awal Anda yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Udara panas dari unit luar AC berasal dari mana? Jelaskan dengan aliran energi pada mesin pendingin, lalu jelaskan mengapa udara panas yang terisap kembali membuat AC bekerja makin berat.",
             "Jelaskan kembali mengapa efisiensi mesin kalor selalu kurang dari 100% dengan rumusan Kelvin-Planck.",
-            "Bagaimana rancangan sensor dan penempatan unit luar AC kelompok Anda berkaitan dengan upaya mengurangi dampak perubahan iklim?"
+            "Bagaimana rancangan sensor dan penempatan unit luar AC kelompokmu berkaitan dengan upaya mengurangi dampak perubahan iklim?"
           ],
           "indikatorVariabel": [
             "BK5"
@@ -915,7 +915,7 @@
           "tipe": "isian",
           "id": "lkpd-5-9",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulan Anda tentang batas efisiensi mesin kalor, koefisien performansi AC, pengaruh suhu udara di sekitar unit luar, dan kaitan pemakaian AC dengan emisi gas rumah kaca. Cantumkan sumber yang Anda pakai.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang batas efisiensi mesin kalor, koefisien performansi AC, pengaruh suhu udara di sekitar unit luar, dan kaitan pemakaian AC dengan emisi gas rumah kaca. Cantumkan sumber yang kamu pakai.",
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
@@ -959,7 +959,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis formatif berumpan balik otomatis membantu Anda memeriksa pemahaman sendiri. Penilaian autentik dilakukan guru terhadap student e-worksheet dan rancangan peneduh atau penempatan unit luar AC kelompok Anda dengan rubrik rancangan yang sudah Anda lihat pada tahap Masyarakat Belajar."
+          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan peneduh atau penempatan unit luar AC kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

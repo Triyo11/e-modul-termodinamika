@@ -8,7 +8,12 @@ import { nomorWorksheetKey } from "@/lib/worksheet";
 import { warnaTahap } from "@/lib/tahap";
 import type { Blok, Layar } from "@/types/kegiatan";
 
-const props = defineProps<{ layar: Layar; kegiatanId: string }>();
+const props = defineProps<{
+  layar: Layar;
+  kegiatanId: string;
+  /** Kalimat "apa yang kamu lakukan" di tahap ini; hanya diberikan untuk layar pertama sebuah tahap. */
+  penjelas?: string;
+}>();
 
 const kegiatan = inject(kegiatanKey, null);
 const nomorWorksheet = inject(nomorWorksheetKey, null);
@@ -65,8 +70,15 @@ const modeGuru = computed(() => route.query.guru !== undefined);
 
 <template>
   <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6 border-t border-ink-200 pt-10">
-    <header class="flex flex-col gap-1">
+    <header class="flex flex-col gap-3">
       <!-- Label tahap dan huruf STEM tampil di penunjuk tahap (StepperTahap) di atas. -->
+      <p
+        v-if="penjelas"
+        class="penjelas-tahap rounded-lg py-2 pl-3 pr-3 text-sm leading-relaxed text-ink-700"
+        :style="{ borderColor: warna }"
+      >
+        <span class="font-bold" :style="{ color: warna }">Yang kamu lakukan:</span> {{ penjelas }}
+      </p>
       <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2>
     </header>
 
@@ -110,3 +122,10 @@ const modeGuru = computed(() => route.query.guru !== undefined);
     </template>
   </section>
 </template>
+
+<style scoped>
+.penjelas-tahap {
+  border-left: 4px solid;
+  background-color: rgb(10 10 10 / 0.9);
+}
+</style>

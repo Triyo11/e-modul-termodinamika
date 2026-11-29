@@ -116,7 +116,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan pos pemadam rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang memberi peringatan ketika pengisian berlangsung terlalu cepat, yaitu ketika udara di tabung terlalu panas sehingga tekanannya nanti turun di bawah tekanan yang dibutuhkan. Kedua, cara pengisian yang mengurangi kenaikan suhu udara di dalam tabung. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Masyarakat Belajar."
+          "isi": "Tantangan untuk kelompokmu: misalkan pos pemadam rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang memberi peringatan ketika pengisian berlangsung terlalu cepat, yaitu ketika udara di tabung terlalu panas sehingga tekanannya nanti turun di bawah tekanan yang dibutuhkan. Kedua, cara pengisian yang mengurangi kenaikan suhu udara di dalam tabung. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
@@ -244,7 +244,7 @@
           "tipe": "isian",
           "id": "lkpd-3-5",
           "format": "teks-panjang",
-          "pertanyaan": "Usaha oleh gas sama dengan luas daerah di bawah lintasan pada diagram p-V. Gunakan pernyataan ini untuk menentukan usaha pada proses yang volumenya tetap. Tuliskan langkah penalaran Anda.",
+          "pertanyaan": "Usaha oleh gas sama dengan luas daerah di bawah lintasan pada diagram p-V. Gunakan pernyataan ini untuk menentukan usaha pada proses yang volumenya tetap. Tuliskan langkah penalaranmu.",
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
@@ -254,8 +254,8 @@
           "tipe": "isian",
           "id": "lkpd-3-11",
           "format": "teks-panjang",
-          "pertanyaan": "Anda perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang diagram p-V dan usaha oleh gas. Sebelum membuka tautan di bawah, tentukan strategi penelusuran Anda. (1) Kata kunci apa yang akan Anda pakai? (2) Jenis sumber apa yang Anda cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan bahwa usaha sama dengan luas di bawah lintasan?",
-          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategi Anda akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
+          "pertanyaan": "Kamu perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang diagram p-V dan usaha oleh gas. Sebelum membuka tautan di bawah, tentukan strategi penelusuranmu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang kamu cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan bahwa usaha sama dengan luas di bawah lintasan?",
+          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategimu akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
           "baris": 5,
           "indikatorVariabel": [
             "LI2"
@@ -390,7 +390,7 @@
           "tipe": "isian",
           "id": "lkpd-3-6",
           "format": "teks-panjang",
-          "pertanyaan": "Kabut juga muncul ketika botol soda bersuhu ruang dibuka. Apakah penjelasan \"menyentuh permukaan botol yang dingin\" dapat menjelaskan hal ini? Susun argumen Anda dengan konsep proses adiabatik.",
+          "pertanyaan": "Kabut juga muncul ketika botol soda bersuhu ruang dibuka. Apakah penjelasan \"menyentuh permukaan botol yang dingin\" dapat menjelaskan hal ini? Susun argumenmu dengan konsep proses adiabatik.",
           "baris": 5,
           "indikatorVariabel": [
             "BK2"
@@ -515,7 +515,7 @@
             {
               "id": "r3-1",
               "tahap": "menetapkan-masalah",
-              "instruksi": "Tuliskan masalah dengan kata-kata kelompok Anda. Sebutkan sistem yang dipakai sebagai model, proses yang dialami udara saat diisi cepat, dan proses yang dialaminya saat tabung mendingin.",
+              "instruksi": "Tuliskan masalah dengan kata-kata kelompokmu. Sebutkan sistem yang dipakai sebagai model, proses yang dialami udara saat diisi cepat, dan proses yang dialaminya saat tabung mendingin.",
               "format": "teks-panjang"
             },
             {
@@ -780,7 +780,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Periksa hitungan Anda dengan diagram p-V. Widget menghitung usaha sebagai luas daerah di bawah lintasan, sehingga hasil hitungan dengan rumus dapat dibandingkan langsung dengan luasnya."
+          "isi": "Periksa hitunganmu dengan diagram p-V. Widget menghitung usaha sebagai luas daerah di bawah lintasan, sehingga hasil hitungan dengan rumus dapat dibandingkan langsung dengan luasnya."
         },
         {
           "tipe": "isian",
@@ -814,7 +814,7 @@
             "isotermal"
           ],
           "tampilkanLuas": true,
-          "instruksi": "Pilih proses isobarik dan seret titik akhir ke 3 L. Bandingkan luasnya dengan hasil contoh soal isobarik (400 J). Lalu mulai lagi dari keadaan awal, pilih proses isotermal, dan seret titik akhir ke 2 L. Bandingkan luasnya dengan hasil hitungan Anda."
+          "instruksi": "Pilih proses isobarik dan seret titik akhir ke 3 L. Bandingkan luasnya dengan hasil contoh soal isobarik (400 J). Lalu mulai lagi dari keadaan awal, pilih proses isotermal, dan seret titik akhir ke 2 L. Bandingkan luasnya dengan hasil hitunganmu."
         },
         {
           "tipe": "rumus",
@@ -888,7 +888,7 @@
           "tipe": "tabel-isian",
           "id": "data-3-ringkasan",
           "judul": "Ringkasan empat proses (isi sendiri)",
-          "instruksi": "Isilah tabel dari hasil penyelidikan dan contoh soal. Bandingkan dengan tabel rujukan setelah Anda selesai.",
+          "instruksi": "Isilah tabel dari hasil penyelidikan dan contoh soal. Bandingkan dengan tabel rujukan setelah kamu selesai.",
           "kolom": [
             {
               "kunci": "proses",
@@ -998,7 +998,7 @@
             {
               "id": "r3-4",
               "tahap": "menyajikan",
-              "instruksi": "Sajikan rancangan kelompok Anda: indikator dan batas suhunya, cara pengisian terpilih, diagram p-V yang membandingkan pengisian cepat dan lambat, serta satu baris perhitungan tekanan setelah dingin.",
+              "instruksi": "Sajikan rancangan kelompokmu: indikator dan batas suhunya, cara pengisian terpilih, diagram p-V yang membandingkan pengisian cepat dan lambat, serta satu baris perhitungan tekanan setelah dingin.",
               "format": "unggah-atau-teks"
             }
           ]
@@ -1043,9 +1043,9 @@
           "tipe": "refleksi",
           "id": "refleksi-3",
           "tinjauUlang": "lkpd-3-1",
-          "pengantar": "Ini dugaan awal Anda tentang tabung yang panas setelah diisi cepat.",
+          "pengantar": "Ini dugaan awalmu tentang tabung yang panas setelah diisi cepat.",
           "pertanyaan": [
-            "Bagian mana dari dugaan awal Anda yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Urutkan proses yang dialami udara di dalam tabung, mulai dari pengisian cepat sampai tabung dingin di rak penyimpanan. Proses apa saja yang terjadi, dan bagaimana Q, W, dan ΔU pada setiap proses?",
             "Kabut di leher botol soda juga mendekati proses adiabatik. Apa persamaan dan perbedaannya dengan pengisian tabung?"
           ],
@@ -1069,7 +1069,7 @@
           "tipe": "isian",
           "id": "lkpd-3-9",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulan Anda tentang cara membaca usaha dari diagram p-V dan ciri keempat proses termodinamika. Jelaskan proses yang dialami udara saat tabung diisi cepat dan saat tabung mendingin, serta penjelasan kabut botol soda. Cantumkan sumber yang Anda pakai.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V dan ciri keempat proses termodinamika. Jelaskan proses yang dialami udara saat tabung diisi cepat dan saat tabung mendingin, serta penjelasan kabut botol soda. Cantumkan sumber yang kamu pakai.",
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
@@ -1113,7 +1113,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis formatif berumpan balik otomatis membantu Anda memeriksa pemahaman sendiri. Penilaian autentik dilakukan guru terhadap student e-worksheet dan rancangan indikator dan cara pengisian tabung kelompok Anda dengan rubrik rancangan yang sudah Anda lihat pada tahap Masyarakat Belajar."
+          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan indikator dan cara pengisian tabung kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

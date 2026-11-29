@@ -126,14 +126,14 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator berbasis sensor tekanan yang dipasang di dalam kontainer dan memberi peringatan sebelum suhu muatan mencapai 50 °C. Ingat, kontainer tidak kedap udara, jadi pikirkan wadah seperti apa yang tekanannya pasti berubah ketika suhunya berubah. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Masyarakat Belajar."
+          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator berbasis sensor tekanan yang dipasang di dalam kontainer dan memberi peringatan sebelum suhu muatan mencapai 50 °C. Ingat, kontainer tidak kedap udara, jadi pikirkan wadah seperti apa yang tekanannya pasti berubah ketika suhunya berubah. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-1",
           "format": "teks-panjang",
           "pertanyaan": "Apa dugaan awalmu tentang penyebab naiknya tekanan pada kaleng aerosol di dalam kontainer yang panas, padahal tidak ada gas yang ditambahkan ke dalam kaleng? Tuliskan dengan kata-katamu.",
-          "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap refleksi.",
+          "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap Perbaikan dan Kesimpulan.",
           "baris": 4,
           "indikatorVariabel": [
             "BK1"
@@ -339,7 +339,7 @@
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
-          "Kata kunci apa yang akan Anda ketik untuk memastikan hasil Percobaan C di buku?"
+          "Kata kunci apa yang akan kamu ketik untuk memastikan hasil Percobaan C di buku?"
         ],
         "antisipasi": [
           "Tekanan di simulasi bersifat ilustratif. Tekankan bahwa yang dipakai adalah polanya, bukan angkanya.",
@@ -808,7 +808,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Ingat skenario kontainer kaleng aerosol di awal kegiatan. Kontainer tidak kedap udara, sehingga tekanan udara di dalamnya hampir sama dengan tekanan udara luar. Sensor tekanan yang dipasang langsung di dinding kontainer tidak akan menunjukkan perubahan berarti. Volume dan jumlah gas di dalam kaleng tetap, jadi tekanan kaleng hanya naik jika suhunya naik. Karena itu, kelompok Anda akan merancang indikator yang memakai tabung acuan tertutup berisi udara kering. Tabung diletakkan di antara kaleng. Tekanan udara di dalamnya mengikuti Persamaan 1.4, sehingga tekanannya menjadi penanda suhu muatan."
+          "isi": "Ingat skenario kontainer kaleng aerosol di awal kegiatan. Kontainer tidak kedap udara, sehingga tekanan udara di dalamnya hampir sama dengan tekanan udara luar. Sensor tekanan yang dipasang langsung di dinding kontainer tidak akan menunjukkan perubahan berarti. Volume dan jumlah gas di dalam kaleng tetap, jadi tekanan kaleng hanya naik jika suhunya naik. Karena itu, kelompokmu akan merancang indikator yang memakai tabung acuan tertutup berisi udara kering. Tabung diletakkan di antara kaleng. Tekanan udara di dalamnya mengikuti Persamaan 1.4, sehingga tekanannya menjadi penanda suhu muatan."
         },
         {
           "tipe": "gambar",
@@ -905,7 +905,7 @@
           "tipe": "isian",
           "id": "lkpd-1-13",
           "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Label pada kaleng aerosol: \"Lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C.\" Peringatan ini diwajibkan aturan kaleng aerosol Uni Eropa (Council Directive 75/324/EEC). (2) Sebuah unggahan media sosial: \"Kaleng aerosol tidak akan meledak di bawah 100 °C karena dindingnya terbuat dari baja.\" Keterangan mana yang dapat dipakai untuk menentukan kapan indikator harus menyala? Apakah klaim dalam unggahan itu didukung bukti? Berikan alasan Anda.",
+          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Label pada kaleng aerosol: \"Lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C.\" Peringatan ini diwajibkan aturan kaleng aerosol Uni Eropa (Council Directive 75/324/EEC). (2) Sebuah unggahan media sosial: \"Kaleng aerosol tidak akan meledak di bawah 100 °C karena dindingnya terbuat dari baja.\" Keterangan mana yang dapat dipakai untuk menentukan kapan indikator harus menyala? Apakah klaim dalam unggahan itu didukung bukti? Berikan alasanmu.",
           "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
           "baris": 5,
           "indikatorVariabel": [
@@ -955,7 +955,7 @@
               "id": "r1-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompok Anda. Sebutkan besaran yang berubah dan besaran yang dianggap tetap pada tabung acuan dan pada kaleng. Jelaskan mengapa sensor tidak dipasang langsung pada udara kontainer."
+              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompokmu. Sebutkan besaran yang berubah dan besaran yang dianggap tetap pada tabung acuan dan pada kaleng. Jelaskan mengapa sensor tidak dipasang langsung pada udara kontainer."
             },
             {
               "id": "r1-2",
@@ -967,7 +967,7 @@
               "id": "r1-3",
               "tahap": "analisis-kelayakan",
               "format": "teks-panjang",
-              "instruksi": "Pilih satu alternatif dan ujilah dengan Tabel uji virtual. Pada rentang suhu berapa indikator mulai menyala? Apakah kedua kriteria suhu terpenuhi? Bandingkan rancangan kalian dengan pilihan lain, yaitu sensor suhu biasa. Apa kelebihan dan kekurangan masing-masing? Putuskan mana yang lebih layak dan berikan alasan."
+              "instruksi": "Pilih satu alternatif dan ujilah dengan Tabel uji virtual. Pada rentang suhu berapa indikator mulai menyala? Apakah kedua kriteria suhu terpenuhi? Bandingkan rancangan kelompokmu dengan pilihan lain, yaitu sensor suhu biasa. Apa kelebihan dan kekurangan masing-masing? Putuskan mana yang lebih layak dan berikan alasan."
             }
           ],
           "produk": "Rancangan indikator berisi sketsa berlabel, tabel alternatif, hasil uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan alasan pemilihan",
@@ -1217,7 +1217,7 @@
           "tipe": "isian",
           "id": "lkpd-1-10",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan pola umum yang Anda temukan dari keempat percobaan. Untuk setiap pola, sebutkan besaran yang dijaga tetap dan bukti dari tabel atau grafik Anda.",
+          "pertanyaan": "Tuliskan pola umum yang kamu temukan dari keempat percobaan. Untuk setiap pola, sebutkan besaran yang dijaga tetap dan bukti dari tabel atau grafikmu.",
           "baris": 6,
           "indikatorVariabel": [
             "BK4",
@@ -1226,7 +1226,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Pola yang Anda temukan sesuai dengan hukum-hukum gas berikut. Setiap hukum menahan dua besaran tetap dan menghubungkan dua besaran lainnya."
+          "isi": "Pola yang kamu temukan sesuai dengan hukum-hukum gas berikut. Setiap hukum menahan dua besaran tetap dan menghubungkan dua besaran lainnya."
         },
         {
           "tipe": "rumus",
@@ -1281,7 +1281,7 @@
         },
         {
           "tipe": "contoh",
-          "judul": "Contoh pemodelan: memeriksa satu alternatif indikator",
+          "judul": "Contoh pengolahan data: memeriksa satu alternatif indikator",
           "soal": "Sebuah alternatif memakai lubang berdiameter 0,8 cm dan beban 10 g. Pada suhu berapa indikator mulai menyala? Apakah alternatif ini memenuhi kriteria?",
           "langkah": [
             "Luas lubang: $A = \\tfrac{1}{4}\\pi (0{,}008)^2 = 5{,}03 \\times 10^{-5}$ m².",
@@ -1297,7 +1297,7 @@
           "tipe": "isian",
           "id": "lkpd-1-14",
           "format": "teks-panjang",
-          "pertanyaan": "Rancangan indikator Anda memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.10), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancangan Anda. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
+          "pertanyaan": "Rancangan indikatormu memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.10), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
           "baris": 6,
           "indikatorVariabel": [
             "BK4",
@@ -1312,7 +1312,7 @@
               "id": "r1-4",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Sajikan rancangan terpilih kelompok Anda. Muat sketsa berlabel, satu baris perhitungan lengkap dari diameter dan massa beban sampai suhu nyala indikator (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan pola grafik yang mendasarinya."
+              "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari diameter dan massa beban sampai suhu nyala indikator (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan pola grafik yang mendasarinya."
             }
           ]
         }
@@ -1346,7 +1346,7 @@
           "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), membahas batas berlakunya model gas ideal, lalu menulis kesimpulan bersumber ({lkpd-1-11})."
         ],
         "pertanyaanPemantik": [
-          "Indikator kalian membandingkan tekanan tabung dengan tekanan udara luar. Apa yang terjadi jika tekanan udara luar berubah?",
+          "Indikator kelompokmu membandingkan tekanan tabung dengan tekanan udara luar. Apa yang terjadi jika tekanan udara luar berubah?",
           "Mengapa batas aman kaleng dinyatakan dengan suhu, bukan dengan tekanan yang dihitung dari persamaan gas ideal?"
         ],
         "antisipasi": [
@@ -1455,11 +1455,11 @@
           "tipe": "refleksi",
           "id": "refleksi-1",
           "tinjauUlang": "lkpd-1-1",
-          "pengantar": "Ini dugaan awal Anda di awal kegiatan.",
+          "pengantar": "Ini dugaan awalmu di awal kegiatan.",
           "pertanyaan": [
-            "Bagian mana dari dugaan awal Anda yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Bandingkan kedua kolom tabel isobutana. Mengapa tekanan kaleng aerosol tidak dapat diramalkan dengan model gas ideal, sedangkan udara kering di tabung acuan dapat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata.",
-            "Mengapa indikator kalian tetap tepat dipakai walaupun tekanan di dalam kaleng tidak mengikuti model gas ideal?"
+            "Mengapa indikator kelompokmu tetap tepat dipakai walaupun tekanan di dalam kaleng tidak mengikuti model gas ideal?"
           ],
           "indikatorVariabel": [
             "BK5"
@@ -1467,7 +1467,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Guru memberi umpan balik kepada semua kelompok. Indikator kalian membandingkan tekanan di dalam tabung acuan dengan tekanan udara luar. Tekanan udara luar tidak selalu 101 kPa. Tekanan udara makin kecil di tempat yang makin tinggi. Misalkan truk pengangkut kontainer dalam skenario ini melewati jalan pegunungan."
+          "isi": "Guru memberi umpan balik kepada semua kelompok. Indikator kelompokmu membandingkan tekanan di dalam tabung acuan dengan tekanan udara luar. Tekanan udara luar tidak selalu 101 kPa. Tekanan udara makin kecil di tempat yang makin tinggi. Misalkan truk pengangkut kontainer dalam skenario ini melewati jalan pegunungan."
         },
         {
           "tipe": "isian",
@@ -1491,7 +1491,7 @@
               "id": "r1-5",
               "tahap": "memperbaiki",
               "format": "teks-panjang",
-              "instruksi": "Indikator dapat menyala pada suhu biasa ketika tekanan udara luar turun. Apa akibatnya bagi petugas pengiriman? Perbaiki rancangan kelompok Anda agar masalah ini teratasi, atau jelaskan mengapa sensor suhu biasa lebih layak, sekaligus perbaiki bagian yang mendapat tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya."
+              "instruksi": "Indikator dapat menyala pada suhu biasa ketika tekanan udara luar turun. Apa akibatnya bagi petugas pengiriman? Perbaiki rancangan kelompokmu agar masalah ini teratasi, atau jelaskan mengapa sensor suhu biasa lebih layak, sekaligus perbaiki bagian yang mendapat tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya."
             }
           ]
         },
@@ -1499,7 +1499,7 @@
           "tipe": "isian",
           "id": "lkpd-1-11",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulan Anda tentang penyebab naiknya tekanan gas di dalam wadah tertutup seperti kaleng aerosol. Jelaskan juga cara kerja indikator rancangan kelompok Anda, cara menjaga tekanan kaleng tetap aman, dan batas berlakunya model gas ideal. Cantumkan sumber yang Anda pakai.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang penyebab naiknya tekanan gas di dalam wadah tertutup seperti kaleng aerosol. Jelaskan juga cara kerja indikator rancangan kelompokmu, cara menjaga tekanan kaleng tetap aman, dan batas berlakunya model gas ideal. Cantumkan sumber yang kamu pakai.",
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
@@ -1543,7 +1543,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis formatif berumpan balik otomatis membantu Anda memeriksa pemahaman sendiri. Penilaian autentik dilakukan guru terhadap student e-worksheet dan rancangan indikator tekanan kelompok Anda dengan rubrik rancangan yang sudah Anda lihat pada tahap Masyarakat Belajar."
+          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan indikator tekanan kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

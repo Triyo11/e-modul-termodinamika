@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { PhArrowLeft, PhCheck, PhHouse } from "@phosphor-icons/vue";
 import { computed } from "vue";
-import { labelStem, warnaTahap, type Tahap } from "@/lib/tahap";
+import { useRoute } from "vue-router";
+import { labelStem, namaSintaks, warnaTahap, type Tahap } from "@/lib/tahap";
 
 /**
  * Penunjuk tahap yang menempel di atas layar: tombol pengantar KB, lalu satu lingkaran bernomor
@@ -17,6 +18,10 @@ const props = defineProps<{
 }>();
 
 const emit = defineEmits<{ pilih: [id: string | null]; kembali: [] }>();
+
+// Mode guru (?guru=1): nama sintaks STEM-CTL ikut tampil di bawah nama tahap.
+const route = useRoute();
+const modeGuru = computed(() => route.query.guru !== undefined);
 
 // Label tahap aktif + huruf STEM gabungan dari semua layar tahap itu (tanpa duplikat).
 const tahapAktif = computed(() => (props.aktif >= 0 ? props.tahap[props.aktif] : undefined));
@@ -102,6 +107,9 @@ const warnaAktif = computed(() =>
     <div class="flex flex-col items-center gap-1 px-1">
       <span class="text-xs font-bold uppercase tracking-widest" :style="{ color: warnaAktif }">
         {{ tahapAktif?.label ?? "Pengantar" }}
+      </span>
+      <span v-if="modeGuru && tahapAktif && namaSintaks[tahapAktif.id]" class="text-[11px] text-ink-500">
+        Sintaks: {{ namaSintaks[tahapAktif.id] }}
       </span>
       <div v-if="stemAktif.length" class="flex items-center justify-center gap-1.5">
         <span
