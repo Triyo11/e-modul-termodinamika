@@ -77,7 +77,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
         class="penjelas-tahap rounded-lg py-2 pl-3 pr-3 text-sm leading-relaxed text-ink-700"
         :style="{ borderColor: warna }"
       >
-        <span class="font-bold" :style="{ color: warna }">Yang kamu lakukan:</span> {{ penjelas }}
+        {{ penjelas }}
       </p>
       <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2>
     </header>
