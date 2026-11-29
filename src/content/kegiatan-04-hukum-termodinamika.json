@@ -73,7 +73,8 @@
     "Revisi 3.0: baris tabel reversibel diperbaiki dari 'Entropi sistem tertutup' menjadi 'Entropi total (sistem dan lingkungan)', karena entropi sistem tertutup dapat berkurang jika sistem melepas kalor.",
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu kabin mobil yang diparkir di bawah terik (skenario rekaan). Tugas rekayasa mendinginkan minuman diganti sensor suhu kabin (Hukum Ke-Nol) dan penghambat kenaikan suhu (Hukum Pertama, Clausius). Fakta nyata: McLaren, Null, & Quinn (2005) Pediatrics 116(1) e109–e112; Apple Support (simpan −20–45 °C); Serway et al. (2009, hlm. 375) tentang konveksi terhambat; IPCC AR6 via WMO.",
-    "Revisi 4.0: uji singkat data-4-kabin memakai dua kotak model (misalnya kardus berpenutup plastik atau mika bening) dan termometer lab di bawah matahari atau lampu. Ketersediaan alat di sekolah uji coba BELUM dikonfirmasi. lkpd-4-13 dan kuis-4-8 baru; kuis-4-7 diubah ke laju kenaikan suhu (jawaban: sama, 1,5 °C/menit). Ilustrasi l1: /media/kb4-kabin-mobil.svg (kb4-tiga-peristiwa.svg dihapus)."
+    "Revisi 4.0: uji singkat data-4-kabin memakai dua kotak model (misalnya kardus berpenutup plastik atau mika bening) dan termometer lab di bawah matahari atau lampu. Ketersediaan alat di sekolah uji coba BELUM dikonfirmasi. lkpd-4-13 dan kuis-4-8 baru; kuis-4-7 diubah ke laju kenaikan suhu (jawaban: sama, 1,5 °C/menit). Ilustrasi l1: /media/kb4-kabin-mobil.svg (kb4-tiga-peristiwa.svg dihapus).",
+    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 4: teks dan tabel proses reversibel-ireversibel dipindah dari l6 ke l5."
   ],
   "layar": [
     {
@@ -709,14 +710,17 @@
           "Meminta murid mengamati simulasi efek rumah kaca dan menganalisis neraca energi Bumi ({lkpd-4-9}).",
           "Mengaitkan neraca energi Bumi dengan neraca energi kabin mobil ({lkpd-4-13}).",
           "Mengerjakan contoh entropi aliran kalor, lalu meminta murid mengisi tabel entropi sendiri.",
+          "Membahas tabel proses reversibel dan ireversibel, lalu mengaitkannya dengan perubahan entropi total.",
           "Meminta murid merumuskan pola umum entropi total ({lkpd-4-10}) dan menyajikan rancangan ({r4-4})."
         ],
         "pertanyaanPemantik": [
           "Kapan entropi total bertambah, tetap, atau berkurang?",
-          "Apa yang terjadi pada energi dalam Bumi jika energi masuk lebih besar daripada energi keluar?"
+          "Apa yang terjadi pada energi dalam Bumi jika energi masuk lebih besar daripada energi keluar?",
+          "Mengapa semua proses alami bersifat ireversibel?"
         ],
         "antisipasi": [
-          "Murid memakai suhu Celsius pada ΔS = Q/T. Ingatkan bahwa suhu harus dalam kelvin."
+          "Murid memakai suhu Celsius pada ΔS = Q/T. Ingatkan bahwa suhu harus dalam kelvin.",
+          "Murid menganggap entropi sistem tidak pernah berkurang. Tegaskan bahwa yang tidak berkurang adalah entropi total sistem dan lingkungan."
         ]
       },
       "blok": [
@@ -866,54 +870,6 @@
           ]
         },
         {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-4",
-          "langkah": [
-            {
-              "id": "r4-4",
-              "tahap": "menyajikan",
-              "instruksi": "Sajikan rancangan sensor dan penghambat kenaikan suhu, tabel uji singkat, dan perbandingan laju kenaikan suhunya. Tunjukkan aliran energi masuk dan keluar kabin pada rancangan dengan diagram panah.",
-              "format": "unggah-atau-teks"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l6",
-      "judul": "Reversibel atau ireversibel?",
-      "tahap": "refleksi",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK5"
-        ],
-        "li": [
-          "LI5"
-        ]
-      },
-      "peranGuru": "Memberi pertanyaan refleksi dan meluruskan konvensi tanda.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Membahas tabel proses reversibel dan ireversibel.",
-          "Membimbing murid menjelaskan kabin mobil dengan Hukum Pertama dan rumusan Clausius, lalu menggolongkan beberapa proses ({refleksi-4}).",
-          "Meminta kelompok memperbaiki rancangan ({r4-5}) dan murid menulis kesimpulan bersumber ({lkpd-4-11})."
-        ],
-        "pertanyaanPemantik": [
-          "Mengapa semua proses alami bersifat ireversibel?",
-          "Bagaimana kaitan neraca energi Bumi dengan pemanasan global?"
-        ],
-        "antisipasi": [
-          "Murid menganggap entropi sistem tidak pernah berkurang. Tegaskan bahwa yang tidak berkurang adalah entropi total sistem dan lingkungan."
-        ]
-      },
-      "blok": [
-        {
           "tipe": "teks",
           "isi": "Semua proses termodinamika yang terjadi di alam merupakan proses ireversibel. Proses reversibel adalah proses ideal yang dapat dibalik tanpa meninggalkan perubahan pada sistem maupun lingkungan. Proses nyata dapat dianggap reversibel jika berlangsung sangat lambat sehingga sistem hampir selalu setimbang."
         },
@@ -961,6 +917,58 @@
           "sumber": "diadaptasi dari Serway et al. (2009, hlm. 405), Young dan Freedman (2012, hlm. 652–653), dan Halliday et al. (2014, hlm. 589)"
         },
         {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-4",
+          "langkah": [
+            {
+              "id": "r4-4",
+              "tahap": "menyajikan",
+              "instruksi": "Sajikan rancangan sensor dan penghambat kenaikan suhu, tabel uji singkat, dan perbandingan laju kenaikan suhunya. Tunjukkan aliran energi masuk dan keluar kabin pada rancangan dengan diagram panah.",
+              "format": "unggah-atau-teks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "judul": "Presentasi, perbaikan rancangan kabin, dan kesimpulan",
+      "tahap": "refleksi",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK5"
+        ],
+        "li": [
+          "LI5"
+        ]
+      },
+      "peranGuru": "Memberi pertanyaan refleksi dan meluruskan konvensi tanda.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Memfasilitasi presentasi rancangan setiap kelompok dan tanggapan dari kelompok lain berdasarkan kriteria.",
+          "Membimbing murid menjelaskan kabin mobil dengan Hukum Pertama dan rumusan Clausius, lalu menggolongkan beberapa proses ({refleksi-4}).",
+          "Meminta kelompok memperbaiki rancangan ({r4-5}) dan murid menulis kesimpulan bersumber ({lkpd-4-11}).",
+          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
+        ],
+        "pertanyaanPemantik": [
+          "Bagaimana kaitan neraca energi Bumi dengan pemanasan global?"
+        ],
+        "antisipasi": [
+          "Murid menggolongkan pemampatan yang sangat lambat sebagai ireversibel. Ingatkan bahwa proses yang sangat lambat dapat dianggap mendekati reversibel."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+        },
+        {
           "tipe": "refleksi",
           "id": "refleksi-4",
           "tinjauUlang": "lkpd-4-1",
@@ -968,7 +976,7 @@
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki? Jelaskan dengan Hukum Pertama mengapa suhu kabin akhirnya berhenti naik.",
             "Jelaskan dengan rumusan Clausius mengapa cara pasif tidak dapat membuat kabin lebih dingin daripada udara luar, sedangkan AC dan lemari es dapat, tetapi memerlukan listrik.",
-            "Golongkan menyebarnya parfum, mengalirnya kalor dari kabin panas ke udara luar, dan pemampatan gas yang sangat lambat ke dalam proses reversibel atau ireversibel. Gunakan tabel di atas.",
+            "Golongkan menyebarnya parfum, mengalirnya kalor dari kabin panas ke udara luar, dan pemampatan gas yang sangat lambat ke dalam proses reversibel atau ireversibel. Gunakan tabel proses reversibel dan ireversibel di tahap Pengolahan Data.",
             "Bagaimana kaitan neraca energi Bumi yang kamu amati dengan pemanasan global, dan apa artinya bagi kabin mobil pada hari-hari yang makin panas?"
           ],
           "indikatorVariabel": [

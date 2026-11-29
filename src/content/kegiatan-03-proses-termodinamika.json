@@ -64,7 +64,8 @@
     "Revisi 3.0: tahap inkuiri ditambah isian strategi penelusuran (lkpd-3-11) sebelum tautan Radjawane et al. (2022) hlm. 184–187. kuis-3-6 kini BK3.",
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu pengisian tabung udara napas pemadam kebakaran (skenario rekaan). Tugas rekayasa siklus berusaha bersih terbesar diganti indikator pengisian panas dan cara pengisian. Fakta nyata: NIOSH (2020) Publication No. 2021-111 tentang hot filling; Young & Freedman (2012, hlm. 594) Example 18.3 (21 → 42 °C). Model: udara yang akhirnya di tabung = sistem bermassa tetap (penyederhanaan; pengisian nyata sistem terbuka).",
-    "Revisi 4.0: blok baru pv-3-isi (jelajah isotermal vs adiabatik, γ 1,4), data-3-isi (tekanan setelah dingin; batas 95% → peringatan di atas ≈ 42,8 °C; contoh buku 42 °C → 93,3%), contoh pemampatan cepat dan lambat (264 kPa, 396 K, 79,9 J vs 69,3 J), kuis-3-8 baru. pv-3-rancang dipindah ke pemodelan sebagai eksplorasi siklus (adiabatik ikut tersedia, persiapan KB 5). Ilustrasi l1: /media/kb3-pengisian-tabung.svg; video perlu-media dihapus."
+    "Revisi 4.0: blok baru pv-3-isi (jelajah isotermal vs adiabatik, γ 1,4), data-3-isi (tekanan setelah dingin; batas 95% → peringatan di atas ≈ 42,8 °C; contoh buku 42 °C → 93,3%), contoh pemampatan cepat dan lambat (264 kPa, 396 K, 79,9 J vs 69,3 J), kuis-3-8 baru. pv-3-rancang dipindah ke pemodelan sebagai eksplorasi siklus (adiabatik ikut tersedia, persiapan KB 5). Ilustrasi l1: /media/kb3-pengisian-tabung.svg; video perlu-media dihapus.",
+    "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3."
   ],
   "layar": [
     {
@@ -1028,7 +1029,8 @@
         "kegiatan": [
           "Memfasilitasi presentasi rancangan setiap kelompok dan tanggapan dari kelompok lain.",
           "Membimbing murid meninjau dugaan awal dan menghubungkan pengisian cepat dengan proses adiabatik serta pendinginan dengan proses isokhorik ({refleksi-3}).",
-          "Meminta kelompok memperbaiki rancangan ({r3-5}) dan murid menulis kesimpulan bersumber ({lkpd-3-9})."
+          "Meminta kelompok memperbaiki rancangan ({r3-5}) dan murid menulis kesimpulan bersumber ({lkpd-3-9}).",
+          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
         ],
         "pertanyaanPemantik": [
           "Mengapa merendam tabung di air mengurangi kenaikan suhu?",
@@ -1039,6 +1041,10 @@
         ]
       },
       "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+        },
         {
           "tipe": "refleksi",
           "id": "refleksi-3",

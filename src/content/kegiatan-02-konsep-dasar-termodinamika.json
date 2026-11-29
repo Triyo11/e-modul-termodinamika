@@ -65,7 +65,8 @@
     "Revisi 3.0: tahap inkuiri ditambah isian strategi penelusuran (lkpd-2-12) dan tautan sumber Radjawane et al. (2022) hlm. 182–184 serta OpenStax College Physics 2e 15.1 (dibuka 22 Nov 2026). Tahap pemodelan ditambah lkpd-2-13 (LI4).",
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu kotak pendingin ikan (skenario rekaan: \"Bayangkan\", \"Misalkan\", \"pedagang rekaan\"). Panci, silinder berpiston, dan termos dihapus dari tahap konstruktivisme. Tugas rekayasa: indikator sisa es (besaran ekstensif) + kotak pendingin. Fakta nyata: pendinginan ikan dengan es sampai 0 °C (FAO), batas suhu pusat tuna sashimi 4,4 °C (Suryaningrum et al., 2017; nomor SNI di artikel itu tidak konsisten). Rincian di claude/orientasi-masalah-kb1-5.md.",
-    "Revisi 4.0: contoh kalor lebur (5,0 kg es, 20 W ilustratif, ≈ 23 jam), lkpd-2-14 (BK4), dan kuis-2-8 baru. Ilustrasi l1: /media/kb2-kotak-pendingin-ikan.svg (kb2-tiga-benda.svg dihapus). Uji singkat tetap memakai es batu dan timbangan lab."
+    "Revisi 4.0: contoh kalor lebur (5,0 kg es, 20 W ilustratif, ≈ 23 jam), lkpd-2-14 (BK4), dan kuis-2-8 baru. Ilustrasi l1: /media/kb2-kotak-pendingin-ikan.svg (kb2-tiga-benda.svg dihapus). Uji singkat tetap memakai es batu dan timbangan lab.",
+    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 2: teks fungsi keadaan dan callout 'Tidak ada kalor dalam benda' dipindah dari l6 ke l5."
   ],
   "layar": [
     {
@@ -651,7 +652,7 @@
     },
     {
       "id": "l5",
-      "judul": "Sifat intensif dan ekstensif",
+      "judul": "Sifat intensif, sifat ekstensif, dan energi dalam",
       "tahap": "pemodelan",
       "stem": [
         "S",
@@ -675,15 +676,19 @@
           "Meminta murid mengelompokkan besaran ({lkpd-2-8}) lalu merumuskan aturan umumnya ({lkpd-2-9}).",
           "Mengerjakan contoh perkiraan sisa waktu dari massa es, lalu meminta murid menghubungkannya dengan sifat intensif dan ekstensif ({lkpd-2-14}).",
           "Mencontohkan diagram panah Q dan W sebelum murid menentukan tandanya ({lkpd-2-10}).",
+          "Menjelaskan energi dalam sebagai fungsi keadaan, sedangkan kalor dan usaha bergantung pada proses, lalu menegaskan bahwa benda memiliki energi dalam, bukan kalor.",
           "Meminta murid menjelaskan perpaduan sumber dalam rancangan ({lkpd-2-13}) lalu menyajikannya ({r2-4})."
         ],
         "pertanyaanPemantik": [
           "Besaran mana yang ikut berubah ketika sistem diperbesar dua kali?",
-          "Pada pemampatan gas, siapa yang melakukan usaha pada siapa?"
+          "Pada pemampatan gas, siapa yang melakukan usaha pada siapa?",
+          "Apakah benda menyimpan kalor atau energi dalam?",
+          "Mengapa perubahan energi dalam sama walaupun caranya berbeda?"
         ],
         "antisipasi": [
           "Murid menganggap suhu ekstensif karena benda besar terasa lebih lama panas. Bedakan suhu dengan energi dalam.",
-          "Sebagian buku memakai tanda W yang berlawanan. Tegaskan konvensi yang dipakai e-modul ini."
+          "Sebagian buku memakai tanda W yang berlawanan. Tegaskan konvensi yang dipakai e-modul ini.",
+          "Murid masih menulis \"kalor yang dikandung benda\". Arahkan ke istilah energi dalam."
         ]
       },
       "blok": [
@@ -886,6 +891,16 @@
           }
         },
         {
+          "tipe": "teks",
+          "isi": "Sebuah sistem dapat berpindah dari keadaan awal ke keadaan akhir yang sama melalui banyak proses berbeda. Kalor dan usaha bergantung pada lintasan proses yang ditempuh. Perubahan energi dalam hanya bergantung pada keadaan awal dan keadaan akhir."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "tahukah",
+          "judul": "Tidak ada \"kalor dalam benda\"",
+          "isi": "Karena kalor bergantung pada proses, tidak ada cara yang konsisten untuk menyatakan berapa banyak kalor yang dikandung sebuah benda. Yang dimiliki benda adalah energi dalam. Kalor dan usaha adalah cara energi berpindah."
+        },
+        {
           "tipe": "isian",
           "id": "lkpd-2-13",
           "format": "teks-panjang",
@@ -912,7 +927,7 @@
     },
     {
       "id": "l6",
-      "judul": "Mengapa energi dalam disebut fungsi keadaan?",
+      "judul": "Presentasi, perbaikan kotak pendingin, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -934,26 +949,20 @@
           "Memfasilitasi presentasi singkat rancangan dan meminta kelompok lain menanggapinya berdasarkan kriteria.",
           "Membimbing murid meninjau dugaan awalnya dan membedakan energi dalam dengan kalor ({refleksi-2}).",
           "Meminta kelompok membandingkan prediksi dengan hasil uji lalu memperbaiki rancangan ({r2-5}).",
-          "Meminta murid menulis kesimpulan beserta sumbernya ({lkpd-2-11})."
+          "Meminta murid menulis kesimpulan beserta sumbernya ({lkpd-2-11}).",
+          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
         ],
         "pertanyaanPemantik": [
-          "Apakah benda menyimpan kalor atau energi dalam?",
-          "Mengapa perubahan energi dalam sama walaupun caranya berbeda?"
+          "Tanggapan mana dari kelompok lain yang paling membantu memperbaiki kotak pendinginmu?"
         ],
         "antisipasi": [
-          "Murid masih menulis \"kalor yang dikandung benda\". Arahkan ke istilah energi dalam."
+          "Murid menulis kesimpulan yang hanya mengulang definisi. Minta murid mengaitkannya dengan data uji dan rancangan kelompok."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Sebuah sistem dapat berpindah dari keadaan awal ke keadaan akhir yang sama melalui banyak proses berbeda. Kalor dan usaha bergantung pada lintasan proses yang ditempuh. Perubahan energi dalam hanya bergantung pada keadaan awal dan keadaan akhir."
-        },
-        {
-          "tipe": "callout",
-          "gaya": "tahukah",
-          "judul": "Tidak ada \"kalor dalam benda\"",
-          "isi": "Karena kalor bergantung pada proses, tidak ada cara yang konsisten untuk menyatakan berapa banyak kalor yang dikandung sebuah benda. Yang dimiliki benda adalah energi dalam. Kalor dan usaha adalah cara energi berpindah."
+          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
         },
         {
           "tipe": "refleksi",

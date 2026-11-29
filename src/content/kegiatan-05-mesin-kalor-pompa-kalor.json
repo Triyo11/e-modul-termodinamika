@@ -64,7 +64,8 @@
     "Revisi 3.0: diagram peneduh unit luar AC (public/media/kb5-peneduh-unit-luar-ac.svg) ditambahkan di awal tahap masyarakat belajar.",
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu unit luar AC ruang kelas di lorong sempit (skenario rekaan). Fenomena mesin kendaraan dihapus dari tahap konstruktivisme. Tugas rekayasa ditambah sensor suhu udara masuk dan kriteria mencegah udara panas terisap kembali. Fakta nyata: batas operasi unit luar sampai sekitar 46 °C (manual Daikin dan Panasonic); Wu et al. (2024) J. Building Engineering 87, 109014 (penyebab utama: aliran balik udara panas; tiap +1 °C suhu masuk menurunkan COP 4,1–8,7%); Parker, Barkaszi, & Sonne (1996) FSEC-PF-302-96 (peneduh menurunkan suhu masuk sedikit; tanaman terlalu dekat dapat menaikkan energi).",
-    "Revisi 4.0: kuis-5-8 baru. Ilustrasi l1: /media/kb5-unit-luar-lorong.svg; video perlu-media dihapus. Diagram peneduh l4 (kb5-peneduh-unit-luar-ac.svg) tetap."
+    "Revisi 4.0: kuis-5-8 baru. Ilustrasi l1: /media/kb5-unit-luar-lorong.svg; video perlu-media dihapus. Diagram peneduh l4 (kb5-peneduh-unit-luar-ac.svg) tetap.",
+    "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3."
   ],
   "layar": [
     {
@@ -873,7 +874,8 @@
         "kegiatan": [
           "Memfasilitasi presentasi rancangan setiap kelompok dan tanggapan dari kelompok lain berdasarkan kriteria.",
           "Membimbing murid menjawab pertanyaan refleksi tentang efisiensi, AC, dan perubahan iklim ({refleksi-5}).",
-          "Meminta kelompok memperbaiki rancangan ({r5-5}) dan murid menulis kesimpulan bersumber ({lkpd-5-9})."
+          "Meminta kelompok memperbaiki rancangan ({r5-5}) dan murid menulis kesimpulan bersumber ({lkpd-5-9}).",
+          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
         ],
         "pertanyaanPemantik": [
           "Mengapa AC nyata tidak mencapai koefisien performansi Carnot?",
@@ -884,6 +886,10 @@
         ]
       },
       "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+        },
         {
           "tipe": "refleksi",
           "id": "refleksi-5",

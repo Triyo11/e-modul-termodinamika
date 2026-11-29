@@ -71,7 +71,8 @@
     "Revisi 4.0: spesifikasi klien (27 °C, 101 kPa, menyala ≤ 45 °C, tidak menyala < 40 °C) adalah data ilustratif. Ruang solusi: Δp picu 4,4–6,1 kPa; contoh d 1,0 cm memerlukan beban 35–48 g. Data kontainer (cokelat ≈ 50 °C, putih ≈ 38 °C pada luar ≈ 25 °C) dari TIS-GDV; tabel isobutana dihitung dari persamaan Antoine NIST.",
     "Revisi 4.0: lkpd-1-15 diganti (pengaruh tekanan udara luar 95 kPa terhadap indikator, jawaban 27 °C); kuis-1-8 baru (membuang udara kontainer tidak menurunkan tekanan kaleng).",
     "Revisi 4.1 (29 Nov 2026, keputusan pengguna): fenomena ban dihapus dari tahap konstruktivisme; orientasi hanya kaleng aerosol. Ban tetap dipakai di klaim nitrogen (l4) dan contoh tekanan terukur (l5) karena berdiri sendiri. Skenario perusahaan pengiriman ditulis sebagai rekaan (\"Bayangkan\", \"Misalkan\", \"perusahaan rekaan\"); fakta nyata (label 50 °C, data suhu kontainer TIS-GDV, data isobutana NIST) tetap ditulis sebagai fakta. lkpd-1-5 dan kuis-1-1 dialihkan dari ban ke wadah tertutup/kaleng.",
-    "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-saklar-tekanan.svg) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan."
+    "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-saklar-tekanan.svg) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
+    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6."
   ],
   "layar": [
     {
@@ -1147,7 +1148,7 @@
     },
     {
       "id": "l6",
-      "judul": "Dari data menjadi hukum gas",
+      "judul": "Dari data menjadi hukum gas, dan batas berlakunya",
       "tahap": "pemodelan",
       "stem": [
         "S",
@@ -1168,15 +1169,18 @@
         "kegiatan": [
           "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data murid, lalu memodelkan cara membaca garis yang melalui titik nol.",
           "Meminta murid menuliskan pola umum dari keempat percobaan ({lkpd-1-10}).",
+          "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas tekanan kaleng aerosol yang propelannya berupa gas cair dan membandingkannya dengan ramalan model gas ideal.",
           "Mengerjakan contoh perhitungan suhu nyala indikator langkah demi langkah sebagai model, termasuk memeriksa hasilnya terhadap kriteria.",
           "Meminta murid menjelaskan bagaimana data simulasi, buku, dan spesifikasi perusahaan dipadukan ({lkpd-1-14}), lalu menyajikan rancangan terpilih ({r1-4})."
         ],
         "pertanyaanPemantik": [
           "Ke mana garis V terhadap T mengarah jika diperpanjang?",
-          "Bagian mana dari data simulasi yang tetap bisa dipakai walaupun angkanya ilustratif?"
+          "Bagian mana dari data simulasi yang tetap bisa dipakai walaupun angkanya ilustratif?",
+          "Mengapa batas aman kaleng dinyatakan dengan suhu, bukan dengan tekanan yang dihitung dari persamaan gas ideal?"
         ],
         "antisipasi": [
-          "Murid menghitung perbandingan dengan suhu Celsius. Tunjukkan bahwa hasilnya berbeda jauh dari tabel uji virtual."
+          "Murid menghitung perbandingan dengan suhu Celsius. Tunjukkan bahwa hasilnya berbeda jauh dari tabel uji virtual.",
+          "Murid menghitung tekanan kaleng aerosol dengan Persamaan 1.4 saja. Tunjukkan tabel data isobutana: tekanannya naik jauh lebih cepat karena propelan berupa cairan dan uapnya."
         ]
       },
       "blok": [
@@ -1280,82 +1284,6 @@
           "isi": "Grafik V terhadap suhu Celsius memotong sumbu suhu di sekitar −273 °C. Suhu ini disebut nol mutlak. Hukum-hukum gas hanya berlaku sebagai perbandingan jika suhu dinyatakan dalam kelvin."
         },
         {
-          "tipe": "contoh",
-          "judul": "Contoh pengolahan data: memeriksa satu alternatif indikator",
-          "soal": "Sebuah alternatif memakai lubang berdiameter 0,8 cm dan beban 10 g. Pada suhu berapa indikator mulai menyala? Apakah alternatif ini memenuhi kriteria?",
-          "langkah": [
-            "Luas lubang: $A = \\tfrac{1}{4}\\pi (0{,}008)^2 = 5{,}03 \\times 10^{-5}$ m².",
-            "Berat beban: $W = 0{,}010 \\times 9{,}8 = 0{,}098$ N.",
-            "Persamaan 1.10: $\\Delta p = \\dfrac{W}{A} = \\dfrac{0{,}098}{5{,}03 \\times 10^{-5}} \\approx 1950$ Pa $= 1{,}95$ kPa.",
-            "Tekanan mutlak tabung saat indikator menyala: $p_2 = 101 + 1{,}95 = 102{,}95$ kPa.",
-            "Persamaan 1.4: $T_2 = T_1 \\dfrac{p_2}{p_1} = 300 \\times \\dfrac{102{,}95}{101} \\approx 305{,}8$ K $\\approx 32{,}8$ °C.",
-            "Periksa kriteria: indikator sudah menyala sebelum 45 °C (terpenuhi), tetapi juga menyala di bawah 40 °C (tidak terpenuhi)."
-          ],
-          "catatan": "Alternatif ini tidak layak karena akan sering memberi peringatan palsu. Agar indikator menyala antara 40 °C dan 45 °C, Δp picu harus lebih dari sekitar 4,4 kPa dan paling besar sekitar 6,1 kPa. Bebannya perlu diperberat atau lubangnya diperbesar."
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-14",
-          "format": "teks-panjang",
-          "pertanyaan": "Rancangan indikatormu memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.10), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
-          "baris": 6,
-          "indikatorVariabel": [
-            "BK4",
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-1",
-          "langkah": [
-            {
-              "id": "r1-4",
-              "tahap": "menyajikan",
-              "format": "unggah-atau-teks",
-              "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari diameter dan massa beban sampai suhu nyala indikator (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan pola grafik yang mendasarinya."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l7",
-      "judul": "Kapan model gas ideal tidak berlaku?",
-      "tahap": "refleksi",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK5"
-        ],
-        "li": [
-          "LI5"
-        ]
-      },
-      "peranGuru": "Memberi pertanyaan refleksi dan umpan balik, serta memfasilitasi presentasi rancangan.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Memfasilitasi presentasi singkat setiap kelompok dan meminta kelompok lain memberi satu tanggapan berdasarkan kriteria.",
-          "Membahas tekanan di dalam kaleng aerosol yang propelannya berupa gas cair, lalu membandingkannya dengan ramalan model gas ideal.",
-          "Memberi umpan balik kepada semua kelompok tentang pengaruh perubahan tekanan udara luar terhadap indikator ({lkpd-1-15}).",
-          "Meminta kelompok memperbaiki rancangan berdasarkan umpan balik ({r1-5}).",
-          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), membahas batas berlakunya model gas ideal, lalu menulis kesimpulan bersumber ({lkpd-1-11})."
-        ],
-        "pertanyaanPemantik": [
-          "Indikator kelompokmu membandingkan tekanan tabung dengan tekanan udara luar. Apa yang terjadi jika tekanan udara luar berubah?",
-          "Mengapa batas aman kaleng dinyatakan dengan suhu, bukan dengan tekanan yang dihitung dari persamaan gas ideal?"
-        ],
-        "antisipasi": [
-          "Murid mengira tekanan udara luar selalu 101 kPa. Ingatkan bahwa tekanan udara berkurang di tempat yang lebih tinggi.",
-          "Murid menghitung tekanan kaleng aerosol dengan Persamaan 1.4 saja. Tunjukkan tabel data isobutana: tekanannya naik jauh lebih cepat karena propelan berupa cairan dan uapnya."
-        ]
-      },
-      "blok": [
-        {
           "tipe": "teks",
           "isi": "Gas nyata tidak selalu berperilaku sesuai model gas ideal. Pada tekanan tinggi atau suhu rendah, perilaku gas nyata menyimpang dari prediksi hukum gas ideal. Penyimpangan makin besar ketika gas mendekati titik pencairannya."
         },
@@ -1452,13 +1380,91 @@
           "sumber": "Dihitung dari persamaan Antoine isobutana di NIST Chemistry WebBook (data Das et al., 1973)"
         },
         {
+          "tipe": "contoh",
+          "judul": "Contoh pengolahan data: memeriksa satu alternatif indikator",
+          "soal": "Sebuah alternatif memakai lubang berdiameter 0,8 cm dan beban 10 g. Pada suhu berapa indikator mulai menyala? Apakah alternatif ini memenuhi kriteria?",
+          "langkah": [
+            "Luas lubang: $A = \\tfrac{1}{4}\\pi (0{,}008)^2 = 5{,}03 \\times 10^{-5}$ m².",
+            "Berat beban: $W = 0{,}010 \\times 9{,}8 = 0{,}098$ N.",
+            "Persamaan 1.10: $\\Delta p = \\dfrac{W}{A} = \\dfrac{0{,}098}{5{,}03 \\times 10^{-5}} \\approx 1950$ Pa $= 1{,}95$ kPa.",
+            "Tekanan mutlak tabung saat indikator menyala: $p_2 = 101 + 1{,}95 = 102{,}95$ kPa.",
+            "Persamaan 1.4: $T_2 = T_1 \\dfrac{p_2}{p_1} = 300 \\times \\dfrac{102{,}95}{101} \\approx 305{,}8$ K $\\approx 32{,}8$ °C.",
+            "Periksa kriteria: indikator sudah menyala sebelum 45 °C (terpenuhi), tetapi juga menyala di bawah 40 °C (tidak terpenuhi)."
+          ],
+          "catatan": "Alternatif ini tidak layak karena akan sering memberi peringatan palsu. Agar indikator menyala antara 40 °C dan 45 °C, Δp picu harus lebih dari sekitar 4,4 kPa dan paling besar sekitar 6,1 kPa. Bebannya perlu diperberat atau lubangnya diperbesar."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-14",
+          "format": "teks-panjang",
+          "pertanyaan": "Rancangan indikatormu memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.10), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
+          "baris": 6,
+          "indikatorVariabel": [
+            "BK4",
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-1",
+          "langkah": [
+            {
+              "id": "r1-4",
+              "tahap": "menyajikan",
+              "format": "unggah-atau-teks",
+              "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari diameter dan massa beban sampai suhu nyala indikator (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan pola grafik yang mendasarinya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "judul": "Presentasi, perbaikan indikator, dan kesimpulan",
+      "tahap": "refleksi",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK5"
+        ],
+        "li": [
+          "LI5"
+        ]
+      },
+      "peranGuru": "Memberi pertanyaan refleksi dan umpan balik, serta memfasilitasi presentasi rancangan.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Memfasilitasi presentasi singkat setiap kelompok dan meminta kelompok lain memberi satu tanggapan berdasarkan kriteria.",
+          "Memberi umpan balik kepada semua kelompok tentang pengaruh perubahan tekanan udara luar terhadap indikator ({lkpd-1-15}).",
+          "Meminta kelompok memperbaiki rancangan berdasarkan umpan balik ({r1-5}).",
+          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan bersumber ({lkpd-1-11}).",
+          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
+        ],
+        "pertanyaanPemantik": [
+          "Indikator kelompokmu membandingkan tekanan tabung dengan tekanan udara luar. Apa yang terjadi jika tekanan udara luar berubah?"
+        ],
+        "antisipasi": [
+          "Murid mengira tekanan udara luar selalu 101 kPa. Ingatkan bahwa tekanan udara berkurang di tempat yang lebih tinggi."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+        },
+        {
           "tipe": "refleksi",
           "id": "refleksi-1",
           "tinjauUlang": "lkpd-1-1",
           "pengantar": "Ini dugaan awalmu di awal kegiatan.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Bandingkan kedua kolom tabel isobutana. Mengapa tekanan kaleng aerosol tidak dapat diramalkan dengan model gas ideal, sedangkan udara kering di tabung acuan dapat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata.",
+            "Ingat kembali tabel tekanan uap jenuh isobutana di tahap Pengolahan Data, lalu bandingkan kedua kolomnya. Mengapa tekanan kaleng aerosol tidak dapat diramalkan dengan model gas ideal, sedangkan udara kering di tabung acuan dapat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata di tahap yang sama.",
             "Mengapa indikator kelompokmu tetap tepat dipakai walaupun tekanan di dalam kaleng tidak mengikuti model gas ideal?"
           ],
           "indikatorVariabel": [
