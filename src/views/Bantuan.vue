@@ -1,12 +1,118 @@
 <script setup lang="ts">
-// Halaman Help (petunjuk penggunaan). Isi petunjuk belum disusun; ganti blok di bawah setelah teksnya siap.
+// Halaman Help (petunjuk penggunaan). Nama dan penjelas tahap diambil dari lib/tahap.ts
+// agar selalu sama dengan yang tampil di halaman kegiatan belajar.
+import { labelTahap, penjelasTahap } from "@/lib/tahap";
+
+const urutanTahap = [
+  "konstruktivisme",
+  "inkuiri",
+  "bertanya",
+  "masyarakat-belajar",
+  "pemodelan",
+  "refleksi",
+  "penilaian-autentik",
+];
+const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjelas: penjelasTahap[id] }));
 </script>
 
 <template>
   <div class="min-h-dvh text-ink-900 px-5 py-6 pb-16 sm:px-8 lg:px-12">
     <h1 class="mb-5 text-2xl font-bold">Petunjuk Penggunaan</h1>
-    <section class="rounded-xl bg-surface p-5">
-      <p class="text-ink-600">Isi petunjuk penggunaan e-modul sedang disusun.</p>
-    </section>
+
+    <div class="flex max-w-2xl flex-col gap-5">
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">1. Membuka e-modul</h2>
+        <p class="leading-relaxed text-ink-700">
+          E-modul ini dibuka lewat peramban (misalnya Chrome) di telepon genggam, tablet, atau komputer. Kamu tidak
+          perlu memasang aplikasi. Di halaman awal ada tiga menu. Pilih <strong>Start learning!</strong> untuk mulai
+          belajar, <strong>Help</strong> untuk membaca petunjuk ini, dan <strong>About</strong> untuk melihat informasi
+          umum e-modul.
+        </p>
+      </section>
+
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">2. Memilih kegiatan belajar</h2>
+        <p class="leading-relaxed text-ink-700">
+          Menu Start learning! menampilkan peta konsep dan lima kegiatan belajar (KB). Kerjakan KB secara berurutan dari
+          KB 1 sampai KB 5. Halaman pengantar setiap KB memuat tujuan pembelajaran dan daftar tahap. Tekan tombol
+          <strong>Mulai dari Tahap 1</strong>. Jika kamu sudah pernah membuka KB tersebut, tombolnya berubah menjadi
+          <strong>Lanjutkan</strong>.
+        </p>
+      </section>
+
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">3. Tujuh tahap di setiap kegiatan belajar</h2>
+        <p class="mb-3 leading-relaxed text-ink-700">Setiap KB terdiri atas tujuh tahap berikut.</p>
+        <ol class="flex flex-col gap-2">
+          <li v-for="(t, i) in daftarTahap" :key="t.id" class="leading-relaxed text-ink-700">
+            <span class="font-semibold text-ink-900">{{ i + 1 }}. {{ t.nama }}.</span> {{ t.penjelas }}
+          </li>
+        </ol>
+        <p class="mt-3 leading-relaxed text-ink-700">
+          Penunjuk tahap di bagian atas halaman dipakai untuk berpindah tahap. Ikon rumah membawamu kembali ke halaman
+          pengantar KB, sedangkan angka membuka tahap yang dipilih. Tahap yang sudah pernah kamu buka diberi warna
+          berbeda.
+        </p>
+      </section>
+
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">4. Mengisi student e-worksheet</h2>
+        <ul class="flex list-disc flex-col gap-2 pl-5 leading-relaxed text-ink-700">
+          <li>Kotak isian, tabel data, dan langkah rancangan diberi label Student e-Worksheet beserta nomornya.</li>
+          <li>
+            Jawabanmu tersimpan otomatis di peramban pada perangkat yang kamu pakai. Gunakan perangkat dan peramban yang
+            sama setiap kali belajar.
+          </li>
+          <li>
+            Jangan memakai mode penyamaran (incognito) dan jangan menghapus data peramban, karena jawaban yang tersimpan
+            ikut terhapus.
+          </li>
+          <li>
+            Pada tabel data, kolom tertentu dihitung otomatis setelah kamu mengisi angkanya. Hasilnya dapat tampil
+            sebagai grafik di tahap Pengolahan Data.
+          </li>
+          <li>
+            Langkah rancangan dikerjakan bersama kelompok. Jika hasil kelompok berupa gambar atau berkas, tempel tautan
+            berkasnya di kotak isian.
+          </li>
+        </ul>
+      </section>
+
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">5. Simulasi, gambar, dan sumber</h2>
+        <ul class="flex list-disc flex-col gap-2 pl-5 leading-relaxed text-ink-700">
+          <li>Baca instruksi di atas setiap simulasi atau widget sebelum mencobanya, lalu catat hasilnya di tabel.</li>
+          <li>Ketuk gambar untuk membukanya lebih besar. Gunakan tombol perbesar dan perkecil untuk melihat bagian kecil.</li>
+          <li>
+            Sebelum membuka tautan sumber, tuliskan dulu strategi penelusuranmu. Nilailah setiap sumber dengan daftar
+            periksa (penulis, tujuan, bukti, kebaruan).
+          </li>
+        </ul>
+      </section>
+
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">6. Kuis, rubrik, dan rangkuman</h2>
+        <ul class="flex list-disc flex-col gap-2 pl-5 leading-relaxed text-ink-700">
+          <li>
+            Setiap soal kuis hanya dapat dijawab satu kali. Setelah kamu memilih, jawaban yang benar dan pembahasannya
+            langsung tampil. Pikirkan baik-baik sebelum memilih.
+          </li>
+          <li>
+            Rubrik rancangan ditampilkan di tahap Perancangan Solusi. Bacalah kriterianya sebelum merancang, karena guru
+            menilai rancangan akhirmu dengan rubrik itu.
+          </li>
+          <li>Rangkuman KB terbuka setelah kamu mengirim kesimpulanmu di tahap Perbaikan dan Kesimpulan.</li>
+        </ul>
+      </section>
+
+      <section class="rounded-xl bg-surface p-5">
+        <h2 class="mb-2 text-lg font-semibold">7. Untuk guru dan validator</h2>
+        <p class="leading-relaxed text-ink-700">
+          Tambahkan <code class="rounded bg-ink-100 px-1">?guru=1</code> di akhir alamat e-modul untuk membuka mode
+          guru. Mode ini menampilkan nama sintaks STEM-CTL di bawah nama tahap, materi prasyarat, dan kotak Panduan guru
+          di setiap layar.
+        </p>
+      </section>
+    </div>
   </div>
 </template>

@@ -64,10 +64,10 @@
     "Revisi 3.0: kode LI mengikuti indikator 20 Nov 2026 (LI1 menganalisis kebutuhan informasi, LI2 menentukan strategi penelusuran, LI3 mengevaluasi informasi dan sumbernya, LI4 mengintegrasikan informasi dari berbagai sumber, LI5 menggunakan informasi untuk memecahkan masalah).",
     "Revisi 3.0: blok simulasi memakai format tanpa PhET { tipe, widget, judul, instruksi }. Butuh SimulasiBlok.vue versi 4 Nov 2026 malam.",
     "Revisi 3.0: tabel data-1-uji-katup memakai barisAwal pada kolom angka yang dirujuk kolom hitung. Butuh perbaikan nilaiBaris agar isi barisAwal ikut dihitung.",
-    "Persamaan e-modul diberi nomor 1.1 sampai 1.11. Padanannya di Bab II: (1.1)=(2.3), (1.2)=(2.1), (1.3)=(2.2), (1.4)=(2.6), (1.5)=(2.4), (1.6)=(2.5), (1.7)=(2.7), (1.8)=(2.8), (1.9)=persamaan van der Waals. Persamaan 1.10 (keseimbangan gaya pada piston berbeban) dan 1.11 (luas lingkaran) belum ada di kajian teori Bab II.",
+    "Persamaan e-modul diberi nomor 1.1 sampai 1.11. Padanannya di Bab II: (1.1)=(2.3), (1.2)=(2.1), (1.3)=(2.2), (1.4)=(2.6), (1.7)=(2.4), (1.8)=(2.5), (1.9)=(2.7), (1.10)=(2.8), (1.11)=persamaan van der Waals. Persamaan 1.5 (keseimbangan gaya pada piston berbeban) dan 1.6 (luas lingkaran) belum ada di kajian teori Bab II.",
     "Angka pada lembar spesifikasi klien dan contoh soal adalah data ilustratif.",
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
-    "Revisi 4.0 (29 Nov 2026): orientasi masalah dan tugas rekayasa diganti menjadi indikator tekanan untuk kontainer kaleng aerosol (keputusan pengguna 29 Nov 2026; rincian di claude/orientasi-masalah-kb1-5.md). Alasan fisika: kontainer tidak kedap udara sehingga sensor tekanan dipasang pada tabung acuan tertutup; tekanan kaleng (V dan n tetap) hanya dapat diturunkan lewat suhu. Perhitungan katup v3 (Persamaan 1.10–1.11, tabel alternatif, tabel uji) dipakai ulang sebagai saklar tekanan berpemberat.",
+    "Revisi 4.0 (29 Nov 2026): orientasi masalah dan tugas rekayasa diganti menjadi indikator tekanan untuk kontainer kaleng aerosol (keputusan pengguna 29 Nov 2026; rincian di claude/orientasi-masalah-kb1-5.md). Alasan fisika: kontainer tidak kedap udara sehingga sensor tekanan dipasang pada tabung acuan tertutup; tekanan kaleng (V dan n tetap) hanya dapat diturunkan lewat suhu. Perhitungan katup v3 (Persamaan 1.5–1.6, tabel alternatif, tabel uji) dipakai ulang sebagai saklar tekanan berpemberat.",
     "Revisi 4.0: spesifikasi klien (27 °C, 101 kPa, menyala ≤ 45 °C, tidak menyala < 40 °C) adalah data ilustratif. Ruang solusi: Δp picu 4,4–6,1 kPa; contoh d 1,0 cm memerlukan beban 35–48 g. Data kontainer (cokelat ≈ 50 °C, putih ≈ 38 °C pada luar ≈ 25 °C) dari TIS-GDV; tabel isobutana dihitung dari persamaan Antoine NIST.",
     "Revisi 4.0: lkpd-1-15 diganti (pengaruh tekanan udara luar 95 kPa terhadap indikator, jawaban 27 °C); kuis-1-8 baru (membuang udara kontainer tidak menurunkan tekanan kaleng).",
     "Revisi 4.1 (29 Nov 2026, keputusan pengguna): fenomena ban dihapus dari tahap konstruktivisme; orientasi hanya kaleng aerosol. Ban tetap dipakai di klaim nitrogen (l4) dan contoh tekanan terukur (l5) karena berdiri sendiri. Skenario perusahaan pengiriman ditulis sebagai rekaan (\"Bayangkan\", \"Misalkan\", \"perusahaan rekaan\"); fakta nyata (label 50 °C, data suhu kontainer TIS-GDV, data isobutana NIST) tetap ditulis sebagai fakta. lkpd-1-5 dan kuis-1-1 dialihkan dari ban ke wadah tertutup/kaleng.",
@@ -752,7 +752,7 @@
           "Mengulas contoh soal ban untuk menegaskan beda tekanan terukur dan tekanan mutlak.",
           "Memperkenalkan permintaan perusahaan rekaan dan lembar spesifikasinya, lalu membagi empat peran kelompok.",
           "Meminta penelusur informasi menilai keterangan mana yang dapat dipakai untuk menentukan batas suhu ({lkpd-1-13}).",
-          "Menjelaskan mengapa sensor dipasang pada tabung acuan tertutup, bukan pada udara kontainer, lalu memeriksa pemahaman kelompok tentang Persamaan 1.10 sebelum mereka mengisi tabel alternatif rancangan.",
+          "Menjelaskan mengapa sensor dipasang pada tabung acuan tertutup, bukan pada udara kontainer, lalu memeriksa pemahaman kelompok tentang Persamaan 1.5 sebelum mereka mengisi tabel alternatif rancangan.",
           "Membimbing kelompok menguji alternatif terpilih dengan tabel uji virtual, membandingkannya dengan sensor suhu biasa, dan menyusun cara menjaga kaleng tetap dingin."
         ],
         "pertanyaanPemantik": [
@@ -825,7 +825,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.10",
+          "nomor": "1.5",
           "tex": "\\Delta p \\, A = m g",
           "keterangan": [
             {
@@ -852,7 +852,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.11",
+          "nomor": "1.6",
           "tex": "A = \\pi r^2 = \\frac{1}{4} \\pi d^2",
           "keterangan": [
             {
@@ -1034,7 +1034,7 @@
           "tipe": "tabel-isian",
           "id": "data-1-katup",
           "judul": "Alternatif rancangan",
-          "instruksi": "Isi diameter lubang dan massa beban untuk tiga alternatif. Kolom lain dihitung otomatis dengan Persamaan 1.10 dan 1.11.",
+          "instruksi": "Isi diameter lubang dan massa beban untuk tiga alternatif. Kolom lain dihitung otomatis dengan Persamaan 1.5 dan 1.6.",
           "kolom": [
             {
               "kunci": "d",
@@ -1234,7 +1234,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.5",
+          "nomor": "1.7",
           "tex": "p_1 V_1 = p_2 V_2",
           "keterangan": [
             {
@@ -1246,7 +1246,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.6",
+          "nomor": "1.8",
           "tex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
           "keterangan": [
             {
@@ -1258,7 +1258,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.7",
+          "nomor": "1.9",
           "tex": "\\frac{V_1}{n_1} = \\frac{V_2}{n_2}",
           "keterangan": [
             {
@@ -1274,7 +1274,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.8",
+          "nomor": "1.10",
           "tex": "\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}"
         },
         {
@@ -1327,7 +1327,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.9",
+          "nomor": "1.11",
           "tex": "\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT",
           "keterangan": [
             {
@@ -1386,7 +1386,7 @@
           "langkah": [
             "Luas lubang: $A = \\tfrac{1}{4}\\pi (0{,}008)^2 = 5{,}03 \\times 10^{-5}$ m².",
             "Berat beban: $W = 0{,}010 \\times 9{,}8 = 0{,}098$ N.",
-            "Persamaan 1.10: $\\Delta p = \\dfrac{W}{A} = \\dfrac{0{,}098}{5{,}03 \\times 10^{-5}} \\approx 1950$ Pa $= 1{,}95$ kPa.",
+            "Persamaan 1.5: $\\Delta p = \\dfrac{W}{A} = \\dfrac{0{,}098}{5{,}03 \\times 10^{-5}} \\approx 1950$ Pa $= 1{,}95$ kPa.",
             "Tekanan mutlak tabung saat indikator menyala: $p_2 = 101 + 1{,}95 = 102{,}95$ kPa.",
             "Persamaan 1.4: $T_2 = T_1 \\dfrac{p_2}{p_1} = 300 \\times \\dfrac{102{,}95}{101} \\approx 305{,}8$ K $\\approx 32{,}8$ °C.",
             "Periksa kriteria: indikator sudah menyala sebelum 45 °C (terpenuhi), tetapi juga menyala di bawah 40 °C (tidak terpenuhi)."
@@ -1397,7 +1397,7 @@
           "tipe": "isian",
           "id": "lkpd-1-14",
           "format": "teks-panjang",
-          "pertanyaan": "Rancangan indikatormu memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.10), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
+          "pertanyaan": "Rancangan indikatormu memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.5), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
           "baris": 6,
           "indikatorVariabel": [
             "BK4",
@@ -1662,7 +1662,7 @@
             }
           ],
           "kunci": "b",
-          "pembahasan": "Hasil kali p × V pada keempat data sama, yaitu 600 kPa·L. Pola ini adalah Hukum Boyle (Persamaan 1.5).",
+          "pembahasan": "Hasil kali p × V pada keempat data sama, yaitu 600 kPa·L. Pola ini adalah Hukum Boyle (Persamaan 1.7).",
           "indikatorVariabel": [
             "BK4"
           ]
@@ -1749,7 +1749,7 @@
             }
           ],
           "kunci": "b",
-          "pembahasan": "Luas lubang $7{,}85 \\times 10^{-5}$ m² dan berat beban 0,47 N, sehingga Δp picu sekitar 6,0 kPa (Persamaan 1.10). Tekanan mutlak tabung saat indikator menyala 107 kPa. Persamaan 1.4 memberi $T_2 = 300 \\times 107/101 \\approx 318$ K, yaitu sekitar 45 °C. Pilihan a muncul jika perbandingan memakai suhu Celsius, dan pilihan d muncul jika 318 K tidak diubah kembali ke Celsius.",
+          "pembahasan": "Luas lubang $7{,}85 \\times 10^{-5}$ m² dan berat beban 0,47 N, sehingga Δp picu sekitar 6,0 kPa (Persamaan 1.5). Tekanan mutlak tabung saat indikator menyala 107 kPa. Persamaan 1.4 memberi $T_2 = 300 \\times 107/101 \\approx 318$ K, yaitu sekitar 45 °C. Pilihan a muncul jika perbandingan memakai suhu Celsius, dan pilihan d muncul jika 318 K tidak diubah kembali ke Celsius.",
           "indikatorVariabel": [
             "LI5"
           ]
@@ -1796,15 +1796,15 @@
       },
       {
         "tp": "1.2",
-        "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.8)."
+        "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.10)."
       },
       {
         "tp": "1.3",
-        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Prinsip ini dipakai untuk merancang indikator tekanan pada tabung acuan tertutup, yang menyala ketika Δp·A = mg (Persamaan 1.10). Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
+        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Prinsip ini dipakai untuk merancang indikator tekanan pada tabung acuan tertutup, yang menyala ketika Δp·A = mg (Persamaan 1.5). Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
       },
       {
         "tp": "1.4",
-        "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.9). Propelan gas cair di dalam kaleng aerosol adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
+        "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.11). Propelan gas cair di dalam kaleng aerosol adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
       }
     ],
     "literasiInformasi": "Klaim ban nitrogen perlu dipisah menjadi dua bagian. Uji Consumer Reports yang dikutip Edmunds menunjukkan ban nitrogen kehilangan tekanan sedikit lebih lambat (2,2 psi dibanding 3,5 psi dalam setahun), tetapi kenaikan tekanan akibat panas tidak bergantung pada jenis gas. Saat merancang indikator, batas suhu diambil dari label kaleng yang diwajibkan aturan resmi, bukan dari unggahan tanpa bukti.",
@@ -1812,7 +1812,7 @@
       "1.1",
       "1.2",
       "1.4",
-      "1.8",
+      "1.5",
       "1.10"
     ],
     "berikutnya": "KB 2 memandang gas sebagai sebuah sistem yang bertukar massa dan energi dengan lingkungannya."
