@@ -65,7 +65,8 @@
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu pengisian tabung udara napas pemadam kebakaran (skenario rekaan). Tugas rekayasa siklus berusaha bersih terbesar diganti indikator pengisian panas dan cara pengisian. Fakta nyata: NIOSH (2020) Publication No. 2021-111 tentang hot filling; Young & Freedman (2012, hlm. 594) Example 18.3 (21 → 42 °C). Model: udara yang akhirnya di tabung = sistem bermassa tetap (penyederhanaan; pengisian nyata sistem terbuka).",
     "Revisi 4.0: blok baru pv-3-isi (jelajah isotermal vs adiabatik, γ 1,4), data-3-isi (tekanan setelah dingin; batas 95% → peringatan di atas ≈ 42,8 °C; contoh buku 42 °C → 93,3%), contoh pemampatan cepat dan lambat (264 kPa, 396 K, 79,9 J vs 69,3 J), kuis-3-8 baru. pv-3-rancang dipindah ke pemodelan sebagai eksplorasi siklus (adiabatik ikut tersedia, persiapan KB 5). Ilustrasi l1: /media/kb3-pengisian-tabung.svg; video perlu-media dihapus.",
-    "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3."
+    "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3.",
+    "29 Nov 2026: video fire syringe Arbor Scientific (YouTube MnpvQvCTj90) ditambahkan di l2 (penyelidikan) sebelum lkpd-3-4."
   ],
   "layar": [
     {
@@ -177,6 +178,7 @@
       "panduanGuru": {
         "kegiatan": [
           "Menjelaskan bahwa setiap titik pada diagram p-V mewakili satu keadaan setimbang.",
+          "Menayangkan video fire syringe dan meminta murid membandingkannya dengan pemampatan cepat di simulasi serta pengisian tabung yang terlalu cepat.",
           "Meminta murid mengamati suhu gas saat wadah dimampatkan dan dimuaikan cepat di simulasi ({lkpd-3-4}).",
           "Mencontohkan pemakaian widget diagram p-V mode jelajah, lalu meminta murid menalar usaha pada volume tetap ({lkpd-3-5}).",
           "Meminta murid menentukan strategi penelusuran sebelum membuka tautan ({lkpd-3-11})."
@@ -204,6 +206,14 @@
             "Seret dinding kiri wadah ke kanan untuk memampatkan gas. Catat perubahan suhu dan tekanan.",
             "Seret dinding kiri ke kiri untuk memuaikan gas. Catat lagi perubahan suhu dan tekanan."
           ]
+        },
+        {
+          "tipe": "video",
+          "src": null,
+          "youtube": "MnpvQvCTj90",
+          "alt": "Demonstrasi fire syringe: piston pada tabung bening ditekan dengan cepat sehingga udara di dalamnya memanas dan serat kapas di dasar tabung menyala.",
+          "caption": "Fire syringe: udara di dalam tabung dimampatkan dengan sangat cepat sehingga suhunya naik cukup tinggi untuk menyalakan serat kapas, tanpa api atau pemanas.",
+          "sumber": "Arbor Scientific (2009), YouTube"
         },
         {
           "tipe": "isian",

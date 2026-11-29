@@ -74,7 +74,8 @@
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu kabin mobil yang diparkir di bawah terik (skenario rekaan). Tugas rekayasa mendinginkan minuman diganti sensor suhu kabin (Hukum Ke-Nol) dan penghambat kenaikan suhu (Hukum Pertama, Clausius). Fakta nyata: McLaren, Null, & Quinn (2005) Pediatrics 116(1) e109–e112; Apple Support (simpan −20–45 °C); Serway et al. (2009, hlm. 375) tentang konveksi terhambat; IPCC AR6 via WMO.",
     "Revisi 4.0: uji singkat data-4-kabin memakai dua kotak model (misalnya kardus berpenutup plastik atau mika bening) dan termometer lab di bawah matahari atau lampu. Ketersediaan alat di sekolah uji coba BELUM dikonfirmasi. lkpd-4-13 dan kuis-4-8 baru; kuis-4-7 diubah ke laju kenaikan suhu (jawaban: sama, 1,5 °C/menit). Ilustrasi l1: /media/kb4-kabin-mobil.svg (kb4-tiga-peristiwa.svg dihapus).",
-    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 4: teks dan tabel proses reversibel-ireversibel dipindah dari l6 ke l5."
+    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 4: teks dan tabel proses reversibel-ireversibel dipindah dari l6 ke l5.",
+    "29 Nov 2026: dua video eksperimen JAF ditambahkan di l1: YouTube 0KiUCm-1B6k (terik vs teduh, 2017, tanpa suara) dan mhoy-CfGkZ4 (AC mati/menyala, terik/teduh, 2026); keduanya ditautkan dari situs resmi jaf.or.jp."
   ],
   "layar": [
     {
@@ -97,6 +98,7 @@
         "kegiatan": [
           "Menegaskan bahwa keluarga dan permintaannya adalah skenario rekaan, sedangkan hasil penelitian suhu kabin mobil, anjuran produsen ponsel, dan laporan IPCC adalah sumber nyata.",
           "Menampilkan gambar mobil yang diparkir, lalu mengingatkan konsep sistem, lingkungan, dan energi dalam dari KB 2.",
+          "Menayangkan dua video eksperimen JAF. Karena teks dan narasi video tidak berbahasa Indonesia, guru menunjuk angka suhu dan menanyakan mobil mana yang paling cepat panas dan mengapa.",
           "Menyampaikan tantangan rancangan: sensor suhu kabin dan cara mengurangi laju kenaikan suhu kabin tanpa mesin atau AC. Tantangan ini dikerjakan kelompok di tahap masyarakat belajar.",
           "Meminta murid menulis dugaan awal ({lkpd-4-1}) tanpa langsung dikoreksi.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-4-2}) dan daftar informasi yang dibutuhkan ({lkpd-4-3})."
@@ -123,6 +125,22 @@
         {
           "tipe": "teks",
           "isi": "Sebuah penelitian di Amerika Serikat mengukur bahwa suhu kabin mobil yang diparkir di bawah sinar matahari naik rata-rata sekitar 22 °C dalam satu jam. Sebagian besar kenaikan itu terjadi dalam 30 menit pertama, dan membuka sedikit kaca hampir tidak mengubah hasilnya. Produsen ponsel menganjurkan penyimpanan pada suhu −20 °C sampai 45 °C dan tidak meninggalkan ponsel di mobil. Anak atau hewan yang tertinggal di mobil berisiko mengalami sengatan panas. Menurut IPCC, gelombang panas makin sering dan makin kuat seiring pemanasan global. Bayangkan sebuah keluarga yang sering memarkir mobil di halaman tanpa peneduh dan meninggalkan ponsel, power bank, atau obat di dalamnya."
+        },
+        {
+          "tipe": "video",
+          "src": null,
+          "youtube": "0KiUCm-1B6k",
+          "alt": "Eksperimen JAF tanpa suara: suhu di dalam mobil yang diparkir di tempat terik dibandingkan dengan mobil yang diparkir di tempat teduh.",
+          "caption": "Eksperimen JAF (federasi otomotif Jepang): suhu di dalam mobil yang diparkir di tempat terik dibandingkan dengan di tempat teduh. Video tanpa suara; perhatikan perubahan angka suhunya.",
+          "sumber": "JAF (2017), YouTube"
+        },
+        {
+          "tipe": "video",
+          "src": null,
+          "youtube": "mhoy-CfGkZ4",
+          "alt": "Eksperimen JAF dengan tiga mobil sejenis: AC mati di tempat terik, AC menyala di tempat terik, dan AC mati di tempat teduh.",
+          "caption": "Eksperimen JAF 2026: tiga mobil sejenis dibandingkan, yaitu AC mati di tempat terik, AC menyala di tempat terik, dan AC mati di tempat teduh.",
+          "sumber": "JAF (2026), YouTube"
         },
         {
           "tipe": "teks",
