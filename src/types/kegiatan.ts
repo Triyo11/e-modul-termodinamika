@@ -17,6 +17,11 @@ export interface BlokGambar {
 export interface BlokVideo {
   tipe: "video";
   src: string | null;
+  /** ID video YouTube (mis. "0KiUCm-1B6k"). Jika diisi, video disematkan dari YouTube, bukan dari src. */
+  youtube?: string;
+  /** Detik awal dan akhir potongan video YouTube yang diputar (opsional). */
+  mulai?: number;
+  selesai?: number;
   poster?: string | null;
   alt: string;
   rasio?: string;
