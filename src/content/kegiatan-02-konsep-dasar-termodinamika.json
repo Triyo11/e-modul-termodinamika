@@ -2,7 +2,7 @@
   "id": "kegiatan-02",
   "versi": "4.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-11-29",
+  "revisiTerakhir": "2026-12-01",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 2,
   "judul": "Konsep Dasar Termodinamika",
@@ -67,7 +67,8 @@
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu kotak pendingin ikan (skenario rekaan: \"Bayangkan\", \"Misalkan\", \"pedagang rekaan\"). Panci, silinder berpiston, dan termos dihapus dari tahap konstruktivisme. Tugas rekayasa: indikator sisa es (besaran ekstensif) + kotak pendingin. Fakta nyata: pendinginan ikan dengan es sampai 0 °C (FAO), batas suhu pusat tuna sashimi 4,4 °C (Suryaningrum et al., 2017; nomor SNI di artikel itu tidak konsisten). Rincian di claude/orientasi-masalah-kb1-5.md.",
     "Revisi 4.0: contoh kalor lebur (5,0 kg es, 20 W ilustratif, ≈ 23 jam), lkpd-2-14 (BK4), dan kuis-2-8 baru. Ilustrasi l1: /media/kb2-kotak-pendingin-ikan.svg (kb2-tiga-benda.svg dihapus). Uji singkat tetap memakai es batu dan timbangan lab.",
     "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 2: teks fungsi keadaan dan callout 'Tidak ada kalor dalam benda' dipindah dari l6 ke l5.",
-    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-2-1 dan tanya-2-2 (BK2)."
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-2-1 dan tanya-2-2 (BK2).",
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
   ],
   "layar": [
     {
@@ -712,7 +713,10 @@
               "Wadah tanpa isolasi (pembanding)"
             ]
           ],
-          "jumlahBaris": 2
+          "jumlahBaris": 2,
+          "indikatorVariabel": [
+            "BK2"
+          ]
         }
       ]
     },
@@ -833,7 +837,10 @@
               "Partikel dan lebar digandakan"
             ]
           ],
-          "jumlahBaris": 2
+          "jumlahBaris": 2,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "isian",
@@ -954,7 +961,10 @@
             "Silinder didinginkan dengan es (tanda Q)": "Negatif",
             "Gas memuai dan mendorong piston keluar (tanda W)": "Positif",
             "Piston ditekan sehingga gas termampatkan (tanda W)": "Negatif"
-          }
+          },
+          "indikatorVariabel": [
+            "BK3"
+          ]
         },
         {
           "tipe": "teks",
@@ -987,6 +997,9 @@
               "instruksi": "Sajikan rancangan indikator dan kotak, tabel uji singkat, dan prediksi kelompokmu. Gambarkan panah aliran energi antara sistem dan lingkungan pada rancangan.",
               "format": "unggah-atau-teks"
             }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]
@@ -1053,6 +1066,10 @@
               "instruksi": "Bandingkan prediksi dengan hasil uji. Perbaiki rancangan berdasarkan umpan balik, lalu tuliskan apa yang diubah dan alasannya.",
               "format": "teks-panjang"
             }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
           ]
         },
         {

@@ -2,7 +2,7 @@
   "id": "kegiatan-05",
   "versi": "4.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-11-29",
+  "revisiTerakhir": "2026-12-01",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 5,
   "judul": "Mesin Kalor dan Pompa Kalor",
@@ -66,7 +66,8 @@
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu unit luar AC ruang kelas di lorong sempit (skenario rekaan). Fenomena mesin kendaraan dihapus dari tahap konstruktivisme. Tugas rekayasa ditambah sensor suhu udara masuk dan kriteria mencegah udara panas terisap kembali. Fakta nyata: batas operasi unit luar sampai sekitar 46 °C (manual Daikin dan Panasonic); Wu et al. (2024) J. Building Engineering 87, 109014 (penyebab utama: aliran balik udara panas; tiap +1 °C suhu masuk menurunkan COP 4,1–8,7%); Parker, Barkaszi, & Sonne (1996) FSEC-PF-302-96 (peneduh menurunkan suhu masuk sedikit; tanaman terlalu dekat dapat menaikkan energi).",
     "Revisi 4.0: kuis-5-8 baru. Ilustrasi l1: /media/kb5-unit-luar-lorong.svg; video perlu-media dihapus. Diagram peneduh l4 (kb5-peneduh-unit-luar-ac.svg) tetap.",
     "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3.",
-    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-5-1 dan tanya-5-2 (BK2)."
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-5-1 dan tanya-5-2 (BK2).",
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
   ],
   "layar": [
     {
@@ -286,7 +287,10 @@
               "hitung": "TC/TH"
             }
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "LI2"
+          ]
         },
         {
           "tipe": "isian",
@@ -757,7 +761,10 @@
               "hitung": "1000/KC"
             }
           ],
-          "jumlahBaris": 3
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "BK2"
+          ]
         },
         {
           "tipe": "tabel-isian",
@@ -804,7 +811,10 @@
               "hitung": "Ehari*hari*FE"
             }
           ],
-          "jumlahBaris": 2
+          "jumlahBaris": 2,
+          "indikatorVariabel": [
+            "LI4"
+          ]
         }
       ]
     },
@@ -913,6 +923,9 @@
               "format": "unggah-atau-teks",
               "instruksi": "Sajikan rancangan kelompokmu. Muat letak dan batas peringatan sensor, sketsa berlabel alternatif terpilih, tabel uji suhu, satu baris perhitungan lengkap dari suhu udara sampai usaha minimum, serta perkiraan energi dan emisi beserta asumsinya."
             }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]
@@ -981,6 +994,10 @@
               "format": "teks-panjang",
               "instruksi": "Perbaiki rancangan berdasarkan umpan balik kelompok lain dan guru. Jelaskan juga mengapa penghematan nyata kemungkinan lebih kecil daripada perkiraan dengan koefisien performansi Carnot."
             }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
           ]
         },
         {

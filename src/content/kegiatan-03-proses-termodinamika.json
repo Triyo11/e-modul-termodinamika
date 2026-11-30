@@ -2,7 +2,7 @@
   "id": "kegiatan-03",
   "versi": "4.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-11-29",
+  "revisiTerakhir": "2026-12-01",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 3,
   "judul": "Proses Termodinamika",
@@ -67,7 +67,8 @@
     "Revisi 4.0: blok baru pv-3-isi (jelajah isotermal vs adiabatik, γ 1,4), data-3-isi (tekanan setelah dingin; batas 95% → peringatan di atas ≈ 42,8 °C; contoh buku 42 °C → 93,3%), contoh pemampatan cepat dan lambat (264 kPa, 396 K, 79,9 J vs 69,3 J), kuis-3-8 baru. pv-3-rancang dipindah ke pemodelan sebagai eksplorasi siklus (adiabatik ikut tersedia, persiapan KB 5). Ilustrasi l1: /media/kb3-pengisian-tabung.svg; video perlu-media dihapus.",
     "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3.",
     "29 Nov 2026: video fire syringe Arbor Scientific (YouTube MnpvQvCTj90) ditambahkan di l2 (penyelidikan) sebelum lkpd-3-4.",
-    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-3-1 dan tanya-3-2 (BK2)."
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-3-1 dan tanya-3-2 (BK2).",
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
   ],
   "layar": [
     {
@@ -756,7 +757,10 @@
               "60"
             ]
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "BK2"
+          ]
         }
       ]
     },
@@ -869,7 +873,10 @@
           "satuan": "J",
           "toleransi": 1,
           "jawabanRujukan": 138.6,
-          "petunjuk": "Pada proses isotermal, $nRT = p_1 V_1$. Ingat bahwa 1 kPa·L = 1 J."
+          "petunjuk": "Pada proses isotermal, $nRT = p_1 V_1$. Ingat bahwa 1 kPa·L = 1 J.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
         },
         {
           "tipe": "diagram-pv",
@@ -1007,7 +1014,10 @@
               "Adiabatik"
             ]
           ],
-          "jumlahBaris": 4
+          "jumlahBaris": 4,
+          "indikatorVariabel": [
+            "LI4"
+          ]
         },
         {
           "tipe": "tabel",
@@ -1079,6 +1089,9 @@
               "instruksi": "Sajikan rancangan kelompokmu: indikator dan batas suhunya, cara pengisian terpilih, diagram p-V yang membandingkan pengisian cepat dan lambat, serta satu baris perhitungan tekanan setelah dingin.",
               "format": "unggah-atau-teks"
             }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]
@@ -1146,6 +1159,10 @@
               "instruksi": "Perbaiki rancangan berdasarkan umpan balik kelompok lain. Misalnya, pertimbangkan bahwa dinding tabung memanas lebih lambat daripada udara di dalamnya, sehingga termometer tempel dapat membaca suhu lebih rendah. Tuliskan apa yang diubah dan alasannya.",
               "format": "teks-panjang"
             }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
           ]
         },
         {

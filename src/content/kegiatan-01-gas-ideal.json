@@ -2,7 +2,7 @@
   "id": "kegiatan-01",
   "versi": "4.1",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-11-29",
+  "revisiTerakhir": "2026-12-01",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 1,
   "judul": "Gas Ideal",
@@ -74,7 +74,8 @@
     "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-saklar-tekanan.svg) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
     "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6.",
     "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain.",
-    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2)."
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2).",
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
   ],
   "layar": [
     {
@@ -1146,7 +1147,10 @@
               "hitung": "W/A/1000"
             }
           ],
-          "jumlahBaris": 3
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI5"
+          ]
         },
         {
           "tipe": "tabel-isian",
@@ -1218,6 +1222,9 @@
             [
               "60"
             ]
+          ],
+          "indikatorVariabel": [
+            "BK2"
           ]
         }
       ]
@@ -1269,7 +1276,10 @@
           "labelX": "1/V (1/m)",
           "labelY": "p (kPa)",
           "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik p terhadap 1/V dari data Percobaan A. Apakah titik-titiknya membentuk garis lurus yang melalui titik nol?"
+          "instruksi": "Amati grafik p terhadap 1/V dari data Percobaan A. Apakah titik-titiknya membentuk garis lurus yang melalui titik nol?",
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "grafik-data",
@@ -1280,7 +1290,10 @@
           "labelX": "T (K)",
           "labelY": "V (m)",
           "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik V terhadap T dari data Percobaan B. Ke mana garisnya mengarah jika diperpanjang ke suhu yang sangat rendah?"
+          "instruksi": "Amati grafik V terhadap T dari data Percobaan B. Ke mana garisnya mengarah jika diperpanjang ke suhu yang sangat rendah?",
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "grafik-data",
@@ -1291,7 +1304,10 @@
           "labelX": "T (K)",
           "labelY": "p (kPa)",
           "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Hubungan inilah yang dipakai untuk merancang indikator tekanan."
+          "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Hubungan inilah yang dipakai untuk merancang indikator tekanan.",
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "isian",
@@ -1490,6 +1506,9 @@
               "format": "unggah-atau-teks",
               "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari diameter dan massa beban sampai suhu nyala indikator (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan pola grafik yang mendasarinya."
             }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]
@@ -1575,6 +1594,10 @@
               "format": "teks-panjang",
               "instruksi": "Indikator dapat menyala pada suhu biasa ketika tekanan udara luar turun. Apa akibatnya bagi petugas pengiriman? Perbaiki rancangan kelompokmu agar masalah ini teratasi, atau jelaskan mengapa sensor suhu biasa lebih layak, sekaligus perbaiki bagian yang mendapat tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya."
             }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
           ]
         },
         {
