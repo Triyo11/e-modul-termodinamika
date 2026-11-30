@@ -66,7 +66,8 @@
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026, keputusan pengguna): orientasi hanya satu masalah, yaitu kotak pendingin ikan (skenario rekaan: \"Bayangkan\", \"Misalkan\", \"pedagang rekaan\"). Panci, silinder berpiston, dan termos dihapus dari tahap konstruktivisme. Tugas rekayasa: indikator sisa es (besaran ekstensif) + kotak pendingin. Fakta nyata: pendinginan ikan dengan es sampai 0 °C (FAO), batas suhu pusat tuna sashimi 4,4 °C (Suryaningrum et al., 2017; nomor SNI di artikel itu tidak konsisten). Rincian di claude/orientasi-masalah-kb1-5.md.",
     "Revisi 4.0: contoh kalor lebur (5,0 kg es, 20 W ilustratif, ≈ 23 jam), lkpd-2-14 (BK4), dan kuis-2-8 baru. Ilustrasi l1: /media/kb2-kotak-pendingin-ikan.svg (kb2-tiga-benda.svg dihapus). Uji singkat tetap memakai es batu dan timbangan lab.",
-    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 2: teks fungsi keadaan dan callout 'Tidak ada kalor dalam benda' dipindah dari l6 ke l5."
+    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 2: teks fungsi keadaan dan callout 'Tidak ada kalor dalam benda' dipindah dari l6 ke l5.",
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-2-1 dan tanya-2-2 (BK2)."
   ],
   "layar": [
     {
@@ -311,8 +312,63 @@
     },
     {
       "id": "l3",
-      "judul": "Benarkah botol vakum dingin selama 24 jam?",
+      "judul": "Pertanyaanmu tentang sistem dan energi",
       "tahap": "bertanya",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": []
+      },
+      "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang es di dalam kotak pendingin ({tanya-2-1}).",
+          "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-2-2}).",
+          "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
+        ],
+        "pertanyaanPemantik": [
+          "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
+          "Apa yang ingin kamu ketahui lebih lanjut tentang es di dalam kotak pendingin?"
+        ],
+        "antisipasi": [
+          "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
+          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Kamu sudah menyelidiki sistem dan energi. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi."
+        },
+        {
+          "tipe": "isian",
+          "id": "tanya-2-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang es di dalam kotak pendingin yang belum dapat kamu jawab.",
+          "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
+          "baris": 4
+        },
+        {
+          "tipe": "isian",
+          "id": "tanya-2-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3-klaim",
+      "judul": "Benarkah botol vakum dingin selama 24 jam?",
+      "tahap": "masyarakat-belajar",
       "stem": [
         "S",
         "M"
@@ -328,6 +384,7 @@
       "peranGuru": "Menanyakan \"Mungkinkah ada sistem yang benar-benar terisolasi?\"",
       "panduanGuru": {
         "kegiatan": [
+          "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
           "Membacakan klaim botol vakum, lalu meminta murid menilai ketiga sumber dengan daftar periksa.",
           "Meminta murid menilai apakah uji tanpa pengukuran suhu cukup sebagai bukti ({lkpd-2-6}).",
           "Meminta murid memakai konsep sistem terisolasi untuk menjelaskan mencairnya es ({lkpd-2-7})."
@@ -341,6 +398,10 @@
         ]
       },
       "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Sebelum merancang solusi, nilailah klaim berikut bersama kelompokmu. Gunakan daftar periksa sumber dan konsep yang sudah kamu pelajari, lalu putuskan seberapa jauh klaim itu dapat dipercaya."
+        },
         {
           "tipe": "teks",
           "isi": "Sistem terisolasi sempurna merupakan keadaan ideal yang hanya dapat didekati dalam praktik. Botol berdinding vakum dirancang agar mendekati keadaan itu. Seberapa dekat?"

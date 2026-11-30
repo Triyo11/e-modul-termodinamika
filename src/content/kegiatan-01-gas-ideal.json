@@ -73,7 +73,8 @@
     "Revisi 4.1 (29 Nov 2026, keputusan pengguna): fenomena ban dihapus dari tahap konstruktivisme; orientasi hanya kaleng aerosol. Ban tetap dipakai di klaim nitrogen (l4) dan contoh tekanan terukur (l5) karena berdiri sendiri. Skenario perusahaan pengiriman ditulis sebagai rekaan (\"Bayangkan\", \"Misalkan\", \"perusahaan rekaan\"); fakta nyata (label 50 °C, data suhu kontainer TIS-GDV, data isobutana NIST) tetap ditulis sebagai fakta. lkpd-1-5 dan kuis-1-1 dialihkan dari ban ke wadah tertutup/kaleng.",
     "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-saklar-tekanan.svg) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
     "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6.",
-    "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain."
+    "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain.",
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2)."
   ],
   "layar": [
     {
@@ -562,7 +563,7 @@
     },
     {
       "id": "l4",
-      "judul": "Benarkah ban yang diisi gas nitrogen lebih stabil?",
+      "judul": "Pertanyaanmu tentang hukum gas ideal",
       "tahap": "bertanya",
       "stem": [
         "S",
@@ -572,24 +573,23 @@
         "bk": [
           "BK2"
         ],
-        "li": [
-          "LI3"
-        ]
+        "li": []
       },
-      "peranGuru": "Memberi pertanyaan penuntun: \"Apakah persamaan gas ideal membedakan jenis gas?\"",
+      "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
       "panduanGuru": {
         "kegiatan": [
           "Menghubungkan pola data dengan Persamaan 1.2 dan 1.3.",
-          "Membacakan klaim ban nitrogen, lalu meminta murid menilai dua sumber dengan daftar periksa (penulis, tujuan, bukti, kebaruan).",
-          "Membimbing konversi psi ke kPa ({lkpd-1-8}) dan meminta murid memisahkan bagian klaim yang didukung data dari yang tidak.",
-          "Meminta beberapa murid membacakan argumennya ({lkpd-1-9}), lalu menanggapi dengan pertanyaan, bukan jawaban."
+          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang tekanan kaleng aerosol yang memanas ({tanya-1-1}).",
+          "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-1-2}).",
+          "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
         ],
         "pertanyaanPemantik": [
-          "Apakah persamaan gas ideal membedakan jenis gas?",
-          "Sumber mana yang menunjukkan data ujinya?"
+          "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
+          "Apa yang ingin kamu ketahui lebih lanjut tentang tekanan kaleng aerosol yang memanas?"
         ],
         "antisipasi": [
-          "Murid menganggap sumber berbahasa Indonesia otomatis lebih tepercaya atau sebaliknya. Kembalikan ke aspek bukti."
+          "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
+          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama."
         ]
       },
       "blok": [
@@ -645,6 +645,67 @@
               "satuan": "J/K"
             }
           ]
+        },
+        {
+          "tipe": "teks",
+          "isi": "Kamu sudah menyelidiki hukum gas ideal. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi."
+        },
+        {
+          "tipe": "isian",
+          "id": "tanya-1-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang tekanan kaleng aerosol yang memanas yang belum dapat kamu jawab.",
+          "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
+          "baris": 4
+        },
+        {
+          "tipe": "isian",
+          "id": "tanya-1-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-klaim",
+      "judul": "Benarkah ban yang diisi gas nitrogen lebih stabil?",
+      "tahap": "masyarakat-belajar",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI3"
+        ]
+      },
+      "peranGuru": "Memberi pertanyaan penuntun: \"Apakah persamaan gas ideal membedakan jenis gas?\"",
+      "panduanGuru": {
+        "kegiatan": [
+          "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
+          "Membacakan klaim ban nitrogen, lalu meminta murid menilai dua sumber dengan daftar periksa (penulis, tujuan, bukti, kebaruan).",
+          "Membimbing konversi psi ke kPa ({lkpd-1-8}) dan meminta murid memisahkan bagian klaim yang didukung data dari yang tidak.",
+          "Meminta beberapa murid membacakan argumennya ({lkpd-1-9}), lalu menanggapi dengan pertanyaan, bukan jawaban."
+        ],
+        "pertanyaanPemantik": [
+          "Apakah persamaan gas ideal membedakan jenis gas?",
+          "Sumber mana yang menunjukkan data ujinya?"
+        ],
+        "antisipasi": [
+          "Murid menganggap sumber berbahasa Indonesia otomatis lebih tepercaya atau sebaliknya. Kembalikan ke aspek bukti."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Sebelum merancang solusi, nilailah klaim berikut bersama kelompokmu. Gunakan daftar periksa sumber dan konsep yang sudah kamu pelajari, lalu putuskan seberapa jauh klaim itu dapat dipercaya."
         },
         {
           "tipe": "klaim-uji",
