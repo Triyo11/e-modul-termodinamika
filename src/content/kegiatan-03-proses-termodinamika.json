@@ -68,7 +68,8 @@
     "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3.",
     "29 Nov 2026: video fire syringe Arbor Scientific (YouTube MnpvQvCTj90) ditambahkan di l2 (penyelidikan) sebelum lkpd-3-4.",
     "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-3-1 dan tanya-3-2 (BK2).",
-    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
+    "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-3-9 LI2 strategi penelusuran, kuis-3-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah."
   ],
   "layar": [
     {
@@ -1445,6 +1446,64 @@
           "pembahasan": "Pendinginan terjadi pada volume tetap (isokhorik). $p_2 = 21\\,100 \\times \\dfrac{294}{315} \\approx 19\\,700$ kPa. Pilihan a muncul jika perbandingan memakai suhu Celsius. Angka berasal dari contoh tabung selam pada Young dan Freedman (2012, hlm. 594).",
           "indikatorVariabel": [
             "BK3"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-3-9",
+          "pertanyaan": "Kamu ingin memastikan apakah kabut di leher botol soda yang baru dibuka disebabkan oleh pemuaian adiabatik. Strategi penelusuran yang paling tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Mencari \"adiabatic expansion fog soda bottle\" dan mengutamakan artikel jurnal atau halaman pengajar fisika universitas"
+            },
+            {
+              "id": "b",
+              "teks": "Mencari \"asap botol soda\" lalu memakai jawaban yang paling banyak disukai di situs tanya-jawab"
+            },
+            {
+              "id": "c",
+              "teks": "Mencari \"soda\" di situs produsen minuman ringan"
+            },
+            {
+              "id": "d",
+              "teks": "Menonton video yang paling populer tanpa memeriksa siapa pembuatnya"
+            }
+          ],
+          "kunci": "a",
+          "pembahasan": "Kata kunci yang menyebut proses fisika dan fenomenanya mempersempit hasil. Artikel jurnal dan halaman pengajar fisika ditulis orang yang ahli dan dapat diperiksa, berbeda dengan jawaban anonim atau video populer.",
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-3-10",
+          "pertanyaan": "Tiga informasi tentang pengisian tabung udara tersedia. (1) Diagram p-V: pemampatan adiabatik menaikkan suhu gas, sedangkan pemampatan isotermal tidak. (2) Petugas melaporkan tabung terasa panas setelah diisi cepat. (3) Tekanan tabung turun setelah tabung dingin di rak. Penjelasan yang memadukan ketiganya adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Tabung bocor perlahan selama disimpan sehingga tekanannya turun"
+            },
+            {
+              "id": "b",
+              "teks": "Panas tabung berasal dari tangan petugas, sedangkan tekanan turun karena rak penyimpanan dingin"
+            },
+            {
+              "id": "c",
+              "teks": "Udara di dalam tabung berubah menjadi cair ketika disimpan sehingga tekanannya turun"
+            },
+            {
+              "id": "d",
+              "teks": "Pengisian cepat mendekati adiabatik sehingga udara panas, lalu saat udara mendingin pada volume tetap tekanannya turun"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Diagram p-V menjelaskan mengapa pengisian cepat membuat udara panas, laporan petugas menjadi bukti pengamatannya, dan turunnya tekanan saat dingin sesuai dengan proses isokhorik. Ketiganya membentuk satu penjelasan yang utuh tanpa perlu anggapan tambahan seperti kebocoran.",
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]

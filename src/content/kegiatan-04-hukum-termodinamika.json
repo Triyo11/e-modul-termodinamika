@@ -77,7 +77,9 @@
     "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 4: teks dan tabel proses reversibel-ireversibel dipindah dari l6 ke l5.",
     "29 Nov 2026: dua video eksperimen JAF ditambahkan di l1: YouTube 0KiUCm-1B6k (terik vs teduh, 2017, tanpa suara) dan mhoy-CfGkZ4 (AC mati/menyala, terik/teduh, 2026); keduanya ditautkan dari situs resmi jaf.or.jp.",
     "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-4-1 dan tanya-4-2 (BK2).",
-    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
+    "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-4-setimbang). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
+    "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-4-9 LI2 strategi penelusuran, kuis-4-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah."
   ],
   "layar": [
     {
@@ -264,10 +266,7 @@
               "hitung": "Tbesi-Tbata"
             }
           ],
-          "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "jumlahBaris": 5
         },
         {
           "tipe": "teks",
@@ -1377,6 +1376,64 @@
           "pembahasan": "Menurut Hukum Ke-Nol, termometer membaca suhu benda yang setimbang termal dengannya. Termometer yang menyerap radiasi matahari menjadi lebih panas daripada udara di sekitarnya, sehingga sensor suhu udara perlu dilindungi dari sinar langsung.",
           "indikatorVariabel": [
             "BK5"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-4-9",
+          "pertanyaan": "Kamu ingin mencari data seberapa cepat suhu kabin mobil naik ketika diparkir di bawah matahari. Strategi penelusuran yang paling tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Mencari \"mobil panas\" di media sosial lalu memakai unggahan yang paling banyak dibagikan"
+            },
+            {
+              "id": "b",
+              "teks": "Membaca iklan kaca film yang menyebut kabin menjadi jauh lebih sejuk"
+            },
+            {
+              "id": "c",
+              "teks": "Mencari \"vehicle cabin temperature rise parked sun study\" dan mengutamakan artikel jurnal atau laporan lembaga keselamatan"
+            },
+            {
+              "id": "d",
+              "teks": "Menanyakan kepada penjual mobil berapa suhu kabin saat diparkir"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Data kenaikan suhu kabin perlu berasal dari pengukuran yang metodenya dilaporkan. Kata kunci yang menyebut besaran, keadaan, dan kata study mengarah ke penelitian, sedangkan iklan dan penjual memiliki kepentingan.",
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-4-10",
+          "pertanyaan": "Tiga informasi tersedia. (1) Simulasi: jika energi masuk lebih besar daripada energi keluar, energi dalam dan suhu naik. (2) Uji kelompok: kotak model berkerai reflektif suhunya naik lebih lambat. (3) Hukum Pertama $\\Delta U = Q - W$, dengan $W$ hampir nol karena volume kabin tetap. Kesimpulan yang memadukan ketiganya adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Kerai menambah usaha yang dilakukan udara kabin, sehingga energi dalamnya berkurang"
+            },
+            {
+              "id": "b",
+              "teks": "Kerai mengurangi kalor yang masuk, sehingga perubahan energi dalam dan kenaikan suhu kabin lebih kecil"
+            },
+            {
+              "id": "c",
+              "teks": "Kerai membuat kabin menjadi sistem terisolasi sempurna, sehingga suhunya tidak berubah"
+            },
+            {
+              "id": "d",
+              "teks": "Kerai mendinginkan udara di luar mobil, sehingga kalor mengalir keluar dari kabin"
+            }
+          ],
+          "kunci": "b",
+          "pembahasan": "Dengan $W$ hampir nol, perubahan energi dalam kabin ditentukan oleh kalor bersih yang masuk. Kerai memantulkan sebagian radiasi matahari sehingga $Q$ lebih kecil. Hasil uji kelompok menjadi bukti, dan simulasi memberi gambaran neraca energinya.",
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]

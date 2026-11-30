@@ -67,7 +67,9 @@
     "Revisi 4.0: kuis-5-8 baru. Ilustrasi l1: /media/kb5-unit-luar-lorong.svg; video perlu-media dihapus. Diagram peneduh l4 (kb5-peneduh-unit-luar-ac.svg) tetap.",
     "Tahap refleksi 29 Nov 2026: ditambah ajakan presentasi dan pemaparan kesimpulan untuk murid, sesuai Tabel 2.3.",
     "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-5-1 dan tanya-5-2 (BK2).",
-    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
+    "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-5-carnot). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
+    "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-5-9 LI2 strategi penelusuran, kuis-5-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah."
   ],
   "layar": [
     {
@@ -287,10 +289,7 @@
               "hitung": "TC/TH"
             }
           ],
-          "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "jumlahBaris": 5
         },
         {
           "tipe": "isian",
@@ -1280,6 +1279,64 @@
           "pembahasan": "Unit luar membuang kalor Q_H ke udara sekitarnya. Jika udara panas itu tidak dapat mengalir pergi, sebagian terisap kembali sehingga suhu udara masuk (T_H) naik. Menurut K_C = T_C/(T_H − T_C), koefisien performansi turun dan usaha listrik untuk memindahkan kalor yang sama bertambah.",
           "indikatorVariabel": [
             "BK2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-5-9",
+          "pertanyaan": "Kamu ingin membandingkan keborosan listrik dua AC yang akan dibeli. Strategi penelusuran yang paling tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Mencari nilai CSPF atau label bintang kedua AC di situs produsen, lalu memeriksa arti label itu pada penjelasan pemerintah"
+            },
+            {
+              "id": "b",
+              "teks": "Membandingkan klaim persentase hemat listrik pada iklan kedua AC"
+            },
+            {
+              "id": "c",
+              "teks": "Memilih AC yang paling banyak mendapat ulasan bintang lima di toko daring"
+            },
+            {
+              "id": "d",
+              "teks": "Membandingkan harga kedua AC karena AC yang lebih mahal pasti lebih hemat"
+            }
+          ],
+          "kunci": "a",
+          "pembahasan": "Nilai CSPF dan label bintang diukur dengan cara uji yang sama untuk semua merek, sehingga dapat dibandingkan. Penjelasan pemerintah membantu memastikan arti label itu. Klaim iklan, ulasan pembeli, dan harga tidak mengukur keborosan listrik secara sebanding.",
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-5-10",
+          "pertanyaan": "Misalkan tersedia tiga informasi. (1) $K_C = \\dfrac{T_C}{T_H - T_C}$ makin kecil ketika suhu udara luar naik. (2) Pengukuran kelompok: udara di lorong sempit tempat unit luar AC sekitar 40 °C, sedangkan di area terbuka yang teduh sekitar 33 °C. (3) Label AC mencantumkan CSPF yang diukur pada kondisi uji standar. Kesimpulan yang memadukan ketiganya adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Label CSPF sudah menjamin AC sama hematnya di lokasi mana pun, sehingga letak unit luar tidak berpengaruh"
+            },
+            {
+              "id": "b",
+              "teks": "Suhu udara luar tidak berpengaruh karena AC hanya mendinginkan udara di dalam ruangan"
+            },
+            {
+              "id": "c",
+              "teks": "AC yang unit luarnya diletakkan di tempat panas bekerja lebih efisien karena kalor lebih mudah dibuang"
+            },
+            {
+              "id": "d",
+              "teks": "Memindahkan unit luar ke area teduh mengurangi listrik yang dibutuhkan, tetapi CSPF pada label tidak dapat langsung dipakai untuk menghitung besar penghematannya"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Rumus $K_C$ dan data suhu menunjukkan bahwa unit luar di tempat lebih sejuk membutuhkan usaha listrik lebih kecil. CSPF pada label diukur pada kondisi uji standar, bukan pada lokasi kelompokmu, sehingga hanya cocok untuk membandingkan AC, bukan untuk menghitung penghematan di lokasi tertentu.",
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]

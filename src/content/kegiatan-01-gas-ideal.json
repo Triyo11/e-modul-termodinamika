@@ -75,7 +75,9 @@
     "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6.",
     "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain.",
     "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2).",
-    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5."
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
+    "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-1-boyle, data-1-charles, data-1-gaylussac, data-1-avogadro). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
+    "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-1-9 LI2 strategi penelusuran, kuis-1-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah."
   ],
   "layar": [
     {
@@ -414,10 +416,7 @@
               "hitung": "p*V"
             }
           ],
-          "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "jumlahBaris": 5
         },
         {
           "tipe": "tabel-isian",
@@ -445,10 +444,7 @@
               "hitung": "V/T"
             }
           ],
-          "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "jumlahBaris": 5
         },
         {
           "tipe": "tabel-isian",
@@ -476,10 +472,7 @@
               "hitung": "p/T"
             }
           ],
-          "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "jumlahBaris": 5
         },
         {
           "tipe": "tabel-isian",
@@ -513,10 +506,7 @@
               "tipe": "teks"
             }
           ],
-          "jumlahBaris": 4,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "jumlahBaris": 4
         },
         {
           "tipe": "isian",
@@ -1880,6 +1870,64 @@
           "pembahasan": "Kaleng tertutup rapat, jadi jumlah mol dan volumenya tetap. Menurut Persamaan 1.2, tekanannya hanya dapat diturunkan dengan menurunkan suhu, misalnya dengan peneduh, cat reflektif, atau ventilasi. Dinding kaleng menahan selisih tekanan dalam dan luar, sehingga menurunkan tekanan luar justru memperbesar beban pada dinding kaleng.",
           "indikatorVariabel": [
             "BK2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-1-9",
+          "pertanyaan": "Kamu ingin memastikan suhu tertinggi yang aman bagi sebuah kaleng semprot nyamuk merek tertentu. Strategi penelusuran yang paling tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Mencari \"kaleng meledak\" di media sosial, lalu memakai video yang paling banyak ditonton"
+            },
+            {
+              "id": "b",
+              "teks": "Menanyakan kepada teman yang pernah memakai produk itu berapa suhu yang aman"
+            },
+            {
+              "id": "c",
+              "teks": "Membaca label kaleng, lalu mencari lembar data keselamatan produk itu di situs produsen dengan kata kunci nama produknya"
+            },
+            {
+              "id": "d",
+              "teks": "Mencari \"suhu aerosol\" di mesin pencari, lalu memakai hasil pertama yang muncul"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Label kaleng dan lembar data keselamatan berasal langsung dari produsen dan memuat batas suhu penyimpanan. Kata kunci yang menyebut nama produk mempersempit hasil ke informasi yang benar-benar dibutuhkan.",
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-1-10",
+          "pertanyaan": "Tiga informasi tersedia. (1) Label kaleng: jangan terpapar suhu di atas 50 °C. (2) Pengukuran: udara di dalam kontainer cokelat dapat mencapai sekitar 50 °C, sedangkan kontainer putih sekitar 38 °C. (3) Tekanan di dalam kaleng naik ketika suhunya naik. Kesimpulan yang memadukan ketiganya dengan tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Kontainer putih menjaga kaleng jauh di bawah batas suhu label, sehingga tekanannya lebih jauh dari batas aman"
+            },
+            {
+              "id": "b",
+              "teks": "Warna kontainer tidak berpengaruh karena tekanan kaleng hanya bergantung pada volume kaleng"
+            },
+            {
+              "id": "c",
+              "teks": "Kontainer cokelat sudah aman karena suhunya belum melewati 50 °C"
+            },
+            {
+              "id": "d",
+              "teks": "Kedua kontainer sama berbahayanya karena kaleng aerosol selalu bertekanan tinggi"
+            }
+          ],
+          "kunci": "a",
+          "pembahasan": "Ketiga informasi saling melengkapi. Label memberi batas, pengukuran menunjukkan kontainer cokelat sudah mencapai batas itu tanpa sisa pengaman, dan hubungan tekanan-suhu menjelaskan mengapa suhu yang lebih rendah berarti tekanan yang lebih jauh dari batas aman.",
+          "indikatorVariabel": [
+            "LI4"
           ]
         }
       ]
