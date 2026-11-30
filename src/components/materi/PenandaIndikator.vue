@@ -1,17 +1,14 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { useRoute } from "vue-router";
 import { kodeIndikatorBlok, namaIndikator } from "@/lib/indikator";
 
-// Penanda indikator yang dilatih sebuah tugas. Untuk sementara hanya tampil di mode guru (?guru=1).
+// Penanda indikator yang dilatih sebuah tugas. Tampil untuk murid dan guru (sejak 1 Des 2026).
 const props = defineProps<{ blok: unknown }>();
-const route = useRoute();
-const modeGuru = computed(() => route.query.guru !== undefined);
 const kode = computed(() => kodeIndikatorBlok(props.blok));
 </script>
 
 <template>
-  <ul v-if="modeGuru && kode.length" class="flex flex-wrap gap-1.5" aria-label="Indikator yang dilatih">
+  <ul v-if="kode.length" class="flex flex-wrap gap-1.5" aria-label="Indikator yang dilatih">
     <li
       v-for="k in kode"
       :key="k"
