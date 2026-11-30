@@ -34,7 +34,7 @@ const warnaAktif = computed(() =>
 <template>
   <nav
     aria-label="Tahap pembelajaran"
-    class="sticky top-0 z-20 border-b border-ink-200 bg-ink-50/95 px-3 pt-2 pb-2.5 backdrop-blur sm:px-6"
+    class="kepala-tahap sticky top-0 z-20 bg-ink-50 px-3 pt-2 pb-2.5 sm:px-6"
   >
     <div class="flex items-center gap-2.5 px-1">
       <button
@@ -128,3 +128,14 @@ const warnaAktif = computed(() =>
     </p>
   </nav>
 </template>
+
+<style scoped>
+/* Latar dan garis bawah penunjuk tahap dilebarkan selebar layar (lewat bayangan yang dipotong
+   clip-path) agar tidak tampak sebagai kotak terpisah di layar lebar. */
+.kepala-tahap {
+  box-shadow:
+    0 0 0 100vmax var(--color-ink-50),
+    0 1px 0 100vmax var(--color-ink-200);
+  clip-path: inset(0 -100vmax -1px -100vmax);
+}
+</style>

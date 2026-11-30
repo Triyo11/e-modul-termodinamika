@@ -49,6 +49,14 @@ const batasi = (v: number, min: number, max: number) => Math.min(max, Math.max(m
 const tick = (min: number, max: number) => Array.from({ length: 6 }, (_, i) => min + ((max - min) * i) / 5);
 const tickV = tick(s.VMin, s.VMax);
 const tickP = tick(s.pMin, s.pMax);
+// Jumlah desimal label sumbu mengikuti jarak antartick (mis. jarak 0,5 L ditulis 0,5; 1,0; 1,5).
+const desimalTick = (t: number[]) => {
+  const jarak = Math.abs((t[1] ?? 0) - (t[0] ?? 0));
+  for (let d = 0; d < 3; d++) if (Math.abs(jarak * 10 ** d - Math.round(jarak * 10 ** d)) < 1e-6) return d;
+  return 2;
+};
+const desV = desimalTick(tickV);
+const desP = desimalTick(tickP);
 
 const d = (titik: TitikPV[]) => titik.map((t, i) => `${i ? "L" : "M"}${x(t.V)},${y(t.p)}`).join(" ");
 /** Daerah di bawah lintasan sampai sumbu V (luas = usaha). */
@@ -382,8 +390,8 @@ const fP = (p: number) => formatDesimal(p, 0);
       <line :x1="pad.kiri" :y1="pad.atas + tinggi" :x2="pad.kiri + lebar" :y2="pad.atas + tinggi" class="stroke-ink-400" />
       <line :x1="pad.kiri" :y1="pad.atas" :x2="pad.kiri" :y2="pad.atas + tinggi" class="stroke-ink-400" />
       <g class="fill-ink-500 text-[9px]">
-        <text v-for="v in tickV" :key="`tv${v}`" :x="x(v)" :y="pad.atas + tinggi + 12" text-anchor="middle">{{ formatDesimal(v, 0) }}</text>
-        <text v-for="p in tickP" :key="`tp${p}`" :x="pad.kiri - 4" :y="y(p) + 3" text-anchor="end">{{ fP(p) }}</text>
+        <text v-for="v in tickV" :key="`tv${v}`" :x="x(v)" :y="pad.atas + tinggi + 12" text-anchor="middle">{{ formatDesimal(v, desV) }}</text>
+        <text v-for="p in tickP" :key="`tp${p}`" :x="pad.kiri - 4" :y="y(p) + 3" text-anchor="end">{{ formatDesimal(p, desP) }}</text>
       </g>
       <text :x="pad.kiri + lebar / 2" :y="H - 4" text-anchor="middle" class="fill-ink-700 text-[10px]">V ({{ s.satuanV }})</text>
       <text

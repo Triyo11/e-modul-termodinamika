@@ -5,6 +5,7 @@ import { PhArrowLeft, PhArrowRight, PhCheck, PhFlagCheckered, PhPlay } from "@ph
 import LayarSection from "@/components/materi/LayarSection.vue";
 import StepperTahap from "@/components/materi/StepperTahap.vue";
 import PanelKuis from "@/components/materi/PanelKuis.vue";
+import { renderTeksCampuran } from "@/lib/mathText";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { hitungNomorWorksheet, nomorWorksheetKey } from "@/lib/worksheet";
@@ -196,14 +197,11 @@ const tujuan = computed(() =>
       class="flex w-full flex-col gap-12 px-5 py-8 pb-32 sm:px-8 lg:px-12"
     >
       <section class="flex flex-col gap-3">
-        <div class="w-full flex flex-col gap-1 p-4 rounded-xl border-3 border-dashed border-accent-4/60 bg-ink-50">
-          <span class="text-sm font-semibold text-accent-4-teks">Kegiatan Belajar {{ data.kb }}</span>
-          <h1 class="text-2xl font-bold text-ink-900">{{ data.judul }}</h1>
-        </div>
-
-        <span class="text-sm font-semibold uppercase tracking-wide text-ink-500">
-          <template v-if="data.alokasiWaktu">Alokasi waktu : {{ data.alokasiWaktu }} menit</template>
-        </span>
+        <header class="flex flex-col gap-1">
+          <span class="text-sm font-bold uppercase tracking-wide text-accent-4-teks">Kegiatan Belajar {{ data.kb }}</span>
+          <h1 class="text-3xl font-bold leading-tight text-ink-900">{{ data.judul }}</h1>
+          <span v-if="data.alokasiWaktu" class="text-sm text-ink-500">Alokasi waktu: {{ data.alokasiWaktu }} menit</span>
+        </header>
         <!-- Materi prasyarat hanya untuk guru (?guru=1). -->
         <span v-if="modeGuru && data.prasyarat.length" class="font-medium text-ink-800 pt-4">Materi Prasyarat</span>
         <div v-if="modeGuru && data.prasyarat.length" class="flex flex-wrap gap-1.5">
@@ -220,7 +218,7 @@ const tujuan = computed(() =>
           <p class="font-semibold text-ink-800">Tujuan pembelajaran</p>
           <ul class="mt-2 flex list-disc flex-col gap-2 pl-5 text-base leading-relaxed text-ink-700">
             <li v-for="t in tujuan" :key="t.teks">
-              <span v-if="t.kode" class="mr-1.5 font-semibold text-ink-800">{{ t.kode }}</span>{{ t.teks }}
+              <span v-if="t.kode" class="mr-1.5 font-semibold text-ink-800">{{ t.kode }}</span><span v-html="renderTeksCampuran(t.teks)"></span>
             </li>
           </ul>
         </div>
@@ -276,10 +274,10 @@ const tujuan = computed(() =>
 
       <section v-if="data.glosarium.length" class="flex flex-col gap-3">
         <h2 class="text-xl font-semibold text-ink-900">Glosarium</h2>
-        <dl class="flex flex-col gap-2 rounded-xl border border-ink-200 bg-surface p-4">
+        <dl class="flex flex-col gap-3 rounded-xl border border-ink-200 bg-surface p-4">
           <div v-for="g in data.glosarium" :key="g.istilah">
             <dt class="font-medium text-ink-800">{{ g.istilah }}</dt>
-            <dd class="text-sm text-ink-600">{{ g.arti }}</dd>
+            <dd class="text-sm text-ink-600" v-html="renderTeksCampuran(g.arti)"></dd>
           </div>
         </dl>
       </section>
@@ -298,7 +296,7 @@ const tujuan = computed(() =>
     <main
       v-else
       :key="`${data.id}:${tahapAktif.id}`"
-      class="flex w-full flex-col gap-16 px-5 py-8 pb-32 sm:px-8 lg:px-12 [&>section:first-child]:border-t-0 [&>section:first-child]:pt-0"
+      class="flex w-full flex-col gap-14 px-5 py-8 pb-32 sm:px-8 lg:px-12"
     >
       <LayarSection
         v-for="l in tahapAktif.layar"

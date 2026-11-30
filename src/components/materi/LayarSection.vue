@@ -54,6 +54,8 @@ const kelompok = computed<Kelompok[]>(() => {
     // Rangkuman tampil setelah blok tertentu: kelompok ditutup di blok itu.
     if ("id" in b && b.id === kegiatan?.value.rangkuman?.tampilSetelah) hasil[hasil.length - 1]!.rangkumanSetelah = true;
   }
+  // Kelompok yang hanya berisi catatan (callout) tampil tanpa kotak pembahasan agar tidak ada kotak di dalam kotak.
+  for (const k of hasil) if (k.pembahasan && k.blok.every((b) => b.tipe === "callout")) k.pembahasan = false;
   return hasil;
 });
 
@@ -67,7 +69,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
 </script>
 
 <template>
-  <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6 border-t border-ink-200 pt-10">
+  <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6">
     <header class="flex flex-col gap-1">
       <!-- Label tahap dan huruf STEM tampil di penunjuk tahap (StepperTahap) di atas. -->
       <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2>
@@ -103,12 +105,15 @@ const modeGuru = computed(() => route.query.guru !== undefined);
       <div v-if="k.pembahasan" class="kotak-pembahasan flex flex-col gap-5">
         <BlokRenderer v-for="(b, j) in k.blok" :key="j" :blok="b" :kegiatan-id="kegiatanId" />
       </div>
-      <BlokRenderer
-        v-else
-        :blok="k.blok[0]!"
-        :kegiatan-id="kegiatanId"
-        :nomor-worksheet="nomorWorksheet?.get(toRaw(k.blok[0]!))"
-      />
+      <template v-else>
+        <BlokRenderer
+          v-for="(b, j) in k.blok"
+          :key="j"
+          :blok="b"
+          :kegiatan-id="kegiatanId"
+          :nomor-worksheet="nomorWorksheet?.get(toRaw(b))"
+        />
+      </template>
       <RangkumanBlok v-if="k.rangkumanSetelah" />
     </template>
   </section>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { RouterView, useRoute, useRouter } from "vue-router";
-import { PhHouse } from "@phosphor-icons/vue";
+import { PhArrowLeft } from "@phosphor-icons/vue";
 import { sisaJedaTekan } from "@/lib/efekTekan";
 import LoadingScreen from '@/components/LoadingScreen.vue';
 
@@ -38,12 +38,15 @@ router.isReady().then(selesai, selesai);
     </Transition>
     <!-- Navbar bawah dihapus; halaman selain Beranda mendapat tombol kembali ke Beranda di atas. -->
     <div v-if="route.name && route.name !== 'home' && !route.meta.tombolBerandaSendiri" class="px-5 pt-5 sm:px-8 lg:px-12">
+      <!-- Sama dengan tombol kembali di Daftar Materi dan halaman tahap. -->
       <button
         type="button"
-        class="inline-flex items-center gap-2 rounded-lg border-2 border-ink-300 px-3 py-1.5 text-sm font-semibold text-ink-800"
+        class="tombol-ikon size-11"
+        aria-label="Kembali ke Beranda"
+        title="Kembali ke Beranda"
         @click="router.push({ name: 'home' })"
       >
-        <PhHouse :size="16" weight="bold" /> Beranda
+        <PhArrowLeft :size="22" weight="bold" />
       </button>
     </div>
     <RouterView />

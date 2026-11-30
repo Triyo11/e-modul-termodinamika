@@ -4,7 +4,7 @@ import VideoBlok from "./VideoBlok.vue";
 import TeksBlok from "./TeksBlok.vue";
 import IsianBlok from "./IsianBlok.vue";
 import TabelBlok from "./TabelBlok.vue";
-// import CalloutBlok from "./CalloutBlok.vue";
+import CalloutBlok from "./CalloutBlok.vue";
 import SimulasiBlok from "./SimulasiBlok.vue";
 import RumusBlok from "./RumusBlok.vue";
 import ContohBlok from "./ContohBlok.vue";
@@ -43,7 +43,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string }>();
     <TeksBlok v-else-if="blok.tipe === 'teks'" :blok="blok" />
     <IsianBlok v-else-if="blok.tipe === 'isian'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TabelBlok v-else-if="blok.tipe === 'tabel'" :blok="blok" :kegiatan-id="kegiatanId" />
-    <!-- <CalloutBlok v-else-if="blok.tipe === 'callout'" :blok="blok" /> -->
+    <CalloutBlok v-else-if="blok.tipe === 'callout'" :blok="blok" />
     <KotakSimulasi v-else-if="blok.tipe === 'simulasi'" :judul="blok.judul">
       <SimulasiBlok :blok="blok" />
     </KotakSimulasi>

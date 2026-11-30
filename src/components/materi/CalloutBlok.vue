@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, type Component } from "vue";
 import { renderTeksCampuran } from "@/lib/mathText";
 import type { BlokCallout } from "@/types/kegiatan";
 import { PhWarning, PhPushPin, PhLightbulb } from "@phosphor-icons/vue";
@@ -7,38 +7,32 @@ import { PhWarning, PhPushPin, PhLightbulb } from "@phosphor-icons/vue";
 const props = defineProps<{ blok: BlokCallout }>();
 const html = computed(() => renderTeksCampuran(props.blok.isi));
 
-const gaya: Record<string, { ikon: string; kelas: string }> = {
-  "hati-hati": {
-    ikon: "warning",
-    kelas: "border-periksa/40 bg-periksa/10 text-periksa",
-  },
-  ingat: {
-    ikon: "push_pin",
-    kelas: "border-accent/40 bg-accent/10 text-accent",
-  },
-  tahukah: {
-    ikon: "lightbulb",
-    kelas: "border-brand-dark/30 bg-brand-light text-brand-dark",
-  },
+// Catatan di dalam kotak pembahasan: garis kiri dan ikon berwarna pastel sesuai jenis catatan.
+type Gaya = { ikon: Component; warna: string; label: string };
+const INGAT: Gaya = { ikon: PhPushPin, warna: "var(--color-pastel-biru)", label: "Ingat" };
+const daftarGaya: Record<string, Gaya> = {
+  "hati-hati": { ikon: PhWarning, warna: "var(--color-pastel-peach)", label: "Hati-hati" },
+  ingat: INGAT,
+  tahukah: { ikon: PhLightbulb, warna: "var(--color-pastel-kuning)", label: "Tahukah kamu" },
 };
-
-const gayaAktif = computed(() => gaya[props.blok.gaya] ?? gaya.ingat);
+const gaya = computed<Gaya>(() => daftarGaya[props.blok.gaya] ?? INGAT);
 </script>
 
 <template>
-  <div class="flex gap-3 rounded-xl border p-4" :class="gayaAktif.kelas">
-    <span v-if="gayaAktif.ikon == 'warning'" class="shrink-0"
-      ><PhWarning :size="24" weight="bold"
-    /></span>
-    <span v-else-if="gayaAktif.ikon == 'push_pin'" class="shrink-0"
-      ><PhPushPin :size="24" weight="bold"
-    /></span>
-    <span v-else-if="gayaAktif.ikon == 'lightbulb'" class="shrink-0"
-      ><PhLightbulb :size="24" weight="bold"
-    /></span>
+  <aside class="catatan flex gap-3 rounded-lg p-4" :style="{ '--warna-catatan': gaya.warna }">
+    <component :is="gaya.ikon" :size="22" weight="bold" class="mt-0.5 shrink-0" :style="{ color: gaya.warna }" />
     <div class="min-w-0">
-      <p v-if="blok.judul" class="font-semibold">{{ blok.judul }}</p>
+      <p class="font-bold" :style="{ color: gaya.warna }">
+        <span class="sr-only">{{ gaya.label }}: </span>{{ blok.judul ?? gaya.label }}
+      </p>
       <p class="mt-1 text-base leading-relaxed text-ink-800" v-html="html"></p>
     </div>
-  </div>
+  </aside>
 </template>
+
+<style scoped>
+.catatan {
+  border-left: 4px solid var(--warna-catatan);
+  background-color: color-mix(in srgb, var(--warna-catatan) 9%, transparent);
+}
+</style>
