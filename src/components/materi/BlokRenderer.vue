@@ -5,6 +5,7 @@ import TeksBlok from "./TeksBlok.vue";
 import IsianBlok from "./IsianBlok.vue";
 import TabelBlok from "./TabelBlok.vue";
 import CalloutBlok from "./CalloutBlok.vue";
+import PenandaIndikator from "./PenandaIndikator.vue";
 import SimulasiBlok from "./SimulasiBlok.vue";
 import RumusBlok from "./RumusBlok.vue";
 import ContohBlok from "./ContohBlok.vue";
@@ -38,6 +39,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string }>();
     <p v-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
       Student e-Worksheet {{ nomorWorksheet }}
     </p>
+    <PenandaIndikator :blok="blok" />
     <GambarBlok v-if="blok.tipe === 'gambar'" :blok="blok" />
     <VideoBlok v-else-if="blok.tipe === 'video'" :blok="blok" />
     <TeksBlok v-else-if="blok.tipe === 'teks'" :blok="blok" />
