@@ -92,12 +92,8 @@ const modeGuru = computed(() => route.query.guru !== undefined);
             <li v-for="(q, i) in layar.panduanGuru.pertanyaanPemantik" :key="i">{{ teksPanduan(q) }}</li>
           </ul>
         </template>
-        <template v-if="layar.panduanGuru.antisipasi?.length">
-          <p class="mt-2 font-semibold text-ink-800">Antisipasi kesulitan murid</p>
-          <ul class="list-disc pl-5">
-            <li v-for="(a, i) in layar.panduanGuru.antisipasi" :key="i">{{ teksPanduan(a) }}</li>
-          </ul>
-        </template>
+        <!-- Bagian "Antisipasi kesulitan murid" tidak ditampilkan (permintaan pengguna, 1 Des 2026).
+             Isinya tetap tersimpan di panduanGuru.antisipasi pada JSON. -->
       </template>
     </details>
 
