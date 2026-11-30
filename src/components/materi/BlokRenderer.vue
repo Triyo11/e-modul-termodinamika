@@ -26,7 +26,7 @@ import KotakSimulasi from "./KotakSimulasi.vue";
 import type { Blok } from "@/types/kegiatan";
 
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
-defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean }>();
+defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
 </script>
 
 <template>
@@ -52,7 +52,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPena
     </KotakSimulasi>
     <RumusBlok v-else-if="blok.tipe === 'rumus'" :blok="blok" />
     <ContohBlok v-else-if="blok.tipe === 'contoh'" :blok="blok" />
-    <KuisBlok v-else-if="blok.tipe === 'kuis'" :blok="blok" :kegiatan-id="kegiatanId" />
+    <KuisBlok v-else-if="blok.tipe === 'kuis'" :blok="blok" :kegiatan-id="kegiatanId" :nomor="nomorSoal" />
     <Animasi v-else-if="blok.tipe === 'animasi'" :blok="blok" />
     <KebutuhanInformasiBlok v-else-if="blok.tipe === 'kebutuhan-informasi'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TabelIsianBlok v-else-if="blok.tipe === 'tabel-isian'" :blok="blok" :kegiatan-id="kegiatanId" />

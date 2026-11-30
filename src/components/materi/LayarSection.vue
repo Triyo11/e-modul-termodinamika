@@ -44,6 +44,15 @@ function teksPanduan(teks: string) {
 const TIPE_PEMBAHASAN = new Set<Blok["tipe"]>(["teks", "gambar", "video", "animasi", "tabel", "rumus", "contoh", "callout"]);
 type Kelompok = { pembahasan: boolean; blok: Blok[]; rangkumanSetelah: boolean };
 
+// Nomor soal kuis di tahap Evaluasi Pemahaman (penilaian autentik), urut sesuai kemunculan di layar.
+const nomorSoal = computed(() => {
+  const peta = new Map<Blok, number>();
+  if (props.layar.tahap !== "penilaian-autentik") return peta;
+  let n = 0;
+  for (const b of props.layar.blok) if (b.tipe === "kuis") peta.set(b, ++n);
+  return peta;
+});
+
 const kelompok = computed<Kelompok[]>(() => {
   const hasil: Kelompok[] = [];
   for (const b of props.layar.blok) {
@@ -109,6 +118,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
           :kegiatan-id="kegiatanId"
           :nomor-worksheet="nomorWorksheet?.get(toRaw(b))"
           :tanpa-penanda="layar.tahap === 'penilaian-autentik'"
+          :nomor-soal="nomorSoal.get(b)"
         />
       </template>
       <RangkumanBlok v-if="k.rangkumanSetelah" />

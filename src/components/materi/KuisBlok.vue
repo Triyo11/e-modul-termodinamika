@@ -10,6 +10,8 @@ const props = defineProps<{
   /** Kunci penyimpanan jawaban. Bawaan: `${kegiatanId}:${blok.id}`. Panel kuis memakai kunci sendiri
    *  agar jawabannya tidak tercampur dengan kuis di dalam tahap. */
   kunciSimpan?: string;
+  /** Nomor soal yang ditampilkan di depan pertanyaan (tahap Evaluasi Pemahaman). */
+  nomor?: number;
 }>();
 
 const pertanyaanHtml = computed(() => renderTeksCampuran(props.blok.pertanyaan));
@@ -43,7 +45,16 @@ function kelasOpsi(id: string) {
 
 <template>
   <div class="kotak-kuis p-4">
-    <p class="font-medium text-ink-800" v-html="pertanyaanHtml"></p>
+    <div class="flex items-start gap-3">
+      <span
+        v-if="nomor"
+        class="nomor-soal mt-0.5 flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full px-1.5 text-sm font-bold"
+        :aria-label="`Soal ${nomor}`"
+      >
+        {{ nomor }}
+      </span>
+      <p class="font-medium text-ink-800" v-html="pertanyaanHtml"></p>
+    </div>
 
     <div class="mt-3 flex flex-col gap-2">
       <button
@@ -70,3 +81,10 @@ function kelasOpsi(id: string) {
     </div>
   </div>
 </template>
+
+<style scoped>
+.nomor-soal {
+  background-color: var(--color-pastel-peach);
+  color: var(--color-teks-gelap);
+}
+</style>
