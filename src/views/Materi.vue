@@ -301,11 +301,10 @@ const tujuan = computed(() =>
       class="flex w-full flex-col gap-16 px-5 py-8 pb-32 sm:px-8 lg:px-12 [&>section:first-child]:border-t-0 [&>section:first-child]:pt-0"
     >
       <LayarSection
-        v-for="(l, i) in tahapAktif.layar"
+        v-for="l in tahapAktif.layar"
         :key="l.id"
         :layar="l"
         :kegiatan-id="data.id"
-        :penjelas="i === 0 ? penjelasTahap[tahapAktif.id] : undefined"
       />
 
       <nav aria-label="Tahap sebelumnya dan berikutnya" class="grid grid-cols-2 gap-3">
