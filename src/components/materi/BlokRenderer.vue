@@ -25,7 +25,8 @@ import WidgetCarnotBlok from "./WidgetCarnotBlok.vue";
 import KotakSimulasi from "./KotakSimulasi.vue";
 import type { Blok } from "@/types/kegiatan";
 
-defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string }>();
+// tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
+defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean }>();
 </script>
 
 <template>
@@ -39,7 +40,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string }>();
     <p v-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
       Student e-Worksheet {{ nomorWorksheet }}
     </p>
-    <PenandaIndikator :blok="blok" />
+    <PenandaIndikator v-if="!tanpaPenanda" :blok="blok" />
     <GambarBlok v-if="blok.tipe === 'gambar'" :blok="blok" />
     <VideoBlok v-else-if="blok.tipe === 'video'" :blok="blok" />
     <TeksBlok v-else-if="blok.tipe === 'teks'" :blok="blok" />

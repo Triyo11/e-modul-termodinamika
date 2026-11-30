@@ -108,6 +108,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
           :blok="b"
           :kegiatan-id="kegiatanId"
           :nomor-worksheet="nomorWorksheet?.get(toRaw(b))"
+          :tanpa-penanda="layar.tahap === 'penilaian-autentik'"
         />
       </template>
       <RangkumanBlok v-if="k.rangkumanSetelah" />
