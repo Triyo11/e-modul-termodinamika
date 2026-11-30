@@ -385,7 +385,9 @@
         "bk": [
           "BK2"
         ],
-        "li": []
+        "li": [
+          "LI1"
+        ]
       },
       "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
       "panduanGuru": {
@@ -419,7 +421,10 @@
           "format": "teks-panjang",
           "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang kabin mobil yang diparkir di bawah terik yang belum dapat kamu jawab.",
           "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
-          "baris": 4
+          "baris": 4,
+          "indikatorVariabel": [
+            "LI1"
+          ]
         },
         {
           "tipe": "isian",
