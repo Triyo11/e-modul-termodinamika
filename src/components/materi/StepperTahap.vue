@@ -36,6 +36,7 @@ const warnaAktif = computed(() =>
     aria-label="Tahap pembelajaran"
     class="kepala-tahap sticky top-0 z-20 bg-ink-50 px-3 pt-2 pb-2.5 sm:px-6"
   >
+    <!-- Baris 1: tombol kembali dan judul KB di kiri; nama tahap aktif dan huruf STEM berderet di kanan. -->
     <div class="flex items-center gap-2.5 px-1">
       <button
         type="button"
@@ -46,9 +47,34 @@ const warnaAktif = computed(() =>
       >
         <PhArrowLeft :size="18" weight="bold" />
       </button>
-      <p class="truncate text-sm text-ink-500">
-        <span class="font-semibold text-accent-4-teks">KB {{ kb }}</span> · {{ judulKb }}
+      <!-- Di HP hanya nomor KB yang tampil agar nama tahap dan huruf STEM muat dalam satu baris. -->
+      <p class="flex min-w-0 flex-1 items-baseline gap-1 text-sm text-ink-500">
+        <span class="shrink-0 whitespace-nowrap font-semibold text-accent-4-teks">KB {{ kb }}</span>
+        <span class="hidden truncate sm:inline">· {{ judulKb }}</span>
       </p>
+      <div class="flex shrink-0 items-center gap-2 sm:gap-3">
+        <span class="flex flex-col items-end text-right">
+          <span
+            class="max-w-[9.5rem] text-xs font-bold uppercase leading-tight tracking-wide sm:max-w-none sm:tracking-widest"
+            :style="{ color: warnaAktif }"
+          >
+            {{ tahapAktif?.label ?? "Pengantar" }}
+          </span>
+          <span v-if="modeGuru && tahapAktif && namaSintaks[tahapAktif.id]" class="text-[11px] text-ink-500">
+            Sintaks: {{ namaSintaks[tahapAktif.id] }}
+          </span>
+        </span>
+        <span v-if="stemAktif.length" class="flex items-center gap-1">
+          <span
+            v-for="s in stemAktif"
+            :key="s"
+            :title="labelStem[s]"
+            class="flex size-6 items-center justify-center rounded-full border border-accent-4/60 bg-surface text-[11px] font-semibold text-accent-4-teks"
+          >
+            {{ s }}
+          </span>
+        </span>
+      </div>
     </div>
 
     <ol class="relative mt-1.5 flex items-center">
@@ -103,25 +129,6 @@ const warnaAktif = computed(() =>
       </li>
     </ol>
 
-    <!-- Label tahap aktif, lalu huruf STEM di bawahnya; keduanya rata tengah. -->
-    <div class="flex flex-col items-center gap-1 px-1">
-      <span class="text-xs font-bold uppercase tracking-widest" :style="{ color: warnaAktif }">
-        {{ tahapAktif?.label ?? "Pengantar" }}
-      </span>
-      <span v-if="modeGuru && tahapAktif && namaSintaks[tahapAktif.id]" class="text-[11px] text-ink-500">
-        Sintaks: {{ namaSintaks[tahapAktif.id] }}
-      </span>
-      <div v-if="stemAktif.length" class="flex items-center justify-center gap-1.5">
-        <span
-          v-for="s in stemAktif"
-          :key="s"
-          :title="labelStem[s]"
-          class="flex size-6 items-center justify-center rounded-full border border-accent-4/60 bg-surface text-[11px] font-semibold text-accent-4-teks"
-        >
-          {{ s }}
-        </span>
-      </div>
-    </div>
     <p class="sr-only" aria-live="polite">
       <template v-if="tahapAktif">Tahap {{ aktif + 1 }} dari {{ tahap.length }}: {{ tahapAktif.label }}</template>
       <template v-else>Pengantar</template>
