@@ -2,8 +2,9 @@
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { PhMagnifyingGlassMinus, PhMagnifyingGlassPlus, PhX } from "@phosphor-icons/vue";
 
+// Selain gambar (src), komponen ini dapat memperbesar isi slot, mis. SVG peta konsep.
 const props = defineProps<{
-  src: string;
+  src?: string;
   alt: string;
   caption?: string;
   /** Lebar asli gambar dalam piksel, dipakai sebagai batas atas zoom 1x di layar lebar. */
@@ -61,7 +62,11 @@ onBeforeUnmount(() => {
       @click="buka"
       class="group relative block w-full cursor-zoom-in"
     >
+      <div v-if="$slots.default" class="w-full transition-opacity group-hover:opacity-90">
+        <slot />
+      </div>
       <img
+        v-else
         :src="src"
         :alt="alt"
         class="mx-auto block max-h-[60vh] w-auto max-w-full rounded-lg object-contain transition-opacity group-hover:opacity-90"
@@ -84,7 +89,7 @@ onBeforeUnmount(() => {
       role="dialog"
       aria-modal="true"
       :aria-label="alt"
-      class="fixed inset-0 z-50 flex flex-col bg-ink-50/95"
+      class="fixed inset-0 z-50 flex flex-col bg-ink-50"
     >
       <div
         class="flex items-center justify-between gap-2 px-3 py-2 text-white pt-[max(0.5rem,env(safe-area-inset-top))]"
@@ -126,7 +131,17 @@ onBeforeUnmount(() => {
         class="flex-1 overflow-auto p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
         @click.self="tutup"
       >
+        <div
+          v-if="$slots.default"
+          @dblclick="toggleZoom"
+          :style="{ width: lebarGambar }"
+          class="mx-auto max-w-none rounded-lg bg-surface p-2"
+          :class="zoom > ZOOM_MIN ? 'cursor-zoom-out' : 'cursor-zoom-in'"
+        >
+          <slot />
+        </div>
         <img
+          v-else
           :src="src"
           :alt="alt"
           @dblclick="toggleZoom"
