@@ -71,8 +71,13 @@ onBeforeUnmount(() => {
         :alt="alt"
         class="mx-auto block max-h-[60vh] w-auto max-w-full rounded-lg object-contain transition-opacity group-hover:opacity-90"
       />
+      <!-- Untuk isi slot (mis. peta konsep), label diletakkan di bawah agar tidak menutupi isi. -->
       <span
-        class="absolute bottom-3 right-3 flex items-center gap-1 rounded-full bg-ink-50/85 px-3 py-1 text-xs font-semibold text-white"
+        :class="
+          $slots.default
+            ? 'mt-2 ml-auto flex w-fit items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold text-ink-700'
+            : 'absolute bottom-3 right-3 flex items-center gap-1 rounded-full bg-ink-50/85 px-3 py-1 text-xs font-semibold text-white'
+        "
       >
         <PhMagnifyingGlassPlus :size="16" />
         Ketuk untuk memperbesar

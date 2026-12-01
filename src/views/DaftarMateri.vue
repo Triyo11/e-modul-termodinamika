@@ -56,9 +56,12 @@ function buka(kb: number | undefined) {
           <span class="label-bagian self-start rounded-md bg-pastel-pink px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest">
             Peta konsep
           </span>
-          <GambarZoom alt="Peta konsep termodinamika" :lebar-asli="2100">
-            <PetaKonsep />
-          </GambarZoom>
+          <!-- Kotak bergaris tegas seperti komponen lain, tanpa bayangan. -->
+          <div class="kotak-peta rounded-xl p-3 sm:p-4">
+            <GambarZoom alt="Peta konsep termodinamika" :lebar-asli="2100">
+              <PetaKonsep />
+            </GambarZoom>
+          </div>
         </div>
 
         <!-- Daftar kegiatan belajar -->
@@ -101,6 +104,10 @@ function buka(kb: number | undefined) {
 </template>
 
 <style scoped>
+.kotak-peta {
+  background-color: var(--color-surface);
+  border: 3px solid var(--color-brand-dark);
+}
 .label-bagian {
   color: var(--color-teks-gelap);
   border: 2.5px solid var(--color-brand-dark);
