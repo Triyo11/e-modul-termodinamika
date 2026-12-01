@@ -3,7 +3,7 @@ import { ref } from "vue";
 import { useRouter } from "vue-router";
 import { PhArrowLeft, PhArrowRight } from "@phosphor-icons/vue";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
-import GambarZoom from "@/components/micro/GambarZoom.vue";
+import PetaKonsep from "@/components/PetaKonsep.vue";
 
 // Kunci yang sama dengan yang ditulis Materi.vue saat sebuah KB dibuka.
 const KUNCI_KB_TERAKHIR = "materi:kb-terakhir";
@@ -55,11 +55,7 @@ function buka(kb: number | undefined) {
           <span class="label-bagian self-start rounded-md bg-pastel-pink px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest">
             Peta konsep
           </span>
-          <GambarZoom
-            src="/peta-konsep.png"
-            alt="Peta konsep termodinamika: teori kinetik gas, proses termodinamika, dan hukum termodinamika"
-            :lebar-asli="842"
-          />
+          <PetaKonsep />
         </div>
 
         <!-- Daftar kegiatan belajar -->
