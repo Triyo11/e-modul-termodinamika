@@ -14,10 +14,21 @@ withDefaults(defineProps<{ ringkas?: boolean }>(), { ringkas: false });
   >
     <div class="tata-atas relative">
       <h1 class="flex flex-col items-start gap-2 sm:gap-3">
-        <span
-          class="label rounded-md bg-pastel-pink px-2.5 py-0.5 font-bold uppercase tracking-widest"
-          :class="ringkas ? 'text-[11px]' : 'text-xs'"
-        >E-modul Interaktif</span>
+        <!-- Logo UNY di samping label e-modul. -->
+        <span class="flex items-center gap-3">
+          <img
+            src="/media/logo-uny.png"
+            alt="Logo Universitas Negeri Yogyakarta"
+            width="192"
+            height="196"
+            class="h-auto shrink-0"
+            :class="ringkas ? 'w-9' : 'w-12 sm:w-14'"
+          />
+          <span
+            class="label rounded-md bg-pastel-pink px-2.5 py-0.5 font-bold uppercase tracking-widest"
+            :class="ringkas ? 'text-[11px]' : 'text-xs'"
+          >E-modul Interaktif</span>
+        </span>
 
         <span class="flex flex-col leading-[0.95]">
           <span class="ukuran-judul font-extrabold tracking-tight text-ink-900">Fisika</span>
