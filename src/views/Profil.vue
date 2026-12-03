@@ -16,12 +16,19 @@ const informasiUmum = {
 </script>
 
 <template>
-  <div class="min-h-dvh text-ink-900 font-sans px-5 py-6 pb-16 sm:px-8 lg:px-12">
+  <div
+    class="min-h-dvh text-ink-900 font-sans px-5 py-6 pb-16 sm:px-8 lg:px-12"
+  >
     <JudulEmodul ringkas class="mb-8" />
 
     <div class="flex flex-col gap-8">
-      <section class="rounded-xl bg-surface p-4 sm:p-5" aria-labelledby="judul-informasi-umum">
-        <h2 id="judul-informasi-umum" class="pb-4 text-xl font-bold">Informasi Umum</h2>
+      <section
+        class="rounded-xl bg-surface p-4 sm:p-5"
+        aria-labelledby="judul-informasi-umum"
+      >
+        <h2 id="judul-informasi-umum" class="pb-4 text-xl font-bold">
+          Informasi Umum
+        </h2>
         <dl class="flex flex-col">
           <div
             v-for="(value, key) in informasiUmum"
@@ -34,8 +41,13 @@ const informasiUmum = {
         </dl>
       </section>
 
-      <section class="rounded-xl bg-surface p-4 sm:p-5" aria-labelledby="judul-capaian">
-        <h2 id="judul-capaian" class="pb-4 text-xl font-bold">Capaian Pembelajaran</h2>
+      <section
+        class="rounded-xl bg-surface p-4 sm:p-5"
+        aria-labelledby="judul-capaian"
+      >
+        <h2 id="judul-capaian" class="pb-4 text-xl font-bold">
+          Capaian Pembelajaran
+        </h2>
         <div class="flex flex-col gap-3">
           <p class="text-ink-700">
             Capaian pembelajaran diadaptasi dari
@@ -45,9 +57,11 @@ const informasiUmum = {
               >BSKAP Nomor 046/H/KR/2025</a
             >. Setelah mempelajari modul ini, peserta didik diharapkan mampu:
           </p>
-          <blockquote class="rounded-lg border-l-4 border-pastel-mint bg-ink-100 px-4 py-3 italic text-ink-900">
-            "Murid mampu memahami konsep kalor dan termodinamika serta penerapannya untuk mengidentifikasi
-            fenomena dan menganalisis dampak dari perubahan iklim."
+          <blockquote
+            class="rounded-lg border-l-4 border-pastel-mint bg-ink-100 px-4 py-3 italic text-ink-900"
+          >
+            "Murid mampu menganalisis konsep kalor dan termodinamika serta
+            penerapannya untuk mengidentifikasi fenomena perubahan iklim."
           </blockquote>
         </div>
       </section>
