@@ -12,9 +12,9 @@ const routes = [
     redirect: { name: "profil" },
   },
   {
+    // Capaian Pembelajaran dipindah ke halaman About (profil); alamat lama dialihkan.
     path: "/capaian-pembelajaran",
-    name: "capaian-pembelajaran",
-    component: () => import("../views/Pendahuluan/CapaianPembelajaran.vue"),
+    redirect: { name: "profil" },
   },
   {
     path: "/tujuan-pembelajaran",
@@ -41,12 +41,16 @@ const routes = [
     path: "/materi",
     name: "materi",
     component: () => import("../views/DaftarMateri.vue"),
+    // Halaman ini punya tombol kembali sendiri di dalam kartunya.
+    meta: { tombolBerandaSendiri: true },
   },
   {
     // /materi/3 = pengantar KB 3; /materi/3/inkuiri = halaman tahap inkuiri KB 3.
     path: "/materi/:kb(\\d+)/:tahap?",
     name: "materi-kb",
     component: () => import("../views/Materi.vue"),
+    // Tombol kembali ada di penunjuk tahap (StepperTahap).
+    meta: { tombolBerandaSendiri: true },
   },
   {
     path: "/kuis",

@@ -35,7 +35,7 @@ const kolom = computed(() => props.blok.kolom.map((k) => renderTeksCampuran(k)))
         <PhLockSimple :size="16" weight="bold" />
         {{
           sumberLengkap
-            ? "Tabel Anda sudah lengkap. Bandingkan dengan tabel rujukan."
+            ? "Tabelmu sudah lengkap. Bandingkan dengan tabel rujukan."
             : `Lengkapi dulu tabel "${sumber?.judul ?? blok.tampilSetelah}" untuk membuka tabel ini.`
         }}
       </p>

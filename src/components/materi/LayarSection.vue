@@ -5,10 +5,13 @@ import BlokRenderer from "./BlokRenderer.vue";
 import RangkumanBlok from "./RangkumanBlok.vue";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { nomorWorksheetKey } from "@/lib/worksheet";
-import { labelTahap } from "@/lib/tahap";
-import type { Layar } from "@/types/kegiatan";
+import { warnaTahap } from "@/lib/tahap";
+import type { Blok, Layar } from "@/types/kegiatan";
 
-defineProps<{ layar: Layar; kegiatanId: string }>();
+const props = defineProps<{
+  layar: Layar;
+  kegiatanId: string;
+}>();
 
 const kegiatan = inject(kegiatanKey, null);
 const nomorWorksheet = inject(nomorWorksheetKey, null);
@@ -35,13 +38,39 @@ function teksPanduan(teks: string) {
   });
 }
 
-const labelStem: Record<string, string> = {
-  S: "Sains (Science)",
-  T: "Teknologi (Technology)",
-  E: "Rekayasa (Engineering)",
-  R: "Rekayasa (Engineering)",
-  M: "Matematika (Mathematics)",
-};
+// ---------- Pengelompokan blok ----------
+// Blok materi pembahasan yang berurutan (teks, foto, video, animasi, tabel, rumus, contoh, callout)
+// dikumpulkan dalam satu kotak pembahasan. Blok lain (worksheet, simulasi, kuis, dsb.) berdiri sendiri.
+const TIPE_PEMBAHASAN = new Set<Blok["tipe"]>(["teks", "gambar", "video", "animasi", "tabel", "rumus", "contoh", "callout"]);
+type Kelompok = { pembahasan: boolean; blok: Blok[]; rangkumanSetelah: boolean };
+
+// Nomor soal kuis di tahap Evaluasi Pemahaman (penilaian autentik), urut sesuai kemunculan di layar.
+const nomorSoal = computed(() => {
+  const peta = new Map<Blok, number>();
+  if (props.layar.tahap !== "penilaian-autentik") return peta;
+  let n = 0;
+  for (const b of props.layar.blok) if (b.tipe === "kuis") peta.set(b, ++n);
+  return peta;
+});
+
+const kelompok = computed<Kelompok[]>(() => {
+  const hasil: Kelompok[] = [];
+  for (const b of props.layar.blok) {
+    const pembahasan = TIPE_PEMBAHASAN.has(b.tipe);
+    const akhir = hasil[hasil.length - 1];
+    if (pembahasan && akhir?.pembahasan && !akhir.rangkumanSetelah) akhir.blok.push(b);
+    else hasil.push({ pembahasan, blok: [b], rangkumanSetelah: false });
+    // Rangkuman tampil setelah blok tertentu: kelompok ditutup di blok itu.
+    if ("id" in b && b.id === kegiatan?.value.rangkuman?.tampilSetelah) hasil[hasil.length - 1]!.rangkumanSetelah = true;
+  }
+  // Kelompok yang hanya berisi catatan (callout) tampil tanpa kotak pembahasan agar tidak ada kotak di dalam kotak.
+  for (const k of hasil) if (k.pembahasan && k.blok.every((b) => b.tipe === "callout")) k.pembahasan = false;
+  return hasil;
+});
+
+// Warna pastel judul dan label sesuai tahap; tahap tanpa warna khusus memakai lavender.
+const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-pastel-lavender)");
+
 
 // Mode guru: buka halaman dengan ?guru=1 agar panduan guru tampil.
 const route = useRoute();
@@ -49,22 +78,10 @@ const modeGuru = computed(() => route.query.guru !== undefined);
 </script>
 
 <template>
-  <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6 border-t border-ink-200 pt-10">
+  <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6">
     <header class="flex flex-col gap-1">
-      <div class="flex flex-wrap items-center gap-2">
-        <span class="rounded-[10px] border-2 border-brand px-2.5 py-1 text-xs font-semibold uppercase tracking-wide text-ink-900">
-          {{ labelTahap[layar.tahap ?? layar.peran ?? ""] ?? layar.tahap ?? layar.peran }}
-        </span>
-        <span
-          v-for="s in layar.stem"
-          :key="s"
-          :title="labelStem[s]"
-          class="rounded-full border border-accent-4/60 bg-surface px-2 py-0.5 text-[11px] font-semibold text-accent-4-teks"
-        >
-          {{ s }}
-        </span>
-      </div>
-      <h2 class="text-2xl font-semibold leading-snug text-ink-900">{{ layar.judul }}</h2>
+      <!-- Label tahap dan huruf STEM tampil di penunjuk tahap (StepperTahap) di atas. -->
+      <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2>
     </header>
 
     <details
@@ -84,22 +101,28 @@ const modeGuru = computed(() => route.query.guru !== undefined);
             <li v-for="(q, i) in layar.panduanGuru.pertanyaanPemantik" :key="i">{{ teksPanduan(q) }}</li>
           </ul>
         </template>
-        <template v-if="layar.panduanGuru.antisipasi?.length">
-          <p class="mt-2 font-semibold text-ink-800">Antisipasi kesulitan murid</p>
-          <ul class="list-disc pl-5">
-            <li v-for="(a, i) in layar.panduanGuru.antisipasi" :key="i">{{ teksPanduan(a) }}</li>
-          </ul>
-        </template>
+        <!-- Bagian "Antisipasi kesulitan murid" tidak ditampilkan (permintaan pengguna, 1 Des 2026).
+             Isinya tetap tersimpan di panduanGuru.antisipasi pada JSON. -->
       </template>
     </details>
 
-    <template v-for="(b, i) in layar.blok" :key="`${layar.id}-${i}`">
-      <BlokRenderer
-        :blok="b"
-        :kegiatan-id="kegiatanId"
-        :nomor-worksheet="nomorWorksheet?.get(toRaw(b))"
-      />
-      <RangkumanBlok v-if="'id' in b && b.id === kegiatan?.rangkuman?.tampilSetelah" />
+    <template v-for="(k, i) in kelompok" :key="`${layar.id}-${i}`">
+      <div v-if="k.pembahasan" class="kotak-pembahasan flex flex-col gap-5">
+        <BlokRenderer v-for="(b, j) in k.blok" :key="j" :blok="b" :kegiatan-id="kegiatanId" />
+      </div>
+      <template v-else>
+        <BlokRenderer
+          v-for="(b, j) in k.blok"
+          :key="j"
+          :blok="b"
+          :kegiatan-id="kegiatanId"
+          :nomor-worksheet="nomorWorksheet?.get(toRaw(b))"
+          :tanpa-penanda="layar.tahap === 'penilaian-autentik'"
+          :nomor-soal="nomorSoal.get(b)"
+        />
+      </template>
+      <RangkumanBlok v-if="k.rangkumanSetelah" />
     </template>
   </section>
 </template>
+

@@ -44,7 +44,7 @@ const rumusKunci = rangkuman.rumusKunci.flatMap((nomor) => {
   >
     <p class="flex items-center gap-1.5 text-sm text-ink-600">
       <PhLockSimple :size="16" weight="bold" class="shrink-0" />
-      Kirim kesimpulan Anda di atas untuk membuka rangkuman.
+      Kirim kesimpulanmu di atas untuk membuka rangkuman.
     </p>
     <button
       type="button"

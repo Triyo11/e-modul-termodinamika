@@ -4,7 +4,8 @@ import VideoBlok from "./VideoBlok.vue";
 import TeksBlok from "./TeksBlok.vue";
 import IsianBlok from "./IsianBlok.vue";
 import TabelBlok from "./TabelBlok.vue";
-// import CalloutBlok from "./CalloutBlok.vue";
+import CalloutBlok from "./CalloutBlok.vue";
+import PenandaIndikator from "./PenandaIndikator.vue";
 import SimulasiBlok from "./SimulasiBlok.vue";
 import RumusBlok from "./RumusBlok.vue";
 import ContohBlok from "./ContohBlok.vue";
@@ -21,31 +22,37 @@ import RefleksiBlok from "./RefleksiBlok.vue";
 import RubrikBlok from "./RubrikBlok.vue";
 import DiagramPVBlok from "./DiagramPVBlok.vue";
 import WidgetCarnotBlok from "./WidgetCarnotBlok.vue";
+import KotakSimulasi from "./KotakSimulasi.vue";
 import type { Blok } from "@/types/kegiatan";
 
-defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string }>();
+// tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
+defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
 </script>
 
 <template>
-  <!-- Tanpa nomor worksheet, pembungkus memakai display: contents agar tata letak blok tidak berubah. -->
+  <!-- Blok worksheet dibungkus kotak-worksheet (style.css). Tanpa nomor worksheet, pembungkus memakai
+       display: contents agar tata letak blok tidak berubah. -->
   <div
-    :class="nomorWorksheet ? 'flex flex-col gap-2' : 'contents'"
+    :class="nomorWorksheet ? 'kotak-worksheet flex flex-col gap-2' : 'contents'"
     :role="nomorWorksheet ? 'group' : undefined"
     :aria-label="nomorWorksheet ? `Student e-Worksheet ${nomorWorksheet}` : undefined"
   >
-    <p v-if="nomorWorksheet" aria-hidden="true" class="self-start rounded-full bg-accent-2 px-2.5 py-0.5 text-xs font-semibold text-brand-dark">
+    <p v-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
       Student e-Worksheet {{ nomorWorksheet }}
     </p>
+    <PenandaIndikator v-if="!tanpaPenanda" :blok="blok" />
     <GambarBlok v-if="blok.tipe === 'gambar'" :blok="blok" />
     <VideoBlok v-else-if="blok.tipe === 'video'" :blok="blok" />
     <TeksBlok v-else-if="blok.tipe === 'teks'" :blok="blok" />
     <IsianBlok v-else-if="blok.tipe === 'isian'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TabelBlok v-else-if="blok.tipe === 'tabel'" :blok="blok" :kegiatan-id="kegiatanId" />
-    <!-- <CalloutBlok v-else-if="blok.tipe === 'callout'" :blok="blok" /> -->
-    <SimulasiBlok v-else-if="blok.tipe === 'simulasi'" :blok="blok" />
+    <CalloutBlok v-else-if="blok.tipe === 'callout'" :blok="blok" />
+    <KotakSimulasi v-else-if="blok.tipe === 'simulasi'" :judul="blok.judul">
+      <SimulasiBlok :blok="blok" />
+    </KotakSimulasi>
     <RumusBlok v-else-if="blok.tipe === 'rumus'" :blok="blok" />
     <ContohBlok v-else-if="blok.tipe === 'contoh'" :blok="blok" />
-    <KuisBlok v-else-if="blok.tipe === 'kuis'" :blok="blok" :kegiatan-id="kegiatanId" />
+    <KuisBlok v-else-if="blok.tipe === 'kuis'" :blok="blok" :kegiatan-id="kegiatanId" :nomor="nomorSoal" />
     <Animasi v-else-if="blok.tipe === 'animasi'" :blok="blok" />
     <KebutuhanInformasiBlok v-else-if="blok.tipe === 'kebutuhan-informasi'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TabelIsianBlok v-else-if="blok.tipe === 'tabel-isian'" :blok="blok" :kegiatan-id="kegiatanId" />
@@ -60,7 +67,11 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string }>();
     <GrafikDataBlok v-else-if="blok.tipe === 'grafik-data'" :blok="blok" :kegiatan-id="kegiatanId" />
     <RefleksiBlok v-else-if="blok.tipe === 'refleksi'" :blok="blok" :kegiatan-id="kegiatanId" />
     <RubrikBlok v-else-if="blok.tipe === 'rubrik'" :blok="blok" />
-    <DiagramPVBlok v-else-if="blok.tipe === 'diagram-pv'" :blok="blok" :kegiatan-id="kegiatanId" />
-    <WidgetCarnotBlok v-else-if="blok.tipe === 'widget-carnot'" :blok="blok" />
+    <KotakSimulasi v-else-if="blok.tipe === 'diagram-pv'" judul="Diagram p–V">
+      <DiagramPVBlok :blok="blok" :kegiatan-id="kegiatanId" />
+    </KotakSimulasi>
+    <KotakSimulasi v-else-if="blok.tipe === 'widget-carnot'" judul="Siklus Carnot">
+      <WidgetCarnotBlok :blok="blok" />
+    </KotakSimulasi>
   </div>
 </template>

@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { RouterView, useRoute, useRouter } from "vue-router";
-import { PhHouse } from "@phosphor-icons/vue";
+import { PhArrowLeft } from "@phosphor-icons/vue";
+import { sisaJedaTekan } from "@/lib/efekTekan";
 import LoadingScreen from '@/components/LoadingScreen.vue';
 
 const router = useRouter();
@@ -14,7 +15,8 @@ let timer: ReturnType<typeof setTimeout> | undefined;
 
 router.beforeEach(() => {
   clearTimeout(timer);
-  timer = setTimeout(() => (memuat.value = true), 150);
+  // Sisa jeda efek tekan tombol (lib/efekTekan.ts) ditambahkan agar layar muat tidak muncul karena jeda itu.
+  timer = setTimeout(() => (memuat.value = true), 150 + sisaJedaTekan());
 });
 
 const selesai = () => {
@@ -27,7 +29,7 @@ router.isReady().then(selesai, selesai);
 </script>
 
 <template>
-  <main class="mx-auto w-full lg:w-2/3">
+  <main class="w-full">
     <Transition
       leave-active-class="transition-opacity duration-200"
       leave-to-class="opacity-0"
@@ -35,13 +37,16 @@ router.isReady().then(selesai, selesai);
       <LoadingScreen v-if="memuat" />
     </Transition>
     <!-- Navbar bawah dihapus; halaman selain Beranda mendapat tombol kembali ke Beranda di atas. -->
-    <div v-if="route.name && route.name !== 'home'" class="px-5 pt-5 sm:px-8 lg:px-12">
+    <div v-if="route.name && route.name !== 'home' && !route.meta.tombolBerandaSendiri" class="px-5 pt-5 sm:px-8 lg:px-12">
+      <!-- Sama dengan tombol kembali di Daftar Materi dan halaman tahap. -->
       <button
         type="button"
-        class="inline-flex items-center gap-2 rounded-lg border-2 border-ink-300 px-3 py-1.5 text-sm font-semibold text-ink-800"
+        class="tombol-ikon size-11"
+        aria-label="Kembali ke Beranda"
+        title="Kembali ke Beranda"
         @click="router.push({ name: 'home' })"
       >
-        <PhHouse :size="16" weight="bold" /> Beranda
+        <PhArrowLeft :size="22" weight="bold" />
       </button>
     </div>
     <RouterView />

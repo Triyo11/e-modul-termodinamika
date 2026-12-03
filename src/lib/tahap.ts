@@ -1,11 +1,25 @@
 import type { Kegiatan, Layar } from "@/types/kegiatan";
 
-/** Label tahap STEM-CTL (skema 2.0) dan peran layar lama (skema 1.x). */
+/**
+ * Nama tahap yang tampil ke murid (bahasa murid, keputusan pengguna 29 Nov 2026).
+ * Nama sintaks STEM-CTL tetap dipakai di tesis dan panduan guru: lihat namaSintaks.
+ */
 export const labelTahap: Record<string, string> = {
   apersepsi: "Apersepsi",
   konsep: "Konsep",
   penerapan: "Penerapan",
   latihan: "Latihan",
+  konstruktivisme: "Pengenalan Masalah",
+  inkuiri: "Penyelidikan",
+  bertanya: "Pengajuan Pertanyaan",
+  "masyarakat-belajar": "Perancangan Solusi",
+  pemodelan: "Pengolahan Data",
+  refleksi: "Perbaikan dan Kesimpulan",
+  "penilaian-autentik": "Evaluasi Pemahaman",
+};
+
+/** Nama sintaks STEM-CTL (Tabel 2.3); hanya ditampilkan di mode guru (?guru=1). */
+export const namaSintaks: Record<string, string> = {
   konstruktivisme: "Konstruktivisme",
   inkuiri: "Inkuiri",
   bertanya: "Bertanya",
@@ -13,6 +27,37 @@ export const labelTahap: Record<string, string> = {
   pemodelan: "Pemodelan",
   refleksi: "Refleksi",
   "penilaian-autentik": "Penilaian autentik",
+};
+
+/** Kalimat penjelas: apa yang murid lakukan di setiap tahap (mengikuti kegiatan murid di Tabel 2.3). */
+export const penjelasTahap: Record<string, string> = {
+  konstruktivisme: "Amati kejadiannya, tulis dugaanmu, lalu rumuskan pertanyaan dan informasi yang kamu butuhkan.",
+  inkuiri: "Coba simulasi, kumpulkan data, dan cari sumber terpercaya untuk menguji dugaanmu.",
+  bertanya: "Ajukan pertanyaan tentang hasil penyelidikanmu, lalu jawab pertanyaan temanmu dengan konsep atau data.",
+  "masyarakat-belajar": "Bersama kelompokmu, nilai sebuah klaim, tetapkan masalah, rancang solusi, dan periksa kelayakannya.",
+  pemodelan: "Ikuti contoh analisis, olah datamu menjadi grafik, lalu sajikan rancangan kelompokmu.",
+  refleksi: "Presentasikan rancanganmu, tinjau lagi dugaan awalmu, perbaiki rancangan, lalu tulis dan paparkan kesimpulanmu.",
+  "penilaian-autentik": "Kerjakan kuis dan kumpulkan hasil kerjamu untuk dinilai guru.",
+};
+
+/** Warna pastel per tahap STEM-CTL (token di style.css), untuk judul dan label tahap. */
+export const warnaTahap: Record<string, string> = {
+  konstruktivisme: "var(--color-pastel-pink)",
+  inkuiri: "var(--color-pastel-biru)",
+  bertanya: "var(--color-pastel-kuning)",
+  "masyarakat-belajar": "var(--color-pastel-mint)",
+  pemodelan: "var(--color-pastel-peach)",
+  refleksi: "var(--color-pastel-lavender)",
+  "penilaian-autentik": "var(--color-pastel-pink)",
+};
+
+/** Kepanjangan huruf STEM pada label layar. */
+export const labelStem: Record<string, string> = {
+  S: "Sains (Science)",
+  T: "Teknologi (Technology)",
+  E: "Rekayasa (Engineering)",
+  R: "Rekayasa (Engineering)",
+  M: "Matematika (Mathematics)",
 };
 
 export interface Tahap {

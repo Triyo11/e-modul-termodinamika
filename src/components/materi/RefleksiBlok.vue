@@ -22,7 +22,7 @@ function ubah(i: number, nilai: string) {
   <div class="flex flex-col gap-3 rounded-xl border border-brand-dark/20 bg-brand-light p-4">
     <div class="flex items-center gap-2 text-brand-dark">
       <PhArrowsClockwise :size="24" weight="bold" />
-      <p class="font-semibold">Refleksi</p>
+      <p class="font-semibold">Tinjau lagi dugaanmu</p>
     </div>
 
     <div v-if="blok.tinjauUlang" class="rounded-lg border border-ink-200 bg-surface p-3">
@@ -30,7 +30,7 @@ function ubah(i: number, nilai: string) {
       <p v-if="jawabanAwal" class="mt-1 whitespace-pre-line font-serif text-sm italic text-ink-700">
         “{{ jawabanAwal }}”
       </p>
-      <p v-else class="mt-1 text-sm text-ink-500">Anda belum menuliskan dugaan awal di layar pertama.</p>
+      <p v-else class="mt-1 text-sm text-ink-500">Kamu belum menuliskan dugaan awal di bagian pertama.</p>
     </div>
 
     <label v-for="(p, i) in blok.pertanyaan" :key="i" class="flex flex-col gap-1.5">
@@ -38,7 +38,7 @@ function ubah(i: number, nilai: string) {
       <textarea
         :value="jawaban[i] ?? ''"
         rows="3"
-        placeholder="Tulis refleksi Anda di sini..."
+        placeholder="Tulis jawabanmu di sini..."
         class="w-full resize-y rounded-lg border border-ink-200 bg-surface p-2.5 text-md text-ink-800 outline-none focus:border-accent"
         @input="ubah(i, ($event.target as HTMLTextAreaElement).value)"
       ></textarea>

@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import { PhCheck, PhHouse } from "@phosphor-icons/vue";
-import type { Tahap } from "@/lib/tahap";
+import { PhArrowLeft, PhCheck, PhHouse } from "@phosphor-icons/vue";
+import { computed } from "vue";
+import { useRoute } from "vue-router";
+import { labelStem, namaSintaks, warnaTahap, type Tahap } from "@/lib/tahap";
 
 /**
  * Penunjuk tahap yang menempel di atas layar: tombol pengantar KB, lalu satu lingkaran bernomor
  * per tahap STEM-CTL. Tahap aktif ditonjolkan, tahap yang pernah dibuka diberi centang.
  */
-defineProps<{
+const props = defineProps<{
   kb: number;
   judulKb: string;
   tahap: Tahap[];
@@ -15,17 +17,65 @@ defineProps<{
   dibuka: string[];
 }>();
 
-const emit = defineEmits<{ pilih: [id: string | null] }>();
+const emit = defineEmits<{ pilih: [id: string | null]; kembali: [] }>();
+
+// Mode guru (?guru=1): nama sintaks STEM-CTL ikut tampil di bawah nama tahap.
+const route = useRoute();
+const modeGuru = computed(() => route.query.guru !== undefined);
+
+// Label tahap aktif + huruf STEM gabungan dari semua layar tahap itu (tanpa duplikat).
+const tahapAktif = computed(() => (props.aktif >= 0 ? props.tahap[props.aktif] : undefined));
+const stemAktif = computed(() => [...new Set(tahapAktif.value?.layar.flatMap((l) => l.stem ?? []) ?? [])]);
+const warnaAktif = computed(() =>
+  tahapAktif.value ? (warnaTahap[tahapAktif.value.id] ?? "var(--color-pastel-lavender)") : "var(--color-pastel-lavender)",
+);
 </script>
 
 <template>
   <nav
     aria-label="Tahap pembelajaran"
-    class="sticky top-0 z-20 border-b border-ink-200 bg-ink-50/95 px-3 pt-2 pb-2.5 backdrop-blur sm:px-6"
+    class="kepala-tahap sticky top-0 z-20 bg-ink-50 px-3 pt-2 pb-2.5 sm:px-6"
   >
-    <p class="truncate px-1 text-xs text-ink-500">
-      <span class="font-semibold text-accent-4-teks">KB {{ kb }}</span> · {{ judulKb }}
-    </p>
+    <!-- Baris 1: tombol kembali dan judul KB di kiri; nama tahap aktif dan huruf STEM berderet di kanan. -->
+    <div class="flex items-center gap-2.5 px-1">
+      <button
+        type="button"
+        class="tombol-ikon size-9 shrink-0"
+        aria-label="Kembali ke Daftar Materi"
+        title="Kembali ke Daftar Materi"
+        @click="emit('kembali')"
+      >
+        <PhArrowLeft :size="18" weight="bold" />
+      </button>
+      <!-- Di HP hanya nomor KB yang tampil agar nama tahap dan huruf STEM muat dalam satu baris. -->
+      <p class="flex min-w-0 flex-1 items-baseline gap-1 text-sm text-ink-500">
+        <span class="shrink-0 whitespace-nowrap font-semibold text-accent-4-teks">KB {{ kb }}</span>
+        <span class="hidden truncate sm:inline">· {{ judulKb }}</span>
+      </p>
+      <div class="flex shrink-0 items-center gap-2 sm:gap-3">
+        <span class="flex flex-col items-end text-right">
+          <span
+            class="max-w-[9.5rem] text-xs font-bold uppercase leading-tight tracking-wide sm:max-w-none sm:tracking-widest"
+            :style="{ color: warnaAktif }"
+          >
+            {{ tahapAktif?.label ?? "Pengantar" }}
+          </span>
+          <span v-if="modeGuru && tahapAktif && namaSintaks[tahapAktif.id]" class="text-[11px] text-ink-500">
+            Sintaks: {{ namaSintaks[tahapAktif.id] }}
+          </span>
+        </span>
+        <span v-if="stemAktif.length" class="flex items-center gap-1">
+          <span
+            v-for="s in stemAktif"
+            :key="s"
+            :title="labelStem[s]"
+            class="flex size-6 items-center justify-center rounded-full border border-accent-4/60 bg-surface text-[11px] font-semibold text-accent-4-teks"
+          >
+            {{ s }}
+          </span>
+        </span>
+      </div>
+    </div>
 
     <ol class="relative mt-1.5 flex items-center">
       <!-- Garis penghubung di belakang lingkaran -->
@@ -79,9 +129,20 @@ const emit = defineEmits<{ pilih: [id: string | null] }>();
       </li>
     </ol>
 
-    <p class="px-1 text-center text-sm font-semibold text-ink-900" aria-live="polite">
-      <template v-if="aktif >= 0">Tahap {{ aktif + 1 }} dari {{ tahap.length }} · {{ tahap[aktif]?.label }}</template>
+    <p class="sr-only" aria-live="polite">
+      <template v-if="tahapAktif">Tahap {{ aktif + 1 }} dari {{ tahap.length }}: {{ tahapAktif.label }}</template>
       <template v-else>Pengantar</template>
     </p>
   </nav>
 </template>
+
+<style scoped>
+/* Latar dan garis bawah penunjuk tahap dilebarkan selebar layar (lewat bayangan yang dipotong
+   clip-path) agar tidak tampak sebagai kotak terpisah di layar lebar. */
+.kepala-tahap {
+  box-shadow:
+    0 0 0 100vmax var(--color-ink-50),
+    0 1px 0 100vmax var(--color-ink-200);
+  clip-path: inset(0 -100vmax -1px -100vmax);
+}
+</style>

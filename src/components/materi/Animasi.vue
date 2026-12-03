@@ -59,10 +59,10 @@ onBeforeUnmount(() => observer?.disconnect());
 </script>
 
 <template>
-  <figure class="my-6">
+  <figure>
     <!-- Latar putih tetap di mode gelap: diperlakukan sebagai "kartu gambar" seperti di buku teks -->
     <div
-      class="w-full h-96 relative overflow-hidden rounded-xl bg-transparent ring-2 ring-ink-500"
+      class="bingkai-media w-full h-96 relative overflow-hidden rounded-xl"
       :style="{ aspectRatio: rasio }"
     >
       <video
@@ -105,7 +105,7 @@ onBeforeUnmount(() => observer?.disconnect());
 
     <figcaption
       v-if="caption || sumber"
-      class="mt-2 text-sm text-center leading-relaxed text-ink-600"
+      class="keterangan-media mx-auto mt-2 w-fit text-sm text-center leading-relaxed text-ink-600"
     >
       <span v-if="caption" class="block" v-html="caption"></span>
       <span v-if="sumber" class="mt-0.5 block text-xs"

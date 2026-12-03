@@ -2,8 +2,9 @@
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { PhMagnifyingGlassMinus, PhMagnifyingGlassPlus, PhX } from "@phosphor-icons/vue";
 
+// Selain gambar (src), komponen ini dapat memperbesar isi slot, mis. SVG peta konsep.
 const props = defineProps<{
-  src: string;
+  src?: string;
   alt: string;
   caption?: string;
   /** Lebar asli gambar dalam piksel, dipakai sebagai batas atas zoom 1x di layar lebar. */
@@ -59,15 +60,24 @@ onBeforeUnmount(() => {
     <button
       type="button"
       @click="buka"
-      class="relative block w-full cursor-zoom-in rounded-xl border border-ink-200 bg-surface p-2 hover:border-ink-400"
+      class="group relative block w-full cursor-zoom-in"
     >
+      <div v-if="$slots.default" class="w-full transition-opacity group-hover:opacity-90">
+        <slot />
+      </div>
       <img
+        v-else
         :src="src"
         :alt="alt"
-        class="mx-auto block max-h-[60vh] w-auto max-w-full object-contain"
+        class="mx-auto block max-h-[60vh] w-auto max-w-full rounded-lg object-contain transition-opacity group-hover:opacity-90"
       />
+      <!-- Untuk isi slot (mis. peta konsep), label diletakkan di bawah agar tidak menutupi isi. -->
       <span
-        class="absolute bottom-3 right-3 flex items-center gap-1 rounded-full bg-ink-50/85 px-3 py-1 text-xs font-semibold text-white"
+        :class="
+          $slots.default
+            ? 'mt-2 ml-auto flex w-fit items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold text-ink-700'
+            : 'absolute bottom-3 right-3 flex items-center gap-1 rounded-full bg-ink-50/85 px-3 py-1 text-xs font-semibold text-white'
+        "
       >
         <PhMagnifyingGlassPlus :size="16" />
         Ketuk untuk memperbesar
@@ -84,7 +94,7 @@ onBeforeUnmount(() => {
       role="dialog"
       aria-modal="true"
       :aria-label="alt"
-      class="fixed inset-0 z-50 flex flex-col bg-ink-50/95"
+      class="fixed inset-0 z-50 flex flex-col bg-ink-50"
     >
       <div
         class="flex items-center justify-between gap-2 px-3 py-2 text-white pt-[max(0.5rem,env(safe-area-inset-top))]"
@@ -126,7 +136,17 @@ onBeforeUnmount(() => {
         class="flex-1 overflow-auto p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
         @click.self="tutup"
       >
+        <div
+          v-if="$slots.default"
+          @dblclick="toggleZoom"
+          :style="{ width: lebarGambar }"
+          class="mx-auto max-w-none rounded-lg bg-surface p-2"
+          :class="zoom > ZOOM_MIN ? 'cursor-zoom-out' : 'cursor-zoom-in'"
+        >
+          <slot />
+        </div>
         <img
+          v-else
           :src="src"
           :alt="alt"
           @dblclick="toggleZoom"

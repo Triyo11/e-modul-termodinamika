@@ -4,12 +4,23 @@ import { renderTeksCampuran } from "@/lib/mathText";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import type { BlokKuis } from "@/types/kegiatan";
 
-const props = defineProps<{ blok: BlokKuis; kegiatanId: string }>();
+const props = defineProps<{
+  blok: BlokKuis;
+  kegiatanId: string;
+  /** Kunci penyimpanan jawaban. Bawaan: `${kegiatanId}:${blok.id}`. Panel kuis memakai kunci sendiri
+   *  agar jawabannya tidak tercampur dengan kuis di dalam tahap. */
+  kunciSimpan?: string;
+  /** Nomor soal yang ditampilkan di depan pertanyaan (tahap Evaluasi Pemahaman). */
+  nomor?: number;
+}>();
 
 const pertanyaanHtml = computed(() => renderTeksCampuran(props.blok.pertanyaan));
 const pembahasanHtml = computed(() => (props.blok.pembahasan ? renderTeksCampuran(props.blok.pembahasan) : ""));
 
-const pilihan = useJawabanTersimpan<string | null>(`${props.kegiatanId}:${props.blok.id}`, null);
+const pilihan = useJawabanTersimpan<string | null>(
+  props.kunciSimpan ?? `${props.kegiatanId}:${props.blok.id}`,
+  null,
+);
 const sudahDijawab = ref(pilihan.value !== null);
 
 function pilih(id: string) {
@@ -33,8 +44,17 @@ function kelasOpsi(id: string) {
 </script>
 
 <template>
-  <div class="rounded-xl border border-ink-200 p-4">
-    <p class="font-medium text-ink-800" v-html="pertanyaanHtml"></p>
+  <div class="kotak-kuis p-4">
+    <div class="flex items-start gap-3">
+      <span
+        v-if="nomor"
+        class="nomor-soal mt-0.5 flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full px-1.5 text-sm font-bold"
+        :aria-label="`Soal ${nomor}`"
+      >
+        {{ nomor }}
+      </span>
+      <p class="font-medium text-ink-800" v-html="pertanyaanHtml"></p>
+    </div>
 
     <div class="mt-3 flex flex-col gap-2">
       <button
@@ -51,7 +71,7 @@ function kelasOpsi(id: string) {
         >
           {{ o.id.toUpperCase() }}
         </span>
-        <span>{{ o.teks }}</span>
+        <span v-html="renderTeksCampuran(o.teks)"></span>
       </button>
     </div>
 
@@ -61,3 +81,10 @@ function kelasOpsi(id: string) {
     </div>
   </div>
 </template>
+
+<style scoped>
+.nomor-soal {
+  background-color: var(--color-pastel-peach);
+  color: var(--color-teks-gelap);
+}
+</style>

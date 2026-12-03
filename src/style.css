@@ -58,7 +58,76 @@
 :root {
   color-scheme: dark;
   accent-color: var(--color-pastel-pink);
-  background-color: var(--color-ink-950);
+  background-color: var(--color-ink-50);
+}
+
+/* ---------- Latar aplikasi ----------
+   Pola titik putih (opasitas 50%) ditambah pendar pastel samar di sudut. Lapisan ini menempel
+   di layar (fixed), memenuhi seluruh layar perangkat, dan berada di belakang semua isi halaman.
+   ATUR DI SINI: warna/ukuran titik di background-image, jarak antartitik di background-size. */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+body::before {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.5) 1.2px, transparent 1.7px);
+  background-size: 24px 24px;
+  background-position: center top;
+}
+body::after {
+  background-image:
+    radial-gradient(40rem 30rem at 0% 0%, rgb(196 181 253 / 0.13), transparent 70%),
+    radial-gradient(36rem 28rem at 100% 100%, rgb(249 168 212 / 0.10), transparent 70%),
+    radial-gradient(28rem 22rem at 100% 0%, rgb(134 239 172 / 0.06), transparent 70%);
+}
+
+/* Kartu menu pastel neobrutalism (menu Beranda, daftar KB): garis krem, bayangan keras krem,
+   turun menutup bayangan saat ditekan. Warna isi dari kelas bg-pastel-*. */
+.menu-brutal {
+  color: var(--color-teks-gelap);
+  border: 3px solid var(--color-brand-dark);
+  box-shadow: 5px 5px 0 0 var(--color-brand-dark);
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+.menu-brutal:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 0 var(--color-brand-dark);
+}
+.menu-brutal:active,
+.menu-brutal.sedang-ditekan {
+  transform: translate(5px, 5px);
+  box-shadow: 0 0 0 0 var(--color-brand-dark);
+}
+.menu-brutal:focus-visible {
+  outline: 3px solid var(--color-pastel-biru);
+  outline-offset: 4px;
+}
+
+/* Tombol ikon kecil bergaris krem (mis. kembali ke Beranda). */
+.tombol-ikon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px solid var(--color-brand-dark);
+  border-radius: 0.75rem;
+  color: var(--color-ink-900);
+  transition: transform 0.08s, background-color 0.15s;
+}
+.tombol-ikon:hover {
+  background-color: rgb(255 248 236 / 0.08);
+}
+.tombol-ikon:active,
+.tombol-ikon.sedang-ditekan {
+  transform: scale(0.9);
+  background-color: rgb(255 248 236 / 0.16);
+}
+.tombol-ikon:focus-visible {
+  outline: 3px solid var(--color-pastel-biru);
+  outline-offset: 3px;
 }
 
 /* ---------- Kotak neobrutalism ----------
@@ -124,7 +193,8 @@ button.bg-brand:hover:not(:disabled) {
   transform: translate(-1px, -1px);
   box-shadow: 5px 5px 0 0 var(--tombol-garis);
 }
-button.bg-brand:active:not(:disabled) {
+button.bg-brand:active:not(:disabled),
+button.bg-brand.sedang-ditekan {
   transform: translate(4px, 4px);
   box-shadow: 0 0 0 0 var(--tombol-garis);
 }
@@ -144,6 +214,26 @@ button:is(.rounded-lg, .rounded-md).border-ink-300 {
 }
 button:is(.rounded-lg, .rounded-md).border-ink-300:hover:not(:disabled) {
   background-color: rgb(196 181 253 / 0.12);
+}
+
+/* Efek tekan (lihat lib/efekTekan.ts): kelas sedang-ditekan bertahan sebentar setelah klik
+   agar efeknya terlihat sebelum pindah halaman. */
+button:is(.rounded-lg, .rounded-md).border-ink-300 {
+  transition: background-color 0.2s, transform 0.08s;
+}
+button:is(.rounded-lg, .rounded-md).border-ink-300:active:not(:disabled),
+button:is(.rounded-lg, .rounded-md).border-ink-300.sedang-ditekan {
+  transform: scale(0.95);
+  background-color: rgb(196 181 253 / 0.22);
+}
+/* Kartu neobrutalism yang berupa tombol (mis. daftar KB): turun menutup bayangannya. */
+button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl) {
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl):active,
+button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl).sedang-ditekan {
+  transform: translate(var(--kotak-geser-bayangan), var(--kotak-geser-bayangan));
+  box-shadow: 0 0 0 0 var(--kotak-bayangan);
 }
 
 /* :root {
@@ -442,3 +532,168 @@ code {
     border-right-color: var(--border);
   }
 } */
+
+/* ---------- Halaman materi (KB) ----------
+   Latar bertitik membuat teks panjang sulit difokuskan, jadi isi bacaan dan worksheet dibungkus kotak.
+   ATUR WARNA DI SINI. */
+:root {
+  --bacaan-isi: #121212;                         /* latar kotak bacaan (pembahasan, tabel materi) */
+  --bacaan-garis: var(--color-ink-200);
+  --worksheet-isi: #17150D;                      /* latar kotak Student e-Worksheet (kuning sangat gelap) */
+  --worksheet-garis: var(--color-pastel-kuning);
+}
+
+/* Kotak pembahasan: kumpulan blok materi (teks, foto, video, tabel, rumus, ...) dalam satu kotak
+   neobrutalism (garis krem tebal, bayangan keras lavender). Dibuat di LayarSection.vue. */
+.kotak-pembahasan {
+  background-color: var(--bacaan-isi);
+  border: 3px solid var(--color-brand-dark);
+  border-radius: 1rem;
+  box-shadow: 6px 6px 0 0 var(--color-brand);
+  padding: 1.125rem;
+}
+/* Kotak bersudut di dalam kotak pembahasan (rumus, contoh, callout) tidak memakai gaya neobrutalism lagi. */
+.kotak-pembahasan :is(.rounded-xl, .rounded-2xl) {
+  border-width: 1.5px;
+  border-color: var(--bacaan-garis);
+  box-shadow: none;
+}
+.kotak-pembahasan .keterangan-media {
+  background-color: transparent;
+  padding: 0;
+}
+
+/* Bingkai foto/video/animasi: garis pastel biasa, tanpa bayangan. */
+.bingkai-media,
+.kotak-pembahasan .bingkai-media {
+  background-color: var(--color-ink-50);
+  border: 2px solid var(--color-pastel-lavender);
+  box-shadow: none;
+}
+
+/* Kotak bacaan: tenang, garis tipis, tanpa bayangan (mis. referensi di pengantar KB). */
+.kotak-bacaan {
+  background-color: var(--bacaan-isi);
+  border: 1.5px solid var(--bacaan-garis);
+  border-radius: 1rem;
+  padding: 1rem 1.125rem;
+}
+
+/* Kotak Student e-Worksheet: neobrutalism kuning, label nomor menempel di garis atas. */
+.kotak-worksheet {
+  position: relative;
+  margin-top: 0.875rem;
+  padding: 1.75rem 1rem 1rem;
+  background-color: var(--worksheet-isi);
+  border: 3px solid var(--worksheet-garis);
+  border-radius: 1rem;
+  box-shadow: 6px 6px 0 0 var(--worksheet-garis);
+}
+.kotak-worksheet > .label-worksheet {
+  position: absolute;
+  top: -0.95rem;
+  left: 0.875rem;
+  color: var(--color-teks-gelap);
+  background-color: var(--worksheet-garis);
+  border: 2.5px solid var(--color-teks-gelap);
+}
+/* Blok di dalam kotak worksheet tidak perlu bingkai sendiri lagi. */
+.kotak-worksheet > :not(.label-worksheet) {
+  border-width: 0;
+  border-radius: 0;
+  padding: 0;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+/* Keterangan gambar/video: diberi latar agar tidak menyatu dengan titik latar. */
+.keterangan-media {
+  align-self: flex-start;
+  background-color: rgb(10 10 10 / 0.9);
+  border-radius: 0.5rem;
+  padding: 0.25rem 0.625rem;
+}
+
+/* Tombol neobrutalism berwarna pastel selain tombol utama (mis. tombol tahap sebelumnya). */
+.tombol-brutal {
+  border: 2.5px solid var(--color-brand-dark);
+  box-shadow: var(--shadow-button);
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+.tombol-brutal:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 0 var(--color-brand-dark);
+}
+.tombol-brutal:active,
+.tombol-brutal.sedang-ditekan {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 0 var(--color-brand-dark);
+}
+
+/* ---------- Kotak simulasi interaktif ----------
+   Seperti jendela aplikasi: bilah judul biru pastel, garis dan bayangan keras biru,
+   latar biru sangat gelap. Dipakai KotakSimulasi.vue. ATUR WARNA DI SINI. */
+:root {
+  --simulasi-garis: var(--color-pastel-biru);
+  --simulasi-isi: #0C121A;
+}
+.kotak-simulasi {
+  overflow: hidden;
+  background-color: var(--simulasi-isi);
+  border: 3px solid var(--simulasi-garis);
+  border-radius: 1rem;
+  box-shadow: 6px 6px 0 0 var(--simulasi-garis);
+}
+.kotak-simulasi > .kepala-simulasi {
+  color: var(--color-teks-gelap);
+  background-color: var(--simulasi-garis);
+  border-bottom: 3px solid var(--simulasi-garis);
+}
+/* Panel di dalam widget: garis tipis, tanpa gaya neobrutalism. */
+.kotak-simulasi .isi-simulasi :is(.rounded-xl, .rounded-2xl) {
+  box-shadow: none;
+}
+.kotak-simulasi .isi-simulasi :is(.bg-surface, .bg-ink-100, .bg-brand-light):is(.rounded-xl, .rounded-2xl) {
+  border-width: 1.5px;
+  border-color: rgb(147 197 253 / 0.35);
+  background-color: rgb(255 255 255 / 0.03);
+}
+/* Bingkai bawaan widget (lapis pertama) dilepas karena sudah dibungkus kotak simulasi.
+   Selektor dibuat lebih spesifik agar mengalahkan aturan panel di atas. */
+.kotak-simulasi > .isi-simulasi > :is(.rounded-xl, .rounded-2xl):is(.rounded-xl, .rounded-2xl, .bg-surface) {
+  border-width: 0;
+  padding: 0;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+/* ---------- Kotak soal kuis ----------
+   Neobrutalism peach (senada tombol Kuis): garis dan bayangan keras peach, latar gelap.
+   Dipakai KuisBlok.vue (di tahap penilaian autentik dan di panel kuis). */
+.kotak-kuis {
+  background-color: var(--bacaan-isi);
+  border: 3px solid var(--color-pastel-peach);
+  border-radius: 1rem;
+  box-shadow: 6px 6px 0 0 var(--color-pastel-peach);
+}
+
+/* ---------- Kotak rubrik penilaian ----------
+   Neobrutalism mint dengan label menempel di garis atas (mirip worksheet, beda warna). */
+.kotak-rubrik {
+  position: relative;
+  margin-top: 0.875rem;
+  padding: 1.75rem 1rem 1rem;
+  background-color: var(--bacaan-isi);
+  border: 3px solid var(--color-pastel-mint);
+  border-radius: 1rem;
+  box-shadow: 6px 6px 0 0 var(--color-pastel-mint);
+}
+.kotak-rubrik > .label-rubrik {
+  position: absolute;
+  top: -0.95rem;
+  left: 0.875rem;
+  color: var(--color-teks-gelap);
+  background-color: var(--color-pastel-mint);
+  border: 2.5px solid var(--color-teks-gelap);
+}
+
