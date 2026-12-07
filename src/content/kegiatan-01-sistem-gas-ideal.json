@@ -843,7 +843,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Dugaan tadi perlu diuji dengan data. Pada setiap percobaan, kamu mengubah satu besaran (**variabel bebas**), menjaga besaran lain tetap (**variabel kontrol**), dan mencatat besaran yang ikut berubah (**variabel terikat**).",
+          "isi": "Dugaan tadi perlu diuji dengan data. Pada setiap percobaan, kamu mengubah satu besaran (variabel bebas), menjaga besaran lain tetap (variabel kontrol), dan mencatat besaran yang ikut berubah (variabel terikat).",
           "subjudul": "Mengubah satu besaran, menahan yang lain"
         },
         {
