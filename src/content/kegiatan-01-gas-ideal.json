@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-01",
-  "versi": "4.1",
+  "versi": "4.2",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-01",
+  "revisiTerakhir": "2026-12-07",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 1,
   "judul": "Gas Ideal",
@@ -64,21 +64,22 @@
     "Revisi 3.0: kode LI mengikuti indikator 20 Nov 2026 (LI1 menganalisis kebutuhan informasi, LI2 menentukan strategi penelusuran, LI3 mengevaluasi informasi dan sumbernya, LI4 mengintegrasikan informasi dari berbagai sumber, LI5 menggunakan informasi untuk memecahkan masalah).",
     "Revisi 3.0: blok simulasi memakai format tanpa PhET { tipe, widget, judul, instruksi }. Butuh SimulasiBlok.vue versi 4 Nov 2026 malam.",
     "Revisi 3.0: tabel data-1-uji-katup memakai barisAwal pada kolom angka yang dirujuk kolom hitung. Butuh perbaikan nilaiBaris agar isi barisAwal ikut dihitung.",
-    "Persamaan e-modul diberi nomor 1.1 sampai 1.11. Padanannya di Bab II: (1.1)=(2.3), (1.2)=(2.1), (1.3)=(2.2), (1.4)=(2.6), (1.7)=(2.4), (1.8)=(2.5), (1.9)=(2.7), (1.10)=(2.8), (1.11)=persamaan van der Waals. Persamaan 1.5 (keseimbangan gaya pada piston berbeban) dan 1.6 (luas lingkaran) belum ada di kajian teori Bab II.",
+    "Persamaan e-modul diberi nomor 1.1 sampai 1.11. Padanannya di Bab II: (1.1)=(2.3), (1.2)=(2.1), (1.3)=(2.2), (1.4)=(2.6), (1.7)=(2.4), (1.8)=(2.5), (1.9)=(2.7), (1.10)=(2.8), (1.11)=persamaan van der Waals. Sejak versi 4.2, Persamaan 1.5 adalah tekanan hidrostatis Δp = ρgΔh (prasyarat dari Bab 4 Fluida buku Kemendikbudristek, hlm. 92) dan 1.6 adalah Δh = 2x; keduanya belum ada di kajian teori Bab II.",
     "Angka pada lembar spesifikasi klien dan contoh soal adalah data ilustratif.",
     "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
     "Revisi 4.0 (29 Nov 2026): orientasi masalah dan tugas rekayasa diganti menjadi indikator tekanan untuk kontainer kaleng aerosol (keputusan pengguna 29 Nov 2026; rincian di claude/orientasi-masalah-kb1-5.md). Alasan fisika: kontainer tidak kedap udara sehingga sensor tekanan dipasang pada tabung acuan tertutup; tekanan kaleng (V dan n tetap) hanya dapat diturunkan lewat suhu. Perhitungan katup v3 (Persamaan 1.5–1.6, tabel alternatif, tabel uji) dipakai ulang sebagai saklar tekanan berpemberat.",
     "Revisi 4.0: spesifikasi klien (27 °C, 101 kPa, menyala ≤ 45 °C, tidak menyala < 40 °C) adalah data ilustratif. Ruang solusi: Δp picu 4,4–6,1 kPa; contoh d 1,0 cm memerlukan beban 35–48 g. Data kontainer (cokelat ≈ 50 °C, putih ≈ 38 °C pada luar ≈ 25 °C) dari TIS-GDV; tabel isobutana dihitung dari persamaan Antoine NIST.",
     "Revisi 4.0: lkpd-1-15 diganti (pengaruh tekanan udara luar 95 kPa terhadap indikator, jawaban 27 °C); kuis-1-8 baru (membuang udara kontainer tidak menurunkan tekanan kaleng).",
     "Revisi 4.1 (29 Nov 2026, keputusan pengguna): fenomena ban dihapus dari tahap konstruktivisme; orientasi hanya kaleng aerosol. Ban tetap dipakai di klaim nitrogen (l4) dan contoh tekanan terukur (l5) karena berdiri sendiri. Skenario perusahaan pengiriman ditulis sebagai rekaan (\"Bayangkan\", \"Misalkan\", \"perusahaan rekaan\"); fakta nyata (label 50 °C, data suhu kontainer TIS-GDV, data isobutana NIST) tetap ditulis sebagai fakta. lkpd-1-5 dan kuis-1-1 dialihkan dari ban ke wadah tertutup/kaleng.",
-    "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-saklar-tekanan.svg) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
+    "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-indikator-selang-u.svg, sejak v4.2) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
     "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6.",
     "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain.",
     "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2).",
     "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
     "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-1-boyle, data-1-charles, data-1-gaylussac, data-1-avogadro). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
     "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-1-9 LI2 strategi penelusuran, kuis-1-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah.",
-    "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar."
+    "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar.",
+    "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'."
   ],
   "layar": [
     {
@@ -100,6 +101,7 @@
       "panduanGuru": {
         "kegiatan": [
           "Menegaskan bahwa perusahaan pengiriman dan permintaannya adalah skenario rekaan untuk belajar, sedangkan label peringatan kaleng dan data suhu kontainer berasal dari sumber nyata.",
+          "Mengaitkan skenario dengan dampak perubahan iklim: panas ekstrem di pelabuhan tropis diperkirakan makin sering (Asariotis dkk., 2024), sehingga risiko muatan peka suhu ikut naik. Tanyakan barang apa lagi yang berisiko jika suhu di pelabuhan makin sering ekstrem.",
           "Menampilkan gambar kontainer kaleng aerosol, lalu meminta murid mengamati apa yang berubah dan apa yang tetap pada kaleng ketika kontainer memanas.",
           "Menayangkan video berita kaleng hairspray yang meledak di mobil panas sebagai bukti nyata bahwa kaleng aerosol dapat pecah hanya karena dipanaskan, lalu bertanya apa yang berubah di dalam kaleng.",
           "Menunjukkan kaleng aerosol asli (misalnya semprot nyamuk) dan meminta murid membaca label peringatannya.",
@@ -110,7 +112,8 @@
         "pertanyaanPemantik": [
           "Gas di dalam kaleng tidak ditambah dan kalengnya hampir tidak membesar. Lalu apa yang membuat tekanannya naik?",
           "Kontainer tidak kedap udara. Apakah tekanan udara di dalam kontainer ikut naik ketika kontainer panas?",
-          "Bagaimana cara menurunkan tekanan di dalam kaleng tanpa membukanya?"
+          "Bagaimana cara menurunkan tekanan di dalam kaleng tanpa membukanya?",
+          "Jika hari yang sangat panas makin sering terjadi, apa akibatnya bagi barang yang dikirim lewat pelabuhan?"
         ],
         "antisipasi": [
           "Murid menjawab 'gasnya memuai'. Tanyakan: kaleng hampir tidak membesar, jadi ke mana pemuaian itu?",
@@ -131,6 +134,10 @@
         {
           "tipe": "teks",
           "isi": "Bayangkan sebuah perusahaan pengiriman mengangkut ribuan kaleng semprot nyamuk, cat semprot, dan deodoran dengan kontainer baja. Setiap kaleng aerosol memang memuat peringatan seperti ini: lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C. Misalkan kontainer itu harus menunggu berjam-jam di pelabuhan di bawah terik matahari. Pengukuran pada kontainer baja menunjukkan bahwa saat udara luar sekitar 25 °C, udara di dalam kontainer berwarna cokelat dapat mencapai sekitar 50 °C, sedangkan kontainer berwarna putih sekitar 38 °C. Kaleng yang terlalu panas tekanannya naik, lalu kaleng dapat pecah atau meledak."
+        },
+        {
+          "tipe": "teks",
+          "isi": "Panas seperti ini diperkirakan makin sering terjadi akibat perubahan iklim. Sebuah kajian tentang pelabuhan dunia memperkirakan bahwa jika pemanasan global mencapai 2 °C, pelabuhan di sebagian besar wilayah tropis dan subtropis akan mengalami panas ekstrem setiap 1 sampai 5 tahun. Pada periode 1976–2005, panas sebesar itu hanya terjadi rata-rata sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia berada di wilayah tropis, sehingga muatan yang peka suhu, seperti kaleng aerosol, makin sering berisiko kepanasan saat menunggu di pelabuhan."
         },
         {
           "tipe": "video",
@@ -814,23 +821,23 @@
           "LI3"
         ]
       },
-      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing perancangan indikator tekanan.",
+      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing perancangan indikator tekanan selang-U.",
       "panduanGuru": {
         "kegiatan": [
           "Mengulas contoh soal ban untuk menegaskan beda tekanan terukur dan tekanan mutlak.",
           "Memperkenalkan permintaan perusahaan rekaan dan lembar spesifikasinya, lalu membagi empat peran kelompok.",
           "Meminta penelusur informasi menilai keterangan mana yang dapat dipakai untuk menentukan batas suhu ({lkpd-1-13}).",
-          "Menjelaskan mengapa sensor dipasang pada tabung acuan tertutup, bukan pada udara kontainer, lalu memeriksa pemahaman kelompok tentang Persamaan 1.5 sebelum mereka mengisi tabel alternatif rancangan.",
+          "Menjelaskan mengapa sensor dipasang pada tabung acuan tertutup, bukan pada udara kontainer, lalu memeriksa pemahaman kelompok tentang Persamaan 1.5 dan 1.6 sebelum mereka mengisi tabel alternatif rancangan. Jika tersedia, peragakan prototipe tabung acuan dan selang-U: botol kaca berisi udara direndam air hangat sampai lampu menyala.",
           "Membimbing kelompok menguji alternatif terpilih dengan tabel uji virtual, membandingkannya dengan sensor suhu biasa, dan menyusun cara menjaga kaleng tetap dingin."
         ],
         "pertanyaanPemantik": [
           "Mengapa tekanan udara di dalam kontainer hampir sama dengan tekanan udara luar?",
-          "Apa yang terjadi pada suhu nyala indikator jika lubangnya diperbesar tetapi bebannya tetap?",
+          "Apa yang terjadi pada suhu nyala lampu jika kawat dipasang lebih tinggi? Bagaimana jika air garam diganti cairan yang lebih ringan?",
           "Volume dan jumlah gas di dalam kaleng tetap. Besaran apa yang masih dapat diubah untuk menurunkan tekanannya?"
         ],
         "antisipasi": [
-          "Murid memakai diameter sebagai jari-jari. Minta mereka menunjukkan r pada sketsa.",
-          "Murid lupa mengubah gram ke kilogram atau cm ke m. Arahkan ke kolom hitung tabel alternatif rancangan.",
+          "Murid menganggap Δh sama dengan kenaikan permukaan di satu lengan. Minta mereka menandai pada sketsa bahwa satu lengan turun x dan lengan lain naik x, sehingga Δh = 2x.",
+          "Murid lupa mengubah kPa ke Pa atau cm ke m. Arahkan ke kolom hitung tabel alternatif rancangan.",
           "Murid mengusulkan membuang udara dari kontainer untuk mengurangi tekanan kaleng. Ingatkan bahwa dinding kaleng menahan selisih tekanan dalam dan luar; tekanan luar yang lebih rendah justru memperbesar selisih itu.",
           "Kelompok hanya membuat satu alternatif. Tekankan bahwa perancang membandingkan beberapa pilihan sebelum memutuskan."
         ]
@@ -881,51 +888,51 @@
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb1-saklar-tekanan.svg",
-          "alt": "Penampang indikator tekanan berpemberat. Tabung acuan tertutup berisi udara. Lubang berdiameter d di bagian atasnya ditutup piston kecil kedap udara berbeban. Udara di dalam tabung mendorong piston ke atas dengan gaya p_dalam kali A, sedangkan berat beban mg dan udara luar p_luar kali A menekannya ke bawah. Ketika Δp kali A sama dengan mg, piston terangkat sedikit, menyentuh kontak saklar, dan lampu peringatan menyala.",
+          "src": "/media/kb1-indikator-selang-u.svg",
+          "alt": "Tabung acuan tertutup berisi udara kering diletakkan di antara kaleng aerosol dan disambung selang ke selang-U berisi air garam di dinding kontainer. Ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, permukaan air garam di lengan dekat tabung turun sejauh x dan di lengan terbuka naik sejauh x, sehingga selisih tingginya Δh = 2x. Saat permukaan di lengan terbuka menyentuh dua kawat, rangkaian baterai tertutup dan lampu peringatan menyala.",
           "rasio": "4/3",
-          "caption": "Penampang indikator tekanan berpemberat pada tabung acuan.",
+          "caption": "Indikator tekanan selang-U pada tabung acuan.",
           "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "teks",
-          "isi": "Lubang kecil di bagian atas tabung acuan ditutup piston kecil yang kedap udara dan diberi beban. Udara di dalam tabung mendorong piston ke atas. Udara luar dan berat beban menekannya ke bawah. Ketika gaya dari selisih tekanan sama dengan berat beban, piston terangkat sedikit, menyentuh kontak saklar, dan lampu peringatan menyala. Udara di dalam tabung tidak keluar, dan karena piston hanya bergeser sedikit, volume tabung dianggap tetap."
+          "isi": "Tabung acuan disambung dengan selang ke selang-U berisi air garam yang dipasang di dinding kontainer. Ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, udara di dalam tabung ikut memanas dan tekanannya naik, sehingga air garam terdorong. Permukaan di lengan dekat tabung turun sejauh x, sedangkan permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal. Saat air garam menyentuh kedua ujung kawat, rangkaian baterai tertutup dan lampu peringatan menyala. Air garam dipakai karena dapat menghantarkan listrik. Udara di dalam tabung tidak keluar, dan pergeseran air garam kecil dibandingkan ukuran tabung, sehingga volume tabung dianggap tetap."
         },
         {
           "tipe": "rumus",
           "nomor": "1.5",
-          "tex": "\\Delta p \\, A = m g",
+          "tex": "\\Delta p = \\rho g \\Delta h",
           "keterangan": [
             {
               "simbol": "\\Delta p",
-              "arti": "selisih tekanan di dalam tabung acuan dan di luarnya (tekanan terukur)",
+              "arti": "selisih tekanan di dalam tabung acuan dan udara luar (tekanan terukur)",
               "satuan": "Pa"
             },
             {
-              "simbol": "A",
-              "arti": "luas lubang",
-              "satuan": "m²"
-            },
-            {
-              "simbol": "m",
-              "arti": "massa beban, termasuk piston",
-              "satuan": "kg"
+              "simbol": "\\rho",
+              "arti": "massa jenis cairan di selang-U",
+              "satuan": "kg/m³"
             },
             {
               "simbol": "g",
               "arti": "percepatan gravitasi, $9{,}8$",
               "satuan": "m/s²"
+            },
+            {
+              "simbol": "\\Delta h",
+              "arti": "selisih tinggi permukaan cairan di kedua lengan",
+              "satuan": "m"
             }
           ]
         },
         {
           "tipe": "rumus",
           "nomor": "1.6",
-          "tex": "A = \\pi r^2 = \\frac{1}{4} \\pi d^2",
+          "tex": "\\Delta h = 2x",
           "keterangan": [
             {
-              "simbol": "r, d",
-              "arti": "jari-jari dan diameter lubang",
+              "simbol": "x",
+              "arti": "kenaikan permukaan di lengan terbuka dari garis awal, sama dengan penurunan di lengan dekat tabung",
               "satuan": "m"
             }
           ]
@@ -960,12 +967,12 @@
               "40 °C (agar tidak sering memberi peringatan palsu)"
             ],
             [
-              "Diameter lubang yang dapat dibuat",
-              "0,5–1,5 cm"
+              "Cairan di selang-U",
+              "air garam, massa jenis 1.100 kg/m³"
             ],
             [
-              "Massa beban yang tersedia (termasuk piston)",
-              "2–100 g"
+              "Panjang lengan selang-U yang muat di dinding kontainer",
+              "paling panjang 80 cm"
             ]
           ],
           "sumber": "data rekaan untuk keperluan pembelajaran; batas 50 °C sesuai label peringatan kaleng aerosol yang sebenarnya"
@@ -986,20 +993,20 @@
           "tipe": "tugas-rancangan",
           "id": "rancangan-1",
           "judul": "Indikator tekanan untuk kontainer kaleng aerosol",
-          "masalah": "Kaleng aerosol tidak boleh terpapar suhu di atas 50 °C, sedangkan kontainer yang terjemur dapat menjadi lebih panas. Rancanglah indikator berpemberat pada tabung acuan tertutup yang menyala sebelum suhu muatan mencapai batas itu, tetapi tidak menyala pada siang yang biasa. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
+          "masalah": "Kaleng aerosol tidak boleh terpapar suhu di atas 50 °C, sedangkan kontainer yang terjemur dapat menjadi lebih panas. Rancanglah indikator pada tabung acuan tertutup yang memakai selang-U berisi air garam, dua kawat, dan lampu. Lampu harus menyala sebelum suhu muatan mencapai batas itu, tetapi tidak menyala pada siang yang biasa. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
           "kriteria": [
             "Indikator sudah menyala paling lambat pada suhu 45 °C",
             "Indikator tidak menyala di bawah suhu 40 °C",
-            "Diameter lubang dan massa beban berada dalam batasan perusahaan",
+            "Tinggi kawat dan panjang lengan selang-U berada dalam batasan perusahaan",
             "Perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI",
             "Cara menjaga tekanan kaleng tetap aman dijelaskan dengan persamaan gas ideal"
           ],
           "batasan": [
             "Volume tabung acuan dianggap tetap dan udara kering di dalamnya berperilaku sebagai gas ideal",
             "Tabung acuan ditutup pada 27 °C dan 101 kPa",
-            "Diameter lubang 0,5–1,5 cm",
-            "Massa beban 2–100 g, termasuk massa piston",
-            "Gesekan pada piston diabaikan"
+            "Cairan di selang-U adalah air garam bermassa jenis 1.100 kg/m³",
+            "Panjang lengan selang-U paling panjang 80 cm; permukaan awal harus lebih tinggi dari x agar lengan dekat tabung tidak kosong",
+            "Pengaruh udara yang ikut mengisi selang diabaikan pada perhitungan dasar"
           ],
           "peranKelompok": [
             {
@@ -1008,7 +1015,7 @@
             },
             {
               "peran": "Penghitung",
-              "tugas": "Menghitung luas lubang, berat beban, dan selisih tekanan picu setiap alternatif"
+              "tugas": "Menghitung selisih tekanan, selisih tinggi, tinggi kawat, dan panjang lengan minimal setiap alternatif"
             },
             {
               "peran": "Penguji",
@@ -1030,7 +1037,7 @@
               "id": "r1-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa penampang indikator yang menunjukkan tabung acuan, lubang, piston, beban, kontak saklar, dan arah setiap gaya. Isi tabel Alternatif rancangan di bawah dengan tiga pasangan diameter lubang dan massa beban yang berbeda. Tuliskan juga minimal dua cara menjaga kaleng tetap dingin selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2."
+              "instruksi": "Buat sketsa indikator yang menunjukkan tabung acuan, selang, selang-U, garis awal, tinggi kawat x, rangkaian lampu, dan arah dorongan udara. Isi tabel Alternatif rancangan di bawah dengan tiga suhu nyala yang berbeda. Tuliskan juga minimal dua cara menjaga kaleng tetap aman selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2 dan data suhu kontainer."
             },
             {
               "id": "r1-3",
@@ -1039,7 +1046,7 @@
               "instruksi": "Pilih satu alternatif dan ujilah dengan Tabel uji virtual. Pada rentang suhu berapa indikator mulai menyala? Apakah kedua kriteria suhu terpenuhi? Bandingkan rancangan kelompokmu dengan pilihan lain, yaitu sensor suhu biasa. Apa kelebihan dan kekurangan masing-masing? Putuskan mana yang lebih layak dan berikan alasan."
             }
           ],
-          "produk": "Rancangan indikator berisi sketsa berlabel, tabel alternatif, hasil uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan alasan pemilihan",
+          "produk": "Rancangan indikator berisi sketsa berlabel, tabel alternatif, hasil uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap aman, dan alasan pemilihan",
           "rubrik": "rubrik-1",
           "indikatorVariabel": [
             "BK2",
@@ -1102,40 +1109,48 @@
           "tipe": "tabel-isian",
           "id": "data-1-katup",
           "judul": "Alternatif rancangan",
-          "instruksi": "Isi diameter lubang dan massa beban untuk tiga alternatif. Kolom lain dihitung otomatis dengan Persamaan 1.5 dan 1.6.",
+          "instruksi": "Isi suhu nyala yang kamu pilih untuk tiga alternatif. Kolom lain dihitung otomatis dengan Persamaan 1.4, 1.5, dan 1.6 untuk air garam bermassa jenis 1.100 kg/m³.",
           "kolom": [
             {
-              "kunci": "d",
-              "label": "Diameter lubang",
-              "satuan": "cm",
+              "kunci": "tc",
+              "label": "Suhu nyala yang dipilih",
+              "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "m",
-              "label": "Massa beban",
-              "satuan": "g",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "A",
-              "label": "Luas lubang",
-              "satuan": "m²",
+              "kunci": "TK",
+              "label": "Suhu nyala",
+              "satuan": "K",
               "tipe": "hitung",
-              "hitung": "3.14159*(d/200)*(d/200)"
+              "hitung": "tc+273"
             },
             {
-              "kunci": "W",
-              "label": "Berat beban",
-              "satuan": "N",
-              "tipe": "hitung",
-              "hitung": "m/1000*9.8"
-            },
-            {
-              "kunci": "dpbuka",
+              "kunci": "dp",
               "label": "Δp picu",
               "satuan": "kPa",
               "tipe": "hitung",
-              "hitung": "W/A/1000"
+              "hitung": "101*TK/300-101"
+            },
+            {
+              "kunci": "dh",
+              "label": "Δh",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dp*1000/(1100*9.8)*100"
+            },
+            {
+              "kunci": "x",
+              "label": "Tinggi kawat x",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dh/2"
+            },
+            {
+              "kunci": "lengan",
+              "label": "Panjang lengan minimal",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "2*x"
             }
           ],
           "jumlahBaris": 3,
@@ -1147,7 +1162,7 @@
           "tipe": "tabel-isian",
           "id": "data-1-uji-katup",
           "judul": "Tabel uji virtual",
-          "instruksi": "Ketik Δp picu alternatif terpilih pada setiap baris. Kolom Δp menunjukkan selisih tekanan tabung acuan terhadap udara luar 101 kPa. Jika kolom Selisih bernilai nol atau positif, dorongan udara sudah mengangkat piston sehingga indikator menyala.",
+          "instruksi": "Ketik tinggi kawat x alternatif terpilih pada setiap baris. Kolom Kenaikan permukaan menunjukkan seberapa jauh air garam naik di lengan terbuka pada suhu itu (air garam 1.100 kg/m³, udara luar 101 kPa). Jika kolom Selisih bernilai nol atau positif, air garam sudah menyentuh kawat sehingga lampu menyala.",
           "kolom": [
             {
               "kunci": "tc",
@@ -1177,17 +1192,24 @@
               "hitung": "p-101"
             },
             {
-              "kunci": "dpbuka",
-              "label": "Δp picu rancangan",
-              "satuan": "kPa",
+              "kunci": "xnaik",
+              "label": "Kenaikan permukaan",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dp*1000/(1100*9.8)/2*100"
+            },
+            {
+              "kunci": "xkawat",
+              "label": "Tinggi kawat rancangan",
+              "satuan": "cm",
               "tipe": "angka"
             },
             {
               "kunci": "selisih",
-              "label": "Selisih (Δp − Δp picu)",
-              "satuan": "kPa",
+              "label": "Selisih (kenaikan − tinggi kawat)",
+              "satuan": "cm",
               "tipe": "hitung",
-              "hitung": "dp-dpbuka"
+              "hitung": "xnaik-xkawat"
             }
           ],
           "jumlahBaris": 7,
@@ -1465,16 +1487,15 @@
         {
           "tipe": "contoh",
           "judul": "Contoh pengolahan data: memeriksa satu alternatif indikator",
-          "soal": "Sebuah alternatif memakai lubang berdiameter 0,8 cm dan beban 10 g. Pada suhu berapa indikator mulai menyala? Apakah alternatif ini memenuhi kriteria?",
+          "soal": "Sebuah alternatif memasang kedua kawat 10 cm di atas garis awal. Cairannya air garam bermassa jenis 1.100 kg/m³. Pada suhu berapa lampu mulai menyala? Apakah alternatif ini memenuhi kriteria?",
           "langkah": [
-            "Luas lubang: $A = \\tfrac{1}{4}\\pi (0{,}008)^2 = 5{,}03 \\times 10^{-5}$ m².",
-            "Berat beban: $W = 0{,}010 \\times 9{,}8 = 0{,}098$ N.",
-            "Persamaan 1.5: $\\Delta p = \\dfrac{W}{A} = \\dfrac{0{,}098}{5{,}03 \\times 10^{-5}} \\approx 1950$ Pa $= 1{,}95$ kPa.",
-            "Tekanan mutlak tabung saat indikator menyala: $p_2 = 101 + 1{,}95 = 102{,}95$ kPa.",
-            "Persamaan 1.4: $T_2 = T_1 \\dfrac{p_2}{p_1} = 300 \\times \\dfrac{102{,}95}{101} \\approx 305{,}8$ K $\\approx 32{,}8$ °C.",
-            "Periksa kriteria: indikator sudah menyala sebelum 45 °C (terpenuhi), tetapi juga menyala di bawah 40 °C (tidak terpenuhi)."
+            "Persamaan 1.6: $\\Delta h = 2x = 2 \\times 0{,}10 = 0{,}20$ m.",
+            "Persamaan 1.5: $\\Delta p = \\rho g \\Delta h = 1100 \\times 9{,}8 \\times 0{,}20 \\approx 2156$ Pa $\\approx 2{,}16$ kPa.",
+            "Tekanan mutlak tabung saat lampu menyala: $p_2 = 101 + 2{,}16 = 103{,}16$ kPa.",
+            "Persamaan 1.4: $T_2 = T_1 \\dfrac{p_2}{p_1} = 300 \\times \\dfrac{103{,}16}{101} \\approx 306{,}4$ K $\\approx 33{,}4$ °C.",
+            "Periksa kriteria: lampu sudah menyala sebelum 45 °C (terpenuhi), tetapi juga menyala di bawah 40 °C (tidak terpenuhi)."
           ],
-          "catatan": "Alternatif ini tidak layak karena akan sering memberi peringatan palsu. Agar indikator menyala antara 40 °C dan 45 °C, Δp picu harus lebih dari sekitar 4,4 kPa dan paling besar sekitar 6,1 kPa. Bebannya perlu diperberat atau lubangnya diperbesar."
+          "catatan": "Alternatif ini tidak layak karena akan sering memberi peringatan palsu. Agar lampu menyala antara 40 °C dan 45 °C, Δp picu harus sekitar 4,4–6,1 kPa, sehingga kawat perlu dipasang sekitar 20,3–28,1 cm di atas garis awal. Jika udara yang ikut mengisi selang diperhitungkan, air garam naik sedikit lebih pendek, sehingga kawat perlu dipasang sedikit lebih rendah."
         },
         {
           "tipe": "isian",
@@ -1495,7 +1516,7 @@
               "id": "r1-4",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari diameter dan massa beban sampai suhu nyala indikator (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap dingin, dan pola grafik yang mendasarinya."
+              "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari tinggi kawat sampai suhu nyala lampu (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap aman, dan pola grafik yang mendasarinya."
             }
           ],
           "indikatorVariabel": [
@@ -1815,7 +1836,7 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-7",
-          "pertanyaan": "Sebuah indikator berpemberat berlubang 1,0 cm dan berbeban 48 g dipasang pada tabung acuan yang ditutup pada 27 °C. Tekanan udara luar 101 kPa dan volume tabung tetap. Indikator mulai menyala pada suhu sekitar ...",
+          "pertanyaan": "Sebuah indikator memakai tabung acuan yang ditutup pada 27 °C dan 101 kPa, disambung ke selang-U berisi air garam bermassa jenis 1.100 kg/m³. Dua kawat dipasang 28 cm di atas garis awal. Volume tabung tetap dan tekanan udara luar tetap 101 kPa. Lampu mulai menyala pada suhu sekitar ...",
           "opsi": [
             {
               "id": "a",
@@ -1823,19 +1844,19 @@
             },
             {
               "id": "b",
-              "teks": "45 °C"
+              "teks": "36 °C"
             },
             {
               "id": "c",
-              "teks": "60 °C"
+              "teks": "45 °C"
             },
             {
               "id": "d",
               "teks": "318 °C"
             }
           ],
-          "kunci": "b",
-          "pembahasan": "Luas lubang $7{,}85 \\times 10^{-5}$ m² dan berat beban 0,47 N, sehingga Δp picu sekitar 6,0 kPa (Persamaan 1.5). Tekanan mutlak tabung saat indikator menyala 107 kPa. Persamaan 1.4 memberi $T_2 = 300 \\times 107/101 \\approx 318$ K, yaitu sekitar 45 °C. Pilihan a muncul jika perbandingan memakai suhu Celsius, dan pilihan d muncul jika 318 K tidak diubah kembali ke Celsius.",
+          "kunci": "c",
+          "pembahasan": "Selisih tinggi $\\Delta h = 2 \\times 0{,}28 = 0{,}56$ m (Persamaan 1.6), sehingga $\\Delta p = 1100 \\times 9{,}8 \\times 0{,}56 \\approx 6{,}0$ kPa (Persamaan 1.5). Tekanan mutlak tabung saat lampu menyala 107 kPa. Persamaan 1.4 memberi $T_2 = 300 \\times 107/101 \\approx 318$ K, yaitu sekitar 45 °C. Pilihan a muncul jika perbandingan memakai suhu Celsius, pilihan b muncul jika Δh dianggap sama dengan x, dan pilihan d muncul jika 318 K tidak diubah kembali ke Celsius.",
           "indikatorVariabel": [
             "LI5"
           ]
@@ -1944,7 +1965,7 @@
       },
       {
         "tp": "1.3",
-        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Prinsip ini dipakai untuk merancang indikator tekanan pada tabung acuan tertutup, yang menyala ketika Δp·A = mg (Persamaan 1.5). Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
+        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Prinsip ini dipakai untuk merancang indikator tekanan pada tabung acuan tertutup, yang menyala ketika selisih tekanan mendorong air garam di selang-U sampai menyentuh kawat, yaitu saat Δp = ρgΔh (Persamaan 1.5). Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
       },
       {
         "tp": "1.4",
@@ -1991,8 +2012,8 @@
       "arti": "Tetapan penghubung antara suhu dan energi kinetik molekul, bernilai $1{,}38 \\times 10^{-23}$ J/K"
     },
     {
-      "istilah": "Indikator tekanan berpemberat",
-      "arti": "Indikator yang lubangnya ditutup piston berbeban. Piston terangkat dan menyalakan peringatan ketika gaya dari selisih tekanan sama dengan berat beban"
+      "istilah": "Indikator tekanan selang-U",
+      "arti": "Indikator yang memakai selang-U berisi air garam. Selisih tekanan antara tabung acuan dan udara luar mendorong air garam sampai menyentuh dua kawat, sehingga lampu peringatan menyala"
     },
     {
       "istilah": "Kriteria rancangan",
@@ -2021,6 +2042,7 @@
     "Council of the European Communities. (1975). Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers. Official Journal of the European Communities, L 147, 40–47. https://www.legislation.gov.uk/eudr/1975/324",
     "Das, T. R., Reed, C. O., Jr., & Eubank, P. T. (1973). PVT surface and thermodynamic properties of isobutane. Journal of Chemical and Engineering Data, 18(3), 253–262. https://doi.org/10.1021/je60058a001",
     "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
-    "Transport Information Service, German Insurance Association. (t.t.). Climate. https://www.tis-gdv.de/?p=10745"
+    "Transport Information Service, German Insurance Association. (t.t.). Climate. https://www.tis-gdv.de/?p=10745",
+    "Asariotis, R., Monioudi, I. N., Mohos Naray, V., Velegrakis, A. F., Vousdoukas, M. I., Mentaschi, L., & Feyen, L. (2024). Climate change and seaports: Hazards, impacts and policies and legislation for adaptation. Anthropocene Coasts, 7, Article 14. https://doi.org/10.1007/s44218-024-00047-9"
   ]
 }

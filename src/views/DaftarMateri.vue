@@ -58,7 +58,7 @@ function buka(kb: number | undefined) {
           </span>
           <!-- Kotak bergaris tegas seperti komponen lain, tanpa bayangan. -->
           <div class="kotak-peta rounded-xl p-3 sm:p-4">
-            <GambarZoom alt="Peta konsep termodinamika" :lebar-asli="2100">
+            <GambarZoom alt="Peta konsep termodinamika" :lebar-asli="1240">
               <PetaKonsep />
             </GambarZoom>
           </div>

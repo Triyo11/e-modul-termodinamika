@@ -1,5 +1,7 @@
-// Isi peta konsep termodinamika (versi 4, 12 Okt 2026; sama dengan Peta-Konsep-Termodinamika versi 3.png).
-// Urutan sub materi 1-5 mengikuti urutan penyusunan KB dalam e-modul.
+// Isi peta konsep termodinamika versi 5 (3 KB; keputusan 3 Des 2026, dikukuhkan 7 Des 2026).
+// Urutan sub materi 1-3 mengikuti urutan kegiatan belajar dalam e-modul.
+// Pengelompokan mengikuti urutan Serway, Vuille, & Faughn (2009): suhu dan Hukum Ke-Nol
+// bersama gas ideal, Hukum Pertama bersama proses, Hukum Kedua bersama mesin kalor dan pompa kalor.
 
 export type Konsep = { nama: string; hubungan?: string; anak?: string[] };
 export type SubMateri = {
@@ -11,61 +13,51 @@ export type SubMateri = {
   konsep: Konsep[];
 };
 
-export const akarPetaKonsep = { nama: "Termodinamika", hubungan: "mencakup" };
+export const akarPetaKonsep = { nama: "Termodinamika", hubungan: "mengkaji" };
 
 export const petaKonsep: SubMateri[] = [
   {
-    nama: "Gas Ideal",
-    hubungan: "terdiri atas",
-    keBerikutnya: "sebagai sistem",
+    nama: "Sistem Termodinamika dan Gas Ideal",
+    hubungan: "membahas",
+    keBerikutnya: "mengalami",
     konsep: [
-      { nama: "Pengertian Gas Ideal", hubungan: "ditinjau dari", anak: ["Sifat Makroskopik", "Sifat Mikroskopik"] },
+      { nama: "Suhu", hubungan: "diukur berdasarkan", anak: ["Hukum Ke-Nol (kesetimbangan termal)"] },
       {
-        nama: "Hukum-hukum tentang Gas",
-        hubungan: "terdiri atas",
+        nama: "Sistem dan Lingkungan",
+        hubungan: "dibedakan menjadi",
+        anak: ["Sistem Terbuka", "Sistem Tertutup", "Sistem Terisolasi"],
+      },
+      { nama: "Sifat Sistem", hubungan: "digolongkan menjadi", anak: ["Sifat Intensif", "Sifat Ekstensif"] },
+      {
+        nama: "Persamaan Gas Ideal",
+        hubungan: "merangkum",
         anak: ["Hukum Boyle", "Hukum Charles", "Hukum Gay-Lussac", "Hukum Avogadro"],
       },
       { nama: "Gas Ideal dan Gas Nyata" },
     ],
   },
   {
-    nama: "Konsep Dasar Termodinamika",
+    nama: "Proses Termodinamika dan Hukum Pertama",
     hubungan: "membahas",
-    keBerikutnya: "mengalami",
+    keBerikutnya: "arahnya dibatasi",
     konsep: [
-      {
-        nama: "Sistem dan Lingkungan",
-        hubungan: "dibedakan menjadi",
-        anak: ["Sistem Terbuka", "Sistem Tertutup", "Sistem Terisolasi"],
-      },
-      { nama: "Sifat-sifat Termodinamika", hubungan: "terdiri atas", anak: ["Sifat Intensif", "Sifat Ekstensif"] },
-    ],
-  },
-  {
-    nama: "Proses Termodinamika",
-    hubungan: "membahas",
-    keBerikutnya: "dijelaskan oleh",
-    konsep: [
-      { nama: "Diagram p-V" },
-      { nama: "Usaha oleh Gas" },
-      {
-        nama: "Empat Proses Termodinamika",
-        hubungan: "terdiri atas",
-        anak: ["Isobarik", "Isokhorik", "Isotermal", "Adiabatik"],
-      },
-    ],
-  },
-  {
-    nama: "Hukum-hukum Termodinamika",
-    hubungan: "membahas",
-    keBerikutnya: "diterapkan pada",
-    konsep: [
-      { nama: "Hukum Ke-Nol Termodinamika", hubungan: "membahas", anak: ["Kesetimbangan Termal"] },
+      { nama: "Diagram p-V", hubungan: "luas di bawah kurvanya menyatakan", anak: ["Usaha oleh Gas (W)"] },
       {
         nama: "Hukum Pertama Termodinamika",
         hubungan: "menghubungkan",
         anak: ["Kalor (Q)", "Usaha (W)", "Energi Dalam (ΔU)"],
       },
+      {
+        nama: "Empat Proses Termodinamika",
+        hubungan: "terdiri atas",
+        anak: ["Isobarik (p tetap)", "Isokhorik (V tetap)", "Isotermal (T tetap)", "Adiabatik (Q = 0)"],
+      },
+    ],
+  },
+  {
+    nama: "Hukum Kedua dan Penerapannya",
+    hubungan: "membahas",
+    konsep: [
       {
         nama: "Proses Reversibel dan Ireversibel",
         hubungan: "dibedakan menjadi",
@@ -73,17 +65,16 @@ export const petaKonsep: SubMateri[] = [
       },
       {
         nama: "Hukum Kedua Termodinamika",
-        hubungan: "membahas",
-        anak: ["Rumusan Kelvin-Planck", "Rumusan Clausius", "Entropi"],
+        hubungan: "dirumuskan oleh",
+        anak: ["Rumusan Kelvin-Planck", "Rumusan Clausius"],
       },
-    ],
-  },
-  {
-    nama: "Mesin Kalor dan Pompa Kalor",
-    hubungan: "membahas",
-    konsep: [
-      { nama: "Mesin Kalor", hubungan: "membahas", anak: ["Siklus Carnot", "Efisiensi Mesin"] },
-      { nama: "Pompa Kalor", hubungan: "membahas", anak: ["Mesin Pendingin", "Koefisien Performansi"] },
+      { nama: "Mesin Kalor", hubungan: "membahas", anak: ["Efisiensi Mesin", "Siklus Carnot"] },
+      {
+        nama: "Pompa Kalor dan Mesin Pendingin",
+        hubungan: "membahas",
+        anak: ["Koefisien Performansi"],
+      },
+      { nama: "Entropi", hubungan: "menunjukkan", anak: ["Arah Proses Alami"] },
     ],
   },
 ];

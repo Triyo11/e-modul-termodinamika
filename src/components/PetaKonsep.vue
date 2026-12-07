@@ -2,7 +2,7 @@
 import { akarPetaKonsep, petaKonsep } from "@/lib/petaKonsep";
 
 // Peta konsep digambar ulang sebagai SVG dengan struktur yang sama seperti
-// Peta-Konsep-Termodinamika versi 3.png: akar di atas, lima cabang sub materi berjajar,
+// peta konsep e-modul: akar di atas, cabang kegiatan belajar berjajar,
 // kata penghubung antarcabang, dan pohon konsep di bawah setiap cabang.
 // Gaya bentuk mengikuti komponen e-modul: kotak neobrutalism (garis tegas + bayangan geser)
 // dengan warna pastel yang sama dengan kartu KB.
@@ -129,7 +129,7 @@ const penghubung = petaKonsep.slice(0, -1).map((s, i) => ({
   teks: s.keBerikutnya ?? "",
 }));
 
-const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaKonsep.hubungan} lima sub materi: ${petaKonsep
+const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaKonsep.hubungan} ${petaKonsep.length} kegiatan belajar: ${petaKonsep
   .map((s, i) => `${i + 1}. ${s.nama}`)
   .join("; ")}.`;
 </script>
@@ -219,7 +219,7 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
     </g>
 
     <text :x="KIRI" :y="TINGGI - 14" class="label" :font-size="FONT.label">
-      Angka 1–5 menunjukkan urutan penyusunan sub materi dalam e-modul.
+      Angka 1–3 menunjukkan urutan kegiatan belajar dalam e-modul.
     </text>
   </svg>
 </template>

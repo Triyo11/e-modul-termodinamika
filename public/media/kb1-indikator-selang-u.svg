@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="Literata, Georgia, 'Times New Roman', serif">
+  <title id="t">Indikator suhu muatan: tabung acuan tertutup dan selang-U berisi air garam</title>
+  <desc id="d">Tabung acuan tertutup berisi udara kering diletakkan di antara kaleng aerosol. Tabung disambung selang ke selang-U berisi air garam yang dipasang di dinding kontainer; ujung lain selang-U terbuka ke udara kontainer. Ketika muatan memanas, tekanan udara di tabung naik, permukaan air garam di lengan dekat tabung turun sejauh x dan di lengan terbuka naik sejauh x, sehingga selisih tingginya 2x. Saat permukaan di lengan terbuka menyentuh ujung dua kawat, rangkaian baterai tertutup dan lampu peringatan menyala.</desc>
+  <defs>
+    <marker id="pGelap" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E2019"/></marker>
+  </defs>
+  <rect width="800" height="600" fill="#EDF6F9"/>
+  <text x="28" y="48" font-size="26" fill="#1E2019" font-weight="700">Udara kontainer (p luar)</text>
+
+  <!-- kaleng aerosol -->
+  <text x="34" y="424" font-size="17" fill="#1E2019">kaleng aerosol</text>
+  <g stroke="#1E2019" stroke-width="3">
+    <rect x="34" y="440" width="46" height="110" rx="6" fill="#FFFFFF"/>
+    <rect x="46" y="428" width="22" height="14" rx="3" fill="#5A6668"/>
+    <rect x="88" y="440" width="46" height="110" rx="6" fill="#FFFFFF"/>
+    <rect x="100" y="428" width="22" height="14" rx="3" fill="#5A6668"/>
+    <rect x="290" y="440" width="46" height="110" rx="6" fill="#FFFFFF"/>
+    <rect x="302" y="428" width="22" height="14" rx="3" fill="#5A6668"/>
+    <rect x="344" y="440" width="46" height="110" rx="6" fill="#FFFFFF"/>
+    <rect x="356" y="428" width="22" height="14" rx="3" fill="#5A6668"/>
+  </g>
+  <g fill="#B3261E">
+    <rect x="34" y="480" width="46" height="18"/>
+    <rect x="88" y="480" width="46" height="18"/>
+    <rect x="290" y="480" width="46" height="18"/>
+    <rect x="344" y="480" width="46" height="18"/>
+  </g>
+
+  <!-- tabung acuan -->
+  <rect x="150" y="380" width="120" height="170" rx="16" fill="#D9F0FA" stroke="#1E2019" stroke-width="4"/>
+  <text x="210" y="460" font-size="18" fill="#1E2019" text-anchor="middle" font-weight="700">udara</text>
+  <text x="210" y="484" font-size="18" fill="#1E2019" text-anchor="middle" font-weight="700">kering</text>
+  <text x="210" y="584" font-size="20" fill="#1E2019" text-anchor="middle" font-weight="700">Tabung acuan tertutup: V dan n tetap</text>
+
+  <!-- selang dan selang-U -->
+  <path d="M210 380 V150 H520 V500 Q520 540 560 540 Q600 540 600 500 V96" fill="none" stroke="#9DB4BA" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M520 450 V500 Q520 540 560 540 Q600 540 600 500 V350" fill="none" stroke="#0C70A1" stroke-width="8"/>
+  <text x="560" y="584" font-size="20" fill="#1E2019" text-anchor="middle" font-weight="700">Selang-U berisi air garam</text>
+
+  <!-- garis awal -->
+  <line x1="500" y1="400" x2="640" y2="400" stroke="#1E2019" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="494" y="396" font-size="17" fill="#1E2019" text-anchor="end">garis awal (ditutup 27 °C)</text>
+
+  <!-- ukuran x dan selisih tinggi -->
+  <line x1="660" y1="396" x2="660" y2="354" stroke="#1E2019" stroke-width="2.5" marker-start="url(#pGelap)" marker-end="url(#pGelap)"/>
+  <text x="667" y="383" font-size="22" fill="#1E2019" font-style="italic">x</text>
+  <line x1="608" y1="450" x2="712" y2="450" stroke="#1E2019" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="606" y1="350" x2="712" y2="350" stroke="#1E2019" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="706" y1="446" x2="706" y2="354" stroke="#1E2019" stroke-width="2.5" marker-start="url(#pGelap)" marker-end="url(#pGelap)"/>
+  <text x="714" y="406" font-size="20" fill="#1E2019" font-style="italic">Δh = 2x</text>
+
+  <!-- dua kawat dan rangkaian -->
+  <line x1="596" y1="60" x2="596" y2="350" stroke="#B3261E" stroke-width="3"/>
+  <line x1="604" y1="140" x2="604" y2="350" stroke="#B3261E" stroke-width="3"/>
+  <text x="616" y="262" font-size="17" fill="#1E2019">dua kawat</text>
+  <path d="M596 60 H678" fill="none" stroke="#1E2019" stroke-width="3"/>
+  <path d="M722 60 H760 V140 H740" fill="none" stroke="#1E2019" stroke-width="3"/>
+  <path d="M690 140 H604" fill="none" stroke="#1E2019" stroke-width="3"/>
+  <rect x="690" y="130" width="50" height="20" rx="3" fill="#FFFFFF" stroke="#1E2019" stroke-width="3"/>
+  <line x1="706" y1="134" x2="706" y2="146" stroke="#1E2019" stroke-width="3"/>
+  <line x1="714" y1="137" x2="714" y2="143" stroke="#1E2019" stroke-width="3"/>
+  <text x="715" y="174" font-size="17" fill="#1E2019" text-anchor="middle">baterai</text>
+  <circle cx="700" cy="60" r="22" fill="#F5C443" stroke="#1E2019" stroke-width="3"/>
+  <g stroke="#F5C443" stroke-width="4" stroke-linecap="round">
+    <line x1="700" y1="26" x2="700" y2="16"/>
+    <line x1="676" y1="36" x2="668" y2="28"/>
+    <line x1="724" y1="36" x2="732" y2="28"/>
+  </g>
+  <text x="662" y="24" font-size="17" fill="#1E2019" text-anchor="end">lampu peringatan</text>
+</svg>
