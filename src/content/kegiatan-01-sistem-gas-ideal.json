@@ -162,12 +162,12 @@
         },
         {
           "tipe": "teks",
-          "isi": "Bayangkan sebuah perusahaan pengiriman mengangkut ribuan kaleng semprot nyamuk, cat semprot, dan deodoran dengan kontainer baja. Setiap kaleng aerosol memang memuat peringatan seperti ini: lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C. Misalkan kontainer itu harus menunggu berjam-jam di pelabuhan di bawah terik matahari. Pengukuran pada kontainer baja menunjukkan bahwa saat udara luar sekitar 25 °C, udara di dalam kontainer berwarna cokelat dapat mencapai sekitar 50 °C, sedangkan kontainer berwarna putih sekitar 38 °C. Kaleng yang terlalu panas tekanannya naik, lalu kaleng dapat pecah atau meledak.",
+          "isi": "Bayangkan ribuan kaleng semprot nyamuk, cat semprot, dan deodoran diangkut dalam kontainer baja, padahal label setiap kaleng aerosol meminta kaleng dijauhkan dari sinar matahari dan suhu di atas 50 °C. Saat kontainer menunggu berjam-jam di pelabuhan yang terik dengan udara luar sekitar 25 °C, udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C (kontainer putih sekitar 38 °C). Kaleng yang terlalu panas tekanannya naik hingga bisa pecah atau meledak.",
           "subjudul": "Kaleng aerosol di pelabuhan yang panas"
         },
         {
           "tipe": "teks",
-          "isi": "Panas seperti ini diperkirakan makin sering terjadi akibat **perubahan iklim**. Sebuah kajian tentang pelabuhan dunia memperkirakan bahwa jika pemanasan global mencapai 2 °C, pelabuhan di sebagian besar wilayah tropis dan subtropis akan mengalami panas ekstrem setiap 1 sampai 5 tahun. Pada periode 1976–2005, panas sebesar itu hanya terjadi rata-rata sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia berada di wilayah tropis, sehingga muatan yang peka suhu, seperti kaleng aerosol, makin sering berisiko kepanasan saat menunggu di pelabuhan.",
+          "isi": "**Perubahan iklim** membuat panas seperti ini makin sering. Jika pemanasan global mencapai 2 °C, sebagian besar pelabuhan tropis dan subtropis diperkirakan mengalami panas ekstrem setiap 1–5 tahun, padahal pada 1976–2005 panas sebesar itu rata-rata hanya muncul sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia termasuk wilayah tropis, jadi risiko ini juga mengancam muatan di pelabuhan kita.",
           "subjudul": "Perubahan iklim dan muatan yang kepanasan"
         },
         {
@@ -180,7 +180,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Sekarang perhatikan peragaan gurumu. Alat ini bukan alat untuk kontainer, melainkan model kecil yang memakai gagasan yang sama. Sebuah botol kaca kering berisi udara ditutup rapat dengan sumbat karet, lalu disambung dengan selang ke selang-U berisi air garam. Gurumu akan menggenggam botol, merendamnya di air yang dipanaskan, lalu melonggarkan sumbatnya. Amati apa yang terjadi pada air garam dan lampu di setiap langkah, lalu pikirkan apa yang berubah dan apa yang tetap di dalam botol.",
+          "isi": "Gurumu akan memperagakan model kecilnya: botol kaca kering berisi udara, disumbat rapat, disambung dengan selang ke selang-U berisi air garam. Botol akan digenggam, direndam di air panas, lalu sumbatnya dilonggarkan. Amati air garam dan lampu di setiap langkah; apa yang berubah dan apa yang tetap di dalam botol?",
           "subjudul": "Peragaan dari gurumu"
         },
         {
@@ -204,7 +204,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang dipasang di dalam kontainer dan menyalakan lampu peringatan sebelum suhu muatan mencapai 50 °C. Kembangkan rancanganmu dari alat peragaan tadi. Ingat, kontainer tidak kedap udara dan muatannya memanas pelan-pelan selama berjam-jam, bukan direndam air hangat. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi.",
+          "isi": "Misalkan perusahaan rekaan itu meminta dua hal kepada kelompokmu: indikator yang menyalakan lampu sebelum muatan mencapai 50 °C, dan cara menjaga tekanan kaleng tetap jauh dari batas amannya. Kembangkan indikatornya dari alat peragaan, dengan mengingat bahwa kontainer tidak kedap udara dan muatannya memanas pelan selama berjam-jam. Tantangan ini dikerjakan di tahap Perancangan Solusi.",
           "subjudul": "Tantangan untuk kelompokmu"
         },
         {
@@ -280,7 +280,7 @@
         {
           "tipe": "teks",
           "subjudul": "Suhu dan termometer",
-          "isi": "Pada peragaan gurumu, air garam tidak langsung melonjak saat botol direndam, tetapi naik perlahan. Udara di dalam botol perlu waktu untuk ikut memanas. Besaran yang menyatakan derajat panas suatu benda disebut **suhu**, dan alat ukurnya adalah **termometer**. Simulasi berikut membantumu mengamati apa yang terjadi ketika dua benda bersuhu berbeda bersentuhan."
+          "isi": "Air garam pada peragaan naik perlahan, karena udara di dalam botol perlu waktu untuk ikut memanas. Derajat panas benda disebut **suhu** dan diukur dengan **termometer**. Apa yang terjadi ketika dua benda bersuhu berbeda bersentuhan? Amati di simulasi berikut."
         },
         {
           "tipe": "simulasi",
@@ -331,7 +331,7 @@
         {
           "tipe": "teks",
           "subjudul": "Kesetimbangan termal dan Hukum Ke-Nol",
-          "isi": "Aliran energi berhenti tepat ketika suhu kedua benda sama. Keadaan ini disebut **kesetimbangan termal**. Jika benda A setimbang termal dengan benda C, dan benda B juga setimbang termal dengan benda C, maka A dan B setimbang termal. Pernyataan ini disebut **Hukum Ke-Nol Termodinamika**. Termometer berperan sebagai benda C, sehingga suhu dua benda dapat dibandingkan tanpa menyentuhkan keduanya."
+          "isi": "Aliran energi berhenti tepat saat suhu kedua benda sama; keadaan ini disebut **kesetimbangan termal**. Menurut **Hukum Ke-Nol Termodinamika**, jika A dan B masing-masing setimbang termal dengan C, maka A dan B setimbang termal. Termometer berperan sebagai C, sehingga suhu dua benda dapat dibandingkan tanpa menyentuhkannya."
         },
         {
           "tipe": "gambar",
@@ -399,7 +399,7 @@
         {
           "tipe": "teks",
           "subjudul": "Sistem dan lingkungan",
-          "isi": "Dalam termodinamika, bagian yang sedang diamati disebut **sistem**. Segala sesuatu di luar sistem disebut **lingkungan**, dan keduanya dipisahkan oleh **batas sistem**. Pada alat peragaan, udara di dalam botol adalah sistemnya. Dinding botol dan sumbat menjadi batasnya, sedangkan air rendaman dan udara ruangan termasuk lingkungannya."
+          "isi": "Bagian yang diamati disebut **sistem**, segala sesuatu di luarnya **lingkungan**, dan pemisah keduanya **batas sistem**. Pada peragaan, sistemnya udara di dalam botol, batasnya dinding botol dan sumbat, sedangkan air rendaman dan udara ruangan termasuk lingkungan."
         },
         {
           "tipe": "gambar",
@@ -412,7 +412,7 @@
         {
           "tipe": "teks",
           "subjudul": "Jenis-jenis sistem",
-          "isi": "Sistem dibedakan menurut apa yang dapat melewati batasnya. **Sistem terbuka** dapat bertukar massa dan energi dengan lingkungan. **Sistem tertutup** hanya bertukar energi. **Sistem terisolasi** tidak bertukar massa maupun energi, dan dalam praktik hanya dapat didekati."
+          "isi": "Sistem dibedakan menurut apa yang dapat melewati batasnya. **Sistem terbuka** bertukar massa dan energi dengan lingkungan, **sistem tertutup** hanya bertukar energi, sedangkan **sistem terisolasi** tidak bertukar keduanya dan dalam praktik hanya dapat didekati."
         },
         {
           "tipe": "tabel",
@@ -468,7 +468,7 @@
         {
           "tipe": "teks",
           "subjudul": "Variabel keadaan",
-          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan**. Variabel ini menggambarkan keadaan sistem pada saat setimbang. Untuk mengetahui sifat setiap variabel, kita dapat membayangkan sistem dibagi menjadi dua bagian yang sama."
+          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Untuk mengenali sifat setiap variabel, bayangkan sistem dibagi menjadi dua bagian yang sama."
         },
         {
           "tipe": "contoh",
@@ -483,7 +483,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Uji yang sama dapat kamu lakukan sendiri dengan simulasi, tetapi ke arah sebaliknya: sistem diperbesar menjadi dua kali."
+          "isi": "Kamu dapat melakukan uji yang sama dengan simulasi, tetapi ke arah sebaliknya: sistem diperbesar dua kali."
         },
         {
           "tipe": "simulasi",
@@ -588,7 +588,7 @@
         {
           "tipe": "teks",
           "subjudul": "Sifat intensif dan sifat ekstensif",
-          "isi": "Besaran yang tidak bergantung pada banyaknya zat disebut **sifat intensif**, misalnya tekanan, suhu, dan massa jenis. Besaran yang sebanding dengan banyaknya zat disebut **sifat ekstensif**, misalnya massa, volume, dan jumlah mol."
+          "isi": "Besaran yang tidak bergantung pada banyaknya zat, seperti tekanan, suhu, dan massa jenis, disebut **sifat intensif**. Besaran yang sebanding dengan banyaknya zat, seperti massa, volume, dan jumlah mol, disebut **sifat ekstensif**."
         }
       ]
     },
@@ -626,7 +626,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Satu sentimeter kubik udara pada temperatur 0 °C dan tekanan 1 atm berisi sekitar $2{,}7 \\times 10^{19}$ molekul. Mengamati pergerakan setiap molekul jelas sangat sulit. Tetapi, ada model matematika sederhana yang mampu meramalkan perilaku gas secara keseluruhan, yaitu **teori kinetik gas**.",
+          "isi": "Satu sentimeter kubik udara pada 0 °C dan 1 atm berisi sekitar $2{,}7 \\times 10^{19}$ molekul. Meski mustahil diamati satu per satu, perilaku gas secara keseluruhan dapat diramalkan dengan model sederhana bernama **teori kinetik gas**.",
           "subjudul": "Gas tersusun atas sangat banyak molekul"
         },
         {
@@ -677,13 +677,13 @@
         },
         {
           "tipe": "teks",
-          "isi": "Setiap tumbukan memberikan gaya dorongan kecil ke dinding. Jutaan tumbukan tiap detik itu diakumulasikan menjadi gaya yang tetap. Gaya per satuan luas inilah yang terukur sebagai **tekanan** gas.",
+          "isi": "Setiap tumbukan memberi dorongan kecil ke dinding. Jutaan tumbukan tiap detik terkumpul menjadi gaya yang tetap, dan gaya per satuan luas inilah yang terukur sebagai **tekanan** gas.",
           "subjudul": "Tumbukan molekul menghasilkan tekanan"
         },
         {
           "tipe": "teks",
           "subjudul": "Suhu dan gerak molekul",
-          "isi": "Gerak molekul juga berkaitan dengan suhu gas. Makin tinggi **suhu mutlak** gas, makin cepat rata-rata gerak molekulnya, sehingga makin besar pula **energi kinetik translasi rata-rata** molekul. Hubungan ini dinyatakan oleh Persamaan 1.1."
+          "isi": "Makin tinggi **suhu mutlak** gas, makin cepat rata-rata gerak molekulnya dan makin besar **energi kinetik translasi rata-rata** molekul. Hubungan ini dinyatakan oleh Persamaan 1.1."
         },
         {
           "tipe": "gambar",
@@ -799,7 +799,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Dugaan di bagian sebelumnya perlu diuji dengan data. Pada setiap percobaan, kamu mengubah satu besaran, yang disebut **variabel bebas**. Besaran lain dijaga tetap sebagai **variabel kontrol**. Besaran yang ikut berubah dan kamu catat disebut **variabel terikat**.",
+          "isi": "Dugaan tadi perlu diuji dengan data. Pada setiap percobaan, kamu mengubah satu besaran (**variabel bebas**), menjaga besaran lain tetap (**variabel kontrol**), dan mencatat besaran yang ikut berubah (**variabel terikat**).",
           "subjudul": "Mengubah satu besaran, menahan yang lain"
         },
         {
@@ -1032,7 +1032,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Hubungan yang kamu temukan tadi dari data percobaan dirangkum dalam satu persamaan keadaan. Persamaan ini disebut **hukum gas ideal**.",
+          "isi": "Hubungan yang kamu temukan dari data percobaan dirangkum dalam satu persamaan keadaan, yaitu **hukum gas ideal**.",
           "subjudul": "Hukum gas ideal"
         },
         {
@@ -1086,7 +1086,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kamu sudah menyelidiki hukum gas ideal. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi.",
+          "isi": "Setelah menyelidiki hukum gas ideal, giliranmu bertanya. Pertanyaan yang baik membantu kelompokmu memahami konsep sebelum merancang.",
           "subjudul": "Giliranmu bertanya"
         },
         {
@@ -1147,7 +1147,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Sebelum merancang solusi, nilailah klaim berikut bersama kelompokmu. Gunakan daftar periksa sumber dan konsep yang sudah kamu pelajari, lalu putuskan seberapa jauh klaim itu dapat dipercaya."
+          "isi": "Sebelum merancang, nilai klaim berikut bersama kelompokmu dengan daftar periksa sumber dan konsep yang sudah dipelajari. Seberapa jauh klaim itu dapat dipercaya?"
         },
         {
           "tipe": "klaim-uji",
@@ -1283,7 +1283,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Volume ban hampir tidak berubah ketika ban memanas. Persamaan 1.2 dengan V dan n tetap menghasilkan hubungan berikut, yang dikenal sebagai **Hukum Gay-Lussac**.",
+          "isi": "Ketika ban memanas, volumenya hampir tidak berubah. Persamaan 1.2 dengan V dan n tetap menghasilkan hubungan berikut, yang dikenal sebagai **Hukum Gay-Lussac**.",
           "subjudul": "Hukum Gay-Lussac"
         },
         {
@@ -1323,7 +1323,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Ingat skenario kontainer kaleng aerosol di awal kegiatan. Kontainer tidak kedap udara, sehingga tekanan udara di dalamnya hampir sama dengan tekanan udara luar. Sensor tekanan yang dipasang langsung di dinding kontainer tidak akan menunjukkan perubahan berarti. Volume dan jumlah gas di dalam kaleng tetap, jadi tekanan kaleng hanya naik jika suhunya naik. Karena itu, kelompokmu akan merancang indikator yang memakai **tabung acuan** tertutup berisi udara kering. Tabung diletakkan di antara kaleng. Tekanan udara di dalamnya mengikuti Persamaan 1.4, sehingga tekanannya menjadi penanda suhu muatan.",
+          "isi": "Kontainer tidak kedap udara, sehingga tekanan di dalamnya hampir sama dengan udara luar dan sensor tekanan di dindingnya hampir tidak berubah. Kaleng berbeda: volume dan jumlah gasnya tetap, jadi tekanannya naik hanya jika suhunya naik. Karena itu indikatormu memakai **tabung acuan** tertutup berisi udara kering yang diletakkan di antara kaleng; tekanannya mengikuti Persamaan 1.4 dan menjadi penanda suhu muatan.",
           "subjudul": "Mengapa memakai tabung acuan?"
         },
         {
@@ -1336,7 +1336,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tabung acuan disambung dengan selang ke **selang-U** berisi air garam yang dipasang di dinding kontainer. Ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, udara di dalam tabung ikut memanas dan tekanannya naik, sehingga air garam terdorong. Permukaan di lengan dekat tabung turun sejauh x, sedangkan permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal. Saat air garam menyentuh kedua ujung kawat, rangkaian baterai tertutup dan lampu peringatan menyala. Air garam dipakai karena dapat menghantarkan listrik. Udara di dalam tabung tidak keluar, dan pergeseran air garam kecil dibandingkan ukuran tabung, sehingga volume tabung dianggap tetap.",
+          "isi": "Tabung acuan disambung ke **selang-U** berisi air garam di dinding kontainer, dan ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, tekanan tabung naik dan mendorong air garam: permukaan dekat tabung turun sejauh x, permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal; begitu air garam yang menghantarkan listrik menyentuh keduanya, lampu peringatan menyala. Volume tabung dianggap tetap karena udaranya tidak keluar dan pergeseran air garam kecil dibandingkan ukuran tabung.",
           "subjudul": "Cara kerja indikator selang-U"
         },
         {
@@ -1776,7 +1776,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Pola yang kamu temukan sesuai dengan hukum-hukum gas berikut. Setiap hukum menahan dua besaran tetap dan menghubungkan dua besaran lainnya.",
+          "isi": "Pola yang kamu temukan sesuai dengan hukum-hukum gas berikut; setiap hukum menahan dua besaran tetap dan menghubungkan dua besaran lainnya.",
           "subjudul": "Hukum-hukum gas"
         },
         {
@@ -1833,7 +1833,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "**Gas nyata** tidak selalu berperilaku sesuai model gas ideal. Pada tekanan tinggi atau suhu rendah, perilaku gas nyata menyimpang dari prediksi hukum gas ideal. Penyimpangan makin besar ketika gas mendekati titik pencairannya.",
+          "isi": "**Gas nyata** tidak selalu berperilaku seperti model gas ideal. Pada tekanan tinggi atau suhu rendah, perilakunya menyimpang dari hukum gas ideal, dan penyimpangan makin besar ketika gas mendekati titik pencairannya.",
           "subjudul": "Gas ideal dan gas nyata"
         },
         {
@@ -1893,7 +1893,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kebanyakan kaleng aerosol memakai **propelan** gas cair, misalnya isobutana. Di dalam kaleng ada cairan propelan dan uapnya. Tekanan kaleng sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
+          "isi": "Kebanyakan kaleng aerosol memakai **propelan** gas cair seperti isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
           "subjudul": "Propelan di dalam kaleng aerosol"
         },
         {
@@ -2007,7 +2007,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+          "isi": "Presentasikan rancangan kelompokmu dan dengarkan tanggapan kelompok lain berdasarkan kriteria rancangan. Pakai tanggapan itu untuk meninjau dugaan awal dan memperbaiki rancangan, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -2101,7 +2101,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan indikator tekanan kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet dan rancangan indikator tekanan kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

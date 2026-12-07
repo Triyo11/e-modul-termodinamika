@@ -210,12 +210,12 @@
         {
           "tipe": "teks",
           "subjudul": "Kebun tanpa listrik",
-          "isi": "Misalkan Kelompok Tani Sumber Rejeki mengelola kebun yang jauh dari jaringan listrik. Air sungai harus dinaikkan ke sebuah tandon berisi 200 liter yang dipasang setinggi 2 meter, agar dapat dialirkan untuk menyiram tanaman. Bahan bakar yang tersedia hanya ranting kering dari kebun, yang dibakar di sebuah tungku. Mereka ingin tahu apakah panas dari tungku itu dapat dipakai untuk memompa air tanpa listrik."
+          "isi": "Misalkan Kelompok Tani Sumber Rejeki perlu menaikkan air sungai ke tandon 200 liter setinggi 2 meter untuk menyiram kebun, padahal kebun itu jauh dari listrik dan bahan bakarnya hanya ranting kering untuk tungku. Bisakah panas tungku dipakai untuk memompa air?"
         },
         {
           "tipe": "teks",
           "subjudul": "Mesin udara panas",
-          "isi": "Gagasan ini bukan hal baru. Lebih dari seratus tahun lalu, **mesin udara panas** dipakai untuk memompa air. Udara di dalam mesin dipanaskan dari luar sehingga memuai dan mendorong piston, lalu didinginkan kembali. Perubahan tekanan akibat pemanasan dan pendinginan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
+          "isi": "Lebih dari seratus tahun lalu, **mesin udara panas** sudah dipakai untuk memompa air. Udara di dalamnya dipanaskan dari luar hingga memuai dan mendorong piston, lalu didinginkan lagi; perubahan tekanan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
         },
         {
           "tipe": "gambar",
@@ -228,7 +228,7 @@
         {
           "tipe": "teks",
           "subjudul": "Peragaan dari gurumu",
-          "isi": "Sekarang perhatikan peragaan gurumu. Sebuah labu kaca berisi udara disambung dengan selang ke sebuah spuit besar yang berdiri tegak. Di atas piston spuit diletakkan beban. Labu lalu direndam di air yang dipanaskan dengan pembakar spiritus, kemudian dipindahkan ke air dingin. Amati apa yang terjadi pada piston dan beban, dan pikirkan dari mana energi untuk mengangkat beban berasal."
+          "isi": "Pada peragaan gurumu, labu kaca berisi udara disambung dengan selang ke spuit besar yang tegak dan berbeban. Labu direndam di air yang dipanaskan, lalu dipindahkan ke air dingin. Amati piston dan bebannya: dari mana energi untuk mengangkat beban?"
         },
         {
           "tipe": "gambar",
@@ -261,7 +261,7 @@
         {
           "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Tantangan untuk kelompokmu: misalkan kelompok tani itu meminta bantuan kelompokmu merancang pompa air bertenaga udara panas dari gagasan peragaan tadi. Pompa harus dapat mengisi tandon 200 liter setinggi 2 meter. Kelompokmu perlu memperkirakan berapa liter air terangkat setiap kali udara dipanaskan, berapa kali pemanasan yang dibutuhkan, dan berapa kalor yang dibutuhkan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
+          "isi": "Misalkan kelompok tani itu meminta kelompokmu merancang pompa air bertenaga udara panas dari gagasan peragaan tadi untuk mengisi tandon 200 liter setinggi 2 meter. Perkirakan air yang terangkat tiap pemanasan, jumlah pemanasan, dan kalor yang dibutuhkan di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
@@ -326,7 +326,7 @@
         {
           "tipe": "teks",
           "subjudul": "Diagram p-V",
-          "isi": "**Diagram p-V** adalah grafik tekanan terhadap volume. Setiap titik pada diagram mewakili satu keadaan setimbang. Perubahan keadaan digambarkan sebagai lintasan, dan arah anak panah menunjukkan arah proses."
+          "isi": "**Diagram p-V** adalah grafik tekanan terhadap volume. Setiap titiknya mewakili satu keadaan setimbang, sedangkan perubahan keadaan digambarkan sebagai lintasan dengan anak panah yang menunjukkan arah proses."
         },
         {
           "tipe": "simulasi",
@@ -455,7 +455,7 @@
         {
           "tipe": "teks",
           "subjudul": "Energi dalam, kalor, dan usaha",
-          "isi": "Pada peragaan, udara di dalam labu menerima energi dari air panas dan memakai sebagian energi itu untuk mendorong piston. Untuk menjelaskannya, kita membedakan tiga besaran. **Energi dalam** ($U$) adalah jumlah energi kinetik dan energi potensial acak seluruh molekul sistem. **Kalor** ($Q$) adalah energi yang berpindah karena perbedaan suhu. **Usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong, misalnya saat gas mendorong piston."
+          "isi": "Udara di dalam labu menerima energi dari air panas dan memakai sebagiannya untuk mendorong piston. Ada tiga besaran yang perlu dibedakan di sini. **Energi dalam** ($U$) adalah jumlah energi kinetik dan potensial acak seluruh molekul; **kalor** ($Q$) adalah energi yang berpindah karena beda suhu; **usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong."
         },
         {
           "tipe": "teks",
@@ -523,7 +523,7 @@
         {
           "tipe": "teks",
           "subjudul": "Hukum Pertama Termodinamika",
-          "isi": "Energi tidak dapat diciptakan atau dimusnahkan. Pada sistem termodinamika, perubahan energi dalam sama dengan kalor yang diserap sistem dikurangi usaha yang dilakukan sistem. Pernyataan ini disebut **Hukum Pertama Termodinamika**."
+          "isi": "Energi tidak dapat diciptakan atau dimusnahkan. Pada sistem termodinamika, perubahan energi dalam sama dengan kalor yang diserap sistem dikurangi usaha yang dilakukan sistem; pernyataan ini disebut **Hukum Pertama Termodinamika**."
         },
         {
           "tipe": "rumus",
@@ -560,7 +560,7 @@
         {
           "tipe": "teks",
           "subjudul": "Kalor dan usaha bergantung pada lintasan",
-          "isi": "Sebuah sistem dapat berpindah dari keadaan awal ke keadaan akhir yang sama melalui banyak proses berbeda. Kalor dan usaha bergantung pada lintasan proses yang ditempuh. Perubahan energi dalam hanya bergantung pada keadaan awal dan keadaan akhir."
+          "isi": "Sebuah sistem dapat berpindah dari keadaan awal ke keadaan akhir yang sama melalui banyak proses. Kalor dan usaha bergantung pada lintasan yang ditempuh, sedangkan perubahan energi dalam hanya bergantung pada keadaan awal dan akhir."
         },
         {
           "tipe": "callout",
@@ -606,12 +606,12 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Proses yang berlangsung tanpa pertukaran kalor disebut **proses adiabatik** ($Q = 0$). Proses ini terjadi bila berlangsung sangat cepat atau di dalam sistem yang terisolasi dengan baik. Usaha yang dilakukan gas pada proses adiabatik sepenuhnya berasal dari penurunan energi dalamnya.",
+          "isi": "Proses tanpa pertukaran kalor ($Q = 0$) disebut **proses adiabatik**; proses ini terjadi bila berlangsung sangat cepat atau di dalam sistem yang terisolasi dengan baik. Usaha oleh gas pada proses adiabatik sepenuhnya berasal dari penurunan energi dalamnya.",
           "subjudul": "Proses adiabatik"
         },
         {
           "tipe": "teks",
-          "isi": "Kamu sudah menyelidiki diagram p-V dan Hukum Pertama. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi.",
+          "isi": "Setelah menyelidiki diagram p-V dan Hukum Pertama, giliranmu bertanya. Pertanyaan yang baik membantu kelompokmu memahami konsep sebelum merancang.",
           "subjudul": "Giliranmu bertanya"
         },
         {
@@ -672,7 +672,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Sebelum merancang solusi, nilailah klaim berikut bersama kelompokmu. Gunakan daftar periksa sumber dan konsep yang sudah kamu pelajari, lalu putuskan seberapa jauh klaim itu dapat dipercaya.",
+          "isi": "Sebelum merancang, nilai klaim berikut bersama kelompokmu dengan daftar periksa sumber dan konsep yang sudah dipelajari. Seberapa jauh klaim itu dapat dipercaya?",
           "subjudul": "Menilai klaim sebelum merancang"
         },
         {
@@ -800,7 +800,7 @@
         {
           "tipe": "teks",
           "subjudul": "Cara kerja pompa",
-          "isi": "Kelompok tani menginginkan pompa tanpa piston yang mudah dibuat. Air sungai dimasukkan ke bagian bawah sebuah **tabung udara**. Ketika tungku memanaskan udara di bagian atas tabung, udara memuai dan mendorong air keluar melalui **katup searah** ke pipa menuju tandon. Selama air didorong naik, tekanan udara di dalam tabung sama dengan tekanan udara luar ditambah tekanan kolom air setinggi tandon, sehingga pemanasan ini mendekati **proses isobarik**. Setelah itu tabung didinginkan dengan air sungai, udara menyusut, dan air sungai masuk lagi melalui katup searah yang lain."
+          "isi": "Agar mudah dibuat, pompa ini tidak memakai piston. Air sungai mengisi bagian bawah **tabung udara**; saat tungku memanaskan udara di bagian atas, udara memuai dan mendorong air melalui **katup searah** ke tandon. Selama air naik, tekanan udara di dalam tabung tetap, yaitu tekanan udara luar ditambah tekanan kolom air setinggi tandon, jadi pemanasan ini mendekati **proses isobarik**. Setelah tabung didinginkan air sungai, udara menyusut dan air sungai masuk lagi lewat katup searah yang lain."
         },
         {
           "tipe": "tabel",
@@ -1227,7 +1227,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Periksa hitunganmu dengan diagram p-V. Widget menghitung usaha sebagai luas daerah di bawah lintasan, sehingga hasil hitungan dengan rumus dapat dibandingkan langsung dengan luasnya.",
+          "isi": "Periksa hitunganmu dengan diagram p-V: widget menghitung usaha sebagai luas di bawah lintasan, sehingga hasil rumus dapat dibandingkan langsung dengan luas itu.",
           "subjudul": "Memeriksa dengan diagram p-V"
         },
         {
@@ -1270,7 +1270,7 @@
         {
           "tipe": "teks",
           "subjudul": "Hukum Pertama pada empat proses",
-          "isi": "Hukum Pertama berlaku pada setiap proses. Pada proses isokhorik, volume tetap sehingga $W = 0$ dan seluruh kalor menjadi perubahan energi dalam. Pada proses isotermal, suhu tetap sehingga $\\Delta U = 0$ dan kalor yang diserap sama dengan usaha. Pada proses **adiabatik**, $Q = 0$ sehingga usaha oleh gas sepenuhnya berasal dari penurunan energi dalam."
+          "isi": "Hukum Pertama berlaku pada setiap proses. Pada proses isokhorik, $W = 0$, jadi seluruh kalor menjadi perubahan energi dalam; pada proses isotermal, $\\Delta U = 0$, jadi kalor yang diserap sama dengan usaha. Pada proses **adiabatik**, $Q = 0$, sehingga usaha oleh gas sepenuhnya berasal dari penurunan energi dalam."
         },
         {
           "tipe": "contoh",
@@ -1330,7 +1330,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V. Usaha bersih dalam satu siklus sama dengan luas daerah yang dikelilingi lintasan tersebut. Pompa udara panas bekerja dalam siklus: dipanaskan, didinginkan, lalu dipanaskan lagi. Konsep ini akan dipakai lagi pada mesin kalor di KB 3.",
+          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V, dan usaha bersihnya sama dengan luas daerah yang dikelilingi lintasan itu. Pompa udara panas bekerja dalam siklus (dipanaskan, didinginkan, dipanaskan lagi); konsep ini dipakai lagi pada mesin kalor di KB 3.",
           "subjudul": "Siklus"
         },
         {
@@ -1526,7 +1526,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+          "isi": "Presentasikan rancangan kelompokmu dan dengarkan tanggapan kelompok lain berdasarkan kriteria rancangan. Pakai tanggapan itu untuk meninjau dugaan awal dan memperbaiki rancangan, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -1605,7 +1605,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan pompa air kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet dan rancangan pompa air kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",

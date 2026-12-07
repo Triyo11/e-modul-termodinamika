@@ -207,21 +207,21 @@
         {
           "tipe": "teks",
           "subjudul": "Vaksin perlu tetap dingin",
-          "isi": "Vaksin harus disimpan pada suhu **+2 °C sampai +8 °C** agar tetap ampuh. Rentang ini dipakai WHO sebagai syarat lemari penyimpanan vaksin (WHO, t.t.). Di daerah terpencil, vaksin sering diangkut dengan kendaraan biasa tanpa pendingin, bahkan dibawa dengan tangan selama berjam-jam pada suhu di atas rentang yang aman (Kizuna, 2025)."
+          "isi": "Vaksin harus disimpan pada **+2 °C sampai +8 °C** agar tetap ampuh, sesuai syarat lemari vaksin WHO (WHO, t.t.). Di daerah terpencil, vaksin sering diangkut tanpa pendingin, bahkan dibawa tangan berjam-jam pada suhu di atas rentang itu (Kizuna, 2025)."
         },
         {
           "tipe": "teks",
           "subjudul": "Puskesmas di pulau tanpa listrik",
-          "isi": "Misalkan sebuah Puskesmas Pembantu di Pulau Rangas belum mendapat aliran listrik. Udara siang di pulau itu dapat mencapai 32 °C. Vaksin harus disimpan semalam sebelum dibawa ke posyandu. Yang tersedia di pulau hanya panas, yaitu tungku kayu dan sinar matahari. Petugas bertanya, mungkinkah panas justru dipakai untuk mendinginkan vaksin?"
+          "isi": "Misalkan Puskesmas Pembantu di Pulau Rangas belum berlistrik, udara siangnya mencapai 32 °C, dan vaksin harus disimpan semalam sebelum dibawa ke posyandu. Yang tersedia hanya panas dari tungku kayu dan matahari. Mungkinkah panas dipakai untuk mendinginkan?"
         },
         {
           "tipe": "teks",
-          "isi": "Pertanyaan itu tidak mengada-ada. Saat ini sudah ada lemari pendingin vaksin berukuran sekitar kotak pendingin 25 liter yang memakai **pendingin Stirling** (Kizuna, 2025). Mesin Stirling dapat bekerja dua arah: jika dipanaskan, mesin menghasilkan gerak; jika digerakkan, mesin dapat memindahkan kalor dan mendinginkan."
+          "isi": "Mungkin saja: sudah ada lemari vaksin seukuran kotak pendingin 25 liter yang memakai **pendingin Stirling** (Kizuna, 2025). Mesin Stirling bekerja dua arah; dipanaskan, ia menghasilkan gerak, sedangkan jika digerakkan, ia memindahkan kalor dan mendinginkan."
         },
         {
           "tipe": "teks",
           "subjudul": "Peragaan dari gurumu",
-          "isi": "Sekarang perhatikan peragaan gurumu. Mesin ini dibuat dari tiga kaleng minuman. Pertama, bagian bawah silinder dipanaskan dengan pembakar spiritus, sementara bagian atasnya didinginkan dengan air. Amati roda gilanya. Kedua, api dipadamkan, lalu roda gila diputar dengan tangan, dan gurumu mengukur suhu bagian bawah silinder. Bandingkan kedua cara kerja itu."
+          "isi": "Gurumu memperagakan mesin Stirling dari tiga kaleng minuman. Mula-mula bagian bawah silinder dipanaskan api sementara bagian atasnya didinginkan air; amati roda gilanya. Setelah api dipadamkan, roda gila diputar tangan dan suhu bagian bawah silinder diukur. Bandingkan kedua cara kerja itu."
         },
         {
           "tipe": "gambar",
@@ -254,7 +254,7 @@
         {
           "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Tantangan untuk kelompokmu: misalkan petugas Puskesmas Pembantu meminta kelompokmu merancang pendingin vaksin bertenaga panas. Sebuah mesin kalor yang dipanaskan tungku atau sinar matahari menggerakkan sebuah mesin pendingin, dan mesin pendingin itu menjaga ruang vaksin tetap 5 °C. Kelompokmu perlu memperkirakan kalor paling sedikit yang dibutuhkan setiap hari dan memilih sumber panas yang layak. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
+          "isi": "Misalkan petugas puskesmas meminta kelompokmu merancang pendingin vaksin bertenaga panas: mesin kalor yang dipanaskan tungku atau matahari menggerakkan mesin pendingin yang menjaga ruang vaksin 5 °C. Di tahap Perancangan Solusi, perkirakan kalor paling sedikit yang dibutuhkan per hari dan pilih sumber panas yang layak."
         },
         {
           "tipe": "isian",
@@ -318,7 +318,7 @@
         {
           "tipe": "teks",
           "subjudul": "Proses yang terjadi dengan sendirinya",
-          "isi": "Pada peragaan, mesin Stirling hanya berputar ketika ada bagian yang panas dan bagian yang dingin. Untuk memahami mengapa, kita mulai dari arah proses yang terjadi dengan sendirinya di alam."
+          "isi": "Mesin Stirling pada peragaan hanya berputar jika ada bagian yang panas dan bagian yang dingin. Untuk memahami alasannya, kita mulai dari arah proses yang terjadi dengan sendirinya di alam."
         },
         {
           "tipe": "simulasi",
@@ -343,12 +343,12 @@
         },
         {
           "tipe": "teks",
-          "isi": "Pengamatanmu sesuai dengan **rumusan Clausius** tentang **Hukum Kedua Termodinamika**: kalor mengalir secara spontan dari benda panas ke benda dingin, dan tidak pernah secara spontan dari benda dingin ke benda panas.",
+          "isi": "Pengamatanmu sesuai dengan **rumusan Clausius** tentang **Hukum Kedua Termodinamika**: kalor mengalir secara spontan dari benda panas ke benda dingin, tidak pernah sebaliknya.",
           "subjudul": "Rumusan Clausius"
         },
         {
           "tipe": "teks",
-          "isi": "Hukum kedua juga dapat dinyatakan dari sudut pandang mesin. Menurut **rumusan Kelvin-Planck**, tidak mungkin ada mesin yang bekerja dalam siklus, menyerap kalor dari satu reservoir, lalu mengubah seluruhnya menjadi usaha. Rumusan Kelvin-Planck dan rumusan Clausius sepenuhnya setara.",
+          "isi": "Dari sudut pandang mesin, Hukum Kedua dinyatakan dengan **rumusan Kelvin-Planck**: tidak mungkin ada mesin yang bekerja dalam siklus, menyerap kalor dari satu reservoir, lalu mengubah seluruhnya menjadi usaha. Kedua rumusan ini sepenuhnya setara.",
           "subjudul": "Rumusan Kelvin-Planck"
         },
         {
@@ -363,7 +363,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Semua proses termodinamika yang terjadi di alam merupakan **proses ireversibel**. **Proses reversibel** adalah proses ideal yang dapat dibalik tanpa meninggalkan perubahan pada sistem maupun lingkungan. Proses nyata dapat dianggap reversibel jika berlangsung sangat lambat sehingga sistem hampir selalu setimbang.",
+          "isi": "Semua proses termodinamika di alam merupakan **proses ireversibel**. **Proses reversibel** adalah proses ideal yang dapat dibalik tanpa meninggalkan perubahan pada sistem maupun lingkungan; proses nyata hanya mendekatinya jika berlangsung sangat lambat sehingga sistem hampir selalu setimbang.",
           "subjudul": "Proses reversibel dan ireversibel"
         },
         {
@@ -446,7 +446,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "**Mesin kalor** menyerap kalor $Q_H$ dari sumber bersuhu tinggi, melakukan usaha $W$, lalu membuang sisa kalor $Q_C$ ke reservoir bersuhu rendah. **Efisiensi** termal adalah usaha dibagi kalor yang diserap dalam satu siklus.",
+          "isi": "**Mesin kalor** menyerap kalor $Q_H$ dari sumber bersuhu tinggi, melakukan usaha $W$, lalu membuang sisa kalor $Q_C$ ke reservoir bersuhu rendah. **Efisiensi** termalnya adalah usaha dibagi kalor yang diserap dalam satu siklus.",
           "subjudul": "Mesin kalor dan efisiensi"
         },
         {
@@ -491,7 +491,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "**Siklus Carnot** adalah siklus ideal yang terdiri atas dua proses isotermal dan dua proses adiabatik yang reversibel. Siklus ini menghasilkan efisiensi tertinggi di antara dua reservoir bersuhu tertentu.",
+          "isi": "**Siklus Carnot** adalah siklus ideal yang terdiri atas dua proses isotermal dan dua proses adiabatik yang reversibel. Di antara dua reservoir bersuhu tertentu, siklus inilah yang efisiensinya paling tinggi.",
           "subjudul": "Siklus Carnot"
         },
         {
@@ -627,7 +627,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "**Mesin pendingin** dan **pompa kalor** bekerja dengan prinsip kebalikan dari mesin kalor. Keduanya memindahkan kalor dari tempat bersuhu rendah ke tempat bersuhu tinggi dengan bantuan usaha. Kinerjanya dinyatakan dengan **koefisien performansi**.",
+          "isi": "**Mesin pendingin** dan **pompa kalor** bekerja kebalikan dari mesin kalor: dengan bantuan usaha, keduanya memindahkan kalor dari tempat bersuhu rendah ke tempat bersuhu tinggi. Kinerjanya dinyatakan dengan **koefisien performansi**.",
           "subjudul": "Mesin pendingin dan pompa kalor"
         },
         {
@@ -671,7 +671,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kamu sudah menyelidiki Hukum Kedua, mesin kalor, dan mesin pendingin. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi.",
+          "isi": "Setelah menyelidiki Hukum Kedua, mesin kalor, dan mesin pendingin, giliranmu bertanya. Pertanyaan yang baik membantu kelompokmu memahami konsep sebelum merancang.",
           "subjudul": "Giliranmu bertanya"
         },
         {
@@ -731,7 +731,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Sebelum merancang solusi, nilailah klaim berikut bersama kelompokmu. Gunakan daftar periksa sumber dan konsep yang sudah kamu pelajari, lalu putuskan seberapa jauh klaim itu dapat dipercaya.",
+          "isi": "Sebelum merancang, nilai klaim berikut bersama kelompokmu dengan daftar periksa sumber dan konsep yang sudah dipelajari. Seberapa jauh klaim itu dapat dipercaya?",
           "subjudul": "Menilai klaim sebelum merancang"
         },
         {
@@ -862,7 +862,7 @@
         {
           "tipe": "teks",
           "subjudul": "Cara kerja pendingin vaksin",
-          "isi": "Pendingin vaksin bertenaga panas terdiri atas dua mesin. **Mesin kalor** menerima kalor dari sumber panas, membuang sebagian kalor ke udara, dan menghasilkan usaha. Usaha itu menggerakkan **mesin pendingin**, yang mengambil kalor dari ruang vaksin dan membuangnya ke udara. Agar suhu vaksin tetap, kalor yang diambil mesin pendingin harus sama dengan kalor yang bocor masuk ke ruang vaksin."
+          "isi": "Pendingin ini terdiri atas dua mesin. **Mesin kalor** menerima kalor dari sumber panas, membuang sebagian ke udara, dan menghasilkan usaha untuk menggerakkan **mesin pendingin**, yang mengambil kalor dari ruang vaksin lalu membuangnya ke udara. Suhu vaksin tetap jika kalor yang diambil sama dengan kalor yang bocor masuk."
         },
         {
           "tipe": "gambar",
@@ -1269,7 +1269,7 @@
         {
           "tipe": "teks",
           "subjudul": "Neraca energi Bumi dan perubahan iklim",
-          "isi": "Udara yang makin panas membuat mesin pendingin bekerja lebih berat. Pemanasan global terjadi karena neraca energi Bumi berubah. Simulasi berikut membantumu memandang Bumi sebagai sebuah sistem."
+          "isi": "Makin panas udara, makin berat kerja mesin pendingin. Pemanasan global sendiri terjadi karena neraca energi Bumi berubah, dan simulasi berikut membantumu memandang Bumi sebagai sebuah sistem."
         },
         {
           "tipe": "simulasi",
@@ -1294,7 +1294,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Hukum Pertama tidak menjelaskan arah proses. Arah proses alami dijelaskan dengan besaran **entropi**. Perubahan entropi didefinisikan sebagai kalor yang dipindahkan secara reversibel dibagi suhu mutlak.",
+          "isi": "Hukum Pertama tidak menjelaskan arah proses; arah proses alami dijelaskan dengan **entropi**. Perubahan entropi didefinisikan sebagai kalor yang dipindahkan secara reversibel dibagi suhu mutlak.",
           "subjudul": "Entropi"
         },
         {
@@ -1432,7 +1432,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+          "isi": "Presentasikan rancangan kelompokmu dan dengarkan tanggapan kelompok lain berdasarkan kriteria rancangan. Pakai tanggapan itu untuk meninjau dugaan awal dan memperbaiki rancangan, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -1512,7 +1512,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan pendingin vaksin kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet dan rancangan pendingin vaksin kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",
