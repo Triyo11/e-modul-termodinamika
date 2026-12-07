@@ -46,12 +46,14 @@
   /* Warna menurut peran, bukan menurut urutan (keputusan 7 Des 2026): setiap jenis unsur
      memakai satu warna tetap, dan urutan ditunjukkan oleh angka. */
   --color-netral-garis: #FAFAFA;                    /* garis tepi dan bayangan kartu (putih) */
-  --color-peran-topik: var(--color-pastel-lavender);  /* judul topik "Termodinamika" */
-  --color-peran-submateri: var(--color-pastel-kuning);/* sub materi: cabang peta konsep dan kartu KB */
-  --color-peran-konsep: var(--color-pastel-mint);     /* konsep di peta konsep */
-  --color-peran-subkonsep: var(--color-pastel-biru);  /* sub konsep di peta konsep */
-  --color-peran-tahap: var(--color-pastel-peach);     /* judul dan nama tahap */
-  --color-peran-label: var(--color-pastel-pink);      /* label bagian halaman */
+  /* Warna peran memakai hue yang tidak dipakai unsur lain (pastel pink, lavender, mint, kuning,
+     biru, peach sudah dipakai kotak isi, label BK/LI, dan menu Beranda). */
+  --color-peran-topik: #F0ABFC;      /* fuchsia: judul topik "Termodinamika" */
+  --color-peran-submateri: #BEF264;  /* lime: sub materi (cabang peta konsep dan kartu KB) */
+  --color-peran-konsep: #FCA5A5;     /* koral: konsep di peta konsep */
+  --color-peran-subkonsep: #5EEAD4;  /* teal: sub konsep di peta konsep */
+  --color-peran-tahap: #67E8F9;      /* sian: judul dan nama tahap */
+  --color-peran-label: #FAFAFA;      /* putih: label bagian halaman */
 
   --font-sans:  "Literata Variable", Georgia, serif;
   --font-serif: "Literata Variable", Georgia, serif;
