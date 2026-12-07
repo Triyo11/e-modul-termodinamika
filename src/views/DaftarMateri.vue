@@ -20,9 +20,7 @@ function bacaKbTerakhir(): number | null {
 }
 const kbTerakhir = ref(bacaKbTerakhir());
 
-// Warna pastel kartu KB, bergiliran.
-const WARNA_KB = ["bg-pastel-pink", "bg-pastel-kuning", "bg-pastel-mint", "bg-pastel-lavender", "bg-pastel-biru"];
-const warnaKb = (i: number) => WARNA_KB[i % WARNA_KB.length];
+// Kartu KB berwarna netral; urutan KB ditunjukkan oleh angka (keputusan 7 Des 2026).
 
 function buka(kb: number | undefined) {
   if (kb === undefined) return;
@@ -53,7 +51,7 @@ function buka(kb: number | undefined) {
 
         <!-- Peta konsep -->
         <div class="flex flex-col gap-3">
-          <span class="label-bagian self-start rounded-md bg-pastel-pink px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest">
+          <span class="label-bagian self-start rounded-md px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest">
             Peta konsep
           </span>
           <!-- Kotak bergaris tegas seperti komponen lain, tanpa bayangan. -->
@@ -66,19 +64,19 @@ function buka(kb: number | undefined) {
 
         <!-- Daftar kegiatan belajar -->
         <div class="flex flex-col gap-3">
-          <span class="label-bagian self-start rounded-md bg-pastel-mint px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest">
+          <span class="label-bagian self-start rounded-md px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest">
             Kegiatan belajar
           </span>
           <ol class="flex flex-col gap-4">
-            <li v-for="(k, i) in daftarKegiatan" :key="k.id">
+            <li v-for="k in daftarKegiatan" :key="k.id">
               <button
                 type="button"
-                class="menu-brutal flex w-full items-center gap-4 rounded-xl p-3.5 text-left sm:p-4"
-                :class="warnaKb(i)"
+                class="menu-brutal menu-netral flex w-full items-center gap-4 rounded-xl p-3.5 text-left sm:p-4"
+                
                 @click="buka(k.kb)"
               >
                 <span
-                  class="flex size-12 shrink-0 flex-col items-center justify-center rounded-lg border-[2.5px] border-teks-gelap bg-ink-900"
+                  class="flex size-12 shrink-0 flex-col items-center justify-center rounded-lg border-[2.5px] border-teks-gelap bg-netral-garis"
                 >
                   <span class="text-[10px] font-bold uppercase leading-none">KB</span>
                   <span class="text-lg font-extrabold leading-tight">{{ k.kb }}</span>
@@ -89,7 +87,7 @@ function buka(kb: number | undefined) {
                     <span v-if="k.alokasiWaktu" class="opacity-80">{{ k.alokasiWaktu }} menit</span>
                     <span
                       v-if="k.kb === kbTerakhir"
-                      class="rounded-full border-2 border-teks-gelap bg-ink-900 px-2 text-xs font-bold"
+                      class="rounded-full border-2 border-teks-gelap bg-netral-garis px-2 text-xs font-bold"
                     >Terakhir dibaca</span>
                   </span>
                 </span>
@@ -110,6 +108,7 @@ function buka(kb: number | undefined) {
 }
 .label-bagian {
   color: var(--color-teks-gelap);
-  border: 2.5px solid var(--color-brand-dark);
+  background-color: var(--color-netral);
+  border: 2.5px solid var(--color-netral-garis);
 }
 </style>

@@ -43,6 +43,10 @@
   --color-pastel-biru: #93C5FD;
   --color-pastel-peach: #FDBA8C;
   --color-teks-gelap: #0A0A0A;   /* teks di atas bidang pastel */
+  /* Warna netral (abu-abu, bukan krem) untuk unsur yang berurutan: kartu KB, kepala cabang
+     peta konsep, judul tahap. Urutan ditunjukkan oleh angka, bukan warna (keputusan 7 Des 2026). */
+  --color-netral: #D4D4D4;       /* isi kartu; teks hitam di atasnya */
+  --color-netral-garis: #FAFAFA; /* garis tepi dan bayangan kartu netral */
 
   --font-sans:  "Literata Variable", Georgia, serif;
   --font-serif: "Literata Variable", Georgia, serif;
@@ -101,6 +105,19 @@ body::after {
 .menu-brutal.sedang-ditekan {
   transform: translate(5px, 5px);
   box-shadow: 0 0 0 0 var(--color-brand-dark);
+}
+/* Varian netral kartu menu (daftar KB): isi abu-abu muda, garis dan bayangan putih. */
+.menu-brutal.menu-netral {
+  background-color: var(--color-netral);
+  border-color: var(--color-netral-garis);
+  box-shadow: 5px 5px 0 0 var(--color-netral-garis);
+}
+.menu-brutal.menu-netral:hover {
+  box-shadow: 7px 7px 0 0 var(--color-netral-garis);
+}
+.menu-brutal.menu-netral:active,
+.menu-brutal.menu-netral.sedang-ditekan {
+  box-shadow: 0 0 0 0 var(--color-netral-garis);
 }
 .menu-brutal:focus-visible {
   outline: 3px solid var(--color-pastel-biru);

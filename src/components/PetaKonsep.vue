@@ -5,15 +5,10 @@ import { akarPetaKonsep, petaKonsep } from "@/lib/petaKonsep";
 // peta konsep e-modul: akar di atas, cabang kegiatan belajar berjajar,
 // kata penghubung antarcabang, dan pohon konsep di bawah setiap cabang.
 // Gaya bentuk mengikuti komponen e-modul: kotak neobrutalism (garis tegas + bayangan geser)
-// dengan warna pastel yang sama dengan kartu KB.
+// dengan warna netral yang sama dengan kartu KB.
 
-const WARNA = [
-  "var(--color-pastel-pink)",
-  "var(--color-pastel-kuning)",
-  "var(--color-pastel-mint)",
-  "var(--color-pastel-lavender)",
-  "var(--color-pastel-biru)",
-];
+// Cabang peta konsep berwarna netral; urutan ditunjukkan oleh angka (keputusan 7 Des 2026).
+const WARNA = ["var(--color-netral)"];
 
 // Ukuran (satuan viewBox).
 const KIRI = 30;
@@ -240,12 +235,12 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
 }
 
 .akar {
-  fill: var(--color-brand-dark);
-  stroke: var(--color-brand-dark);
+  fill: var(--color-netral-garis);
+  stroke: var(--color-netral-garis);
   stroke-width: 3;
 }
 .bayangan-akar {
-  fill: var(--color-brand);
+  fill: var(--color-netral);
 }
 .teks-akar {
   fill: var(--color-teks-gelap);
@@ -253,14 +248,14 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
   font-weight: 800;
 }
 
-/* Kepala sub materi: seperti kartu KB (isi pastel, garis dan bayangan krem). */
+/* Kepala cabang: seperti kartu KB (isi abu-abu muda, garis dan bayangan putih). */
 .kepala {
   fill: var(--warna);
-  stroke: var(--color-brand-dark);
+  stroke: var(--color-netral-garis);
   stroke-width: 3;
 }
 .bayangan-kepala {
-  fill: var(--color-brand-dark);
+  fill: var(--color-netral-garis);
 }
 .teks-kepala {
   fill: var(--color-teks-gelap);
@@ -268,16 +263,16 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
 }
 .nomor {
   fill: var(--color-surface);
-  stroke: var(--color-brand-dark);
+  stroke: var(--color-netral-garis);
   stroke-width: 2.5;
 }
 .teks-nomor {
-  fill: var(--warna);
+  fill: var(--color-netral-garis);
   font-size: 17px;
   font-weight: 800;
 }
 
-/* Konsep: kotak gelap bergaris pastel dengan bayangan pastel. */
+/* Konsep: kotak gelap bergaris netral dengan bayangan. */
 .anak {
   fill: var(--color-surface);
   stroke: var(--warna);
@@ -292,7 +287,7 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
   font-weight: 700;
 }
 
-/* Sub konsep: garis pastel tipis tanpa bayangan. */
+/* Sub konsep: garis netral tipis tanpa bayangan. */
 .cucu {
   fill: var(--color-surface);
   stroke: color-mix(in srgb, var(--warna) 65%, transparent);

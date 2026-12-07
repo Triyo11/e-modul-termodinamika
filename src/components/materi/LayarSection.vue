@@ -68,8 +68,8 @@ const kelompok = computed<Kelompok[]>(() => {
   return hasil;
 });
 
-// Warna pastel judul dan label sesuai tahap; tahap tanpa warna khusus memakai lavender.
-const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-pastel-lavender)");
+// Warna judul tahap dari warnaTahap (netral sejak 7 Des 2026).
+const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-netral-garis)");
 
 
 // Mode guru: buka halaman dengan ?guru=1 agar panduan guru tampil.
