@@ -1,6 +1,6 @@
 {
   "id": "kegiatan-01",
-  "versi": "4.2",
+  "versi": "4.3",
   "skema": "stem-ctl-2.0",
   "revisiTerakhir": "2026-12-07",
   "statusValidasi": "draf-sebelum-validasi-ahli",
@@ -79,7 +79,8 @@
     "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-1-boyle, data-1-charles, data-1-gaylussac, data-1-avogadro). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
     "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-1-9 LI2 strategi penelusuran, kuis-1-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah.",
     "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar.",
-    "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'."
+    "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'.",
+    "Revisi 4.3 (7 Des 2026, permintaan pengguna): peragaan prototipe guru (botol tertutup + selang-U + lampu, dipanaskan rendaman air dengan pembakar spiritus) ditambahkan ke orientasi masalah l1: teks pengantar, gambar kb1-peragaan-alarm-suhu.svg, isian pengamatan lkpd-1-16 (BK1), dan langkah panduan guru. Tantangan l1 kini meminta murid mengembangkan rancangan dari alat peragaan. Prosedur lengkap: dokumen Claude 'Prosedur Percobaan KB 1: Indikator Suhu Tabung Acuan dengan Selang-U'."
   ],
   "layar": [
     {
@@ -104,18 +105,21 @@
           "Mengaitkan skenario dengan dampak perubahan iklim: panas ekstrem di pelabuhan tropis diperkirakan makin sering (Asariotis dkk., 2024), sehingga risiko muatan peka suhu ikut naik. Tanyakan barang apa lagi yang berisiko jika suhu di pelabuhan makin sering ekstrem.",
           "Menampilkan gambar kontainer kaleng aerosol, lalu meminta murid mengamati apa yang berubah dan apa yang tetap pada kaleng ketika kontainer memanas.",
           "Menayangkan video berita kaleng hairspray yang meledak di mobil panas sebagai bukti nyata bahwa kaleng aerosol dapat pecah hanya karena dipanaskan, lalu bertanya apa yang berubah di dalam kaleng.",
+          "Memperagakan alat botol tertutup dan selang-U (sekitar 10 menit). Sebelum pelajaran, rakit alat, tutup botol pada suhu kamar, dan panaskan air rendaman dengan pembakar spiritus sampai sekitar 50 °C. Urutan peragaan: (1) genggam botol selama 1 menit, (2) rendam badan botol sampai lampu menyala, (3) longgarkan sumbat. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}. Rincian alat, ukuran selang-U, dan keselamatan ada di dokumen Prosedur Percobaan KB 1.",
           "Menunjukkan kaleng aerosol asli (misalnya semprot nyamuk) dan meminta murid membaca label peringatannya.",
-          "Menyampaikan tantangan rancangan: indikator berbasis sensor tekanan dan cara menjaga tekanan kaleng tetap aman. Tantangan ini dikerjakan kelompok di tahap masyarakat belajar.",
+          "Menyampaikan tantangan rancangan: indikator yang dikembangkan dari alat peragaan dan cara menjaga tekanan kaleng tetap aman. Tegaskan bahwa di kontainer, tabung acuan menghangat bersama muatan selama berjam-jam; air hangat di kelas hanya untuk mempercepat peragaan. Tantangan ini dikerjakan kelompok di tahap masyarakat belajar.",
           "Meminta murid menulis dugaan awal di {lkpd-1-1} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
           "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel ({lkpd-1-2}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
         ],
         "pertanyaanPemantik": [
+          "Botol tidak diisi udara tambahan dan ukurannya tidak berubah. Lalu apa yang mendorong air garam ketika botol direndam air hangat?",
           "Gas di dalam kaleng tidak ditambah dan kalengnya hampir tidak membesar. Lalu apa yang membuat tekanannya naik?",
           "Kontainer tidak kedap udara. Apakah tekanan udara di dalam kontainer ikut naik ketika kontainer panas?",
           "Bagaimana cara menurunkan tekanan di dalam kaleng tanpa membukanya?",
           "Jika hari yang sangat panas makin sering terjadi, apa akibatnya bagi barang yang dikirim lewat pelabuhan?"
         ],
         "antisipasi": [
+          "Murid menduga air garam terdorong karena botol kaca memuai. Tanyakan apakah ukuran botol terlihat berubah, dan mengapa air garam kembali turun saat sumbat dilonggarkan.",
           "Murid menjawab 'gasnya memuai'. Tanyakan: kaleng hampir tidak membesar, jadi ke mana pemuaian itu?",
           "Murid ingin memasang sensor tekanan di dinding kontainer. Tanyakan apakah udara kontainer terkurung rapat. Arahkan ke wadah tertutup yang volumenya tetap.",
           "Murid ingin mengurangi tekanan udara di dalam kontainer. Tanyakan tekanan mana yang ditahan dinding kaleng: tekanan di dalam kaleng atau udara kontainer?",
@@ -149,7 +153,30 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator berbasis sensor tekanan yang dipasang di dalam kontainer dan memberi peringatan sebelum suhu muatan mencapai 50 °C. Ingat, kontainer tidak kedap udara, jadi pikirkan wadah seperti apa yang tekanannya pasti berubah ketika suhunya berubah. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
+          "isi": "Sekarang perhatikan peragaan gurumu. Alat ini bukan alat untuk kontainer, melainkan model kecil yang memakai gagasan yang sama. Sebuah botol kaca kering berisi udara ditutup rapat dengan sumbat karet, lalu disambung dengan selang ke selang-U berisi air garam. Gurumu akan menggenggam botol, merendamnya di air yang dipanaskan, lalu melonggarkan sumbatnya. Amati apa yang terjadi pada air garam dan lampu di setiap langkah, lalu pikirkan apa yang berubah dan apa yang tetap di dalam botol."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-peragaan-alarm-suhu.svg",
+          "alt": "Botol kaca kering berisi udara ditutup sumbat karet, dijepit statif, dan direndam dalam air yang dipanaskan pembakar spiritus. Selang dari sumbat menuju selang-U berisi air garam di samping mistar. Dua kawat di lengan terbuka selang-U tersambung ke baterai, resistor, dan lampu LED. Setelah botol hangat, air garam di lengan dekat botol turun, di lengan terbuka naik sampai menyentuh kawat, dan lampu menyala.",
+          "rasio": "4/3",
+          "caption": "Alat peragaan guru: botol tertutup, selang-U berisi air garam, dan lampu, dalam keadaan setelah botol hangat.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-16",
+          "format": "teks-panjang",
+          "pertanyaan": "Catat pengamatanmu pada tiga langkah peragaan: botol digenggam, botol direndam air hangat, dan sumbat dilonggarkan. Apa yang terjadi pada air garam dan lampu di setiap langkah? Menurutmu, apa yang berubah dan apa yang tetap di dalam botol?",
+          "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK1"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang dipasang di dalam kontainer dan menyalakan lampu peringatan sebelum suhu muatan mencapai 50 °C. Kembangkan rancanganmu dari alat peragaan tadi. Ingat, kontainer tidak kedap udara dan muatannya memanas pelan-pelan selama berjam-jam, bukan direndam air hangat. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
         },
         {
           "tipe": "isian",
