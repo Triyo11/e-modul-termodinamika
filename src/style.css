@@ -55,6 +55,7 @@
   --color-peran-tahap: #67E8F9;      /* sian: judul dan nama tahap */
   --color-peran-label: #FAFAFA;      /* putih: label bagian halaman */
   --color-label-li: #A5B4FC;         /* indigo: label literasi informasi (biru dipakai kotak simulasi) */
+  --color-peran-istilah: #FF5CDB;    /* magenta: istilah penting / kata kunci yang dicetak tebal */
 
   --font-sans:  "Literata Variable", Georgia, serif;
   --font-serif: "Literata Variable", Georgia, serif;
@@ -722,3 +723,9 @@ code {
   border: 2.5px solid var(--color-teks-gelap);
 }
 
+
+/* Istilah penting (**istilah** di konten): tebal dan magenta agar mudah ditemukan saat belajar. */
+.istilah {
+  font-weight: 700;
+  color: var(--color-peran-istilah);
+}

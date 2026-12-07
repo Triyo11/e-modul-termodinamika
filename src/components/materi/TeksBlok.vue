@@ -13,11 +13,3 @@ const html = computed(() => renderTeksCampuran(props.blok.isi));
     <p class="teks-materi font-serif text-body leading-relaxed text-ink-800" v-html="html"></p>
   </div>
 </template>
-
-<style scoped>
-/* Istilah penting dicetak tebal dan sedikit lebih terang, seperti buku pelajaran. */
-.teks-materi :deep(.istilah) {
-  font-weight: 700;
-  color: var(--color-ink-900);
-}
-</style>
