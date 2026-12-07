@@ -22,6 +22,8 @@ export interface BlokVideo {
   /** Detik awal dan akhir potongan video YouTube yang diputar (opsional). */
   mulai?: number;
   selesai?: number;
+  /** Subtitle bahasa Indonesia buatan sendiri; waktu dalam detik video asli. */
+  subtitle?: { mulai: number; selesai: number; teks: string }[];
   poster?: string | null;
   alt: string;
   rasio?: string;
