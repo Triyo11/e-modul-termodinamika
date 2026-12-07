@@ -33,8 +33,8 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
       <section class="rounded-xl bg-surface p-5">
         <h2 class="mb-2 text-lg font-semibold">2. Memilih kegiatan belajar</h2>
         <p class="leading-relaxed text-ink-700">
-          Menu Start learning! menampilkan peta konsep dan lima kegiatan belajar (KB). Kerjakan KB secara berurutan dari
-          KB 1 sampai KB 5. Halaman pengantar setiap KB memuat tujuan pembelajaran dan daftar tahap. Tekan tombol
+          Menu Start learning! menampilkan peta konsep dan tiga kegiatan belajar (KB). Kerjakan KB secara berurutan dari
+          KB 1 sampai KB 3. Halaman pengantar setiap KB memuat tujuan pembelajaran dan daftar tahap. Tekan tombol
           <strong>Mulai dari Tahap 1</strong>. Jika kamu sudah pernah membuka KB tersebut, tombolnya berubah menjadi
           <strong>Lanjutkan</strong>.
         </p>

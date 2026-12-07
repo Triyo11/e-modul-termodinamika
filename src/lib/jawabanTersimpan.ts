@@ -19,6 +19,25 @@ export function hapusJawabanKb3Lama() {
   } catch {
     /* localStorage tidak tersedia */
   }
+  hapusJawabanKuisKb1Diputar();
+}
+
+/**
+ * Sejak e-modul menjadi 3 KB (7 Des 2026), urutan opsi kuis-1-4 dan kuis-1-6 diputar.
+ * Jawaban lama yang terkunci akan menunjuk opsi yang salah, jadi dihapus sekali per peramban.
+ */
+function hapusJawabanKuisKb1Diputar() {
+  const PENANDA = "migrasi:kb1-kuis-diputar-7des";
+  try {
+    if (localStorage.getItem(PENANDA)) return;
+    for (const id of ["kuis-1-4", "kuis-1-6"]) {
+      localStorage.removeItem(`kegiatan-01:${id}`);
+      localStorage.removeItem(`panel-kuis:kegiatan-01:${id}`);
+    }
+    localStorage.setItem(PENANDA, "1");
+  } catch {
+    /* localStorage tidak tersedia */
+  }
 }
 
 /** State reaktif yang otomatis tersinkron ke localStorage (untuk jawaban LKPD/kuis). */

@@ -1,11 +1,11 @@
 {
   "id": "kegiatan-01",
-  "versi": "4.3",
+  "versi": "5.0",
   "skema": "stem-ctl-2.0",
   "revisiTerakhir": "2026-12-07",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 1,
-  "judul": "Gas Ideal",
+  "judul": "Sistem Termodinamika dan Gas Ideal",
   "subJudul": "Bagaimana menjaga kaleng aerosol tetap aman di dalam kontainer yang panas?",
   "bab": "Termodinamika",
   "model": "STEM-CTL",
@@ -21,20 +21,42 @@
   "tujuanPembelajaran": [
     {
       "kode": "1.1",
+      "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu",
+      "kajianTeori": [
+        "4.a"
+      ]
+    },
+    {
+      "kode": "1.2",
+      "teks": "Mengklasifikasikan sistem terbuka, tertutup, dan terisolasi berdasarkan pertukaran massa dan energi pada benda nyata",
+      "kajianTeori": [
+        "2.a",
+        "Tabel 2.2"
+      ]
+    },
+    {
+      "kode": "1.3",
+      "teks": "Membedakan sifat intensif dan ekstensif dari variabel keadaan sistem",
+      "kajianTeori": [
+        "2.b"
+      ]
+    },
+    {
+      "kode": "1.4",
       "teks": "Membedakan sifat makroskopis dan mikroskopis gas ideal berdasarkan postulat teori kinetik",
       "kajianTeori": [
         "1.a"
       ]
     },
     {
-      "kode": "1.2",
+      "kode": "1.5",
       "teks": "Menyelidiki hubungan p, V, T, dan n melalui simulasi untuk merumuskan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro",
       "kajianTeori": [
         "1.b"
       ]
     },
     {
-      "kode": "1.3",
+      "kode": "1.6",
       "teks": "Menerapkan persamaan pV = nRT untuk menganalisis perubahan keadaan gas dalam wadah tertutup dan merancang indikator tekanan untuk muatan kaleng aerosol",
       "kajianTeori": [
         "1.a",
@@ -42,7 +64,7 @@
       ]
     },
     {
-      "kode": "1.4",
+      "kode": "1.7",
       "teks": "Mengevaluasi batas berlakunya model gas ideal dengan membandingkannya dengan gas nyata",
       "kajianTeori": [
         "1.c",
@@ -54,7 +76,8 @@
     "Kaleng aerosol di dalam kontainer yang terjemur di pelabuhan (skenario rekaan)"
   ],
   "simulasiUtama": [
-    "Simulasi partikel gas (widget e-modul)"
+    "Simulasi partikel gas (widget e-modul)",
+    "Simulasi energi termal (widget e-modul)"
   ],
   "catatanPengembang": [
     "alokasiWaktu dibiarkan null sampai jumlah JP KB 1 dari ATP guru mitra tersedia.",
@@ -81,7 +104,8 @@
     "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar.",
     "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'.",
     "Revisi 4.3 (7 Des 2026, permintaan pengguna): peragaan prototipe guru (botol tertutup + selang-U + lampu, dipanaskan rendaman air dengan pembakar spiritus) ditambahkan ke orientasi masalah l1: teks pengantar, gambar kb1-peragaan-alarm-suhu.svg, isian pengamatan lkpd-1-16 (BK1), dan langkah panduan guru. Tantangan l1 kini meminta murid mengembangkan rancangan dari alat peragaan. Prosedur lengkap: dokumen Claude 'Prosedur Percobaan KB 1: Indikator Suhu Tabung Acuan dengan Selang-U'.",
-    "7 Des 2026 (contoh tata letak buku pelajaran, permintaan pengguna): teks pembahasan diberi subjudul dan istilah penting bertanda **tebal**; tiga ilustrasi penulis ditambahkan (kb1-molekul-1cm3, kb1-suhu-gerak-molekul, kb1-variabel-kontrol). Paragraf baru 'Suhu dan gerak molekul' merangkum Persamaan 1.1 (energi kinetik translasi rata-rata sebanding suhu mutlak). Di layar lebar, paragraf dan media yang bersebelahan tampil dua kolom zig-zag. Revisi 7 Des: cetak tebal hanya untuk istilah penting atau kata kunci (teori kinetik gas, tekanan, suhu mutlak, energi kinetik translasi rata-rata, variabel bebas, variabel kontrol, variabel terikat)."
+    "7 Des 2026 (contoh tata letak buku pelajaran, permintaan pengguna): teks pembahasan diberi subjudul dan istilah penting bertanda **tebal**; tiga ilustrasi penulis ditambahkan (kb1-molekul-1cm3, kb1-suhu-gerak-molekul, kb1-variabel-kontrol). Paragraf baru 'Suhu dan gerak molekul' merangkum Persamaan 1.1 (energi kinetik translasi rata-rata sebanding suhu mutlak). Di layar lebar, paragraf dan media yang bersebelahan tampil dua kolom zig-zag. Revisi 7 Des: cetak tebal hanya untuk istilah penting atau kata kunci (teori kinetik gas, tekanan, suhu mutlak, energi kinetik translasi rata-rata, variabel bebas, variabel kontrol, variabel terikat).",
+    "Revisi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 1 menjadi 'Sistem Termodinamika dan Gas Ideal'. Layar baru di tahap penyelidikan: 'Suhu dan kesetimbangan termal' (dari KB 4 lama l2: simulasi energi termal, data-4-setimbang menjadi data-1-setimbang, lkpd-4-4 menjadi lkpd-1-17, ditambah lkpd-1-18 tentang alat peragaan) dan 'Sistem, lingkungan, dan sifat sistem' (dari KB 2 lama l2 dan l5: tabel jenis sistem, lkpd-2-5 menjadi lkpd-1-19, contoh membagi sistem, data-2-bagi menjadi data-1-bagi, lkpd-2-8/2-9 menjadi lkpd-1-21/1-22 tanpa butir energi dalam, ditambah lkpd-1-20 tentang sumbat dilonggarkan). TP baru 1.1 (Hukum Ke-Nol), 1.2 (jenis sistem), 1.3 (intensif/ekstensif); TP lama 1.1–1.4 menjadi 1.4–1.7. Kuis 12 soal: kuis-1-1..1-7, 1-9, 1-10 ditambah kuis-1-11 (dari kuis-4-5), 1-12 (dari 2-3), 1-13 (dari 2-4); kuis-1-8 dilepas. Semua tahap diberi subjudul dan istilah tebal; ilustrasi baru kb1-hukum-ke-nol dan kb1-jenis-sistem."
   ],
   "layar": [
     {
@@ -138,11 +162,13 @@
         },
         {
           "tipe": "teks",
-          "isi": "Bayangkan sebuah perusahaan pengiriman mengangkut ribuan kaleng semprot nyamuk, cat semprot, dan deodoran dengan kontainer baja. Setiap kaleng aerosol memang memuat peringatan seperti ini: lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C. Misalkan kontainer itu harus menunggu berjam-jam di pelabuhan di bawah terik matahari. Pengukuran pada kontainer baja menunjukkan bahwa saat udara luar sekitar 25 °C, udara di dalam kontainer berwarna cokelat dapat mencapai sekitar 50 °C, sedangkan kontainer berwarna putih sekitar 38 °C. Kaleng yang terlalu panas tekanannya naik, lalu kaleng dapat pecah atau meledak."
+          "isi": "Bayangkan sebuah perusahaan pengiriman mengangkut ribuan kaleng semprot nyamuk, cat semprot, dan deodoran dengan kontainer baja. Setiap kaleng aerosol memang memuat peringatan seperti ini: lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C. Misalkan kontainer itu harus menunggu berjam-jam di pelabuhan di bawah terik matahari. Pengukuran pada kontainer baja menunjukkan bahwa saat udara luar sekitar 25 °C, udara di dalam kontainer berwarna cokelat dapat mencapai sekitar 50 °C, sedangkan kontainer berwarna putih sekitar 38 °C. Kaleng yang terlalu panas tekanannya naik, lalu kaleng dapat pecah atau meledak.",
+          "subjudul": "Kaleng aerosol di pelabuhan yang panas"
         },
         {
           "tipe": "teks",
-          "isi": "Panas seperti ini diperkirakan makin sering terjadi akibat perubahan iklim. Sebuah kajian tentang pelabuhan dunia memperkirakan bahwa jika pemanasan global mencapai 2 °C, pelabuhan di sebagian besar wilayah tropis dan subtropis akan mengalami panas ekstrem setiap 1 sampai 5 tahun. Pada periode 1976–2005, panas sebesar itu hanya terjadi rata-rata sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia berada di wilayah tropis, sehingga muatan yang peka suhu, seperti kaleng aerosol, makin sering berisiko kepanasan saat menunggu di pelabuhan."
+          "isi": "Panas seperti ini diperkirakan makin sering terjadi akibat **perubahan iklim**. Sebuah kajian tentang pelabuhan dunia memperkirakan bahwa jika pemanasan global mencapai 2 °C, pelabuhan di sebagian besar wilayah tropis dan subtropis akan mengalami panas ekstrem setiap 1 sampai 5 tahun. Pada periode 1976–2005, panas sebesar itu hanya terjadi rata-rata sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia berada di wilayah tropis, sehingga muatan yang peka suhu, seperti kaleng aerosol, makin sering berisiko kepanasan saat menunggu di pelabuhan.",
+          "subjudul": "Perubahan iklim dan muatan yang kepanasan"
         },
         {
           "tipe": "video",
@@ -154,7 +180,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Sekarang perhatikan peragaan gurumu. Alat ini bukan alat untuk kontainer, melainkan model kecil yang memakai gagasan yang sama. Sebuah botol kaca kering berisi udara ditutup rapat dengan sumbat karet, lalu disambung dengan selang ke selang-U berisi air garam. Gurumu akan menggenggam botol, merendamnya di air yang dipanaskan, lalu melonggarkan sumbatnya. Amati apa yang terjadi pada air garam dan lampu di setiap langkah, lalu pikirkan apa yang berubah dan apa yang tetap di dalam botol."
+          "isi": "Sekarang perhatikan peragaan gurumu. Alat ini bukan alat untuk kontainer, melainkan model kecil yang memakai gagasan yang sama. Sebuah botol kaca kering berisi udara ditutup rapat dengan sumbat karet, lalu disambung dengan selang ke selang-U berisi air garam. Gurumu akan menggenggam botol, merendamnya di air yang dipanaskan, lalu melonggarkan sumbatnya. Amati apa yang terjadi pada air garam dan lampu di setiap langkah, lalu pikirkan apa yang berubah dan apa yang tetap di dalam botol.",
+          "subjudul": "Peragaan dari gurumu"
         },
         {
           "tipe": "gambar",
@@ -177,7 +204,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang dipasang di dalam kontainer dan menyalakan lampu peringatan sebelum suhu muatan mencapai 50 °C. Kembangkan rancanganmu dari alat peragaan tadi. Ingat, kontainer tidak kedap udara dan muatannya memanas pelan-pelan selama berjam-jam, bukan direndam air hangat. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
+          "isi": "Tantangan untuk kelompokmu: misalkan perusahaan rekaan itu meminta bantuan kelompokmu untuk dua hal. Pertama, indikator yang dipasang di dalam kontainer dan menyalakan lampu peringatan sebelum suhu muatan mencapai 50 °C. Kembangkan rancanganmu dari alat peragaan tadi. Ingat, kontainer tidak kedap udara dan muatannya memanas pelan-pelan selama berjam-jam, bukan direndam air hangat. Kedua, cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya selama kontainer menunggu di pelabuhan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi.",
+          "subjudul": "Tantangan untuk kelompokmu"
         },
         {
           "tipe": "isian",
@@ -213,6 +241,354 @@
           "indikatorVariabel": [
             "LI1"
           ]
+        }
+      ]
+    },
+    {
+      "id": "l2-setimbang",
+      "judul": "Suhu dan kesetimbangan termal",
+      "tahap": "inkuiri",
+      "stem": [
+        "S",
+        "T"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing murid mengamati aliran energi sampai suhu dua benda sama, lalu merumuskan Hukum Ke-Nol.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Mengingatkan pengamatan peragaan: air garam naik perlahan setelah botol direndam, tidak seketika.",
+          "Meminta murid menjalankan simulasi energi termal dan mengisi tabel pengamatan suhu besi dan bata.",
+          "Menegaskan kesetimbangan termal dan Hukum Ke-Nol dengan ilustrasi dua gelas dan satu termometer.",
+          "Membahas termometer badan ({lkpd-1-17}) dan alat peragaan ({lkpd-1-18}) sebagai penerapan Hukum Ke-Nol."
+        ],
+        "pertanyaanPemantik": [
+          "Kapan aliran energi antara dua benda berhenti?",
+          "Apa sebenarnya yang dibaca termometer: suhu benda atau suhu termometer itu sendiri?"
+        ],
+        "antisipasi": [
+          "Murid mengira termometer langsung menunjukkan suhu benda. Tekankan bahwa termometer menunjukkan suhunya sendiri, yang baru sama dengan suhu benda setelah keduanya setimbang termal."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Suhu dan termometer",
+          "isi": "Pada peragaan gurumu, air garam tidak langsung melonjak saat botol direndam, tetapi naik perlahan. Udara di dalam botol perlu waktu untuk ikut memanas. Besaran yang menyatakan derajat panas suatu benda disebut **suhu**, dan alat ukurnya adalah **termometer**. Simulasi berikut membantumu mengamati apa yang terjadi ketika dua benda bersuhu berbeda bersentuhan."
+        },
+        {
+          "tipe": "simulasi",
+          "widget": "energi-termal",
+          "judul": "Simulasi energi termal",
+          "instruksi": [
+            "Pindahkan balok besi ke atas salah satu pemanas, lalu panaskan.",
+            "Ketuk Matikan pada pemanas itu.",
+            "Tumpukkan besi panas di atas balok bata yang masih dingin di meja.",
+            "Centang Grafik suhu.",
+            "Amati suhu kedua balok sampai tidak berubah lagi."
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-1-setimbang",
+          "judul": "Pengamatan suhu besi dan bata",
+          "instruksi": "Catat suhu kedua balok setiap kali kamu mengamati perubahan yang jelas.",
+          "kolom": [
+            {
+              "kunci": "t",
+              "label": "Pengamatan ke-",
+              "satuan": "",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "Tbesi",
+              "label": "Suhu besi",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "Tbata",
+              "label": "Suhu bata",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "selisih",
+              "label": "Selisih suhu",
+              "satuan": "°C",
+              "tipe": "hitung",
+              "hitung": "Tbesi-Tbata"
+            }
+          ],
+          "jumlahBaris": 5
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Kesetimbangan termal dan Hukum Ke-Nol",
+          "isi": "Aliran energi berhenti tepat ketika suhu kedua benda sama. Keadaan ini disebut **kesetimbangan termal**. Jika benda A setimbang termal dengan benda C, dan benda B juga setimbang termal dengan benda C, maka A dan B setimbang termal. Pernyataan ini disebut **Hukum Ke-Nol Termodinamika**. Termometer berperan sebagai benda C, sehingga suhu dua benda dapat dibandingkan tanpa menyentuhkan keduanya."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-hukum-ke-nol.svg",
+          "alt": "Termometer yang sama dicelupkan bergantian ke benda A dan benda B dan menunjukkan 40 °C pada keduanya, sehingga A dan B setimbang termal",
+          "rasio": "480/330",
+          "caption": "Termometer yang sama (benda C) menunjukkan angka yang sama pada benda A dan benda B, sehingga A dan B setimbang termal.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-17",
+          "format": "teks-panjang",
+          "pertanyaan": "Gunakan Hukum Ke-Nol. Mengapa termometer badan harus dibiarkan beberapa saat sebelum dibaca? Benda manakah yang berperan sebagai benda C?",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-18",
+          "format": "teks-panjang",
+          "pertanyaan": "Terapkan Hukum Ke-Nol pada alat peragaan gurumu. Misalkan termometer di air rendaman sudah menunjukkan 45 °C ketika botol bersuhu kamar baru dimasukkan. Apakah tekanan udara di dalam botol langsung sesuai dengan suhu 45 °C? Kapan tekanan udara di dalam botol dapat dipakai sebagai penanda suhu air rendaman?",
+          "petunjuk": "Tentukan benda mana yang berperan sebagai A, B, dan C, lalu pikirkan kapan udara di dalam botol setimbang termal dengan air.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-sistem",
+      "judul": "Sistem, lingkungan, dan sifat sistem",
+      "tahap": "inkuiri",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing murid menetapkan sistem dan lingkungan pada alat peragaan serta membedakan sifat intensif dan ekstensif.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menunjuk bagian alat peragaan: udara di dalam botol sebagai sistem, dinding botol dan sumbat sebagai batas, air rendaman dan udara ruangan sebagai lingkungan.",
+          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam botol sebelum dan sesudah sumbat dilonggarkan ({lkpd-1-20}).",
+          "Membahas contoh membagi sistem, lalu meminta murid menguji sendiri dengan simulasi dan mengelompokkan besaran ({lkpd-1-21}).",
+          "Meminta murid merumuskan aturan umum sifat intensif dan ekstensif ({lkpd-1-22})."
+        ],
+        "pertanyaanPemantik": [
+          "Jika sumbat botol dilonggarkan, apa yang dapat keluar-masuk melewati batas sistem?",
+          "Jika sebuah wadah gas disekat menjadi dua, besaran mana yang ikut terbagi?"
+        ],
+        "antisipasi": [
+          "Murid menganggap suhu ikut terbagi dua ketika sistem dibagi. Minta murid membayangkan termometer di setiap bagian setelah disekat."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Sistem dan lingkungan",
+          "isi": "Dalam termodinamika, bagian yang sedang diamati disebut **sistem**. Segala sesuatu di luar sistem disebut **lingkungan**, dan keduanya dipisahkan oleh **batas sistem**. Pada alat peragaan, udara di dalam botol adalah sistemnya. Dinding botol dan sumbat menjadi batasnya, sedangkan air rendaman dan udara ruangan termasuk lingkungannya."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-jenis-sistem.svg",
+          "alt": "Tiga contoh sistem: panci air mendidih tanpa tutup yang melepas uap dan menerima kalor, botol bersumbat yang hanya menerima kalor, dan wadah berdinding penyekat yang tidak bertukar apa pun",
+          "rasio": "480/320",
+          "caption": "Sistem terbuka, sistem tertutup, dan sistem terisolasi dibedakan menurut apa yang dapat melewati batasnya.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Jenis-jenis sistem",
+          "isi": "Sistem dibedakan menurut apa yang dapat melewati batasnya. **Sistem terbuka** dapat bertukar massa dan energi dengan lingkungan. **Sistem tertutup** hanya bertukar energi. **Sistem terisolasi** tidak bertukar massa maupun energi, dan dalam praktik hanya dapat didekati."
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Jenis-jenis sistem termodinamika",
+          "mobile": "kartu",
+          "kolom": [
+            "Jenis sistem",
+            "Pertukaran massa",
+            "Pertukaran energi",
+            "Contoh"
+          ],
+          "baris": [
+            [
+              "Terbuka",
+              "Ya",
+              "Ya",
+              "Air mendidih dalam panci terbuka"
+            ],
+            [
+              "Tertutup",
+              "Tidak",
+              "Ya",
+              "Gas dalam silinder berpiston"
+            ],
+            [
+              "Terisolasi",
+              "Tidak",
+              "Tidak",
+              "Kalorimeter ideal, termos ideal"
+            ]
+          ],
+          "sumber": "diadaptasi dari Giancoli (2014, hlm. 394)"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-19",
+          "format": "teks-panjang",
+          "pertanyaan": "Terapkan definisi pada tabel di atas. Bumi menerima dan memancarkan energi dalam bentuk radiasi. Jika pertukaran massa Bumi dengan antariksa dianggap dapat diabaikan, termasuk jenis sistem apakah Bumi? Tuliskan langkah penalaranmu.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-20",
+          "format": "teks-panjang",
+          "pertanyaan": "Pada peragaan, gurumu melonggarkan sumbat botol setelah air garam naik. Termasuk jenis sistem apakah udara di dalam botol sebelum dan sesudah sumbat dilonggarkan? Mengapa air garam kembali turun dan alat itu tidak lagi dapat dipakai sebagai penanda suhu?",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Variabel keadaan",
+          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan**. Variabel ini menggambarkan keadaan sistem pada saat setimbang. Untuk mengetahui sifat setiap variabel, kita dapat membayangkan sistem dibagi menjadi dua bagian yang sama."
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Uji \"membagi sistem menjadi dua\"",
+          "soal": "Sebuah wadah berisi 2,0 L gas ideal bertekanan 100 kPa dan bersuhu 300 K. Wadah disekat tepat di tengah menjadi dua bagian yang sama. Besaran apa saja yang berubah pada setiap bagian?",
+          "langkah": [
+            "Hitung jumlah mol mula-mula: $n = \\dfrac{pV}{RT} = \\dfrac{(1{,}0 \\times 10^{5})(2{,}0 \\times 10^{-3})}{(8{,}314)(300)} \\approx 0{,}080$ mol.",
+            "Setiap bagian kini bervolume 1,0 L dan berisi sekitar 0,040 mol.",
+            "Molekul di setiap bagian tetap sama rapat dan sama cepat geraknya, sehingga tekanan tetap 100 kPa dan suhu tetap 300 K.",
+            "Kesimpulan: V dan n menjadi setengah, sedangkan p dan T tidak berubah."
+          ]
+        },
+        {
+          "tipe": "teks",
+          "isi": "Uji yang sama dapat kamu lakukan sendiri dengan simulasi, tetapi ke arah sebaliknya: sistem diperbesar menjadi dua kali."
+        },
+        {
+          "tipe": "simulasi",
+          "widget": "partikel-gas",
+          "judul": "Simulasi partikel gas",
+          "instruksi": [
+            "Pilih Suhu pada panel Jaga tetap.",
+            "Atur jumlah partikel menjadi 50 dan lebar wadah menjadi 6,0 m. Tunggu jarum tekanan stabil, lalu catat jumlah partikel, lebar wadah, dan tekanan.",
+            "Gandakan keduanya: jumlah partikel menjadi 100 dan lebar wadah menjadi 12,0 m. Tunggu jarum tekanan stabil, lalu catat lagi."
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-1-bagi",
+          "judul": "Uji memperbesar sistem dengan simulasi",
+          "instruksi": "Isi data dari simulasi. Kolom N/lebar dihitung otomatis dan menunjukkan kerapatan partikel.",
+          "kolom": [
+            {
+              "kunci": "keadaan",
+              "label": "Keadaan",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "N",
+              "label": "Jumlah partikel",
+              "satuan": "-",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "L",
+              "label": "Lebar wadah (mewakili V)",
+              "satuan": "m",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "p",
+              "label": "Tekanan",
+              "satuan": "kPa",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "NperL",
+              "label": "N/lebar",
+              "satuan": "1/m",
+              "tipe": "hitung",
+              "hitung": "N/L"
+            }
+          ],
+          "barisAwal": [
+            [
+              "Mula-mula"
+            ],
+            [
+              "Partikel dan lebar digandakan"
+            ]
+          ],
+          "jumlahBaris": 2,
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-21",
+          "format": "pilih-kelompok",
+          "pertanyaan": "Gunakan uji pembagian sistem dan hasil simulasimu. Kelompokkan besaran berikut.",
+          "butir": [
+            "Tekanan",
+            "Suhu",
+            "Massa jenis",
+            "Volume",
+            "Jumlah mol",
+            "Massa"
+          ],
+          "kelompok": [
+            "Tidak berubah saat sistem dibagi",
+            "Menjadi setengah saat sistem dibagi"
+          ],
+          "kunci": {
+            "Tekanan": "Tidak berubah saat sistem dibagi",
+            "Suhu": "Tidak berubah saat sistem dibagi",
+            "Massa jenis": "Tidak berubah saat sistem dibagi",
+            "Volume": "Menjadi setengah saat sistem dibagi",
+            "Jumlah mol": "Menjadi setengah saat sistem dibagi",
+            "Massa": "Menjadi setengah saat sistem dibagi"
+          },
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-22",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari hasil pengelompokan dan data simulasi, rumuskan aturan umum untuk membedakan dua kelompok besaran tersebut.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Sifat intensif dan sifat ekstensif",
+          "isi": "Besaran yang tidak bergantung pada banyaknya zat disebut **sifat intensif**, misalnya tekanan, suhu, dan massa jenis. Besaran yang sebanding dengan banyaknya zat disebut **sifat ekstensif**, misalnya massa, volume, dan jumlah mol."
         }
       ]
     },
@@ -656,7 +1032,8 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Hubungan yang kamu temukan tadi dari data percobaan dirangkum dalam satu persamaan keadaan. Persamaan ini disebut hukum gas ideal."
+          "isi": "Hubungan yang kamu temukan tadi dari data percobaan dirangkum dalam satu persamaan keadaan. Persamaan ini disebut **hukum gas ideal**.",
+          "subjudul": "Hukum gas ideal"
         },
         {
           "tipe": "rumus",
@@ -709,7 +1086,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kamu sudah menyelidiki hukum gas ideal. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi."
+          "isi": "Kamu sudah menyelidiki hukum gas ideal. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi.",
+          "subjudul": "Giliranmu bertanya"
         },
         {
           "tipe": "isian",
@@ -905,7 +1283,8 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Volume ban hampir tidak berubah ketika ban memanas. Persamaan 1.2 dengan V dan n tetap menghasilkan hubungan berikut, yang dikenal sebagai Hukum Gay-Lussac."
+          "isi": "Volume ban hampir tidak berubah ketika ban memanas. Persamaan 1.2 dengan V dan n tetap menghasilkan hubungan berikut, yang dikenal sebagai **Hukum Gay-Lussac**.",
+          "subjudul": "Hukum Gay-Lussac"
         },
         {
           "tipe": "rumus",
@@ -944,7 +1323,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Ingat skenario kontainer kaleng aerosol di awal kegiatan. Kontainer tidak kedap udara, sehingga tekanan udara di dalamnya hampir sama dengan tekanan udara luar. Sensor tekanan yang dipasang langsung di dinding kontainer tidak akan menunjukkan perubahan berarti. Volume dan jumlah gas di dalam kaleng tetap, jadi tekanan kaleng hanya naik jika suhunya naik. Karena itu, kelompokmu akan merancang indikator yang memakai tabung acuan tertutup berisi udara kering. Tabung diletakkan di antara kaleng. Tekanan udara di dalamnya mengikuti Persamaan 1.4, sehingga tekanannya menjadi penanda suhu muatan."
+          "isi": "Ingat skenario kontainer kaleng aerosol di awal kegiatan. Kontainer tidak kedap udara, sehingga tekanan udara di dalamnya hampir sama dengan tekanan udara luar. Sensor tekanan yang dipasang langsung di dinding kontainer tidak akan menunjukkan perubahan berarti. Volume dan jumlah gas di dalam kaleng tetap, jadi tekanan kaleng hanya naik jika suhunya naik. Karena itu, kelompokmu akan merancang indikator yang memakai **tabung acuan** tertutup berisi udara kering. Tabung diletakkan di antara kaleng. Tekanan udara di dalamnya mengikuti Persamaan 1.4, sehingga tekanannya menjadi penanda suhu muatan.",
+          "subjudul": "Mengapa memakai tabung acuan?"
         },
         {
           "tipe": "gambar",
@@ -956,7 +1336,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tabung acuan disambung dengan selang ke selang-U berisi air garam yang dipasang di dinding kontainer. Ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, udara di dalam tabung ikut memanas dan tekanannya naik, sehingga air garam terdorong. Permukaan di lengan dekat tabung turun sejauh x, sedangkan permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal. Saat air garam menyentuh kedua ujung kawat, rangkaian baterai tertutup dan lampu peringatan menyala. Air garam dipakai karena dapat menghantarkan listrik. Udara di dalam tabung tidak keluar, dan pergeseran air garam kecil dibandingkan ukuran tabung, sehingga volume tabung dianggap tetap."
+          "isi": "Tabung acuan disambung dengan selang ke **selang-U** berisi air garam yang dipasang di dinding kontainer. Ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, udara di dalam tabung ikut memanas dan tekanannya naik, sehingga air garam terdorong. Permukaan di lengan dekat tabung turun sejauh x, sedangkan permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal. Saat air garam menyentuh kedua ujung kawat, rangkaian baterai tertutup dan lampu peringatan menyala. Air garam dipakai karena dapat menghantarkan listrik. Udara di dalam tabung tidak keluar, dan pergeseran air garam kecil dibandingkan ukuran tabung, sehingga volume tabung dianggap tetap.",
+          "subjudul": "Cara kerja indikator selang-U"
         },
         {
           "tipe": "rumus",
@@ -1395,7 +1776,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Pola yang kamu temukan sesuai dengan hukum-hukum gas berikut. Setiap hukum menahan dua besaran tetap dan menghubungkan dua besaran lainnya."
+          "isi": "Pola yang kamu temukan sesuai dengan hukum-hukum gas berikut. Setiap hukum menahan dua besaran tetap dan menghubungkan dua besaran lainnya.",
+          "subjudul": "Hukum-hukum gas"
         },
         {
           "tipe": "rumus",
@@ -1435,7 +1817,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Hukum Gay-Lussac (Persamaan 1.4) melengkapi ketiganya. Untuk gas bermassa tetap, keempat hubungan dapat dipadukan menjadi satu persamaan."
+          "isi": "Hukum Gay-Lussac (Persamaan 1.4) melengkapi ketiganya. Untuk gas bermassa tetap, keempat hubungan dapat dipadukan menjadi satu persamaan.",
+          "subjudul": "Persamaan umum gas"
         },
         {
           "tipe": "rumus",
@@ -1450,7 +1833,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Gas nyata tidak selalu berperilaku sesuai model gas ideal. Pada tekanan tinggi atau suhu rendah, perilaku gas nyata menyimpang dari prediksi hukum gas ideal. Penyimpangan makin besar ketika gas mendekati titik pencairannya."
+          "isi": "**Gas nyata** tidak selalu berperilaku sesuai model gas ideal. Pada tekanan tinggi atau suhu rendah, perilaku gas nyata menyimpang dari prediksi hukum gas ideal. Penyimpangan makin besar ketika gas mendekati titik pencairannya.",
+          "subjudul": "Gas ideal dan gas nyata"
         },
         {
           "tipe": "tabel",
@@ -1509,7 +1893,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kebanyakan kaleng aerosol memakai propelan gas cair, misalnya isobutana. Di dalam kaleng ada cairan propelan dan uapnya. Tekanan kaleng sama dengan tekanan uap jenuh propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac."
+          "isi": "Kebanyakan kaleng aerosol memakai **propelan** gas cair, misalnya isobutana. Di dalam kaleng ada cairan propelan dan uapnya. Tekanan kaleng sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
+          "subjudul": "Propelan di dalam kaleng aerosol"
         },
         {
           "tipe": "tabel",
@@ -1750,6 +2135,93 @@
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
+          "id": "kuis-1-11",
+          "pertanyaan": "Termometer A dicelupkan ke air dalam gelas 1 dan menunjukkan 40 °C. Termometer yang sama kemudian dicelupkan ke air dalam gelas 2 dan juga menunjukkan 40 °C. Kesimpulan yang tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Air dalam kedua gelas memiliki energi dalam yang sama"
+            },
+            {
+              "id": "b",
+              "teks": "Air dalam kedua gelas memiliki massa yang sama"
+            },
+            {
+              "id": "c",
+              "teks": "Termometer tidak dapat dipakai untuk membandingkan kedua gelas"
+            },
+            {
+              "id": "d",
+              "teks": "Air dalam kedua gelas berada dalam kesetimbangan termal satu sama lain"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Termometer berperan sebagai benda ketiga. Menurut Hukum Ke-Nol, kedua gelas setimbang termal karena masing-masing setimbang termal dengan termometer. Energi dalam bergantung juga pada banyaknya air, sehingga belum tentu sama.",
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-1-12",
+          "pertanyaan": "Gas di dalam tabung baja tertutup rapat dipanaskan. Termasuk jenis sistem apakah gas tersebut?",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Terbuka, karena menerima kalor"
+            },
+            {
+              "id": "b",
+              "teks": "Terisolasi, karena tabungnya tertutup"
+            },
+            {
+              "id": "c",
+              "teks": "Tertutup, karena tidak bertukar massa tetapi bertukar energi"
+            },
+            {
+              "id": "d",
+              "teks": "Tidak dapat ditentukan"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Tidak ada zat yang keluar atau masuk, tetapi kalor masuk ke gas. Sistem yang hanya mempertukarkan energi disebut sistem tertutup.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-1-13",
+          "pertanyaan": "Sebuah sistem dibagi dua sama besar. Tekanan, suhu, dan massa jenis tidak berubah, sedangkan volume, massa, dan jumlah mol menjadi setengah. Kesimpulan umum yang tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Semua besaran keadaan bergantung pada ukuran sistem"
+            },
+            {
+              "id": "b",
+              "teks": "Besaran yang bersatuan kilogram selalu intensif"
+            },
+            {
+              "id": "c",
+              "teks": "Tekanan adalah besaran ekstensif"
+            },
+            {
+              "id": "d",
+              "teks": "Besaran intensif tidak bergantung pada banyaknya zat, sedangkan besaran ekstensif sebanding dengan banyaknya zat"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Pola dari pembagian sistem menunjukkan dua kelompok: yang tetap (intensif) dan yang ikut terbagi (ekstensif).",
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
           "id": "kuis-1-2",
           "pertanyaan": "Seorang teman berkata, \"Ban nitrogen tidak bertambah tekanannya ketika panas.\" Argumen yang paling tepat untuk menanggapinya adalah ...",
           "opsi": [
@@ -1813,11 +2285,11 @@
           "opsi": [
             {
               "id": "a",
-              "teks": "Tekanan sebanding dengan volume"
+              "teks": "Hasil kali tekanan dan volume tetap, sehingga tekanan berbanding terbalik dengan volume"
             },
             {
               "id": "b",
-              "teks": "Hasil kali tekanan dan volume tetap, sehingga tekanan berbanding terbalik dengan volume"
+              "teks": "Tekanan sebanding dengan volume"
             },
             {
               "id": "c",
@@ -1828,7 +2300,7 @@
               "teks": "Tekanan tidak bergantung pada volume"
             }
           ],
-          "kunci": "b",
+          "kunci": "a",
           "pembahasan": "Hasil kali p × V pada keempat data sama, yaitu 600 kPa·L. Pola ini adalah Hukum Boyle (Persamaan 1.7).",
           "indikatorVariabel": [
             "BK4"
@@ -1875,18 +2347,18 @@
             },
             {
               "id": "b",
-              "teks": "Label informasi ban pada kendaraan atau buku manual pemilik dari pabrikan kendaraan"
-            },
-            {
-              "id": "c",
               "teks": "Komentar terbanyak di forum otomotif"
             },
             {
-              "id": "d",
+              "id": "c",
               "teks": "Perkiraan petugas SPBU"
+            },
+            {
+              "id": "d",
+              "teks": "Label informasi ban pada kendaraan atau buku manual pemilik dari pabrikan kendaraan"
             }
           ],
-          "kunci": "b",
+          "kunci": "d",
           "pembahasan": "Menurut NHTSA, tekanan anjuran ditentukan pabrikan kendaraan dan tercantum pada label informasi ban atau buku manual. Angka di dinding ban adalah tekanan maksimum, bukan tekanan anjuran.",
           "indikatorVariabel": [
             "LI3"
@@ -1919,35 +2391,6 @@
           "pembahasan": "Selisih tinggi $\\Delta h = 2 \\times 0{,}28 = 0{,}56$ m (Persamaan 1.6), sehingga $\\Delta p = 1100 \\times 9{,}8 \\times 0{,}56 \\approx 6{,}0$ kPa (Persamaan 1.5). Tekanan mutlak tabung saat lampu menyala 107 kPa. Persamaan 1.4 memberi $T_2 = 300 \\times 107/101 \\approx 318$ K, yaitu sekitar 45 °C. Pilihan a muncul jika perbandingan memakai suhu Celsius, pilihan b muncul jika Δh dianggap sama dengan x, dan pilihan d muncul jika 318 K tidak diubah kembali ke Celsius.",
           "indikatorVariabel": [
             "LI5"
-          ]
-        },
-        {
-          "tipe": "kuis",
-          "jenisPenilaian": "formatif",
-          "id": "kuis-1-8",
-          "pertanyaan": "Seorang petugas mengusulkan membuang sebagian udara dari kontainer agar tekanan di dalam kaleng aerosol turun. Tanggapan yang paling tepat adalah ...",
-          "opsi": [
-            {
-              "id": "a",
-              "teks": "Tepat, karena tekanan kaleng sama dengan tekanan udara kontainer"
-            },
-            {
-              "id": "b",
-              "teks": "Kurang tepat, karena V dan n gas di dalam kaleng tetap sehingga tekanannya hanya turun jika suhunya turun; tekanan luar yang lebih rendah justru memperbesar selisih tekanan pada dinding kaleng"
-            },
-            {
-              "id": "c",
-              "teks": "Tepat, karena udara yang dibuang ikut mengurangi jumlah mol gas di dalam kaleng"
-            },
-            {
-              "id": "d",
-              "teks": "Kurang tepat, karena tekanan kaleng tidak bergantung pada suhu"
-            }
-          ],
-          "kunci": "b",
-          "pembahasan": "Kaleng tertutup rapat, jadi jumlah mol dan volumenya tetap. Menurut Persamaan 1.2, tekanannya hanya dapat diturunkan dengan menurunkan suhu, misalnya dengan peneduh, cat reflektif, atau ventilasi. Dinding kaleng menahan selisih tekanan dalam dan luar, sehingga menurunkan tekanan luar justru memperbesar beban pada dinding kaleng.",
-          "indikatorVariabel": [
-            "BK2"
           ]
         },
         {
@@ -2012,23 +2455,35 @@
     }
   ],
   "rangkuman": {
-    "judul": "Rangkuman KB 1: Gas Ideal",
+    "judul": "Rangkuman KB 1: Sistem Termodinamika dan Gas Ideal",
     "tampilSetelah": "lkpd-1-11",
     "poin": [
       {
         "tp": "1.1",
-        "teks": "Sifat makroskopis gas (tekanan, volume, suhu, jumlah zat) dapat diukur langsung. Sifat mikroskopis berkaitan dengan gerak dan tumbukan molekul. Tekanan gas berasal dari tumbukan molekul pada dinding wadah. Energi kinetik rata-rata molekul sebanding dengan suhu mutlak (Persamaan 1.1)."
+        "teks": "Dua benda yang bersentuhan mencapai kesetimbangan termal ketika suhunya sama. Hukum Ke-Nol: jika A dan B masing-masing setimbang termal dengan C, maka A dan B setimbang termal. Termometer berperan sebagai benda C, dan baru menunjukkan suhu benda setelah keduanya setimbang termal."
       },
       {
         "tp": "1.2",
-        "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.10)."
+        "teks": "Sistem terbuka mempertukarkan massa dan energi dengan lingkungan. Sistem tertutup hanya mempertukarkan energi. Sistem terisolasi tidak mempertukarkan keduanya dan hanya dapat didekati dalam praktik."
       },
       {
         "tp": "1.3",
-        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Prinsip ini dipakai untuk merancang indikator tekanan pada tabung acuan tertutup, yang menyala ketika selisih tekanan mendorong air garam di selang-U sampai menyentuh kawat, yaitu saat Δp = ρgΔh (Persamaan 1.5). Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
+        "teks": "Sifat intensif tidak bergantung pada banyaknya zat, misalnya tekanan, suhu, dan massa jenis. Sifat ekstensif sebanding dengan banyaknya zat, misalnya massa, volume, dan jumlah mol. Uji membagi sistem menjadi dua dapat dipakai untuk membedakan keduanya."
       },
       {
         "tp": "1.4",
+        "teks": "Sifat makroskopis gas (tekanan, volume, suhu, jumlah zat) dapat diukur langsung. Sifat mikroskopis berkaitan dengan gerak dan tumbukan molekul. Tekanan gas berasal dari tumbukan molekul pada dinding wadah. Energi kinetik rata-rata molekul sebanding dengan suhu mutlak (Persamaan 1.1)."
+      },
+      {
+        "tp": "1.5",
+        "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.10)."
+      },
+      {
+        "tp": "1.6",
+        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Prinsip ini dipakai untuk merancang indikator tekanan pada tabung acuan tertutup, yang menyala ketika selisih tekanan mendorong air garam di selang-U sampai menyentuh kawat, yaitu saat Δp = ρgΔh (Persamaan 1.5). Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
+      },
+      {
+        "tp": "1.7",
         "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.11). Propelan gas cair di dalam kaleng aerosol adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
       }
     ],
@@ -2040,9 +2495,45 @@
       "1.5",
       "1.10"
     ],
-    "berikutnya": "KB 2 memandang gas sebagai sebuah sistem yang bertukar massa dan energi dengan lingkungannya."
+    "berikutnya": "KB 2 membahas proses yang dialami gas pada diagram p-V dan Hukum Pertama Termodinamika, yang menghubungkan kalor, usaha, dan energi dalam."
   },
   "glosarium": [
+    {
+      "istilah": "Kesetimbangan termal",
+      "arti": "Keadaan dua benda bersentuhan yang suhunya sama sehingga tidak ada lagi aliran energi termal bersih"
+    },
+    {
+      "istilah": "Hukum Ke-Nol",
+      "arti": "Jika A dan B masing-masing setimbang termal dengan C, maka A dan B setimbang termal"
+    },
+    {
+      "istilah": "Sistem",
+      "arti": "Bagian alam yang sedang dikaji dan dipandang sebagai satu kesatuan"
+    },
+    {
+      "istilah": "Lingkungan",
+      "arti": "Segala sesuatu di luar sistem yang dapat bertukar massa atau energi dengan sistem"
+    },
+    {
+      "istilah": "Sistem terbuka",
+      "arti": "Sistem yang dapat mempertukarkan massa dan energi dengan lingkungan"
+    },
+    {
+      "istilah": "Sistem tertutup",
+      "arti": "Sistem yang dapat mempertukarkan energi, tetapi tidak mempertukarkan massa"
+    },
+    {
+      "istilah": "Sistem terisolasi",
+      "arti": "Sistem yang tidak mempertukarkan massa maupun energi; hanya dapat didekati dalam praktik"
+    },
+    {
+      "istilah": "Sifat intensif",
+      "arti": "Sifat yang tidak bergantung pada banyaknya zat, misalnya tekanan, suhu, dan massa jenis"
+    },
+    {
+      "istilah": "Sifat ekstensif",
+      "arti": "Sifat yang sebanding dengan banyaknya zat, misalnya massa, volume, dan jumlah mol"
+    },
     {
       "istilah": "Gas ideal",
       "arti": "Model gas yang molekulnya dianggap tidak bervolume dan tidak saling berinteraksi kecuali saat bertumbukan"
@@ -2089,20 +2580,20 @@
     }
   ],
   "referensi": [
+    "Asariotis, R., Monioudi, I. N., Mohos Naray, V., Velegrakis, A. F., Vousdoukas, M. I., Mentaschi, L., & Feyen, L. (2024). Climate change and seaports: Hazards, impacts and policies and legislation for adaptation. Anthropocene Coasts, 7, Article 14. https://doi.org/10.1007/s44218-024-00047-9",
+    "Auto2000. (2020, 24 Maret). Ketahui kelebihan isi ban dengan nitrogen. https://auto2000.co.id/berita-dan-tips/ketahui-kelebihan-isi-ban-dengan-nitrogen",
+    "Council of the European Communities. (1975). Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers. Official Journal of the European Communities, L 147, 40–47. https://www.legislation.gov.uk/eudr/1975/324",
+    "Das, T. R., Reed, C. O., Jr., & Eubank, P. T. (1973). PVT surface and thermodynamic properties of isobutane. Journal of Chemical and Engineering Data, 18(3), 253–262. https://doi.org/10.1021/je60058a001",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
+    "Montoya, R. (2018, 19 Desember). Should you fill your car's tires with nitrogen? Edmunds. https://www.edmunds.com/car-buying/should-you-fill-your-cars-tires-with-nitrogen.html",
+    "National Highway Traffic Safety Administration. (t.t.). Tire safety: Everything rides on it. https://www.nhtsa.gov/document/tire-safety-everything-rides-it",
+    "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Fisika-BS-KLS-XI.pdf",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
-    "Urone, P. P., & Hinrichs, R. (2022). College physics 2e. OpenStax. https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
-    "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley.",
-    "Auto2000. (2020, 24 Maret). Ketahui kelebihan isi ban dengan nitrogen. https://auto2000.co.id/berita-dan-tips/ketahui-kelebihan-isi-ban-dengan-nitrogen",
-    "Montoya, R. (2018, 19 Desember). Should you fill your car's tires with nitrogen? Edmunds. https://www.edmunds.com/car-buying/should-you-fill-your-cars-tires-with-nitrogen.html",
-    "National Highway Traffic Safety Administration. (t.t.). Tire safety: Everything rides on it. https://www.nhtsa.gov/document/tire-safety-everything-rides-it",
-    "Council of the European Communities. (1975). Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers. Official Journal of the European Communities, L 147, 40–47. https://www.legislation.gov.uk/eudr/1975/324",
-    "Das, T. R., Reed, C. O., Jr., & Eubank, P. T. (1973). PVT surface and thermodynamic properties of isobutane. Journal of Chemical and Engineering Data, 18(3), 253–262. https://doi.org/10.1021/je60058a001",
-    "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
     "Transport Information Service, German Insurance Association. (t.t.). Climate. https://www.tis-gdv.de/?p=10745",
-    "Asariotis, R., Monioudi, I. N., Mohos Naray, V., Velegrakis, A. F., Vousdoukas, M. I., Mentaschi, L., & Feyen, L. (2024). Climate change and seaports: Hazards, impacts and policies and legislation for adaptation. Anthropocene Coasts, 7, Article 14. https://doi.org/10.1007/s44218-024-00047-9"
+    "Urone, P. P., & Hinrichs, R. (2022). College physics 2e. OpenStax. https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
+    "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ]
 }

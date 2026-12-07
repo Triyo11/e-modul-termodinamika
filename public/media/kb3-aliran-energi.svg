@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="Literata, Georgia, serif"><defs>
+<marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FDBA8C"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#93C5FD"/></marker>
+<marker id="w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#86EFAC"/></marker>
+</defs>
+<rect width="480" height="300" fill="#161616"/>
+<!-- mesin kalor -->
+<rect x="40" y="20" width="160" height="40" rx="10" fill="#FDBA8C" opacity=".9"/><text x="120.0" y="45.0" fill="#0A0A0A" font-size="13.5" font-weight="700" text-anchor="middle">Reservoir panas T_H</text>
+<circle cx="120" cy="150" r="34" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/><text x="120" y="147" fill="#FFF8EC" font-size="12" font-weight="700" text-anchor="middle">Mesin</text><text x="120" y="162" fill="#FFF8EC" font-size="12" font-weight="700" text-anchor="middle">kalor</text>
+<rect x="40" y="240" width="160" height="40" rx="10" fill="#93C5FD" opacity=".9"/><text x="120.0" y="265.0" fill="#0A0A0A" font-size="13.5" font-weight="700" text-anchor="middle">Reservoir dingin T_C</text>
+<line x1="120" y1="62" x2="120" y2="112" stroke="#FDBA8C" stroke-width="4" marker-end="url(#h)"/><text x="130" y="92" fill="#FDBA8C" font-size="13">Q_H</text>
+<line x1="120" y1="186" x2="120" y2="236" stroke="#93C5FD" stroke-width="3" marker-end="url(#c)"/><text x="130" y="216" fill="#93C5FD" font-size="13">Q_C</text>
+<line x1="156" y1="150" x2="206" y2="150" stroke="#86EFAC" stroke-width="3" marker-end="url(#w)"/><text x="170" y="142" fill="#86EFAC" font-size="13">W</text>
+<!-- mesin pendingin -->
+<rect x="280" y="20" width="160" height="40" rx="10" fill="#FDBA8C" opacity=".9"/><text x="360.0" y="45.0" fill="#0A0A0A" font-size="13.5" font-weight="700" text-anchor="middle">Reservoir panas T_H</text>
+<circle cx="360" cy="150" r="34" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/><text x="360" y="147" fill="#FFF8EC" font-size="12" font-weight="700" text-anchor="middle">Mesin</text><text x="360" y="162" fill="#FFF8EC" font-size="12" font-weight="700" text-anchor="middle">pendingin</text>
+<rect x="280" y="240" width="160" height="40" rx="10" fill="#93C5FD" opacity=".9"/><text x="360.0" y="265.0" fill="#0A0A0A" font-size="13.5" font-weight="700" text-anchor="middle">Reservoir dingin T_C</text>
+<line x1="360" y1="114" x2="360" y2="64" stroke="#FDBA8C" stroke-width="4" marker-end="url(#h)"/><text x="370" y="92" fill="#FDBA8C" font-size="13">Q_H</text>
+<line x1="360" y1="236" x2="360" y2="190" stroke="#93C5FD" stroke-width="3" marker-end="url(#c)"/><text x="370" y="216" fill="#93C5FD" font-size="13">Q_C</text>
+<line x1="270" y1="150" x2="322" y2="150" stroke="#86EFAC" stroke-width="3" marker-end="url(#w)"/><text x="284" y="142" fill="#86EFAC" font-size="13">W</text>
+<line x1="240" y1="10" x2="240" y2="290" stroke="#444" stroke-width="1.5" stroke-dasharray="5 5"/>
+</svg>

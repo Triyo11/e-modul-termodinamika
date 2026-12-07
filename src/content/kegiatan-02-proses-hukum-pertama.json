@@ -1,0 +1,1961 @@
+{
+  "id": "kegiatan-02-proses-hukum-pertama",
+  "versi": "5.0",
+  "skema": "stem-ctl-2.0",
+  "revisiTerakhir": "2026-12-07",
+  "statusValidasi": "draf-sebelum-validasi-ahli",
+  "kb": 2,
+  "judul": "Proses Termodinamika dan Hukum Pertama",
+  "subJudul": "Bagaimana panas dari tungku dapat memompa air ke tandon tanpa listrik?",
+  "bab": "Termodinamika",
+  "model": "STEM-CTL",
+  "fase": "F",
+  "kelas": "XI",
+  "alokasiWaktu": null,
+  "prasyarat": [
+    "Sistem, suhu, dan gas ideal (KB 1)",
+    "Tekanan hidrostatis",
+    "Usaha dan energi"
+  ],
+  "tujuanPembelajaran": [
+    {
+      "kode": "2.1",
+      "teks": "Menafsirkan diagram p-V untuk menentukan keadaan, arah proses, dan usaha sebagai luas di bawah lintasan",
+      "kajianTeori": [
+        "3.a"
+      ]
+    },
+    {
+      "kode": "2.2",
+      "teks": "Menjelaskan energi dalam sebagai fungsi keadaan, serta kalor dan usaha sebagai besaran proses beserta konvensi tandanya",
+      "kajianTeori": [
+        "2.a",
+        "2.b"
+      ]
+    },
+    {
+      "kode": "2.3",
+      "teks": "Menerapkan Hukum Pertama (ΔU = Q − W) untuk menganalisis kalor, usaha, dan energi dalam serta merancang pompa air bertenaga udara panas",
+      "kajianTeori": [
+        "4.b"
+      ]
+    },
+    {
+      "kode": "2.4",
+      "teks": "Menghitung usaha oleh gas pada proses bertekanan tetap dan proses isotermal",
+      "kajianTeori": [
+        "3.b"
+      ]
+    },
+    {
+      "kode": "2.5",
+      "teks": "Membandingkan proses isobarik, isokhorik, isotermal, dan adiabatik berdasarkan besaran tetap, bentuk lintasan, dan Hukum Pertama",
+      "kajianTeori": [
+        "3.c",
+        "Tabel 2.3"
+      ]
+    }
+  ],
+  "fenomena": [
+    "Pompa air bertenaga udara panas untuk kebun (skenario rekaan)",
+    "Peragaan mesin spuit pengangkat beban"
+  ],
+  "simulasiUtama": [
+    "Widget simulasi partikel gas (buatan sendiri)",
+    "Widget diagram p-V (buatan sendiri)"
+  ],
+  "rangkuman": {
+    "judul": "Rangkuman KB 2: Proses Termodinamika dan Hukum Pertama",
+    "tampilSetelah": "lkpd-2-13",
+    "poin": [
+      {
+        "tp": "2.1",
+        "teks": "Setiap titik pada diagram p-V mewakili satu keadaan setimbang, dan arah panah menunjukkan arah proses. Usaha oleh gas sama dengan luas daerah di bawah lintasan. Usaha bersih satu siklus sama dengan luas yang dikelilingi lintasan."
+      },
+      {
+        "tp": "2.2",
+        "teks": "Energi dalam adalah energi acak seluruh molekul sistem dan hanya bergantung pada keadaan. Energi dalam gas ideal monoatomik U = 3/2 nRT (Persamaan 2.1); untuk udara yang diatomik sekitar 5/2 nRT. Kalor dan usaha adalah cara energi berpindah dan bergantung pada lintasan. Q positif saat kalor masuk; W positif saat gas melakukan usaha."
+      },
+      {
+        "tp": "2.3",
+        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pemanasan udara bertekanan tetap, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara, dan bagian yang mengangkat air lebih kecil lagi. Kalor total untuk mengisi tandon hampir tidak bergantung pada ukuran tabung, karena volume air total yang harus didorong sama."
+      },
+      {
+        "tp": "2.4",
+        "teks": "Usaha pada tekanan tetap adalah W = pΔV (Persamaan 2.4). Usaha gas ideal pada suhu tetap adalah W = nRT ln(V₂/V₁) (Persamaan 2.5). Usaha positif saat gas memuai dan negatif saat gas dimampatkan."
+      },
+      {
+        "tp": "2.5",
+        "teks": "Isobarik berlangsung pada tekanan tetap. Isokhorik berlangsung pada volume tetap sehingga W = 0 dan Q = ΔU. Isotermal berlangsung pada suhu tetap sehingga ΔU = 0 dan Q = W. Adiabatik berlangsung tanpa pertukaran kalor sehingga W = −ΔU dan memenuhi pV^γ = konstan (Persamaan 2.6)."
+      }
+    ],
+    "literasiInformasi": "Klaim mesin energi gratis Orbo dapat diuji dengan Hukum Pertama: alat yang bekerja dalam siklus tidak dapat menghasilkan usaha tanpa menerima energi. Putusan 22 ahli yang dikutip blog sains lebih kuat daripada pameran alat, walaupun penulis blog bukan fisikawan. Catatan museum tentang mesin udara panas dapat dipakai sebagai bukti sejarah, sedangkan klaim bahwa hampir semua panas menjadi tenaga pompa bertentangan dengan perhitungan Hukum Pertama.",
+    "rumusKunci": [
+      "2.1",
+      "2.2",
+      "2.4",
+      "2.5",
+      "2.6"
+    ],
+    "berikutnya": "KB 3 membahas Hukum Kedua, yang menjelaskan mengapa sebuah mesin kalor tidak pernah dapat mengubah seluruh kalor menjadi usaha, serta penerapannya pada mesin kalor dan mesin pendingin."
+  },
+  "glosarium": [
+    {
+      "istilah": "Diagram p-V",
+      "arti": "Grafik tekanan terhadap volume yang menggambarkan keadaan dan proses gas"
+    },
+    {
+      "istilah": "Isoterm",
+      "arti": "Kurva pada diagram p-V untuk gas bersuhu tetap"
+    },
+    {
+      "istilah": "Siklus",
+      "arti": "Rangkaian proses yang membawa sistem kembali ke keadaan awal; berupa lintasan tertutup pada diagram p-V"
+    },
+    {
+      "istilah": "Isobarik",
+      "arti": "Proses pada tekanan tetap"
+    },
+    {
+      "istilah": "Isokhorik",
+      "arti": "Proses pada volume tetap; disebut juga isovolumetrik"
+    },
+    {
+      "istilah": "Isotermal",
+      "arti": "Proses pada suhu tetap"
+    },
+    {
+      "istilah": "Adiabatik",
+      "arti": "Proses tanpa pertukaran kalor antara sistem dan lingkungan"
+    },
+    {
+      "istilah": "Tetapan Laplace",
+      "arti": "Perbandingan kapasitas kalor molar pada tekanan tetap dan pada volume tetap, dilambangkan γ"
+    },
+    {
+      "istilah": "Energi dalam",
+      "arti": "Jumlah energi kinetik dan energi potensial acak seluruh molekul sistem"
+    },
+    {
+      "istilah": "Fungsi keadaan",
+      "arti": "Besaran yang nilainya hanya bergantung pada keadaan sistem, bukan pada proses yang ditempuh"
+    },
+    {
+      "istilah": "Hukum Pertama",
+      "arti": "Perubahan energi dalam sama dengan kalor yang diserap dikurangi usaha yang dilakukan sistem"
+    },
+    {
+      "istilah": "Kalor",
+      "arti": "Energi yang berpindah karena perbedaan suhu"
+    },
+    {
+      "istilah": "Usaha",
+      "arti": "Energi yang berpindah ketika sistem mendorong atau didorong, misalnya saat gas mendorong piston"
+    },
+    {
+      "istilah": "Katup searah",
+      "arti": "Katup yang hanya membiarkan fluida mengalir ke satu arah"
+    }
+  ],
+  "referensi": [
+    "Boran, M. (2009, 15 Desember). Steorn's free energy device goes on display. Silicon Republic. https://www.siliconrepublic.com/?p=441623",
+    "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
+    "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
+    "Ingenium. (t.t.). Engine, hot air (Artifact no. 1977.0612.001). Ingenium – Canada's Museums of Science and Innovation. https://collections.ingeniumcanada.org/en/id/1977.0612.001",
+    "Novella, S. (2009, 29 Juni). The jury is in for Steorn – No free energy. NeuroLogica Blog. https://theness.com/neurologicablog/the-jury-is-in-for-steorn-no-free-energy/",
+    "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Fisika-BS-KLS-XI.pdf",
+    "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
+    "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
+    "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
+  ],
+  "catatanPengembang": [
+    "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 2 baru 'Proses Termodinamika dan Hukum Pertama' menggabungkan KB 3 lama (diagram p-V, usaha, empat proses), energi dalam dan kesepakatan tanda dari KB 2 lama l5, serta Hukum Pertama dan klaim energi gratis dari KB 4 lama. Orientasi masalah baru: pompa air bertenaga udara panas (Kelompok Tani Sumber Rejeki, rekaan) dengan peragaan mesin spuit (claude/kb2-prototipe-mesin-spuit.md). Angka skenario dipakai sesuai draf (tandon 200 L setinggi 2 m, 80 °C/30 °C, tabung maks 20 L, sambungan 20 kPa) atas persetujuan pengguna 7 Des 2026; akan diperbarui setelah data uji pengguna ada.",
+    "Kunci rancangan dihitung dengan model sederhana isobarik (ΔV = V(T₂/T₁ − 1)), bukan model lengkap di catatan prototipe (ΔV = V(1 − T₁/T₂)). Untuk tabung 20 L, 30 → 80 °C: ΔV ≈ 3,30 L, 61 pemanasan untuk 200 L, W = pΔV ≈ 399 J, Q = 7/2 pΔV ≈ 1,40 kJ, usaha angkat ≈ 65 J (≈ 4,6%). Kalor total untuk 200 L ≈ 3,5 × 121 × 200 J ≈ 84,7 kJ, tidak bergantung pada ukuran tabung.",
+    "Fakta mesin udara panas untuk memompa air: Ingenium artifact 1977.0612.001 (dicek 7 Des 2026). Klaim kabut botol soda (KB 3 lama), orientasi tabung udara pemadam, dan rancangan indikator pengisian panas tidak dipakai lagi. Kuis 12 soal: kuis-2-1 baru (BK1), sisanya dari kuis-4-2, 3-3, 4-3, 3-4, 2-5, 3-5, 3-6, 4-6, 3-7, 3-9, 3-10."
+  ],
+  "layar": [
+    {
+      "id": "l1",
+      "judul": "Pompa air bertenaga udara panas",
+      "tahap": "konstruktivisme",
+      "stem": [
+        "S"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK1"
+        ],
+        "li": [
+          "LI1"
+        ]
+      },
+      "peranGuru": "Menyajikan masalah kontekstual dan peragaan mesin spuit, lalu memancing dugaan awal murid.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menegaskan bahwa Kelompok Tani Sumber Rejeki dan permintaannya adalah skenario rekaan, sedangkan pompa air bertenaga udara panas pada masa lalu adalah fakta bersumber (koleksi museum Ingenium).",
+          "Memperagakan mesin spuit: labu berisi udara direndam di air yang dipanaskan pembakar spiritus, lalu piston spuit yang diberi beban terangkat. Setelah itu labu dipindahkan ke air dingin.",
+          "Meminta murid mencatat pengamatan ({lkpd-2-1}) dan dugaan awal ({lkpd-2-2}) tanpa langsung dikoreksi.",
+          "Menyampaikan tantangan rancangan pompa air. Tantangan ini dikerjakan kelompok di tahap Perancangan Solusi.",
+          "Membimbing murid merumuskan pertanyaan masalah ({lkpd-2-3}) dan daftar informasi yang dibutuhkan ({lkpd-2-4})."
+        ],
+        "pertanyaanPemantik": [
+          "Dari mana energi untuk mengangkat beban berasal?",
+          "Apa yang berubah pada udara di dalam labu: suhunya, tekanannya, atau volumenya?"
+        ],
+        "antisipasi": [
+          "Murid mengira udara panas \"lebih ringan\" sehingga mengangkat piston. Arahkan ke pemuaian udara di dalam sistem tertutup yang mendorong piston."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Kebun tanpa listrik",
+          "isi": "Misalkan Kelompok Tani Sumber Rejeki mengelola kebun yang jauh dari jaringan listrik. Air sungai harus dinaikkan ke sebuah tandon berisi 200 liter yang dipasang setinggi 2 meter, agar dapat dialirkan untuk menyiram tanaman. Bahan bakar yang tersedia hanya ranting kering dari kebun, yang dibakar di sebuah tungku. Mereka ingin tahu apakah panas dari tungku itu dapat dipakai untuk memompa air tanpa listrik."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Mesin udara panas",
+          "isi": "Gagasan ini bukan hal baru. Lebih dari seratus tahun lalu, **mesin udara panas** dipakai untuk memompa air. Udara di dalam mesin dipanaskan dari luar sehingga memuai dan mendorong piston, lalu didinginkan kembali. Perubahan tekanan akibat pemanasan dan pendinginan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb2-pompa-udara-panas.svg",
+          "alt": "Skema pompa air bertenaga udara panas: tungku memanaskan tabung udara, udara yang memuai mendorong air sungai melalui pipa dan katup searah ke tandon setinggi 2 meter",
+          "rasio": "480/330",
+          "caption": "Gagasan pompa air bertenaga udara panas untuk kebun (skenario rekaan).",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Peragaan dari gurumu",
+          "isi": "Sekarang perhatikan peragaan gurumu. Sebuah labu kaca berisi udara disambung dengan selang ke sebuah spuit besar yang berdiri tegak. Di atas piston spuit diletakkan beban. Labu lalu direndam di air yang dipanaskan dengan pembakar spiritus, kemudian dipindahkan ke air dingin. Amati apa yang terjadi pada piston dan beban, dan pikirkan dari mana energi untuk mengangkat beban berasal."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb2-mesin-spuit.svg",
+          "alt": "Peragaan mesin spuit: labu berisi udara di dalam rendaman air yang dipanaskan pembakar spiritus, disambung selang ke spuit tegak yang pistonnya membawa beban",
+          "rasio": "480/330",
+          "caption": "Peragaan mesin spuit pengangkat beban.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Catat pengamatanmu dari peragaan. Apa yang terjadi pada piston dan beban ketika labu dipanaskan? Apa yang terjadi ketika labu dipindahkan ke air dingin?",
+          "petunjuk": "Tuliskan yang kamu lihat dulu, belum penjelasannya.",
+          "indikatorVariabel": [
+            "BK1"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Apa dugaan awalmu: dari mana energi untuk mengangkat beban berasal? Apakah semua panas dari pembakar berubah menjadi energi untuk mengangkat beban?",
+          "petunjuk": "Tidak ada jawaban salah di tahap ini.",
+          "indikatorVariabel": [
+            "BK1"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Tantangan untuk kelompokmu",
+          "isi": "Tantangan untuk kelompokmu: misalkan kelompok tani itu meminta bantuan kelompokmu merancang pompa air bertenaga udara panas dari gagasan peragaan tadi. Pompa harus dapat mengisi tandon 200 liter setinggi 2 meter. Kelompokmu perlu memperkirakan berapa liter air terangkat setiap kali udara dipanaskan, berapa kali pemanasan yang dibutuhkan, dan berapa kalor yang dibutuhkan. Tantangan ini akan kamu kerjakan bersama kelompok di tahap Perancangan Solusi."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-3",
+          "format": "teks-panjang",
+          "pertanyaan": "Rumuskan satu pertanyaan masalah tentang hubungan pemanasan udara dengan volume, tekanan, atau usaha yang dihasilkannya.",
+          "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
+          "indikatorVariabel": [
+            "BK1"
+          ]
+        },
+        {
+          "tipe": "kebutuhan-informasi",
+          "id": "lkpd-2-4",
+          "pertanyaan": "Apa yang perlu kamu ketahui untuk menjawab pertanyaan masalah tadi?",
+          "petunjuk": "Tuliskan minimal tiga informasi beserta perkiraan sumbernya.",
+          "kolom": [
+            "Informasi yang saya butuhkan",
+            "Perkiraan sumbernya"
+          ],
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "judul": "Menggambar proses pada diagram p-V",
+      "tahap": "inkuiri",
+      "stem": [
+        "S",
+        "T"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing pembacaan diagram p-V, arah lintasan, dan strategi penelusuran sumber.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menjelaskan bahwa setiap titik pada diagram p-V mewakili satu keadaan setimbang.",
+          "Menayangkan video fire syringe dan meminta murid membandingkannya dengan pemampatan cepat di simulasi.",
+          "Meminta murid mengamati suhu gas saat wadah dimampatkan dan dimuaikan cepat di simulasi ({lkpd-2-7}).",
+          "Mencontohkan pemakaian widget diagram p-V mode jelajah, lalu meminta murid menalar usaha pada volume tetap ({lkpd-2-8}).",
+          "Meminta murid menentukan strategi penelusuran sebelum membuka tautan ({lkpd-2-9})."
+        ],
+        "pertanyaanPemantik": [
+          "Apa arti luas di bawah lintasan?",
+          "Mengapa lintasan isokhorik tidak punya luas?"
+        ],
+        "antisipasi": [
+          "Murid membaca sumbu terbalik (V terhadap p). Tunjukkan label sumbu sebelum murid menggambar."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Diagram p-V",
+          "isi": "**Diagram p-V** adalah grafik tekanan terhadap volume. Setiap titik pada diagram mewakili satu keadaan setimbang. Perubahan keadaan digambarkan sebagai lintasan, dan arah anak panah menunjukkan arah proses."
+        },
+        {
+          "tipe": "simulasi",
+          "widget": "partikel-gas",
+          "judul": "Simulasi partikel gas",
+          "instruksi": [
+            "Atur jumlah partikel dalam wadah dengan slider Jumlah partikel.",
+            "Pilih Tidak ada pada panel Jaga tetap.",
+            "Seret dinding kiri wadah ke kanan untuk memampatkan gas. Catat perubahan suhu dan tekanan.",
+            "Seret dinding kiri ke kiri untuk memuaikan gas. Catat lagi perubahan suhu dan tekanan."
+          ]
+        },
+        {
+          "tipe": "video",
+          "src": null,
+          "youtube": "MnpvQvCTj90",
+          "alt": "Demonstrasi fire syringe: piston pada tabung bening ditekan dengan cepat sehingga udara di dalamnya memanas dan serat kapas di dasar tabung menyala.",
+          "caption": "Fire syringe: udara di dalam tabung dimampatkan dengan sangat cepat sehingga suhunya naik cukup tinggi untuk menyalakan serat kapas, tanpa api atau pemanas.",
+          "sumber": "Arbor Scientific (2009), YouTube"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-7",
+          "format": "teks-panjang",
+          "pertanyaan": "Apa yang terjadi pada suhu gas ketika wadah dimampatkan dengan cepat? Bagaimana ketika wadah dimuaikan dengan cepat? Apakah ada pemanas yang dinyalakan?",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "diagram-pv",
+          "id": "pv-2-jelajah",
+          "mode": "jelajah",
+          "sumbu": {
+            "pMin": 0,
+            "pMax": 400,
+            "VMin": 0,
+            "VMax": 5,
+            "satuanP": "kPa",
+            "satuanV": "L"
+          },
+          "keadaanAwal": {
+            "p": 200,
+            "V": 1
+          },
+          "prosesTersedia": [
+            "isobarik",
+            "isokhorik",
+            "isotermal",
+            "adiabatik"
+          ],
+          "gamma": 1.4,
+          "tampilkanLuas": true,
+          "instruksi": "Mulai dari keadaan awal. Pilih satu proses, lalu seret titik akhirnya. Amati bentuk lintasan, luas daerah di bawahnya, dan perbandingan suhu akhir terhadap suhu awal untuk setiap proses. Bandingkan lintasan isotermal dan adiabatik ketika gas dimampatkan ke volume yang sama."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-8",
+          "format": "teks-panjang",
+          "pertanyaan": "Usaha oleh gas sama dengan luas daerah di bawah lintasan pada diagram p-V. Gunakan pernyataan ini untuk menentukan usaha pada proses yang volumenya tetap. Tuliskan langkah penalaranmu.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-9",
+          "format": "teks-panjang",
+          "pertanyaan": "Kamu perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang diagram p-V dan usaha oleh gas. Sebelum membuka tautan di bawah, tentukan strategi penelusuranmu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang kamu cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan bahwa usaha sama dengan luas di bawah lintasan?",
+          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategimu akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
+          "baris": 5,
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "tautan-sumber",
+          "judul": "Sumber terpercaya untuk penyelidikan ini",
+          "daftar": [
+            {
+              "judul": "Fisika untuk SMA/MA Kelas XI, Bab 7 Termodinamika, subbab Proses-Proses Termodinamika (hlm. 184–187)",
+              "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+              "url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Fisika-BS-KLS-XI.pdf",
+              "kegunaan": "Penjelasan diagram p-V, usaha pada gas ideal, dan empat proses termodinamika",
+              "bahasa": "Indonesia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-hukum1",
+      "judul": "Kalor, usaha, energi dalam, dan Hukum Pertama",
+      "tahap": "inkuiri",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing murid membedakan energi dalam dari kalor dan usaha, lalu menurunkan Hukum Pertama sebagai hukum kekekalan energi.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menjelaskan energi dalam dan Persamaan 2.1, serta perbedaannya untuk udara yang diatomik.",
+          "Menegaskan kesepakatan tanda Q dan W, lalu memeriksa jawaban murid ({lkpd-2-5}).",
+          "Menurunkan Hukum Pertama (Persamaan 2.2) sebagai kekekalan energi, lalu menerapkannya pada mesin spuit ({lkpd-2-6}).",
+          "Membahas bahwa kalor dan usaha bergantung pada lintasan, sedangkan perubahan energi dalam hanya bergantung pada keadaan awal dan akhir."
+        ],
+        "pertanyaanPemantik": [
+          "Saat labu dipanaskan, ke mana saja kalor dari air rendaman pergi?",
+          "Apakah sebuah benda \"mengandung kalor\"?"
+        ],
+        "antisipasi": [
+          "Murid memakai tanda W yang berlawanan karena membaca buku lain. Tegaskan kesepakatan yang dipakai e-modul ini, yaitu W positif saat gas melakukan usaha."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Energi dalam, kalor, dan usaha",
+          "isi": "Pada peragaan, udara di dalam labu menerima energi dari air panas dan memakai sebagian energi itu untuk mendorong piston. Untuk menjelaskannya, kita membedakan tiga besaran. **Energi dalam** ($U$) adalah jumlah energi kinetik dan energi potensial acak seluruh molekul sistem. **Kalor** ($Q$) adalah energi yang berpindah karena perbedaan suhu. **Usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong, misalnya saat gas mendorong piston."
+        },
+        {
+          "tipe": "teks",
+          "isi": "Energi dalam gas ideal monoatomik hanya berupa energi kinetik translasi atom-atomnya, sehingga sebanding dengan suhu mutlaknya."
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "2.1",
+          "tex": "U = \\frac{3}{2} n R T",
+          "keterangan": [
+            {
+              "simbol": "U",
+              "arti": "energi dalam gas ideal monoatomik",
+              "satuan": "J"
+            },
+            {
+              "simbol": "n",
+              "arti": "jumlah mol",
+              "satuan": "mol"
+            },
+            {
+              "simbol": "T",
+              "arti": "suhu mutlak",
+              "satuan": "K"
+            }
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "ingat",
+          "judul": "Energi dalam udara",
+          "isi": "Udara sebagian besar terdiri atas molekul diatomik ($N_2$ dan $O_2$). Molekul diatomik juga dapat berotasi, sehingga pada suhu kamar energi dalam udara sekitar $U = \\tfrac{5}{2} nRT$, bukan $\\tfrac{3}{2} nRT$."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "ingat",
+          "judul": "Kesepakatan tanda kalor dan usaha",
+          "isi": "$Q$ positif ketika kalor masuk ke sistem dan negatif ketika kalor keluar. $W$ positif ketika sistem melakukan usaha pada lingkungan, misalnya saat gas memuai, dan negatif ketika lingkungan melakukan usaha pada sistem. Sebagian buku memakai tanda $W$ yang berlawanan. Periksa selalu kesepakatan yang dipakai sumbermu."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-5",
+          "format": "pilih-kelompok",
+          "pertanyaan": "Tentukan tanda Q dan W untuk setiap peristiwa. Sistemnya adalah gas di dalam silinder berpiston.",
+          "butir": [
+            "Gas dipanaskan dengan api (tanda Q)",
+            "Silinder didinginkan dengan es (tanda Q)",
+            "Gas memuai dan mendorong piston keluar (tanda W)",
+            "Piston ditekan sehingga gas termampatkan (tanda W)"
+          ],
+          "kelompok": [
+            "Positif",
+            "Negatif"
+          ],
+          "kunci": {
+            "Gas dipanaskan dengan api (tanda Q)": "Positif",
+            "Silinder didinginkan dengan es (tanda Q)": "Negatif",
+            "Gas memuai dan mendorong piston keluar (tanda W)": "Positif",
+            "Piston ditekan sehingga gas termampatkan (tanda W)": "Negatif"
+          },
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Hukum Pertama Termodinamika",
+          "isi": "Energi tidak dapat diciptakan atau dimusnahkan. Pada sistem termodinamika, perubahan energi dalam sama dengan kalor yang diserap sistem dikurangi usaha yang dilakukan sistem. Pernyataan ini disebut **Hukum Pertama Termodinamika**."
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "2.2",
+          "tex": "\\Delta U = Q - W",
+          "keterangan": [
+            {
+              "simbol": "\\Delta U",
+              "arti": "perubahan energi dalam sistem",
+              "satuan": "J"
+            },
+            {
+              "simbol": "Q",
+              "arti": "kalor yang diserap sistem (negatif jika dilepas)",
+              "satuan": "J"
+            },
+            {
+              "simbol": "W",
+              "arti": "usaha yang dilakukan sistem (negatif jika usaha dilakukan pada sistem)",
+              "satuan": "J"
+            }
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-6",
+          "format": "teks-panjang",
+          "pertanyaan": "Terapkan Persamaan 2.2 pada peragaan mesin spuit saat labu dipanaskan. Tentukan tanda $Q$, $W$, dan $\\Delta U$ untuk udara di dalam labu dan spuit. Apakah seluruh kalor yang diserap udara berubah menjadi usaha untuk mengangkat beban? Jelaskan.",
+          "petunjuk": "Ingat bahwa suhu udara naik selama dipanaskan.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Kalor dan usaha bergantung pada lintasan",
+          "isi": "Sebuah sistem dapat berpindah dari keadaan awal ke keadaan akhir yang sama melalui banyak proses berbeda. Kalor dan usaha bergantung pada lintasan proses yang ditempuh. Perubahan energi dalam hanya bergantung pada keadaan awal dan keadaan akhir."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "tahukah",
+          "judul": "Tidak ada \"kalor dalam benda\"",
+          "isi": "Karena kalor bergantung pada proses, tidak ada cara yang konsisten untuk menyatakan berapa banyak kalor yang dikandung sebuah benda. Yang dimiliki benda adalah energi dalam. Kalor dan usaha adalah cara energi berpindah."
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "judul": "Pertanyaanmu tentang proses termodinamika dan diagram p-V",
+      "tahap": "bertanya",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI1"
+        ]
+      },
+      "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menjelaskan proses adiabatik secara singkat.",
+          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang pompa air bertenaga udara panas ({tanya-2-1}).",
+          "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-2-2}).",
+          "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
+        ],
+        "pertanyaanPemantik": [
+          "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
+          "Apa yang ingin kamu ketahui lebih lanjut tentang pompa air bertenaga udara panas?"
+        ],
+        "antisipasi": [
+          "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
+          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Proses yang berlangsung tanpa pertukaran kalor disebut **proses adiabatik** ($Q = 0$). Proses ini terjadi bila berlangsung sangat cepat atau di dalam sistem yang terisolasi dengan baik. Usaha yang dilakukan gas pada proses adiabatik sepenuhnya berasal dari penurunan energi dalamnya.",
+          "subjudul": "Proses adiabatik"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Kamu sudah menyelidiki diagram p-V dan Hukum Pertama. Sekarang giliranmu bertanya. Pertanyaan yang baik membantumu dan kelompokmu memahami konsep sebelum merancang solusi.",
+          "subjudul": "Giliranmu bertanya"
+        },
+        {
+          "tipe": "isian",
+          "id": "tanya-2-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang pompa air bertenaga udara panas yang belum dapat kamu jawab.",
+          "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "LI1"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "tanya-2-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-klaim",
+      "judul": "Benarkah ada mesin energi gratis?",
+      "tahap": "masyarakat-belajar",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI3"
+        ]
+      },
+      "peranGuru": "Menanyakan \"Hukum mana yang dilanggar jika klaim itu benar?\"",
+      "panduanGuru": {
+        "kegiatan": [
+          "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
+          "Membacakan klaim alat Orbo.",
+          "Meminta murid menilai kedua sumber dengan daftar periksa dan membaca putusan juri.",
+          "Meminta murid menunjukkan pelanggaran Hukum Pertama ({lkpd-2-14}) dan menilai keahlian penulis s2 ({lkpd-2-15})."
+        ],
+        "pertanyaanPemantik": [
+          "Hukum mana yang dilanggar jika klaim itu benar?",
+          "Apakah gelar penulis lebih penting daripada bukti yang dikutipnya?"
+        ],
+        "antisipasi": [
+          "Murid langsung menolak s2 karena penulisnya dokter. Arahkan ke bukti yang dikutip, yaitu putusan 22 ahli."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Sebelum merancang solusi, nilailah klaim berikut bersama kelompokmu. Gunakan daftar periksa sumber dan konsep yang sudah kamu pelajari, lalu putuskan seberapa jauh klaim itu dapat dipercaya.",
+          "subjudul": "Menilai klaim sebelum merancang"
+        },
+        {
+          "tipe": "klaim-uji",
+          "id": "klaim-2",
+          "klaim": "Alat Orbo buatan perusahaan Steorn menyediakan energi gratis secara terus-menerus.",
+          "konteks": "Perusahaan Steorn dari Irlandia mengumumkan klaim ini dan memamerkan alatnya kepada publik. Bandingkan dua sumber berikut.",
+          "sumber": [
+            {
+              "id": "s1",
+              "judul": "Steorn's free energy device goes on display",
+              "penerbit": "Silicon Republic",
+              "penulis": "Marie Boran",
+              "tanggal": "2009-12-15",
+              "url": "https://www.siliconrepublic.com/?p=441623",
+              "jenis": "Berita teknologi",
+              "bahasa": "Inggris"
+            },
+            {
+              "id": "s2",
+              "judul": "The Jury Is In For Steorn – No Free Energy",
+              "penerbit": "NeuroLogica Blog",
+              "penulis": "Steven Novella (dokter)",
+              "tanggal": "2009-06-29",
+              "url": "https://theness.com/neurologicablog/the-jury-is-in-for-steorn-no-free-energy/",
+              "jenis": "Blog sains yang mengutip putusan juri ahli",
+              "bahasa": "Inggris"
+            }
+          ],
+          "daftarPeriksa": [
+            {
+              "id": "penulis",
+              "aspek": "Penulis",
+              "pertanyaan": "Siapa penulisnya? Apakah keahliannya sesuai dengan topik energi?"
+            },
+            {
+              "id": "tujuan",
+              "aspek": "Tujuan",
+              "pertanyaan": "Apakah sumber ini melaporkan, menilai, atau mempromosikan klaim?"
+            },
+            {
+              "id": "bukti",
+              "aspek": "Bukti",
+              "pertanyaan": "Apakah ada hasil uji independen yang dapat diperiksa?"
+            },
+            {
+              "id": "kebaruan",
+              "aspek": "Kebaruan",
+              "pertanyaan": "Kapan sumber ini terbit? Apakah ada informasi lebih baru yang mengubah penilaian?"
+            }
+          ],
+          "pilihanPenilaian": [
+            "Ya",
+            "Tidak",
+            "Tidak jelas"
+          ],
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "tahukah",
+          "judul": "Putusan juri",
+          "isi": "Steorn meminta 22 ahli internasional menguji klaimnya. Putusan juri yang dikutip s2 berbunyi: \"The unanimous verdict of the Jury is that Steorn's attempts to demonstrate the claim have not shown the production of energy.\" Perhatikan tanggal s1 dan s2: alat itu tetap dipamerkan setelah putusan juri keluar."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-14",
+          "format": "teks-panjang",
+          "pertanyaan": "Misalkan alat itu bekerja dalam siklus dan menghasilkan usaha tanpa menerima energi dari luar. Gunakan Persamaan 2.2 untuk menunjukkan hukum mana yang dilanggar. Tuliskan argumenmu langkah demi langkah.",
+          "petunjuk": "Pada satu siklus penuh, sistem kembali ke keadaan awal, sehingga ΔU = 0.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-15",
+          "format": "teks-panjang",
+          "pertanyaan": "Penulis s2 adalah seorang dokter, bukan fisikawan. Apakah hal itu membuat s2 tidak dapat dipercaya? Nilailah dengan memperhatikan bukti yang dikutipnya.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK2",
+            "LI3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "judul": "Merancang pompa air bertenaga udara panas",
+      "tahap": "masyarakat-belajar",
+      "stem": [
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI3"
+        ]
+      },
+      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing perancangan pompa air bertenaga udara panas.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Membacakan permintaan kelompok tani rekaan dan lembar spesifikasinya, lalu membagi empat peran kelompok.",
+          "Menjelaskan model satu pemanasan: udara di dalam tabung dipanaskan dari 30 °C pada tekanan tetap, sehingga volume air yang terdorong sama dengan pertambahan volume udara.",
+          "Memeriksa perhitungan tekanan di dalam tabung (tekanan udara luar ditambah ρgh) dan contoh soal sebelum kelompok mengisi tabel alternatif.",
+          "Membimbing kelompok menguji alternatif terpilih dengan tabel uji virtual dan membandingkan kalor total ketiga alternatif."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa tekanan udara di dalam tabung tetap selama air didorong naik?",
+          "Jika tabung diperbesar dua kali, apa yang terjadi pada air per pemanasan dan pada jumlah pemanasan?",
+          "Mengapa kalor total untuk mengisi tandon hampir sama untuk tabung kecil dan tabung besar?"
+        ],
+        "antisipasi": [
+          "Murid memakai tekanan terukur 19,6 kPa sebagai tekanan gas pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak, sedangkan usaha mengangkat air memakai tekanan kolom air."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Cara kerja pompa",
+          "isi": "Kelompok tani menginginkan pompa tanpa piston yang mudah dibuat. Air sungai dimasukkan ke bagian bawah sebuah **tabung udara**. Ketika tungku memanaskan udara di bagian atas tabung, udara memuai dan mendorong air keluar melalui **katup searah** ke pipa menuju tandon. Selama air didorong naik, tekanan udara di dalam tabung sama dengan tekanan udara luar ditambah tekanan kolom air setinggi tandon, sehingga pemanasan ini mendekati **proses isobarik**. Setelah itu tabung didinginkan dengan air sungai, udara menyusut, dan air sungai masuk lagi melalui katup searah yang lain."
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Lembar spesifikasi dari kelompok tani (rekaan)",
+          "mobile": "kartu",
+          "kolom": [
+            "Butir",
+            "Nilai"
+          ],
+          "baris": [
+            [
+              "Volume tandon",
+              "200 L"
+            ],
+            [
+              "Tinggi tandon di atas permukaan air sungai",
+              "2,0 m"
+            ],
+            [
+              "Suhu udara di dalam tabung saat dipanaskan tungku",
+              "paling tinggi 80 °C"
+            ],
+            [
+              "Suhu udara di dalam tabung setelah didinginkan air sungai",
+              "30 °C"
+            ],
+            [
+              "Volume tabung udara yang tersedia",
+              "paling besar 20 L"
+            ],
+            [
+              "Tekanan terukur yang masih ditahan sambungan dan katup",
+              "paling besar 20 kPa"
+            ],
+            [
+              "Tekanan udara luar",
+              "101 kPa"
+            ]
+          ],
+          "sumber": "data rekaan untuk keperluan pembelajaran"
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: satu kali pemanasan",
+          "soal": "Tabung berisi 10 L udara pada 30 °C. Udara dipanaskan sampai 80 °C sambil mendorong air ke tandon setinggi 2,0 m. Berapa liter air terangkat, berapa usaha yang dilakukan udara, dan berapa kalor yang dibutuhkan?",
+          "langkah": [
+            "Tekanan di dalam tabung: $p = 101 + \\rho g h = 101 + \\dfrac{(1000)(9{,}8)(2{,}0)}{1000} \\approx 121$ kPa.",
+            "Pada tekanan tetap, $\\dfrac{V_2}{T_2} = \\dfrac{V_1}{T_1}$, sehingga $V_2 = 10 \\times \\dfrac{353}{303} \\approx 11{,}65$ L dan $\\Delta V \\approx 1{,}65$ L. Air yang terangkat sekitar 1,65 L.",
+            "Usaha oleh udara pada tekanan tetap sama dengan luas persegi panjang di bawah lintasan isobarik: $W = p\\,\\Delta V = 121 \\times 1{,}65 \\approx 200$ J, karena 1 kPa·L = 1 J.",
+            "Perubahan energi dalam udara diatomik: $\\Delta U = \\tfrac{5}{2} nR\\Delta T = \\tfrac{5}{2} p\\,\\Delta V \\approx 499$ J.",
+            "Hukum Pertama (Persamaan 2.2): $Q = \\Delta U + W \\approx 499 + 200 = 699$ J.",
+            "Usaha untuk mengangkat air hanya $\\rho g h\\,\\Delta V = 19{,}6 \\times 1{,}65 \\approx 32$ J, sekitar 4,6% dari kalor yang diserap."
+          ],
+          "catatan": "Sisa usaha oleh udara dipakai untuk mendorong udara luar. Kalor terbesar justru dipakai untuk menaikkan energi dalam udara, yang dilepas lagi saat tabung didinginkan."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-11",
+          "format": "teks-panjang",
+          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Catatan museum Ingenium tentang mesin udara panas Rider-Ericsson: mesin dipakai untuk memompa air, dan usaha dihasilkan oleh pemuaian gas yang dipanaskan melalui dinding mesin. (2) Sebuah unggahan media sosial: \"Pompa udara panas bisa mengubah hampir semua panas tungku menjadi tenaga pompa.\" Keterangan mana yang dapat dipakai dalam rancanganmu? Apakah klaim unggahan itu sesuai dengan contoh soal di atas? Berikan alasanmu.",
+          "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2",
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan",
+          "id": "rancangan-2",
+          "judul": "Pompa air bertenaga udara panas untuk kebun",
+          "masalah": "Kelompok tani ingin mengisi tandon 200 liter setinggi 2 meter tanpa listrik, dengan panas dari tungku ranting. Rancanglah pompa air yang memakai tabung udara: udara di dalam tabung dipanaskan sehingga memuai dan mendorong air naik ke tandon melalui katup searah, lalu didinginkan kembali agar air sungai masuk lagi ke tabung. Tentukan ukuran tabung dan suhu pemanasan, lalu perkirakan jumlah pemanasan dan kalor yang dibutuhkan.",
+          "kriteria": [
+            "Tandon 200 L setinggi 2 m dapat terisi",
+            "Volume tabung, suhu pemanasan, dan tekanan terukur berada dalam batasan kelompok tani",
+            "Volume air per pemanasan dihitung dengan persamaan gas ideal pada tekanan tetap",
+            "Usaha, perubahan energi dalam, dan kalor setiap pemanasan dihitung dengan Hukum Pertama",
+            "Dijelaskan mengapa hanya sebagian kecil kalor menjadi usaha mengangkat air"
+          ],
+          "batasan": [
+            "Udara di dalam tabung berperilaku sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$)",
+            "Selama air didorong naik, tekanan udara di dalam tabung dianggap tetap, yaitu tekanan udara luar ditambah tekanan kolom air setinggi 2 m",
+            "Setiap pemanasan dimulai dari 30 °C, dan seluruh udara di dalam tabung bersuhu sama",
+            "Kalor yang terbuang untuk memanaskan dinding tabung dan yang bocor ke udara luar diabaikan pada perhitungan dasar"
+          ],
+          "peranKelompok": [
+            {
+              "peran": "Penelusur informasi",
+              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+            },
+            {
+              "peran": "Penghitung",
+              "tugas": "Menghitung volume air per pemanasan, jumlah pemanasan, usaha, perubahan energi dalam, dan kalor setiap alternatif"
+            },
+            {
+              "peran": "Penguji",
+              "tugas": "Menguji alternatif terpilih dengan tabel uji virtual dan memeriksanya terhadap kriteria"
+            },
+            {
+              "peran": "Penyaji",
+              "tugas": "Menyusun sketsa berlabel dan diagram p-V, lalu menyajikan rancangan kelompok"
+            }
+          ],
+          "langkah": [
+            {
+              "id": "r2-1",
+              "tahap": "menetapkan-masalah",
+              "format": "teks-panjang",
+              "instruksi": "Tuliskan masalah kelompok tani dengan kata-kata kelompokmu. Sebutkan sistemnya, besaran yang berubah, dan besaran yang dianggap tetap selama air didorong naik. Hitung tekanan udara di dalam tabung selama air didorong naik, lalu periksa apakah sambungan masih kuat menahannya."
+            },
+            {
+              "id": "r2-2",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa pompa yang menunjukkan tungku, tabung udara, pipa, dua katup searah, dan tandon. Gambarkan juga satu pemanasan sebagai lintasan pada diagram p-V. Isi tabel Alternatif rancangan di bawah dengan tiga pasangan volume tabung dan suhu pemanasan yang berbeda."
+            },
+            {
+              "id": "r2-3",
+              "tahap": "analisis-kelayakan",
+              "format": "teks-panjang",
+              "instruksi": "Pilih satu alternatif dan ujilah dengan Tabel uji virtual. Apakah semua batasan terpenuhi? Bandingkan jumlah pemanasan dan kalor total untuk mengisi tandon pada ketiga alternatif. Apa yang kamu temukan tentang kalor total? Putuskan alternatif mana yang paling layak dan berikan alasan."
+            }
+          ]
+        },
+        {
+          "tipe": "rubrik",
+          "jenisPenilaian": "autentik",
+          "id": "rubrik-2",
+          "judul": "Rubrik rancangan pompa air bertenaga udara panas",
+          "untuk": "rancangan-2",
+          "skala": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "kriteria": [
+            {
+              "aspek": "Ketepatan konsep",
+              "indikatorVariabel": [
+                "BK3"
+              ],
+              "deskriptor": {
+                "4": "Pemanasan dimodelkan sebagai proses isobarik; volume air, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama secara tepat",
+                "3": "Perhitungan benar, tetapi ada satu kesalahan konversi satuan",
+                "2": "Proses dikenali sebagai isobarik, tetapi perhitungan memakai suhu Celsius, tekanan terukur sebagai tekanan mutlak, atau Hukum Pertama dengan tanda keliru",
+                "1": "Konsep dan perhitungan keliru"
+              }
+            },
+            {
+              "aspek": "Kelayakan rancangan",
+              "indikatorVariabel": [
+                "BK2"
+              ],
+              "deskriptor": {
+                "4": "Semua batasan terpenuhi, didukung hasil uji virtual, alternatif dibandingkan berdasarkan jumlah pemanasan dan kalor total, dan dijelaskan mengapa kalor total hampir tidak bergantung pada ukuran tabung",
+                "3": "Semua batasan terpenuhi dan didukung uji virtual, tetapi perbandingan alternatif belum lengkap",
+                "2": "Ada batasan yang tidak diperiksa atau kelayakan tidak didukung hasil uji",
+                "1": "Rancangan melanggar batasan kelompok tani"
+              }
+            },
+            {
+              "aspek": "Penggunaan sumber",
+              "indikatorVariabel": [
+                "LI4",
+                "LI5"
+              ],
+              "deskriptor": {
+                "4": "Memadukan hasil peragaan, persamaan dari buku, spesifikasi kelompok tani, dan sumber tentang mesin udara panas secara tepat serta mencantumkan sumbernya lengkap",
+                "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
+                "2": "Hanya memakai satu atau dua sumber informasi",
+                "1": "Tidak menunjukkan sumber informasi yang dipakai"
+              }
+            }
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-2-pompa",
+          "judul": "Alternatif rancangan",
+          "instruksi": "Isi volume tabung dan suhu pemanasan untuk tiga alternatif. Kolom lain dihitung otomatis untuk tekanan tetap 121 kPa (101 kPa ditambah tekanan kolom air 2 m) dan suhu awal 30 °C (303 K).",
+          "kolom": [
+            {
+              "kunci": "V",
+              "label": "Volume tabung",
+              "satuan": "L",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tc",
+              "label": "Suhu pemanasan",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "TK",
+              "label": "Suhu pemanasan",
+              "satuan": "K",
+              "tipe": "hitung",
+              "hitung": "tc+273"
+            },
+            {
+              "kunci": "dV",
+              "label": "Air terangkat per pemanasan (ΔV)",
+              "satuan": "L",
+              "tipe": "hitung",
+              "hitung": "V*(TK/303-1)"
+            },
+            {
+              "kunci": "n",
+              "label": "Jumlah pemanasan untuk 200 L",
+              "satuan": "kali",
+              "tipe": "hitung",
+              "hitung": "200/dV"
+            },
+            {
+              "kunci": "W",
+              "label": "Usaha oleh udara per pemanasan (pΔV)",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "121*dV"
+            },
+            {
+              "kunci": "Q",
+              "label": "Kalor per pemanasan",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "3.5*121*dV"
+            },
+            {
+              "kunci": "Qtot",
+              "label": "Kalor total untuk 200 L",
+              "satuan": "kJ",
+              "tipe": "hitung",
+              "hitung": "Q*n/1000"
+            }
+          ],
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-2-uji-pompa",
+          "judul": "Tabel uji virtual",
+          "instruksi": "Ketik volume tabung alternatif terpilih pada setiap baris. Setiap baris memakai tinggi tandon yang berbeda. Kolom Sisa kekuatan sambungan harus bernilai nol atau positif agar sambungan tidak bocor.",
+          "kolom": [
+            {
+              "kunci": "h",
+              "label": "Tinggi tandon",
+              "satuan": "m",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "V",
+              "label": "Volume tabung",
+              "satuan": "L",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "pt",
+              "label": "Tekanan terukur (ρgh)",
+              "satuan": "kPa",
+              "tipe": "hitung",
+              "hitung": "1000*9.8*h/1000"
+            },
+            {
+              "kunci": "sisa",
+              "label": "Sisa kekuatan sambungan (20 − tekanan terukur)",
+              "satuan": "kPa",
+              "tipe": "hitung",
+              "hitung": "20-pt"
+            },
+            {
+              "kunci": "dV",
+              "label": "Air terangkat per pemanasan sampai 80 °C",
+              "satuan": "L",
+              "tipe": "hitung",
+              "hitung": "V*(353/303-1)"
+            },
+            {
+              "kunci": "Wangkat",
+              "label": "Usaha mengangkat air (ρghΔV)",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "pt*dV"
+            },
+            {
+              "kunci": "Q",
+              "label": "Kalor per pemanasan",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "3.5*(101+pt)*dV"
+            },
+            {
+              "kunci": "eta",
+              "label": "Bagian kalor yang menjadi usaha mengangkat air",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "Wangkat/Q*100"
+            }
+          ],
+          "jumlahBaris": 5,
+          "barisAwal": [
+            [
+              "1.0"
+            ],
+            [
+              "1.5"
+            ],
+            [
+              "2.0"
+            ],
+            [
+              "2.5"
+            ],
+            [
+              "3.0"
+            ]
+          ],
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "judul": "Menghitung usaha dan meringkas empat proses",
+      "tahap": "pemodelan",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK4"
+        ],
+        "li": [
+          "LI4"
+        ]
+      },
+      "peranGuru": "Mencontohkan perhitungan W = pΔV dan W = nRT ln(V2/V1), lalu meminta murid memeriksa hasilnya dengan widget diagram p-V.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Mengerjakan contoh soal isobarik dan isotermal langkah demi langkah sebagai model, termasuk konversi L ke m³.",
+          "Meminta murid menghitung usaha isotermal sendiri ({lkpd-2-10}) dan memeriksanya dengan widget.",
+          "Membahas Hukum Pertama pada empat proses dan contoh isobarik, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
+          "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan.",
+          "Mengerjakan contoh pemampatan cepat dan lambat, lalu meminta murid merumuskan pola umum dari contoh, widget, dan tabel ({lkpd-2-16}) serta menyajikan rancangan ({r2-4})."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?"
+        ],
+        "antisipasi": [
+          "Murid lupa mengubah liter ke m³. Ingatkan bahwa kPa × L = J."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "rumus",
+          "nomor": "2.3",
+          "tex": "W = \\int_{V_1}^{V_2} p \\, dV",
+          "keterangan": [
+            {
+              "simbol": "W",
+              "arti": "usaha yang dilakukan gas",
+              "satuan": "J"
+            },
+            {
+              "simbol": "V_1, V_2",
+              "arti": "volume awal dan volume akhir",
+              "satuan": "m³"
+            }
+          ]
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "2.4",
+          "tex": "W = p \\, \\Delta V",
+          "keterangan": [
+            {
+              "simbol": "",
+              "arti": "berlaku jika tekanan tetap (isobarik)",
+              "satuan": ""
+            }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: proses isobarik",
+          "soal": "Gas bertekanan tetap 200 kPa memuai dari 1,0 L menjadi 3,0 L. Berapa usaha yang dilakukan gas?",
+          "langkah": [
+            "Ubah satuan: $p = 2{,}0 \\times 10^{5}$ Pa dan $\\Delta V = 2{,}0 \\times 10^{-3}$ m³.",
+            "Gunakan Persamaan 2.4: $W = (2{,}0 \\times 10^{5})(2{,}0 \\times 10^{-3}) = 400$ J.",
+            "Tanda positif menunjukkan gas melakukan usaha pada lingkungan."
+          ]
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "2.5",
+          "tex": "W = nRT \\ln\\frac{V_2}{V_1}",
+          "keterangan": [
+            {
+              "simbol": "",
+              "arti": "berlaku untuk gas ideal pada suhu tetap (isotermal)",
+              "satuan": ""
+            }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: proses isotermal",
+          "soal": "Satu mol gas ideal memuai secara isotermal pada 300 K hingga volumenya menjadi dua kali semula. Berapa usaha yang dilakukan gas?",
+          "langkah": [
+            "Gunakan Persamaan 2.5 dengan $V_2/V_1 = 2$.",
+            "$W = (1)(8{,}314)(300)\\ln 2 = 2494{,}2 \\times 0{,}693$.",
+            "$W \\approx 1{,}73 \\times 10^{3}$ J."
+          ],
+          "catatan": "Jika gas dimampatkan, $V_2/V_1 < 1$ sehingga logaritmanya negatif dan usaha oleh gas bernilai negatif."
+        },
+        {
+          "tipe": "teks",
+          "isi": "Periksa hitunganmu dengan diagram p-V. Widget menghitung usaha sebagai luas daerah di bawah lintasan, sehingga hasil hitungan dengan rumus dapat dibandingkan langsung dengan luasnya.",
+          "subjudul": "Memeriksa dengan diagram p-V"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-10",
+          "format": "angka",
+          "inputmode": "decimal",
+          "pertanyaan": "Gas ideal mula-mula bertekanan 200 kPa dan bervolume 1,0 L. Gas memuai secara isotermal hingga volumenya 2,0 L. Hitung usaha yang dilakukan gas dengan Persamaan 2.5.",
+          "satuan": "J",
+          "toleransi": 1,
+          "jawabanRujukan": 138.6,
+          "petunjuk": "Pada proses isotermal, $nRT = p_1 V_1$. Ingat bahwa 1 kPa·L = 1 J.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "diagram-pv",
+          "id": "pv-2-periksa",
+          "mode": "jelajah",
+          "sumbu": {
+            "pMin": 0,
+            "pMax": 400,
+            "VMin": 0,
+            "VMax": 5,
+            "satuanP": "kPa",
+            "satuanV": "L"
+          },
+          "keadaanAwal": {
+            "p": 200,
+            "V": 1
+          },
+          "prosesTersedia": [
+            "isobarik",
+            "isotermal"
+          ],
+          "tampilkanLuas": true,
+          "instruksi": "Pilih proses isobarik dan seret titik akhir ke 3 L. Bandingkan luasnya dengan hasil contoh soal isobarik (400 J). Lalu mulai lagi dari keadaan awal, pilih proses isotermal, dan seret titik akhir ke 2 L. Bandingkan luasnya dengan hasil hitunganmu."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Hukum Pertama pada empat proses",
+          "isi": "Hukum Pertama berlaku pada setiap proses. Pada proses isokhorik, volume tetap sehingga $W = 0$ dan seluruh kalor menjadi perubahan energi dalam. Pada proses isotermal, suhu tetap sehingga $\\Delta U = 0$ dan kalor yang diserap sama dengan usaha. Pada proses **adiabatik**, $Q = 0$ sehingga usaha oleh gas sepenuhnya berasal dari penurunan energi dalam."
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: Hukum Pertama pada proses isobarik",
+          "soal": "Sebanyak 0,50 mol udara dipanaskan pada tekanan tetap dari 300 K menjadi 360 K. Udara dianggap gas ideal diatomik. Hitung usaha, perubahan energi dalam, dan kalor yang diserap.",
+          "langkah": [
+            "Pada tekanan tetap, $W = p\\,\\Delta V = nR\\Delta T = (0{,}50)(8{,}314)(60) \\approx 249$ J.",
+            "$\\Delta U = \\tfrac{5}{2} nR\\Delta T \\approx \\tfrac{5}{2}(249) \\approx 624$ J.",
+            "$Q = \\Delta U + W \\approx 624 + 249 = 873$ J."
+          ],
+          "catatan": "Pada proses isobarik gas diatomik, $Q = \\tfrac{7}{2} p\\,\\Delta V$. Hanya 2 dari 7 bagian kalor menjadi usaha."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-12",
+          "format": "teks-panjang",
+          "pertanyaan": "Terapkan Persamaan 2.2 pada dua kasus. Pada proses isokhorik, $W = 0$. Pada proses adiabatik, $Q = 0$. Turunkan bentuk Hukum Pertama untuk masing-masing proses dan jelaskan artinya.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "2.6",
+          "tex": "pV^{\\gamma} = \\text{konstan}, \\qquad \\gamma = \\frac{C_p}{C_V}",
+          "keterangan": [
+            {
+              "simbol": "\\gamma",
+              "arti": "tetapan Laplace, selalu lebih besar dari 1",
+              "satuan": "-"
+            },
+            {
+              "simbol": "C_p",
+              "arti": "kapasitas kalor molar pada tekanan tetap",
+              "satuan": "J/(mol·K)"
+            },
+            {
+              "simbol": "C_V",
+              "arti": "kapasitas kalor molar pada volume tetap",
+              "satuan": "J/(mol·K)"
+            }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: pemampatan cepat dan lambat",
+          "soal": "Udara 1,0 L bertekanan 100 kPa dan bersuhu 300 K dimampatkan menjadi 0,5 L. Bandingkan pemampatan isotermal dengan pemampatan adiabatik (γ = 1,4) yang diikuti pendinginan pada volume tetap sampai 300 K.",
+          "langkah": [
+            "Isotermal: $p_2 = p_1 \\dfrac{V_1}{V_2} = 200$ kPa. Usaha oleh gas $W = p_1V_1 \\ln\\dfrac{V_2}{V_1} = 100 \\ln 0{,}5 \\approx -69{,}3$ J.",
+            "Adiabatik (Persamaan 2.6): $p_2 = p_1 \\left(\\dfrac{V_1}{V_2}\\right)^{\\gamma} = 100 \\times 2^{1{,}4} \\approx 264$ kPa.",
+            "Suhu setelah pemampatan adiabatik: $T_2 = T_1 \\dfrac{p_2V_2}{p_1V_1} = 300 \\times \\dfrac{264 \\times 0{,}5}{100 \\times 1{,}0} \\approx 396$ K (sekitar 123 °C).",
+            "Pada proses adiabatik $W = -\\Delta U = -nC_V\\Delta T = -\\tfrac{5}{2}(p_2V_2 - p_1V_1) \\approx -79{,}9$ J.",
+            "Pendinginan pada volume tetap (isokhorik) sampai 300 K: $W = 0$ dan tekanan turun menjadi $264 \\times \\dfrac{300}{396} \\approx 200$ kPa."
+          ],
+          "catatan": "Kedua jalur berakhir pada keadaan yang sama (0,5 L, 200 kPa, 300 K), tetapi usaha yang dilakukan pada gas berbeda: 79,9 J pada jalur adiabatik lalu isokhorik dan 69,3 J pada jalur isotermal. Usaha bergantung pada lintasan. Angka ini ilustratif dan tidak meniru kompresor sungguhan yang memakai beberapa tahap pemampatan dan pendingin."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V. Usaha bersih dalam satu siklus sama dengan luas daerah yang dikelilingi lintasan tersebut. Pompa udara panas bekerja dalam siklus: dipanaskan, didinginkan, lalu dipanaskan lagi. Konsep ini akan dipakai lagi pada mesin kalor di KB 3.",
+          "subjudul": "Siklus"
+        },
+        {
+          "tipe": "diagram-pv",
+          "id": "pv-2-rancang",
+          "mode": "rancang",
+          "sumbu": {
+            "pMin": 0,
+            "pMax": 400,
+            "VMin": 0,
+            "VMax": 5,
+            "satuanP": "kPa",
+            "satuanV": "L"
+          },
+          "batas": {
+            "pMin": 100,
+            "pMax": 300,
+            "VMin": 1,
+            "VMax": 4
+          },
+          "prosesTersedia": [
+            "isobarik",
+            "isokhorik",
+            "isotermal",
+            "adiabatik"
+          ],
+          "maksAlternatif": 2,
+          "tampilkanLuas": true,
+          "instruksi": "Susun satu siklus di dalam kotak batas: klik titik-titik sudutnya, pilih jenis proses untuk setiap sisi, lalu tutup lintasan kembali ke titik awal. Amati usaha bersih dan arah siklusnya.",
+          "gamma": 1.4
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-2-ringkasan",
+          "judul": "Ringkasan empat proses (isi sendiri)",
+          "instruksi": "Isilah tabel dari hasil penyelidikan dan contoh soal. Bandingkan dengan tabel rujukan setelah kamu selesai.",
+          "kolom": [
+            {
+              "kunci": "proses",
+              "label": "Proses",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "tetap",
+              "label": "Besaran tetap",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "lintasan",
+              "label": "Bentuk lintasan",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "W",
+              "label": "Usaha (W)",
+              "satuan": "",
+              "tipe": "teks"
+            }
+          ],
+          "barisAwal": [
+            [
+              "Isobarik"
+            ],
+            [
+              "Isokhorik"
+            ],
+            [
+              "Isotermal"
+            ],
+            [
+              "Adiabatik"
+            ]
+          ],
+          "jumlahBaris": 4,
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Tabel rujukan: ringkasan empat proses termodinamika pada gas ideal",
+          "mobile": "kartu",
+          "tampilSetelah": "data-2-ringkasan",
+          "kolom": [
+            "Proses",
+            "Besaran tetap",
+            "Lintasan pada diagram p-V",
+            "Usaha (W)",
+            "Perubahan energi dalam (ΔU)",
+            "Kalor (Q)"
+          ],
+          "baris": [
+            [
+              "Isobarik",
+              "Tekanan",
+              "Garis mendatar",
+              "$p\\Delta V$",
+              "$nC_V\\Delta T$",
+              "$nC_p\\Delta T$"
+            ],
+            [
+              "Isokhorik",
+              "Volume",
+              "Garis vertikal",
+              "0",
+              "$nC_V\\Delta T$",
+              "$\\Delta U$"
+            ],
+            [
+              "Isotermal",
+              "Suhu",
+              "Hiperbola ($pV$ = konstan)",
+              "$nRT\\ln(V_2/V_1)$",
+              "0",
+              "$W$"
+            ],
+            [
+              "Adiabatik",
+              "Tidak ada kalor masuk/keluar",
+              "Kurva lebih curam ($pV^{\\gamma}$ = konstan)",
+              "$-\\Delta U$",
+              "$nC_V\\Delta T$",
+              "0"
+            ]
+          ],
+          "sumber": "diadaptasi dari Young dan Freedman (2012, hlm. 635–641) dan Giancoli (2014, hlm. 416)"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-16",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari contoh soal, hasil pemeriksaan dengan widget, dan tabel, rumuskan pola umum: pada proses mana usaha bernilai nol, pada proses mana energi dalam tidak berubah, dan pada proses mana kalor bernilai nol? Mengapa usaha pada dua lintasan berbeda antara dua keadaan yang sama bisa berbeda?",
+          "baris": 6,
+          "indikatorVariabel": [
+            "BK4",
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-2",
+          "langkah": [
+            {
+              "id": "r2-4",
+              "tahap": "menyajikan",
+              "instruksi": "Sajikan rancangan pompa kelompokmu: sketsa berlabel, diagram p-V satu pemanasan, satu baris perhitungan lengkap dari volume tabung sampai kalor per pemanasan, hasil tabel uji virtual, dan perbandingan kalor total ketiga alternatif.",
+              "format": "unggah-atau-teks"
+            }
+          ],
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "judul": "Presentasi, perbaikan pompa, dan kesimpulan",
+      "tahap": "refleksi",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK5"
+        ],
+        "li": [
+          "LI5"
+        ]
+      },
+      "peranGuru": "Memfasilitasi presentasi dan umpan balik antarkelompok.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Memfasilitasi presentasi rancangan setiap kelompok dan tanggapan dari kelompok lain.",
+          "Membimbing murid meninjau dugaan awal dan menjelaskan aliran energi pada mesin spuit dengan Hukum Pertama ({refleksi-2}).",
+          "Meminta kelompok memperbaiki rancangan ({r2-5}) dan murid menulis kesimpulan bersumber ({lkpd-2-13}).",
+          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa kalor total untuk mengisi tandon hampir tidak bergantung pada ukuran tabung?",
+          "Ke mana perginya energi dalam udara saat tabung didinginkan?"
+        ],
+        "antisipasi": [
+          "Murid menyimpulkan bahwa energi hilang. Tegaskan bahwa energi tidak hilang, tetapi berpindah ke air pendingin dan lingkungan sebagai kalor."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Di tahap ini kelompokmu mempresentasikan rancangan di depan kelas, dan kelompok lain memberi tanggapan berdasarkan kriteria rancangan. Gunakan tanggapan itu untuk meninjau dugaan awalmu dan memperbaiki rancangan. Setelah itu, tulis kesimpulanmu dan paparkan di depan kelas."
+        },
+        {
+          "tipe": "refleksi",
+          "id": "refleksi-2",
+          "tinjauUlang": "lkpd-2-2",
+          "pengantar": "Ini dugaan awalmu tentang sumber energi untuk mengangkat beban.",
+          "pertanyaan": [
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari pembakar pergi pada peragaan mesin spuit. Mengapa hanya sebagian kecil yang menjadi energi untuk mengangkat beban?"
+          ],
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-2",
+          "langkah": [
+            {
+              "id": "r2-5",
+              "tahap": "memperbaiki",
+              "instruksi": "Perbaiki rancangan berdasarkan umpan balik kelompok lain. Misalnya, pertimbangkan kalor yang terbuang untuk memanaskan dinding tabung setiap kali pemanasan, atau kelompok tani yang ingin memindahkan tandon lebih tinggi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya.",
+              "format": "teks-panjang"
+            }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-13",
+          "format": "teks-panjang",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V, Hukum Pertama, dan ciri keempat proses termodinamika. Jelaskan proses yang dialami udara di dalam tabung pompa selama satu kali pemanasan dan pendinginan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
+          "baris": 6,
+          "wajibSumber": true,
+          "minSumber": 2,
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "judul": "Penilaian KB 2",
+      "tahap": "penilaian-autentik",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK5"
+        ],
+        "li": [
+          "LI5"
+        ]
+      },
+      "peranGuru": "Menilai rancangan dan student e-worksheet dengan rubrik.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Meminta murid mengerjakan kuis formatif dan membaca pembahasannya.",
+          "Menilai student e-worksheet dan rancangan pompa air dengan rubrik.",
+          "Memberi umpan balik tertulis singkat pada setiap aspek rubrik."
+        ],
+        "pertanyaanPemantik": [],
+        "antisipasi": [
+          "Rubrik ditunjukkan kepada murid sejak awal tugas sebagai panduan."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Bagian ini terdiri atas dua jenis penilaian. Kuis berumpan balik otomatis membantu kamu memeriksa pemahamanmu sendiri. Selain itu, guru menilai student e-worksheet dan rancangan pompa air kelompokmu dengan rubrik rancangan yang sudah kamu lihat pada tahap Perancangan Solusi."
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-1",
+          "pertanyaan": "Dalam skenario pompa air bertenaga udara panas, rumusan masalah yang paling dapat diselidiki adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Apakah pompa udara panas itu bagus untuk kebun?"
+            },
+            {
+              "id": "b",
+              "teks": "Mengapa kelompok tani tidak memakai pompa listrik?"
+            },
+            {
+              "id": "c",
+              "teks": "Bagaimana pengaruh suhu pemanasan terhadap volume air yang terangkat setiap pemanasan jika tekanan dijaga tetap?"
+            },
+            {
+              "id": "d",
+              "teks": "Siapa yang pertama kali membuat mesin udara panas?"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (suhu pemanasan), variabel yang diamati (volume air terangkat), dan variabel yang dijaga tetap (tekanan). Pilihan lain tidak dapat dijawab dengan percobaan atau tidak berkaitan dengan konsep fisika.",
+          "indikatorVariabel": [
+            "BK1"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-2",
+          "pertanyaan": "Seseorang mengklaim mesinnya terus menghasilkan usaha tanpa bahan bakar dan tanpa listrik dari luar. Argumen yang paling tepat untuk menolaknya adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Mesin itu terlalu mahal untuk dibuat"
+            },
+            {
+              "id": "b",
+              "teks": "Dalam satu siklus ΔU = 0, sehingga usaha bersih harus sama dengan kalor bersih yang diterima; tanpa energi masuk, usaha bersih tidak mungkin positif"
+            },
+            {
+              "id": "c",
+              "teks": "Belum ada yang membeli mesin tersebut"
+            },
+            {
+              "id": "d",
+              "teks": "Mesin itu tidak memiliki knalpot"
+            }
+          ],
+          "kunci": "b",
+          "pembahasan": "Dari Persamaan 2.2 dengan ΔU = 0 untuk satu siklus, W = Q. Tanpa energi masuk, Q = 0, jadi W = 0. Klaim itu melanggar Hukum Pertama.",
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-3",
+          "pertanyaan": "Gas di dalam tabung baja tertutup dipanaskan sehingga tekanannya naik dari 100 kPa menjadi 150 kPa. Usaha yang dilakukan gas adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "0 J"
+            },
+            {
+              "id": "b",
+              "teks": "50 J"
+            },
+            {
+              "id": "c",
+              "teks": "150 J"
+            },
+            {
+              "id": "d",
+              "teks": "Tidak dapat ditentukan tanpa volume tabung"
+            }
+          ],
+          "kunci": "a",
+          "pembahasan": "Volume tabung tetap, sehingga lintasannya berupa garis vertikal pada diagram p-V. Luas di bawah garis vertikal adalah nol, jadi usahanya nol.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-4",
+          "pertanyaan": "Gas memuai secara adiabatik dan melakukan usaha 120 J. Perubahan energi dalam gas adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "+120 J"
+            },
+            {
+              "id": "b",
+              "teks": "0 J"
+            },
+            {
+              "id": "c",
+              "teks": "−120 J"
+            },
+            {
+              "id": "d",
+              "teks": "−240 J"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Pada proses adiabatik Q = 0, sehingga ΔU = −W = −120 J.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-5",
+          "pertanyaan": "Tiga lintasan berbeda menghubungkan keadaan A dan B yang sama. Usaha yang dihitung: 300 J, 450 J, dan 600 J. Kesimpulan umum yang didukung data ini adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Ada kesalahan hitung, karena usaha antara dua keadaan yang sama pasti sama"
+            },
+            {
+              "id": "b",
+              "teks": "Usaha hanya bergantung pada keadaan akhir"
+            },
+            {
+              "id": "c",
+              "teks": "Lintasan dengan usaha terkecil adalah yang paling benar"
+            },
+            {
+              "id": "d",
+              "teks": "Usaha bergantung pada lintasan, sehingga usaha adalah besaran proses"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Luas di bawah setiap lintasan berbeda, sehingga usahanya berbeda. Pola ini menunjukkan bahwa usaha adalah besaran proses, bukan fungsi keadaan.",
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-6",
+          "pertanyaan": "Gas berpindah dari keadaan A ke keadaan B melalui dua lintasan berbeda. Pernyataan yang benar adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Perubahan energi dalam sama, tetapi kalor dan usaha dapat berbeda"
+            },
+            {
+              "id": "b",
+              "teks": "Kalor, usaha, dan perubahan energi dalam pada kedua lintasan pasti sama"
+            },
+            {
+              "id": "c",
+              "teks": "Kalor sama, tetapi perubahan energi dalam berbeda"
+            },
+            {
+              "id": "d",
+              "teks": "Semua besaran pasti berbeda"
+            }
+          ],
+          "kunci": "a",
+          "pembahasan": "Energi dalam adalah fungsi keadaan, jadi perubahannya hanya ditentukan keadaan A dan B. Kalor dan usaha adalah besaran proses yang bergantung pada lintasan.",
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-7",
+          "pertanyaan": "Udara di dalam silinder dimampatkan sangat cepat sehingga tidak sempat bertukar kalor. Kesimpulan yang tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Suhu udara tetap karena tidak ada kalor yang masuk"
+            },
+            {
+              "id": "b",
+              "teks": "Suhu udara naik karena usaha yang dilakukan pada udara menambah energi dalamnya"
+            },
+            {
+              "id": "c",
+              "teks": "Suhu udara turun karena volumenya berkurang"
+            },
+            {
+              "id": "d",
+              "teks": "Tekanan udara turun karena molekulnya makin rapat"
+            }
+          ],
+          "kunci": "b",
+          "pembahasan": "Pemampatan cepat mendekati proses adiabatik. Lingkungan melakukan usaha pada gas, dan tanpa kalor yang keluar, energi itu menaikkan energi dalam dan suhu gas.",
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-8",
+          "pertanyaan": "Sebuah siklus berbentuk persegi panjang pada diagram p-V dengan tekanan 100 kPa dan 300 kPa serta volume 1 L dan 3 L, berjalan searah jarum jam. Usaha bersihnya adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "200 J"
+            },
+            {
+              "id": "b",
+              "teks": "600 J"
+            },
+            {
+              "id": "c",
+              "teks": "900 J"
+            },
+            {
+              "id": "d",
+              "teks": "400 J"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Luas persegi panjang = $(300 - 100)$ kPa × $(3 - 1)$ L = $(2{,}0 \\times 10^{5}$ Pa$)(2{,}0 \\times 10^{-3}$ m³$) = 400$ J. Arah searah jarum jam memberi usaha bersih positif.",
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-9",
+          "pertanyaan": "Untuk menilai klaim sebuah alat energi gratis, sumber manakah yang paling dapat dipercaya?",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Video demonstrasi dari perusahaan pembuat alat"
+            },
+            {
+              "id": "b",
+              "teks": "Komentar pembeli di toko daring"
+            },
+            {
+              "id": "c",
+              "teks": "Laporan uji oleh tim ahli independen yang menjelaskan cara ujinya"
+            },
+            {
+              "id": "d",
+              "teks": "Berita berjudul sensasional tanpa nama narasumber"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Uji independen dengan cara uji yang dijelaskan dapat diperiksa ulang dan tidak memiliki kepentingan menjual.",
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-10",
+          "pertanyaan": "Gas di dalam wadah kaku menerima kalor 300 J. Berdasarkan tabel rujukan ringkasan empat proses, perubahan energi dalam gas adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "0 J"
+            },
+            {
+              "id": "b",
+              "teks": "150 J"
+            },
+            {
+              "id": "c",
+              "teks": "300 J"
+            },
+            {
+              "id": "d",
+              "teks": "−300 J"
+            }
+          ],
+          "kunci": "c",
+          "pembahasan": "Wadah kaku berarti volume tetap (isokhorik). Menurut tabel rujukan, pada proses isokhorik W = 0 dan Q = ΔU, sehingga ΔU = 300 J.",
+          "indikatorVariabel": [
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-11",
+          "pertanyaan": "Kamu ingin memastikan apakah kabut di leher botol soda yang baru dibuka disebabkan oleh pemuaian adiabatik. Strategi penelusuran yang paling tepat adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Mencari \"adiabatic expansion fog soda bottle\" dan mengutamakan artikel jurnal atau halaman pengajar fisika universitas"
+            },
+            {
+              "id": "b",
+              "teks": "Mencari \"asap botol soda\" lalu memakai jawaban yang paling banyak disukai di situs tanya-jawab"
+            },
+            {
+              "id": "c",
+              "teks": "Mencari \"soda\" di situs produsen minuman ringan"
+            },
+            {
+              "id": "d",
+              "teks": "Menonton video yang paling populer tanpa memeriksa siapa pembuatnya"
+            }
+          ],
+          "kunci": "a",
+          "pembahasan": "Kata kunci yang menyebut proses fisika dan fenomenanya mempersempit hasil. Artikel jurnal dan halaman pengajar fisika ditulis orang yang ahli dan dapat diperiksa, berbeda dengan jawaban anonim atau video populer.",
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "kuis",
+          "jenisPenilaian": "formatif",
+          "id": "kuis-2-12",
+          "pertanyaan": "Tiga informasi tentang pengisian tabung udara tersedia. (1) Diagram p-V: pemampatan adiabatik menaikkan suhu gas, sedangkan pemampatan isotermal tidak. (2) Petugas melaporkan tabung terasa panas setelah diisi cepat. (3) Tekanan tabung turun setelah tabung dingin di rak. Penjelasan yang memadukan ketiganya adalah ...",
+          "opsi": [
+            {
+              "id": "a",
+              "teks": "Tabung bocor perlahan selama disimpan sehingga tekanannya turun"
+            },
+            {
+              "id": "b",
+              "teks": "Panas tabung berasal dari tangan petugas, sedangkan tekanan turun karena rak penyimpanan dingin"
+            },
+            {
+              "id": "c",
+              "teks": "Udara di dalam tabung berubah menjadi cair ketika disimpan sehingga tekanannya turun"
+            },
+            {
+              "id": "d",
+              "teks": "Pengisian cepat mendekati adiabatik sehingga udara panas, lalu saat udara mendingin pada volume tetap tekanannya turun"
+            }
+          ],
+          "kunci": "d",
+          "pembahasan": "Diagram p-V menjelaskan mengapa pengisian cepat membuat udara panas, laporan petugas menjadi bukti pengamatannya, dan turunnya tekanan saat dingin sesuai dengan proses isokhorik. Ketiganya membentuk satu penjelasan yang utuh tanpa perlu anggapan tambahan seperti kebocoran.",
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        }
+      ]
+    }
+  ]
+}
