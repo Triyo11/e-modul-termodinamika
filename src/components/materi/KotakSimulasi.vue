@@ -21,7 +21,7 @@ defineProps<{ judul?: string }>();
         <span class="flex items-center gap-1 text-[11px] font-bold uppercase tracking-widest">
           <PhCursorClick :size="13" weight="bold" /> Simulasi interaktif
         </span>
-        <span v-if="judul" class="truncate font-extrabold">{{ judul }}</span>
+        <span v-if="judul" class="font-judul truncate font-extrabold">{{ judul }}</span>
       </span>
     </header>
     <div class="isi-simulasi flex flex-col gap-3 p-4">

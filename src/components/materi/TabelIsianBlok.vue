@@ -31,7 +31,7 @@ function label(k: KolomTabelIsian) {
 
 <template>
   <div class="flex flex-col gap-2 rounded-xl border border-ink-200 p-4">
-    <p v-if="blok.judul" class="font-semibold text-ink-800">{{ blok.judul }}</p>
+    <p v-if="blok.judul" class="font-judul font-semibold text-ink-800">{{ blok.judul }}</p>
     <p v-if="blok.instruksi" class="text-sm text-ink-600">{{ blok.instruksi }}</p>
 
     <div class="overflow-x-auto">

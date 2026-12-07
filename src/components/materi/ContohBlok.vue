@@ -11,7 +11,7 @@ const catatanHtml = computed(() => (props.blok.catatan ? renderTeksCampuran(prop
 
 <template>
   <div class="rounded-xl border border-accent/30 bg-accent/5 p-4">
-    <p class="font-semibold text-accent">{{ blok.judul ?? "Contoh soal" }}</p>
+    <p class="font-judul font-semibold text-accent">{{ blok.judul ?? "Contoh soal" }}</p>
     <p class="mt-2 text-body leading-relaxed text-ink-800" v-html="soalHtml"></p>
     <ol class="mt-3 flex list-decimal flex-col gap-1.5 pl-5 text-base leading-relaxed text-ink-700">
       <li v-for="(l, i) in langkahHtml" :key="i" v-html="l"></li>

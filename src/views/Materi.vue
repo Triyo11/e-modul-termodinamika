@@ -340,7 +340,7 @@ const tujuan = computed(() =>
             <PhFlagCheckered :size="14" weight="bold" /> KB {{ kbBerikutnya.kb }}
             <PhArrowRight :size="14" weight="bold" />
           </span>
-          <span class="text-sm font-semibold">{{ kbBerikutnya.judul }}</span>
+          <span class="font-judul text-sm font-semibold">{{ kbBerikutnya.judul }}</span>
         </button>
         <button
           v-else

@@ -7,7 +7,7 @@ defineProps<{ blok: BlokRubrik }>();
 <template>
   <div class="kotak-rubrik flex flex-col gap-2">
     <span class="label-rubrik rounded-full px-3 py-0.5 text-xs font-bold">Rubrik penilaian</span>
-    <p class="font-semibold text-ink-800">{{ blok.judul }}</p>
+    <p class="font-judul font-semibold text-ink-800">{{ blok.judul }}</p>
 
     <div class="flex flex-col gap-3 sm:hidden">
       <div v-for="k in blok.kriteria" :key="k.aspek" class="rounded-xl border border-ink-200 p-3">

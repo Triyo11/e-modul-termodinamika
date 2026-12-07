@@ -1,5 +1,6 @@
-@import "@fontsource-variable/literata/standard.css";
-@import "@fontsource-variable/literata/standard-italic.css";
+@import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+@import "@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css";
+@import "@fontsource-variable/plus-jakarta-sans/wght.css";
 @import "tailwindcss";
 
 @theme default {
@@ -57,8 +58,11 @@
   --color-label-li: #A5B4FC;         /* indigo: label literasi informasi (biru dipakai kotak simulasi) */
   --color-peran-istilah: #FF5CDB;    /* magenta: istilah penting / kata kunci yang dicetak tebal */
 
-  --font-sans:  "Literata Variable", Georgia, serif;
-  --font-serif: "Literata Variable", Georgia, serif;
+  /* Isi: Atkinson Hyperlegible Next (huruf mirip seperti I, l, 1 dan O, 0 dibedakan jelas).
+     Judul: Plus Jakarta Sans (Tokotype, Indonesia). Keputusan pengguna 8 Des 2026. */
+  --font-sans:  "Atkinson Hyperlegible Next Variable", "Segoe UI", Arial, sans-serif;
+  --font-serif: "Atkinson Hyperlegible Next Variable", "Segoe UI", Arial, sans-serif;
+  --font-judul: "Plus Jakarta Sans Variable", "Segoe UI", Arial, sans-serif;
 
   --text-body:  1.0625rem;
   --text-body--line-height: 1.7;
@@ -275,8 +279,8 @@ button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl).sedang-ditekan
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: var(--font-sans);
+  --heading: var(--font-judul);
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -728,4 +732,9 @@ code {
 .istilah {
   font-weight: 700;
   color: var(--color-peran-istilah);
+}
+
+/* Semua judul memakai font judul. */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-judul);
 }

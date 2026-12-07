@@ -12,7 +12,7 @@ defineProps<{ blok: BlokTugasRancangan; kegiatanId: string }>();
       <PhCompassTool :size="32" class="shrink-0 text-accent" weight="bold" />
       <div>
         <p class="text-xs font-semibold uppercase tracking-wide text-accent">Tugas rancangan kelompok</p>
-        <p class="font-semibold text-ink-900">{{ blok.judul }}</p>
+        <p class="font-judul font-semibold text-ink-900">{{ blok.judul }}</p>
       </div>
     </div>
 

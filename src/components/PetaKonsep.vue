@@ -26,7 +26,7 @@ const Y_KURUNG = 170;
 const Y_KEPALA = 214;
 const FONT = { kepala: 21, anak: 17, cucu: 15.5, label: 14 };
 
-/** Memecah teks menjadi baris dengan perkiraan lebar huruf Literata. */
+/** Memecah teks menjadi baris dengan perkiraan lebar huruf Atkinson Hyperlegible Next. */
 function pecah(teks: string, lebarMaks: number, ukuran: number, faktor: number): string[] {
   const baris: string[] = [];
   let kini = "";

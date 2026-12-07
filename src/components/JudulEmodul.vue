@@ -31,9 +31,9 @@ withDefaults(defineProps<{ ringkas?: boolean }>(), { ringkas: false });
         </span>
 
         <span class="flex flex-col leading-[0.95]">
-          <span class="ukuran-judul font-extrabold tracking-tight text-ink-900">Fisika</span>
+          <span class="ukuran-judul font-judul font-extrabold tracking-tight text-ink-900">Fisika</span>
           <span
-            class="ukuran-judul sorot -ml-1 mt-1 -rotate-1 self-start rounded-lg bg-pastel-lavender px-2 pb-1 font-extrabold tracking-tight"
+            class="ukuran-judul font-judul sorot -ml-1 mt-1 -rotate-1 self-start rounded-lg bg-pastel-lavender px-2 pb-1 font-extrabold tracking-tight"
           >Termodinamika</span>
         </span>
 

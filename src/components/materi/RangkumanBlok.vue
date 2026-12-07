@@ -60,7 +60,7 @@ const rumusKunci = rangkuman.rumusKunci.flatMap((nomor) => {
     v-else
     class="flex flex-col gap-4 rounded-xl border border-ink-200 bg-surface p-4"
   >
-    <p class="text-lg font-semibold text-ink-900">{{ rangkuman.judul }}</p>
+    <p class="font-judul text-lg font-semibold text-ink-900">{{ rangkuman.judul }}</p>
 
     <ul
       class="flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-ink-700"

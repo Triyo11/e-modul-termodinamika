@@ -47,7 +47,7 @@ const menuUtama = [
               <component :is="m.ikon" :size="24" weight="bold" class="text-teks-gelap" />
             </span>
             <span class="flex flex-1 flex-col">
-              <span class="text-lg font-extrabold tracking-tight">{{ m.judul }}</span>
+              <span class="font-judul text-lg font-extrabold tracking-tight">{{ m.judul }}</span>
               <span class="text-sm font-medium opacity-80">{{ m.keterangan }}</span>
             </span>
             <PhArrowRight :size="22" weight="bold" class="shrink-0" />

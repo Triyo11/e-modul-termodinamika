@@ -82,7 +82,7 @@ function buka(kb: number | undefined) {
                   <span class="text-lg font-extrabold leading-tight">{{ k.kb }}</span>
                 </span>
                 <span class="flex flex-1 flex-col gap-0.5">
-                  <span class="text-lg font-extrabold leading-snug tracking-tight">{{ k.judul }}</span>
+                  <span class="font-judul text-lg font-extrabold leading-snug tracking-tight">{{ k.judul }}</span>
                   <span class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium">
                     <span v-if="k.alokasiWaktu" class="opacity-80">{{ k.alokasiWaktu }} menit</span>
                     <span
