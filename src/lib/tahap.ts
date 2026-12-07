@@ -41,16 +41,16 @@ export const penjelasTahap: Record<string, string> = {
 };
 
 /** Warna pastel per tahap STEM-CTL (token di style.css), untuk judul dan label tahap. */
-// Judul dan label tahap berwarna netral (putih, bukan krem); urutan tahap ditunjukkan
+// Judul dan label semua tahap memakai satu warna (peach); urutan tahap ditunjukkan
 // oleh angka 1-7 (keputusan 7 Des 2026). Warna pastel lama: pink, biru, kuning, mint, peach, lavender, pink.
 export const warnaTahap: Record<string, string> = {
-  konstruktivisme: "var(--color-netral-garis)",
-  inkuiri: "var(--color-netral-garis)",
-  bertanya: "var(--color-netral-garis)",
-  "masyarakat-belajar": "var(--color-netral-garis)",
-  pemodelan: "var(--color-netral-garis)",
-  refleksi: "var(--color-netral-garis)",
-  "penilaian-autentik": "var(--color-netral-garis)",
+  konstruktivisme: "var(--color-peran-tahap)",
+  inkuiri: "var(--color-peran-tahap)",
+  bertanya: "var(--color-peran-tahap)",
+  "masyarakat-belajar": "var(--color-peran-tahap)",
+  pemodelan: "var(--color-peran-tahap)",
+  refleksi: "var(--color-peran-tahap)",
+  "penilaian-autentik": "var(--color-peran-tahap)",
 };
 
 /** Kepanjangan huruf STEM pada label layar. */

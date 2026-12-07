@@ -43,10 +43,15 @@
   --color-pastel-biru: #93C5FD;
   --color-pastel-peach: #FDBA8C;
   --color-teks-gelap: #0A0A0A;   /* teks di atas bidang pastel */
-  /* Warna netral (abu-abu, bukan krem) untuk unsur yang berurutan: kartu KB, kepala cabang
-     peta konsep, judul tahap. Urutan ditunjukkan oleh angka, bukan warna (keputusan 7 Des 2026). */
-  --color-netral: #D4D4D4;       /* isi kartu; teks hitam di atasnya */
-  --color-netral-garis: #FAFAFA; /* garis tepi dan bayangan kartu netral */
+  /* Warna menurut peran, bukan menurut urutan (keputusan 7 Des 2026): setiap jenis unsur
+     memakai satu warna tetap, dan urutan ditunjukkan oleh angka. */
+  --color-netral-garis: #FAFAFA;                    /* garis tepi dan bayangan kartu (putih) */
+  --color-peran-topik: var(--color-pastel-lavender);  /* judul topik "Termodinamika" */
+  --color-peran-submateri: var(--color-pastel-kuning);/* sub materi: cabang peta konsep dan kartu KB */
+  --color-peran-konsep: var(--color-pastel-mint);     /* konsep di peta konsep */
+  --color-peran-subkonsep: var(--color-pastel-biru);  /* sub konsep di peta konsep */
+  --color-peran-tahap: var(--color-pastel-peach);     /* judul dan nama tahap */
+  --color-peran-label: var(--color-pastel-pink);      /* label bagian halaman */
 
   --font-sans:  "Literata Variable", Georgia, serif;
   --font-serif: "Literata Variable", Georgia, serif;
@@ -106,9 +111,9 @@ body::after {
   transform: translate(5px, 5px);
   box-shadow: 0 0 0 0 var(--color-brand-dark);
 }
-/* Varian netral kartu menu (daftar KB): isi abu-abu muda, garis dan bayangan putih. */
+/* Kartu KB: isi warna sub materi, garis dan bayangan putih. */
 .menu-brutal.menu-netral {
-  background-color: var(--color-netral);
+  background-color: var(--color-peran-submateri);
   border-color: var(--color-netral-garis);
   box-shadow: 5px 5px 0 0 var(--color-netral-garis);
 }

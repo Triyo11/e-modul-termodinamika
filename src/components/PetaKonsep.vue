@@ -5,10 +5,11 @@ import { akarPetaKonsep, petaKonsep } from "@/lib/petaKonsep";
 // peta konsep e-modul: akar di atas, cabang kegiatan belajar berjajar,
 // kata penghubung antarcabang, dan pohon konsep di bawah setiap cabang.
 // Gaya bentuk mengikuti komponen e-modul: kotak neobrutalism (garis tegas + bayangan geser)
-// dengan warna netral yang sama dengan kartu KB.
+// dengan warna sub materi yang sama dengan kartu KB.
 
-// Cabang peta konsep berwarna netral; urutan ditunjukkan oleh angka (keputusan 7 Des 2026).
-const WARNA = ["var(--color-netral)"];
+// Warna menurut peran: topik, sub materi, konsep, dan sub konsep masing-masing satu warna;
+// urutan cabang ditunjukkan oleh angka (keputusan 7 Des 2026).
+const WARNA = ["var(--color-peran-submateri)"];
 
 // Ukuran (satuan viewBox).
 const KIRI = 30;
@@ -235,12 +236,12 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
 }
 
 .akar {
-  fill: var(--color-netral-garis);
+  fill: var(--color-peran-topik);
   stroke: var(--color-netral-garis);
   stroke-width: 3;
 }
 .bayangan-akar {
-  fill: var(--color-netral);
+  fill: var(--color-netral-garis);
 }
 .teks-akar {
   fill: var(--color-teks-gelap);
@@ -272,14 +273,14 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
   font-weight: 800;
 }
 
-/* Konsep: kotak gelap bergaris netral dengan bayangan. */
+/* Konsep: kotak gelap bergaris warna konsep dengan bayangan. */
 .anak {
   fill: var(--color-surface);
-  stroke: var(--warna);
+  stroke: var(--color-peran-konsep);
   stroke-width: 2.5;
 }
 .bayangan-anak {
-  fill: var(--warna);
+  fill: var(--color-peran-konsep);
   opacity: 0.55;
 }
 .teks-anak {
@@ -287,10 +288,10 @@ const ringkasan = `Peta konsep termodinamika. ${akarPetaKonsep.nama} ${akarPetaK
   font-weight: 700;
 }
 
-/* Sub konsep: garis netral tipis tanpa bayangan. */
+/* Sub konsep: garis tipis warna sub konsep tanpa bayangan. */
 .cucu {
   fill: var(--color-surface);
-  stroke: color-mix(in srgb, var(--warna) 65%, transparent);
+  stroke: color-mix(in srgb, var(--color-peran-subkonsep) 75%, transparent);
   stroke-width: 1.75;
 }
 .teks-cucu {

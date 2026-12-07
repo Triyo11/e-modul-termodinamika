@@ -20,7 +20,7 @@ function bacaKbTerakhir(): number | null {
 }
 const kbTerakhir = ref(bacaKbTerakhir());
 
-// Kartu KB berwarna netral; urutan KB ditunjukkan oleh angka (keputusan 7 Des 2026).
+// Semua kartu KB berwarna sub materi yang sama; urutan KB ditunjukkan oleh angka (keputusan 7 Des 2026).
 
 function buka(kb: number | undefined) {
   if (kb === undefined) return;
@@ -108,7 +108,7 @@ function buka(kb: number | undefined) {
 }
 .label-bagian {
   color: var(--color-teks-gelap);
-  background-color: var(--color-netral);
+  background-color: var(--color-peran-label);
   border: 2.5px solid var(--color-netral-garis);
 }
 </style>

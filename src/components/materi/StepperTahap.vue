@@ -27,7 +27,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
 const tahapAktif = computed(() => (props.aktif >= 0 ? props.tahap[props.aktif] : undefined));
 const stemAktif = computed(() => [...new Set(tahapAktif.value?.layar.flatMap((l) => l.stem ?? []) ?? [])]);
 const warnaAktif = computed(() =>
-  tahapAktif.value ? (warnaTahap[tahapAktif.value.id] ?? "var(--color-netral-garis)") : "var(--color-netral-garis)",
+  tahapAktif.value ? (warnaTahap[tahapAktif.value.id] ?? "var(--color-peran-tahap)") : "var(--color-peran-tahap)",
 );
 </script>
 

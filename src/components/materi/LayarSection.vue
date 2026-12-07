@@ -68,8 +68,8 @@ const kelompok = computed<Kelompok[]>(() => {
   return hasil;
 });
 
-// Warna judul tahap dari warnaTahap (netral sejak 7 Des 2026).
-const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-netral-garis)");
+// Warna judul tahap dari warnaTahap (satu warna untuk semua tahap sejak 7 Des 2026).
+const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
 
 
 // Mode guru: buka halaman dengan ?guru=1 agar panduan guru tampil.
