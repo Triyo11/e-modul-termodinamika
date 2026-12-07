@@ -176,6 +176,48 @@
           "youtube": "gWmGNPRAMzU",
           "mulai": 29,
           "selesai": 65,
+          "subtitle": [
+            {
+              "mulai": 29,
+              "selesai": 35,
+              "teks": "Carmen: \"Awalnya saya mendongak, saya kira ada sesuatu yang jatuh.\""
+            },
+            {
+              "mulai": 35,
+              "selesai": 38.5,
+              "teks": "\"Tapi lalu saya lihat kacanya pecah dari dalam ke luar.\""
+            },
+            {
+              "mulai": 38.5,
+              "selesai": 42,
+              "teks": "\"Saya kaget sekali, baru kemudian sadar apa yang terjadi.\""
+            },
+            {
+              "mulai": 42,
+              "selesai": 48,
+              "teks": "Carmen tidak sengaja meninggalkan hairspray di dalam mobilnya."
+            },
+            {
+              "mulai": 48,
+              "selesai": 56,
+              "teks": "Ia bersyukur tidak ada orang di dalam mobil saat kejadian."
+            },
+            {
+              "mulai": 56,
+              "selesai": 60,
+              "teks": "Kaleng itu memang memuat peringatan,"
+            },
+            {
+              "mulai": 60,
+              "selesai": 63,
+              "teks": "tetapi ia heran kaleng itu sanggup menembus kaca depan."
+            },
+            {
+              "mulai": 63,
+              "selesai": 67,
+              "teks": "Kaleng itu ada di jok belakang, sisi penumpang, dan terdorong cukup kuat hingga melesat sampai ke depan."
+            }
+          ],
           "alt": "Berita tentang kaleng hairspray yang tertinggal di mobil pada hari panas, lalu meledak dan menembus kaca depan dari dalam.",
           "caption": "Peristiwa nyata: kaleng hairspray yang tertinggal di jok belakang mobil pada hari panas meledak dan menancap di kaca depan (Vancouver, Washington, Mei 2017). Tidak ada gas yang ditambahkan ke dalam kaleng.",
           "sumber": "KGW News, YouTube (2017)"
