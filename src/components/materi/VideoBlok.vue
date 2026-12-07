@@ -75,6 +75,40 @@ onBeforeUnmount(() => {
   }
 });
 
+// ---- Mode penyelaras (?selaras=1): guru/peneliti menandai awal tiap baris sambil mendengarkan ----
+const modeSelaras = new URLSearchParams(window.location.search).has("selaras");
+const tanda = ref<number[]>([]);
+function tandaiBaris() {
+  if (!props.blok.subtitle || tanda.value.length >= props.blok.subtitle.length) return;
+  tanda.value = [...tanda.value, Math.round(waktu.value * 10) / 10];
+}
+function ulangTanda() {
+  tanda.value = [];
+}
+const hasilSelaras = computed(() => {
+  const sub = props.blok.subtitle ?? [];
+  const akhir = props.blok.selesai ?? (tanda.value.at(-1) ?? 0) + 4;
+  return JSON.stringify(
+    sub.slice(0, tanda.value.length).map((s, i) => ({
+      mulai: tanda.value[i],
+      selesai: tanda.value[i + 1] ?? akhir,
+      teks: s.teks,
+    })),
+    null,
+    1,
+  );
+});
+const tersalin = ref(false);
+async function salinHasil() {
+  try {
+    await navigator.clipboard.writeText(hasilSelaras.value);
+    tersalin.value = true;
+    window.setTimeout(() => (tersalin.value = false), 2000);
+  } catch {
+    /* salin manual dari kotak teks */
+  }
+}
+
 const subtitleSekarang = computed(() => {
   const t = waktu.value;
   if (t < 0) return "";
@@ -114,6 +148,29 @@ const subtitleSekarang = computed(() => {
       >
         {{ subtitleSekarang }}
       </p>
+    </div>
+    <div v-if="modeSelaras && adaSubtitle" class="flex flex-col gap-2 rounded-xl border-2 border-dashed border-ink-300 p-3 text-sm">
+      <p class="font-semibold text-ink-900">
+        Mode penyelaras subtitle · waktu putar {{ waktu >= 0 ? waktu.toFixed(1) : "-" }} detik
+      </p>
+      <p class="text-ink-600">
+        Putar video dari awal potongan. Tekan tombol tepat saat setiap baris mulai diucapkan.
+      </p>
+      <ol class="list-decimal pl-5 text-ink-800">
+        <li v-for="(s, i) in blok.subtitle" :key="i" :class="i === tanda.length ? 'font-bold text-peran-istilah' : ''">
+          <span v-if="tanda[i] !== undefined" class="text-ink-500">[{{ tanda[i].toFixed(1) }}] </span>{{ s.teks }}
+        </li>
+      </ol>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="tombol-ikon px-3 py-1" :disabled="tanda.length >= (blok.subtitle?.length ?? 0)" @click="tandaiBaris">
+          Tandai baris {{ Math.min(tanda.length + 1, blok.subtitle?.length ?? 0) }} mulai sekarang
+        </button>
+        <button type="button" class="tombol-ikon px-3 py-1" @click="ulangTanda">Ulang</button>
+        <button v-if="tanda.length" type="button" class="tombol-ikon px-3 py-1" @click="salinHasil">
+          {{ tersalin ? "Tersalin" : "Salin hasil" }}
+        </button>
+      </div>
+      <textarea v-if="tanda.length" readonly class="h-40 w-full rounded-md bg-ink-100 p-2 font-mono text-xs text-ink-800" :value="hasilSelaras"></textarea>
     </div>
     <figcaption v-if="blok.caption" class="keterangan-media text-sm text-ink-600">
       {{ blok.caption }}

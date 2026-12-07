@@ -180,20 +180,25 @@
             {
               "mulai": 29,
               "selesai": 35,
-              "teks": "Carmen: \"Awalnya saya mendongak, saya kira ada sesuatu yang jatuh.\""
+              "teks": "Carmen: \"Awalnya saya mendongak karena...\""
             },
             {
               "mulai": 35,
               "selesai": 38.5,
-              "teks": "\"Tapi lalu saya lihat kacanya pecah dari dalam ke luar.\""
+              "teks": "\"...saya kira ada yang jatuh, tapi ternyata kacanya pecah dari dalam ke luar.\""
             },
             {
               "mulai": 38.5,
               "selesai": 42,
-              "teks": "\"Saya kaget sekali, baru kemudian sadar apa yang terjadi.\""
+              "teks": "\"Saya kaget sekali, lalu saya...\""
             },
             {
               "mulai": 42,
+              "selesai": 44,
+              "teks": "\"...sadar apa yang terjadi.\""
+            },
+            {
+              "mulai": 44,
               "selesai": 48,
               "teks": "Carmen tidak sengaja meninggalkan hairspray di dalam mobilnya."
             },
@@ -205,16 +210,11 @@
             {
               "mulai": 56,
               "selesai": 60,
-              "teks": "Kaleng itu memang memuat peringatan,"
+              "teks": "Kaleng itu memang memuat peringatan, tetapi ia heran kaleng itu sanggup menembus kaca depan."
             },
             {
               "mulai": 60,
-              "selesai": 63,
-              "teks": "tetapi ia heran kaleng itu sanggup menembus kaca depan."
-            },
-            {
-              "mulai": 63,
-              "selesai": 67,
+              "selesai": 65,
               "teks": "Kaleng itu ada di jok belakang, sisi penumpang, dan terdorong cukup kuat hingga melesat sampai ke depan."
             }
           ],
