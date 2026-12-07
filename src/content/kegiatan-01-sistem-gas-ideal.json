@@ -167,7 +167,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "**Perubahan iklim** membuat panas seperti ini makin sering. Jika pemanasan global mencapai 2 °C, sebagian besar pelabuhan tropis dan subtropis diperkirakan mengalami panas ekstrem setiap 1–5 tahun, padahal pada 1976–2005 panas sebesar itu rata-rata hanya muncul sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia termasuk wilayah tropis, jadi risiko ini juga mengancam muatan di pelabuhan kita.",
+          "isi": "Perubahan iklim membuat panas seperti ini makin sering. Jika pemanasan global mencapai 2 °C, sebagian besar pelabuhan tropis dan subtropis diperkirakan mengalami panas ekstrem setiap 1–5 tahun, padahal pada 1976–2005 panas sebesar itu rata-rata hanya muncul sekali dalam 100 tahun (Asariotis dkk., 2024). Indonesia termasuk wilayah tropis, jadi risiko ini juga mengancam muatan di pelabuhan kita.",
           "subjudul": "Perubahan iklim dan muatan yang kepanasan"
         },
         {
@@ -1367,7 +1367,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kontainer tidak kedap udara, sehingga tekanan di dalamnya hampir sama dengan udara luar dan sensor tekanan di dindingnya hampir tidak berubah. Kaleng berbeda: volume dan jumlah gasnya tetap, jadi tekanannya naik hanya jika suhunya naik. Karena itu indikatormu memakai **tabung acuan** tertutup berisi udara kering yang diletakkan di antara kaleng; tekanannya mengikuti Persamaan 1.4 dan menjadi penanda suhu muatan.",
+          "isi": "Kontainer tidak kedap udara, sehingga tekanan di dalamnya hampir sama dengan udara luar dan sensor tekanan di dindingnya hampir tidak berubah. Kaleng berbeda: volume dan jumlah gasnya tetap, jadi tekanannya naik hanya jika suhunya naik. Karena itu indikatormu memakai tabung acuan tertutup berisi udara kering yang diletakkan di antara kaleng; tekanannya mengikuti Persamaan 1.4 dan menjadi penanda suhu muatan.",
           "subjudul": "Mengapa memakai tabung acuan?"
         },
         {
@@ -1380,7 +1380,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Tabung acuan disambung ke **selang-U** berisi air garam di dinding kontainer, dan ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, tekanan tabung naik dan mendorong air garam: permukaan dekat tabung turun sejauh x, permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal; begitu air garam yang menghantarkan listrik menyentuh keduanya, lampu peringatan menyala. Volume tabung dianggap tetap karena udaranya tidak keluar dan pergeseran air garam kecil dibandingkan ukuran tabung.",
+          "isi": "Tabung acuan disambung ke selang-U berisi air garam di dinding kontainer, dan ujung lain selang-U terbuka ke udara kontainer. Saat muatan memanas, tekanan tabung naik dan mendorong air garam: permukaan dekat tabung turun sejauh x, permukaan di lengan terbuka naik sejauh x. Dua kawat dipasang di lengan terbuka setinggi x di atas garis awal; begitu air garam yang menghantarkan listrik menyentuh keduanya, lampu peringatan menyala. Volume tabung dianggap tetap karena udaranya tidak keluar dan pergeseran air garam kecil dibandingkan ukuran tabung.",
           "subjudul": "Cara kerja indikator selang-U"
         },
         {
@@ -1937,7 +1937,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kebanyakan kaleng aerosol memakai **propelan** gas cair seperti isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
+          "isi": "Kebanyakan kaleng aerosol memakai propelan gas cair seperti isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
           "subjudul": "Propelan di dalam kaleng aerosol"
         },
         {

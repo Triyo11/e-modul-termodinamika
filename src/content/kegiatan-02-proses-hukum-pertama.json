@@ -215,7 +215,7 @@
         {
           "tipe": "teks",
           "subjudul": "Mesin udara panas",
-          "isi": "Lebih dari seratus tahun lalu, **mesin udara panas** sudah dipakai untuk memompa air. Udara di dalamnya dipanaskan dari luar hingga memuai dan mendorong piston, lalu didinginkan lagi; perubahan tekanan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
+          "isi": "Lebih dari seratus tahun lalu, mesin udara panas sudah dipakai untuk memompa air. Udara di dalamnya dipanaskan dari luar hingga memuai dan mendorong piston, lalu didinginkan lagi; perubahan tekanan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
         },
         {
           "tipe": "gambar",
@@ -800,7 +800,7 @@
         {
           "tipe": "teks",
           "subjudul": "Cara kerja pompa",
-          "isi": "Agar mudah dibuat, pompa ini tidak memakai piston. Air sungai mengisi bagian bawah **tabung udara**; saat tungku memanaskan udara di bagian atas, udara memuai dan mendorong air melalui **katup searah** ke tandon. Selama air naik, tekanan udara di dalam tabung tetap, yaitu tekanan udara luar ditambah tekanan kolom air setinggi tandon, jadi pemanasan ini mendekati **proses isobarik**. Setelah tabung didinginkan air sungai, udara menyusut dan air sungai masuk lagi lewat katup searah yang lain."
+          "isi": "Agar mudah dibuat, pompa ini tidak memakai piston. Air sungai mengisi bagian bawah tabung udara; saat tungku memanaskan udara di bagian atas, udara memuai dan mendorong air melalui katup searah ke tandon. Selama air naik, tekanan udara di dalam tabung tetap, yaitu tekanan udara luar ditambah tekanan kolom air setinggi tandon, jadi pemanasan ini mendekati **proses isobarik**. Setelah tabung didinginkan air sungai, udara menyusut dan air sungai masuk lagi lewat katup searah yang lain."
         },
         {
           "tipe": "tabel",
