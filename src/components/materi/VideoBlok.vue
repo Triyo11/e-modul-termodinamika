@@ -6,6 +6,9 @@ import type { BlokVideo } from "@/types/kegiatan";
 const props = defineProps<{ blok: BlokVideo }>();
 const rasioStyle = { aspectRatio: (props.blok.rasio ?? "16/9").replace("/", " / ") };
 const adaSubtitle = computed(() => (props.blok.subtitle?.length ?? 0) > 0);
+const adaPotongan = computed(() => props.blok.mulai != null || props.blok.selesai != null);
+/** API pemutar dipakai untuk subtitle dan untuk menjaga video tetap di dalam potongan. */
+const pakaiApi = computed(() => !!props.blok.youtube && (adaSubtitle.value || adaPotongan.value));
 
 // Sematan YouTube mode privasi (youtube-nocookie). Video tidak diunduh; potongan diatur dengan start/end.
 const urlYoutube = computed(() => {
@@ -13,17 +16,23 @@ const urlYoutube = computed(() => {
   const q = new URLSearchParams({ rel: "0", modestbranding: "1", hl: "id", playsinline: "1" });
   if (props.blok.mulai) q.set("start", String(props.blok.mulai));
   if (props.blok.selesai) q.set("end", String(props.blok.selesai));
-  if (adaSubtitle.value) {
-    // Subtitle YouTube dimatikan karena e-modul menampilkan subtitle bahasa Indonesia sendiri.
+  if (pakaiApi.value) {
     q.set("enablejsapi", "1");
     q.set("origin", window.location.origin);
-    q.set("cc_load_policy", "0");
   }
+  // Subtitle YouTube dimatikan karena e-modul menampilkan subtitle bahasa Indonesia sendiri.
+  if (adaSubtitle.value) q.set("cc_load_policy", "0");
   return `https://www.youtube-nocookie.com/embed/${encodeURIComponent(props.blok.youtube)}?${q}`;
 });
 
 // ---- Subtitle: waktu putar dibaca lewat YouTube IFrame API ----
-type PemutarYT = { getCurrentTime(): number; destroy(): void };
+type PemutarYT = {
+  getCurrentTime(): number;
+  getPlayerState(): number;
+  seekTo(detik: number, izinkanCari: boolean): void;
+  pauseVideo(): void;
+  destroy(): void;
+};
 type YTGlobal = { Player: new (el: HTMLIFrameElement, opsi: object) => PemutarYT };
 const bingkai = ref<HTMLIFrameElement | null>(null);
 const waktu = ref(-1);
@@ -49,14 +58,32 @@ function muatApiYoutube(): Promise<YTGlobal> {
 }
 
 onMounted(async () => {
-  if (!adaSubtitle.value || !bingkai.value) return;
+  if (!pakaiApi.value || !bingkai.value) return;
+  const awal = props.blok.mulai ?? 0;
+  const akhir = props.blok.selesai;
+  // Kembali ke awal potongan dan berhenti, supaya tombol putar/ulang memutar potongan lagi, bukan dari detik 0.
+  const kembaliKeAwal = () => {
+    pemutar?.seekTo(awal, true);
+    pemutar?.pauseVideo();
+  };
   try {
     const YT = await muatApiYoutube();
     if (!bingkai.value) return;
-    pemutar = new YT.Player(bingkai.value, {});
+    pemutar = new YT.Player(bingkai.value, {
+      events: {
+        onStateChange: (e: { data: number }) => {
+          if (e.data === 0) kembaliKeAwal(); // 0 = selesai diputar
+        },
+      },
+    });
     pengukur = window.setInterval(() => {
       try {
-        waktu.value = pemutar?.getCurrentTime?.() ?? -1;
+        const t = pemutar?.getCurrentTime?.() ?? -1;
+        waktu.value = t;
+        const diputar = pemutar?.getPlayerState?.() === 1;
+        if (!diputar || t < 0) return;
+        if (t < awal - 0.5) pemutar?.seekTo(awal, true);
+        else if (akhir != null && t >= akhir) kembaliKeAwal();
       } catch {
         /* pemutar belum siap */
       }
@@ -125,7 +152,7 @@ const subtitleSekarang = computed(() => {
         :src="urlYoutube"
         :title="blok.alt"
         class="h-full w-full"
-        :loading="adaSubtitle ? undefined : 'lazy'"
+        :loading="pakaiApi ? undefined : 'lazy'"
         :allow="'accelerometer; encrypted-media; gyroscope; picture-in-picture' + (adaSubtitle ? '' : '; fullscreen')"
         referrerpolicy="strict-origin-when-cross-origin"
         :allowfullscreen="!adaSubtitle"
