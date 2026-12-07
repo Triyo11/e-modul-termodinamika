@@ -28,8 +28,8 @@ const kode = computed(() => kodeIndikatorBlok(props.blok));
   background-color: color-mix(in srgb, var(--color-pastel-pink) 10%, transparent);
 }
 .penanda-li {
-  color: var(--color-pastel-biru);
-  border-color: color-mix(in srgb, var(--color-pastel-biru) 55%, transparent);
-  background-color: color-mix(in srgb, var(--color-pastel-biru) 10%, transparent);
+  color: var(--color-label-li);
+  border-color: color-mix(in srgb, var(--color-label-li) 55%, transparent);
+  background-color: color-mix(in srgb, var(--color-label-li) 10%, transparent);
 }
 </style>

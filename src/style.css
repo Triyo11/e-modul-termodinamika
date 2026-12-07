@@ -54,6 +54,7 @@
   --color-peran-subkonsep: #5EEAD4;  /* teal: sub konsep di peta konsep */
   --color-peran-tahap: #67E8F9;      /* sian: judul dan nama tahap */
   --color-peran-label: #FAFAFA;      /* putih: label bagian halaman */
+  --color-label-li: #A5B4FC;         /* indigo: label literasi informasi (biru dipakai kotak simulasi) */
 
   --font-sans:  "Literata Variable", Georgia, serif;
   --font-serif: "Literata Variable", Georgia, serif;
