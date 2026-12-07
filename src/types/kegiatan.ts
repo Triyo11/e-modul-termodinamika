@@ -32,6 +32,9 @@ export interface BlokVideo {
 
 export interface BlokTeks {
   tipe: "teks";
+  /** Subjudul kecil di atas paragraf (gaya buku pelajaran). */
+  subjudul?: string;
+  /** Paragraf; istilah penting ditandai **tebal**, rumus ditulis $...$. */
   isi: string;
 }
 

@@ -68,6 +68,29 @@ const kelompok = computed<Kelompok[]>(() => {
   return hasil;
 });
 
+// ---------- Tata letak zig-zag (gaya buku pelajaran) ----------
+// Di dalam kotak pembahasan, paragraf yang bersebelahan dengan gambar, animasi, atau video
+// dipasangkan. Di layar lebar keduanya berdampingan dan letak medianya bergantian kanan-kiri;
+// di HP tetap bertumpuk sesuai urutan konten.
+const TIPE_MEDIA = new Set<Blok["tipe"]>(["gambar", "animasi", "video"]);
+type Baris = { blok: Blok } | { pasangan: Blok[]; mediaKiri: boolean };
+function susunBaris(daftar: Blok[]): Baris[] {
+  const hasil: Baris[] = [];
+  let n = 0;
+  for (let i = 0; i < daftar.length; i++) {
+    const b = daftar[i]!;
+    const berikut = daftar[i + 1];
+    const pasang =
+      berikut &&
+      ((b.tipe === "teks" && TIPE_MEDIA.has(berikut.tipe)) || (TIPE_MEDIA.has(b.tipe) && berikut.tipe === "teks"));
+    if (pasang) {
+      hasil.push({ pasangan: [b, berikut], mediaKiri: n++ % 2 === 1 });
+      i++;
+    } else hasil.push({ blok: b });
+  }
+  return hasil;
+}
+
 // Warna judul tahap dari warnaTahap (satu warna untuk semua tahap sejak 7 Des 2026).
 const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
 
@@ -107,8 +130,20 @@ const modeGuru = computed(() => route.query.guru !== undefined);
     </details>
 
     <template v-for="(k, i) in kelompok" :key="`${layar.id}-${i}`">
-      <div v-if="k.pembahasan" class="kotak-pembahasan flex flex-col gap-5">
-        <BlokRenderer v-for="(b, j) in k.blok" :key="j" :blok="b" :kegiatan-id="kegiatanId" />
+      <div v-if="k.pembahasan" class="kotak-pembahasan flex flex-col gap-6">
+        <template v-for="(r, j) in susunBaris(k.blok)" :key="j">
+          <div v-if="'pasangan' in r" class="grid items-center gap-5 lg:grid-cols-2 lg:gap-8">
+            <div
+              v-for="(b, m) in r.pasangan"
+              :key="m"
+              class="min-w-0"
+              :class="{ 'lg:order-first': r.mediaKiri && TIPE_MEDIA.has(b.tipe) }"
+            >
+              <BlokRenderer :blok="b" :kegiatan-id="kegiatanId" />
+            </div>
+          </div>
+          <BlokRenderer v-else :blok="r.blok" :kegiatan-id="kegiatanId" />
+        </template>
       </div>
       <template v-else>
         <BlokRenderer

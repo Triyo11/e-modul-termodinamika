@@ -80,7 +80,8 @@
     "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-1-9 LI2 strategi penelusuran, kuis-1-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah.",
     "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar.",
     "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'.",
-    "Revisi 4.3 (7 Des 2026, permintaan pengguna): peragaan prototipe guru (botol tertutup + selang-U + lampu, dipanaskan rendaman air dengan pembakar spiritus) ditambahkan ke orientasi masalah l1: teks pengantar, gambar kb1-peragaan-alarm-suhu.svg, isian pengamatan lkpd-1-16 (BK1), dan langkah panduan guru. Tantangan l1 kini meminta murid mengembangkan rancangan dari alat peragaan. Prosedur lengkap: dokumen Claude 'Prosedur Percobaan KB 1: Indikator Suhu Tabung Acuan dengan Selang-U'."
+    "Revisi 4.3 (7 Des 2026, permintaan pengguna): peragaan prototipe guru (botol tertutup + selang-U + lampu, dipanaskan rendaman air dengan pembakar spiritus) ditambahkan ke orientasi masalah l1: teks pengantar, gambar kb1-peragaan-alarm-suhu.svg, isian pengamatan lkpd-1-16 (BK1), dan langkah panduan guru. Tantangan l1 kini meminta murid mengembangkan rancangan dari alat peragaan. Prosedur lengkap: dokumen Claude 'Prosedur Percobaan KB 1: Indikator Suhu Tabung Acuan dengan Selang-U'.",
+    "7 Des 2026 (contoh tata letak buku pelajaran, permintaan pengguna): teks pembahasan diberi subjudul dan istilah penting bertanda **tebal**; tiga ilustrasi penulis ditambahkan (kb1-molekul-1cm3, kb1-suhu-gerak-molekul, kb1-variabel-kontrol). Paragraf baru 'Suhu dan gerak molekul' merangkum Persamaan 1.1 (energi kinetik translasi rata-rata sebanding suhu mutlak). Di layar lebar, paragraf dan media yang bersebelahan tampil dua kolom zig-zag. Revisi 7 Des: cetak tebal hanya untuk istilah penting atau kata kunci (teori kinetik gas, tekanan, suhu mutlak, energi kinetik translasi rata-rata, variabel bebas, variabel kontrol, variabel terikat)."
   ],
   "layar": [
     {
@@ -249,7 +250,16 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Satu sentimeter kubik udara pada temperatur 0 °C dan tekanan 1 atm berisi sekitar $2{,}7 \\times 10^{19}$ molekul. Mengamati pergerakan setiap molekul jelas sangat sulit. Tetapi, ada model matematika sederhana yang mampu meramalkan perilaku gas secara keseluruhan."
+          "isi": "Satu sentimeter kubik udara pada temperatur 0 °C dan tekanan 1 atm berisi sekitar $2{,}7 \\times 10^{19}$ molekul. Mengamati pergerakan setiap molekul jelas sangat sulit. Tetapi, ada model matematika sederhana yang mampu meramalkan perilaku gas secara keseluruhan, yaitu **teori kinetik gas**.",
+          "subjudul": "Gas tersusun atas sangat banyak molekul"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-molekul-1cm3.svg",
+          "alt": "Kubus udara bersisi 1 cm diperbesar sehingga tampak banyak molekul yang bergerak acak; jumlahnya sekitar 2,7 kali 10 pangkat 19 molekul",
+          "rasio": "480/330",
+          "caption": "Sekitar $2{,}7 \\times 10^{19}$ molekul bergerak acak di dalam 1 cm³ udara.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "tabel",
@@ -291,7 +301,21 @@
         },
         {
           "tipe": "teks",
-          "isi": "Setiap tumbukan memberikan gaya dorongan kecil ke dinding. Jutaan tumbukan tiap detik itu diakumulasikan menjadi gaya yang tetap. Gaya per satuan luas inilah yang terukur sebagai tekanan gas."
+          "isi": "Setiap tumbukan memberikan gaya dorongan kecil ke dinding. Jutaan tumbukan tiap detik itu diakumulasikan menjadi gaya yang tetap. Gaya per satuan luas inilah yang terukur sebagai **tekanan** gas.",
+          "subjudul": "Tumbukan molekul menghasilkan tekanan"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Suhu dan gerak molekul",
+          "isi": "Gerak molekul juga berkaitan dengan suhu gas. Makin tinggi **suhu mutlak** gas, makin cepat rata-rata gerak molekulnya, sehingga makin besar pula **energi kinetik translasi rata-rata** molekul. Hubungan ini dinyatakan oleh Persamaan 1.1."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-suhu-gerak-molekul.svg",
+          "alt": "Dua wadah gas. Pada suhu rendah panah kelajuan molekul pendek, pada suhu tinggi panah kelajuan molekul panjang",
+          "rasio": "480/300",
+          "caption": "Pada suhu yang lebih tinggi, molekul bergerak lebih cepat.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "rumus",
@@ -399,7 +423,16 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Dugaan di bagian sebelumnya perlu diuji dengan data. Kamu akan mengubah satu besaran, menahan besaran lain tetap, lalu mencatat hasilnya."
+          "isi": "Dugaan di bagian sebelumnya perlu diuji dengan data. Pada setiap percobaan, kamu mengubah satu besaran, yang disebut **variabel bebas**. Besaran lain dijaga tetap sebagai **variabel kontrol**. Besaran yang ikut berubah dan kamu catat disebut **variabel terikat**.",
+          "subjudul": "Mengubah satu besaran, menahan yang lain"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-variabel-kontrol.svg",
+          "alt": "Tiga kartu: volume sebagai variabel bebas diubah, tekanan sebagai variabel terikat diamati, suhu dan jumlah partikel sebagai variabel kontrol dijaga tetap",
+          "rasio": "480/270",
+          "caption": "Pada Percobaan A, volume adalah variabel bebas, tekanan adalah variabel terikat, serta suhu dan jumlah partikel adalah variabel kontrol.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "simulasi",

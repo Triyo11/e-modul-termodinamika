@@ -25,7 +25,8 @@ export function renderTeksCampuran(teks: string): string {
           return escapeHtml(bagian);
         }
       }
-      return escapeHtml(bagian);
+      // Istilah penting ditulis **istilah** di konten dan ditampilkan tebal.
+      return escapeHtml(bagian).replace(/\*\*(.+?)\*\*/g, '<strong class="istilah">$1</strong>');
     })
     .join("");
 }
