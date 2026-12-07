@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
+import { PhCornersIn, PhCornersOut } from "@phosphor-icons/vue";
 import MediaKosong from "./MediaKosong.vue";
 import type { BlokVideo } from "@/types/kegiatan";
 
@@ -102,6 +103,42 @@ onBeforeUnmount(() => {
   }
 });
 
+// ---- Layar penuh: yang dibuat layar penuh adalah bingkai (video + subtitle), bukan iframe YouTube ----
+const wadah = ref<HTMLDivElement | null>(null);
+const layarPenuh = ref(false);
+type ElemenLayarPenuh = HTMLElement & { webkitRequestFullscreen?: () => void };
+type DokumenLayarPenuh = Document & { webkitFullscreenElement?: Element; webkitExitFullscreen?: () => void };
+const bisaLayarPenuh =
+  typeof document !== "undefined" &&
+  !!(document.fullscreenEnabled || (document as unknown as { webkitFullscreenEnabled?: boolean }).webkitFullscreenEnabled);
+function perbaruiLayarPenuh() {
+  const d = document as DokumenLayarPenuh;
+  layarPenuh.value = (d.fullscreenElement ?? d.webkitFullscreenElement) === wadah.value;
+}
+async function aturLayarPenuh() {
+  const d = document as DokumenLayarPenuh;
+  try {
+    if (layarPenuh.value) {
+      if (d.exitFullscreen) await d.exitFullscreen();
+      else d.webkitExitFullscreen?.();
+    } else {
+      const el = wadah.value as ElemenLayarPenuh | null;
+      if (el?.requestFullscreen) await el.requestFullscreen();
+      else el?.webkitRequestFullscreen?.();
+    }
+  } catch {
+    /* peramban menolak layar penuh */
+  }
+}
+onMounted(() => {
+  document.addEventListener("fullscreenchange", perbaruiLayarPenuh);
+  document.addEventListener("webkitfullscreenchange", perbaruiLayarPenuh);
+});
+onBeforeUnmount(() => {
+  document.removeEventListener("fullscreenchange", perbaruiLayarPenuh);
+  document.removeEventListener("webkitfullscreenchange", perbaruiLayarPenuh);
+});
+
 // ---- Mode penyelaras (?selaras=1): guru/peneliti menandai awal tiap baris sambil mendengarkan ----
 const modeSelaras = new URLSearchParams(window.location.search).has("selaras");
 const tanda = ref<number[]>([]);
@@ -145,7 +182,7 @@ const subtitleSekarang = computed(() => {
 
 <template>
   <figure class="flex flex-col gap-2">
-    <div class="bingkai-media relative w-full overflow-hidden rounded-xl" :style="rasioStyle">
+    <div ref="wadah" class="bingkai-media wadah-video relative w-full overflow-hidden rounded-xl" :style="rasioStyle">
       <iframe
         v-if="urlYoutube"
         ref="bingkai"
@@ -170,11 +207,24 @@ const subtitleSekarang = computed(() => {
       <MediaKosong v-else jenis="video" :alt="blok.alt" />
       <p
         v-if="adaSubtitle && subtitleSekarang"
-        class="subtitle-video pointer-events-none absolute inset-x-0 bottom-12 mx-auto w-fit max-w-[90%] rounded-md px-3 py-1 text-center text-sm leading-snug sm:text-base"
+        class="subtitle-video pointer-events-none absolute inset-x-0 bottom-1 mx-auto w-fit max-w-[92%] rounded-md px-3 py-0.5 text-center text-sm leading-snug sm:bottom-2 sm:text-base"
         aria-live="polite"
       >
         {{ subtitleSekarang }}
       </p>
+      <button
+        v-if="layarPenuh"
+        type="button"
+        class="tombol-keluar-layar-penuh absolute right-3 top-3 inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm font-semibold"
+        @click="aturLayarPenuh"
+      >
+        <PhCornersIn :size="18" weight="bold" aria-hidden="true" /> Keluar layar penuh
+      </button>
+    </div>
+    <div v-if="urlYoutube && adaSubtitle && bisaLayarPenuh" class="flex justify-end">
+      <button type="button" class="tombol-ikon gap-1.5 px-3 py-1 text-sm font-semibold" @click="aturLayarPenuh">
+        <PhCornersOut :size="18" weight="bold" aria-hidden="true" /> Layar penuh dengan subtitle
+      </button>
     </div>
     <div v-if="modeSelaras && adaSubtitle" class="flex flex-col gap-2 rounded-xl border-2 border-dashed border-ink-300 p-3 text-sm">
       <p class="font-semibold text-ink-900">
@@ -210,5 +260,23 @@ const subtitleSekarang = computed(() => {
 .subtitle-video {
   background: rgba(0, 0, 0, 0.78);
   color: #fff8ec;
+}
+/* Saat layar penuh, bingkai mengisi layar dan subtitle diperbesar. */
+.wadah-video:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  aspect-ratio: auto !important;
+  border-radius: 0;
+  background: #000;
+}
+.wadah-video:fullscreen .subtitle-video {
+  bottom: 1.25rem;
+  font-size: clamp(1.1rem, 2.4vw, 1.8rem);
+  padding: 0.25rem 0.9rem;
+}
+.tombol-keluar-layar-penuh {
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff8ec;
+  border: 2px solid #fff8ec;
 }
 </style>
