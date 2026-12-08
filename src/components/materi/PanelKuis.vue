@@ -66,7 +66,7 @@ onBeforeUnmount(() => {
 
 <template>
   <!-- Tombol mengambang, sejajar dengan tepi kanan kolom aplikasi -->
-  <div class="pointer-events-none fixed inset-x-0 bottom-0 z-30 mx-auto flex w-full justify-end p-5 lg:w-2/3">
+  <div class="wadah-tombol-kuis pointer-events-none fixed inset-x-0 bottom-0 z-30 mx-auto flex w-full justify-end p-5 lg:w-2/3">
     <!-- Tombol bulat ringkas: ikon daftar centang + lencana jumlah soal terjawab. -->
     <button
       ref="tombolBuka"

@@ -766,3 +766,24 @@ code {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-judul);
 }
+
+/* ---------- Panel simulasi bersama (PanelSimulasi.vue) ----------
+   Saat panel terbuka, kolom aplikasi bergeser agar tidak tertutup panel. */
+:root {
+  --lebar-panel-sim: min(46vw, 760px);
+  --tinggi-panel-sim: 52dvh;
+}
+html.sim-terbuka #app > main {
+  padding-bottom: calc(var(--tinggi-panel-sim) + 1rem);
+}
+html.sim-terbuka .wadah-tombol-kuis {
+  display: none;
+}
+@media (min-width: 1024px) {
+  html.sim-terbuka #app > main {
+    padding-bottom: 0;
+    width: auto;
+    margin-left: 1.5rem;
+    margin-right: calc(var(--lebar-panel-sim) + 1.75rem);
+  }
+}
