@@ -42,7 +42,7 @@ const kolom = computed(() => props.blok.kolom.map((k) => renderTeksCampuran(k)))
       <button
         type="button"
         :disabled="!sumberLengkap"
-        class="rounded-lg bg-brand px-3 py-2 text-sm font-semibold text-brand-dark disabled:opacity-40"
+        class="rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 text-sm font-semibold"
         @click="dibuka = true"
       >
         Tampilkan tabel rujukan

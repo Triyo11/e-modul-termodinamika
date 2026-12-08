@@ -70,7 +70,7 @@ onBeforeUnmount(() => {
     <button
       ref="tombolBuka"
       type="button"
-      class="tombol-kuis pointer-events-auto flex items-center gap-2 rounded-2xl bg-pastel-peach px-4 py-3 font-bold"
+      class="tombol-retro pointer-events-auto flex items-center gap-2 rounded-2xl bg-pastel-peach px-4 py-3 font-bold"
       :aria-expanded="terbuka"
       aria-controls="panel-kuis"
       @click="buka"
@@ -119,7 +119,8 @@ onBeforeUnmount(() => {
         <button
           ref="tombolTutup"
           type="button"
-          class="tombol-tutup flex size-10 shrink-0 items-center justify-center rounded-xl bg-ink-900"
+          class="tombol-retro tombol-retro-kecil flex size-10 shrink-0 items-center justify-center rounded-xl bg-ink-900 text-teks-gelap"
+          style="--tr-tepi: var(--color-teks-gelap)"
           aria-label="Tutup panel kuis"
           @click="tutup"
         >
@@ -147,30 +148,8 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.tombol-kuis {
-  color: var(--color-teks-gelap);
-  border: 3px solid var(--color-brand-dark);
-  box-shadow: 4px 4px 0 0 var(--color-brand-dark);
-  transition: transform 0.08s, box-shadow 0.08s;
-}
-.tombol-kuis:hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 5px 5px 0 0 var(--color-brand-dark);
-}
-.tombol-kuis:active,
-.tombol-kuis.sedang-ditekan {
-  transform: translate(4px, 4px);
-  box-shadow: 0 0 0 0 var(--color-brand-dark);
-}
 .panel {
   border-left: 3px solid var(--color-brand-dark);
 }
-.tombol-tutup {
-  border: 2.5px solid var(--color-teks-gelap);
-  box-shadow: 3px 3px 0 0 var(--color-teks-gelap);
-}
-.tombol-tutup:active {
-  transform: translate(3px, 3px);
-  box-shadow: none;
-}
+
 </style>

@@ -343,11 +343,11 @@ const fP = (p: number) => formatDesimal(p, 0);
         type="button"
         role="radio"
         :aria-checked="(blok.mode === 'jelajah' ? prosesJelajah : prosesRancang) === pr"
-        class="flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm transition-colors"
+        class="flex items-center gap-1.5 rounded-lg tombol-retro tombol-retro-kecil px-3 py-1.5 text-sm"
         :class="
           (blok.mode === 'jelajah' ? prosesJelajah : prosesRancang) === pr
-            ? 'border-accent-1 bg-accent-1/10 text-accent-1'
-            : 'border-ink-200 text-ink-600 hover:border-accent-1/40'
+            ? 'bg-accent-1'
+            : 'tombol-retro-netral'
         "
         @click="blok.mode === 'jelajah' ? (prosesJelajah = pr) : (prosesRancang = pr)"
       >
@@ -362,8 +362,8 @@ const fP = (p: number) => formatDesimal(p, 0);
         v-for="i in maks"
         :key="i"
         type="button"
-        class="rounded-lg border px-3 py-1 text-xs font-medium"
-        :class="aktif === i - 1 ? 'border-ink-800 bg-ink-800 text-ink-50' : 'border-ink-200 text-ink-600'"
+        class="rounded-lg tombol-retro tombol-retro-kecil px-3 py-1 text-xs font-medium"
+        :class="aktif === i - 1 ? 'bg-brand' : 'tombol-retro-netral'"
         @click="(aktif = i - 1), (pesan = '')"
       >
         Alternatif {{ i }}<template v-if="alternatif[i - 1]?.tertutup"> ✓</template>
@@ -504,7 +504,7 @@ const fP = (p: number) => formatDesimal(p, 0);
       <div class="flex flex-wrap gap-2">
         <button
           type="button"
-          class="rounded-lg bg-brand px-3 py-1.5 text-sm font-semibold text-brand-dark disabled:opacity-40"
+          class="rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-1.5 text-sm font-semibold"
           :disabled="alt.tertutup || alt.titik.length < 2"
           @click="tutupSiklus"
         >
@@ -512,7 +512,7 @@ const fP = (p: number) => formatDesimal(p, 0);
         </button>
         <button
           type="button"
-          class="rounded-lg border border-ink-300 px-3 py-1.5 text-sm text-ink-700 disabled:opacity-40"
+          class="rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-1.5 text-sm"
           :disabled="!alt.titik.length"
           @click="urungkan"
         >
@@ -520,7 +520,7 @@ const fP = (p: number) => formatDesimal(p, 0);
         </button>
         <button
           type="button"
-          class="rounded-lg border border-ink-300 px-3 py-1.5 text-sm text-ink-700 disabled:opacity-40"
+          class="rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-1.5 text-sm"
           :disabled="!alt.titik.length"
           @click="hapus"
         >

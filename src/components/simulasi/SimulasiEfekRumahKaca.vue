@@ -460,7 +460,7 @@ onBeforeUnmount(() => {
       <button
         v-if="!sinarMenyala"
         type="button"
-        class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-2 px-4 py-2 text-sm font-semibold text-brand-dark shadow-md"
+        class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full tombol-retro tombol-retro-kecil bg-accent-2 px-4 py-2 text-sm font-semibold"
         @click="sinarMenyala = true"
       >
         Nyalakan sinar Matahari
@@ -515,8 +515,8 @@ onBeforeUnmount(() => {
             v-for="p in PRESET"
             :key="p.label"
             type="button"
-            class="rounded-lg border px-2 py-1.5 text-xs transition-colors"
-            :class="presetAktif === p ? 'border-accent-1 bg-accent-1/10 text-accent-1' : 'border-ink-200 text-ink-700'"
+            class="rounded-lg tombol-retro tombol-retro-kecil px-2 py-1.5 text-xs"
+            :class="presetAktif === p ? 'bg-accent-1' : 'tombol-retro-netral'"
             @click="tingkat = p.tingkat"
           >
             <span class="block font-medium">{{ p.label }}</span>
@@ -535,18 +535,18 @@ onBeforeUnmount(() => {
       </label>
 
       <div class="flex gap-2">
-        <button type="button" class="flex-1 rounded-lg bg-brand px-3 py-2 font-semibold text-brand-dark" @click="berjalan = !berjalan">
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 font-semibold" @click="berjalan = !berjalan">
           {{ berjalan ? "Jeda" : "Lanjutkan" }}
         </button>
         <button
           type="button"
-          class="flex-1 rounded-lg border px-3 py-2 font-medium"
-          :class="cepat ? 'border-accent-1 bg-accent-1/10 text-accent-1' : 'border-ink-300 text-ink-700'"
+          class="flex-1 rounded-lg tombol-retro tombol-retro-kecil px-3 py-2 font-medium"
+          :class="cepat ? 'bg-accent-1' : 'tombol-retro-netral'"
           @click="cepat = !cepat"
         >
           {{ cepat ? "Cepat ×4" : "Normal" }}
         </button>
-        <button type="button" class="flex-1 rounded-lg border border-ink-300 px-3 py-2 font-medium text-ink-700" @click="ulangi">
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium" @click="ulangi">
           Ulangi
         </button>
       </div>

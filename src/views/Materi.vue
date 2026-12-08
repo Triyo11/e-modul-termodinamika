@@ -230,7 +230,7 @@ const tujuan = computed(() =>
         <button
           v-if="tahapLanjutan"
           type="button"
-          class="flex items-center justify-center gap-2 rounded-lg border-2 border-brand-dark bg-brand px-4 py-3 font-semibold text-brand-dark shadow-button active:translate-x-0.5 active:translate-y-0.5"
+          class="flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-3 font-semibold"
           @click="bukaTahap(tahapLanjutan.id)"
         >
           <PhPlay :size="18" weight="fill" />
@@ -244,7 +244,7 @@ const tujuan = computed(() =>
           <li v-for="(t, i) in daftarTahap" :key="t.id">
             <button
               type="button"
-              class="flex w-full items-center gap-3 rounded-xl border border-ink-200 bg-surface p-3 text-left"
+              class="tombol-retro tombol-retro-netral flex w-full items-center gap-3 rounded-xl p-3 text-left"
               @click="bukaTahap(t.id)"
             >
               <span
@@ -322,7 +322,7 @@ const tujuan = computed(() =>
         <button
           v-if="tahapBerikutnya"
           type="button"
-          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg border-2 border-brand-dark bg-brand px-5 py-3 text-right text-brand-dark shadow-button active:translate-x-0.5 active:translate-y-0.5"
+          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-brand px-5 py-3 text-right"
           @click="bukaTahap(tahapBerikutnya.id)"
         >
           <span class="flex items-center gap-1 text-xs font-semibold">
@@ -333,7 +333,7 @@ const tujuan = computed(() =>
         <button
           v-else-if="kbBerikutnya"
           type="button"
-          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg border-2 border-brand-dark bg-brand px-5 py-3 text-right text-brand-dark shadow-button active:translate-x-0.5 active:translate-y-0.5"
+          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-brand px-5 py-3 text-right"
           @click="buka(kbBerikutnya.kb!, null)"
         >
           <span class="flex items-center gap-1 text-xs font-semibold">
@@ -345,7 +345,7 @@ const tujuan = computed(() =>
         <button
           v-else
           type="button"
-          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg border-2 border-brand-dark bg-brand px-5 py-3 text-right text-brand-dark shadow-button active:translate-x-0.5 active:translate-y-0.5"
+          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-brand px-5 py-3 text-right"
           @click="router.push({ name: 'materi', query: route.query })"
         >
           <span class="flex items-center gap-1 text-xs font-semibold">

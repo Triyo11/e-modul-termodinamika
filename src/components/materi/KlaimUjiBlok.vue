@@ -65,11 +65,11 @@ function tanggal(t?: string) {
             v-for="opsi in blok.pilihanPenilaian"
             :key="opsi"
             type="button"
-            class="rounded-lg border px-3 py-1 text-sm transition-colors"
+            class="rounded-lg tombol-retro tombol-retro-kecil px-3 py-1 text-sm"
             :class="
               penilaian[s.id]?.[p.id] === opsi
-                ? 'border-accent-1 bg-accent-1/10 text-accent-1'
-                : 'border-ink-200 text-ink-600 hover:border-accent/60'
+                ? 'bg-accent-1'
+                : 'tombol-retro-netral'
             "
             @click="nilai(s.id, p.id, opsi)"
           >

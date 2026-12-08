@@ -35,11 +35,11 @@ function pilihKelompok(butir: string, kelompok: string) {
 
 function kelasKelompok(butir: string, kelompok: string) {
   const dipilih = pilihanKelompok.value[butir] === kelompok;
-  if (!dipilih) return "border-ink-200 text-ink-600 hover:border-accent/60";
-  if (!sudahDiperiksa.value) return "border-accent-1 bg-accent-1/10 text-accent-1";
+  if (!dipilih) return "tombol-retro-netral";
+  if (!sudahDiperiksa.value) return "bg-accent-1 text-teks-gelap";
   return props.blok.kunci?.[butir] === kelompok
-    ? "border-benar bg-benar/10 text-benar"
-    : "border-salah bg-salah/10 text-salah";
+    ? "bg-benar text-teks-gelap"
+    : "bg-salah text-teks-gelap";
 }
 
 function periksa() {
@@ -63,7 +63,7 @@ function periksa() {
             v-for="k in blok.kelompok"
             :key="k"
             type="button"
-            class="rounded-lg border px-3 py-1.5 text-sm transition-colors"
+            class="rounded-lg tombol-retro tombol-retro-kecil px-3 py-1.5 text-sm"
             :class="kelasKelompok(b, k)"
             @click="pilihKelompok(b, k)"
           >
@@ -74,7 +74,7 @@ function periksa() {
       <div class="flex flex-wrap items-center gap-2">
         <button
           type="button"
-          class="rounded-lg bg-brand px-3 py-2 text-sm font-semibold text-brand-dark"
+          class="rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 text-sm font-semibold"
           @click="periksa"
         >
           Periksa jawaban
@@ -105,7 +105,7 @@ function periksa() {
       <span v-if="blok.satuan" class="text-sm text-ink-500">{{ blok.satuan }}</span>
       <button
         type="button"
-        class="rounded-lg bg-brand px-3 py-2 text-sm font-semibold text-brand-dark"
+        class="rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 text-sm font-semibold"
         @click="periksa"
       >
         Periksa jawaban

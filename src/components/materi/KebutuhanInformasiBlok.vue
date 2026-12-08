@@ -44,7 +44,7 @@ function tambahBaris() {
       </div>
     </div>
 
-    <button type="button" class="self-start text-sm text-accent-1 underline underline-offset-2" @click="tambahBaris">
+    <button type="button" class="self-start rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-1 text-sm" @click="tambahBaris">
       + Tambah baris
     </button>
   </div>

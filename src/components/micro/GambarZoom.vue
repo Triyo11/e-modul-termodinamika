@@ -108,7 +108,7 @@ onBeforeUnmount(() => {
             aria-label="Perkecil"
             :disabled="zoom <= ZOOM_MIN"
             @click="ubahZoom(-ZOOM_STEP)"
-            class="flex size-11 items-center justify-center rounded-lg hover:bg-white/15 disabled:opacity-40"
+            class="tombol-ikon size-11"
           >
             <PhMagnifyingGlassMinus :size="24" />
           </button>
@@ -117,7 +117,7 @@ onBeforeUnmount(() => {
             aria-label="Perbesar"
             :disabled="zoom >= ZOOM_MAX"
             @click="ubahZoom(ZOOM_STEP)"
-            class="flex size-11 items-center justify-center rounded-lg hover:bg-white/15 disabled:opacity-40"
+            class="tombol-ikon size-11"
           >
             <PhMagnifyingGlassPlus :size="24" />
           </button>
@@ -125,7 +125,7 @@ onBeforeUnmount(() => {
             type="button"
             aria-label="Tutup"
             @click="tutup"
-            class="flex size-11 items-center justify-center rounded-lg hover:bg-white/15"
+            class="tombol-ikon size-11"
           >
             <PhX :size="24" />
           </button>

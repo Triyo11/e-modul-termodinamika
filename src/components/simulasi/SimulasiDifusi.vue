@@ -404,8 +404,8 @@ onBeforeUnmount(() => {
 
     <button
       type="button"
-      class="rounded-lg px-3 py-2.5 text-sm font-semibold"
-      :class="adaSekat ? 'bg-accent-2 text-brand-dark' : 'border border-ink-300 text-ink-700'"
+      class="rounded-lg tombol-retro tombol-retro-kecil px-3 py-2.5 text-sm font-semibold"
+      :class="adaSekat ? 'bg-accent-2' : 'tombol-retro-netral'"
       @click="angkatSekat"
     >
       {{ adaSekat ? "Angkat sekat" : "Pasang sekat kembali" }}
@@ -486,18 +486,18 @@ onBeforeUnmount(() => {
       </label>
 
       <div class="flex gap-2">
-        <button type="button" class="flex-1 rounded-lg bg-brand px-3 py-2 font-semibold text-brand-dark" @click="berjalan = !berjalan">
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 font-semibold" @click="berjalan = !berjalan">
           {{ berjalan ? "Jeda" : "Lanjutkan" }}
         </button>
         <button
           type="button"
-          class="flex-1 rounded-lg border px-3 py-2 font-medium"
-          :class="cepat ? 'border-accent-1 bg-accent-1/10 text-accent-1' : 'border-ink-300 text-ink-700'"
+          class="flex-1 rounded-lg tombol-retro tombol-retro-kecil px-3 py-2 font-medium"
+          :class="cepat ? 'bg-accent-1' : 'tombol-retro-netral'"
           @click="cepat = !cepat"
         >
           {{ cepat ? "Cepat ×4" : "Normal" }}
         </button>
-        <button type="button" class="flex-1 rounded-lg border border-ink-300 px-3 py-2 font-medium text-ink-700" @click="ulangi">
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium" @click="ulangi">
           Ulangi
         </button>
       </div>

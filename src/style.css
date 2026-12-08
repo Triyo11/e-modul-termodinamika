@@ -102,64 +102,6 @@ body::after {
     radial-gradient(28rem 22rem at 100% 0%, rgb(134 239 172 / 0.06), transparent 70%);
 }
 
-/* Kartu menu pastel neobrutalism (menu Beranda, daftar KB): garis krem, bayangan keras krem,
-   turun menutup bayangan saat ditekan. Warna isi dari kelas bg-pastel-*. */
-.menu-brutal {
-  color: var(--color-teks-gelap);
-  border: 3px solid var(--color-brand-dark);
-  box-shadow: 5px 5px 0 0 var(--color-brand-dark);
-  transition: transform 0.08s, box-shadow 0.08s;
-}
-.menu-brutal:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 7px 7px 0 0 var(--color-brand-dark);
-}
-.menu-brutal:active,
-.menu-brutal.sedang-ditekan {
-  transform: translate(5px, 5px);
-  box-shadow: 0 0 0 0 var(--color-brand-dark);
-}
-/* Kartu KB: isi warna sub materi, garis dan bayangan putih. */
-.menu-brutal.menu-netral {
-  background-color: var(--color-peran-submateri);
-  border-color: var(--color-netral-garis);
-  box-shadow: 5px 5px 0 0 var(--color-netral-garis);
-}
-.menu-brutal.menu-netral:hover {
-  box-shadow: 7px 7px 0 0 var(--color-netral-garis);
-}
-.menu-brutal.menu-netral:active,
-.menu-brutal.menu-netral.sedang-ditekan {
-  box-shadow: 0 0 0 0 var(--color-netral-garis);
-}
-.menu-brutal:focus-visible {
-  outline: 3px solid var(--color-pastel-biru);
-  outline-offset: 4px;
-}
-
-/* Tombol ikon kecil bergaris krem (mis. kembali ke Beranda). */
-.tombol-ikon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 2.5px solid var(--color-brand-dark);
-  border-radius: 0.75rem;
-  color: var(--color-ink-900);
-  transition: transform 0.08s, background-color 0.15s;
-}
-.tombol-ikon:hover {
-  background-color: rgb(255 248 236 / 0.08);
-}
-.tombol-ikon:active,
-.tombol-ikon.sedang-ditekan {
-  transform: scale(0.9);
-  background-color: rgb(255 248 236 / 0.16);
-}
-.tombol-ikon:focus-visible {
-  outline: 3px solid var(--color-pastel-biru);
-  outline-offset: 3px;
-}
-
 /* ---------- Kotak neobrutalism ----------
    Kotak besar (rounded-xl/2xl): latar polos, garis tepi tebal krem, dan bayangan keras pastel
    tanpa blur yang digeser ke kanan bawah.
@@ -198,72 +140,170 @@ body::after {
   color: var(--color-teks-gelap);
 }
 
-/* ---------- Tombol neobrutalism ----------
-   Tombol utama (semua <button> berkelas bg-brand): bidang lavender pastel, teks hitam,
-   garis tepi krem tebal, dan bayangan keras krem. Saat ditekan, tombol "turun" menutup bayangannya.
-   Tombol kedua (<button> rounded-lg/md lainnya): garis tepi krem tanpa isi.
-   ATUR WARNA DI SINI. */
+/* ---------- Tombol: gaya tombol game retro datar + neobrutalism ----------
+   Satu gaya untuk SEMUA tombol (keputusan pengguna 8 Des 2026):
+   - neobrutalism: garis tepi tebal dan bayangan padat bergeser tanpa blur;
+   - game retro datar: pita lebih gelap bertepi tegas di bawah muka tombol dan kilap putih
+     datar (satu kapsul dan satu titik) di kiri atas.
+   Saat ditekan, tombol bergeser menutup bayangannya, pita pindah ke atas, dan kilap hilang.
+   Kelas: tombol-retro (dasar; warna isi dari kelas bg-*), tombol-retro-netral (isi gelap),
+   tombol-retro-kecil, tombol-retro-bulat. Alias lama: menu-brutal, tombol-brutal, tombol-ikon,
+   dan semua <button> berkelas bg-brand. ATUR UKURAN DAN WARNA DI SINI. */
 :root {
   --tombol-isi: var(--color-brand);
-  --tombol-teks: var(--color-teks-gelap);
+  --tombol-isi-netral: #24242b;
   --tombol-garis: var(--color-brand-dark);
   --tombol-radius: 0.75rem;
-  --tombol-kedua-garis: var(--color-ink-600);
+  --tombol-kilap: #fffdf6;
 }
 
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand) {
+  --tr-tepi: var(--tombol-garis);
+  --tr-garis: 2.5px;
+  --tr-geser: 4px;
+  --tr-pita: 5px;
+  --tr-gelap: 0.14;
+  position: relative;
+  border: var(--tr-garis) solid var(--tr-tepi);
+  box-shadow:
+    var(--tr-geser) var(--tr-geser) 0 0 var(--tr-tepi),
+    inset 0 calc(var(--tr-pita) * -1) 0 0 rgb(0 0 0 / var(--tr-gelap));
+  transition: transform 0.08s, box-shadow 0.08s, background-color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
 button.bg-brand {
-  border: 2.5px solid var(--tombol-garis);
   border-radius: var(--tombol-radius);
   background-color: var(--tombol-isi);
-  color: var(--tombol-teks);
-  box-shadow: var(--shadow-button);
-  transition: transform 0.08s, box-shadow 0.08s;
 }
-button.bg-brand:hover:not(:disabled) {
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand)::before,
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand)::after {
+  content: "";
+  position: absolute;
+  top: 0.28rem;
+  height: 0.22rem;
+  background: var(--tombol-kilap);
+  pointer-events: none;
+  transition: opacity 0.08s;
+}
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand)::before {
+  left: 0.55rem;
+  width: 1.1rem;
+  border-radius: 999px;
+}
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand)::after {
+  left: 1.85rem;
+  width: 0.22rem;
+  border-radius: 50%;
+}
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand):hover:not(:disabled) {
   transform: translate(-1px, -1px);
-  box-shadow: 5px 5px 0 0 var(--tombol-garis);
+  box-shadow:
+    calc(var(--tr-geser) + 1px) calc(var(--tr-geser) + 1px) 0 0 var(--tr-tepi),
+    inset 0 calc(var(--tr-pita) * -1) 0 0 rgb(0 0 0 / var(--tr-gelap));
 }
-button.bg-brand:active:not(:disabled),
-button.bg-brand.sedang-ditekan {
-  transform: translate(4px, 4px);
-  box-shadow: 0 0 0 0 var(--tombol-garis);
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand):is(:active, .sedang-ditekan):not(:disabled),
+button:is(:active, .sedang-ditekan) > .tombol-retro {
+  transform: translate(var(--tr-geser), var(--tr-geser));
+  box-shadow:
+    0 0 0 0 var(--tr-tepi),
+    inset 0 var(--tr-pita) 0 0 rgb(0 0 0 / var(--tr-gelap));
 }
-button.bg-brand:disabled {
-  box-shadow: none;
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand):is(:active, .sedang-ditekan):not(:disabled)::before,
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand):is(:active, .sedang-ditekan):not(:disabled)::after,
+button:is(:active, .sedang-ditekan) > .tombol-retro::before,
+button:is(:active, .sedang-ditekan) > .tombol-retro::after {
+  opacity: 0;
+}
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand):disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: inset 0 calc(var(--tr-pita) * -1) 0 0 rgb(0 0 0 / var(--tr-gelap));
+}
+:where(.tombol-retro, .menu-brutal, .tombol-brutal, .tombol-ikon, button.bg-brand):focus-visible {
+  outline: 3px solid var(--color-pastel-biru);
+  outline-offset: 4px;
 }
 
-/* Tombol kedua: semua tombol kecil bersudut lain ikut sudut neobrutalism.
-   Pilihan jawaban kuis (.tombol-opsi) dikecualikan karena teksnya bisa panjang. */
-button:is(.rounded-lg, .rounded-md):not(.bg-brand, .tombol-opsi) {
+/* Isi gelap untuk tombol tanpa warna (tombol kedua, tombol ikon). */
+:is(.tombol-retro-netral, .tombol-ikon) {
+  --tr-gelap: 0.5;
+  background-color: var(--tombol-isi-netral);
+  color: var(--color-ink-900);
+}
+:is(.tombol-retro-netral, .tombol-ikon):hover:not(:disabled) {
+  background-color: #2e2e37;
+}
+/* Ukuran kecil: tombol di dalam simulasi, lembar kerja, dan tombol ikon. */
+:where(.tombol-retro-kecil, .tombol-ikon) {
+  --tr-garis: 2px;
+  --tr-geser: 3px;
+  --tr-pita: 3px;
+}
+:is(.tombol-retro-kecil, .tombol-ikon)::before,
+:is(.tombol-retro-kecil, .tombol-ikon)::after {
+  top: 0.2rem;
+  height: 0.16rem;
+}
+:is(.tombol-retro-kecil, .tombol-ikon)::before {
+  left: 0.4rem;
+  width: 0.7rem;
+}
+:is(.tombol-retro-kecil, .tombol-ikon)::after {
+  left: 1.22rem;
+  width: 0.16rem;
+}
+/* Tombol bulat (nomor tahap): kilap miring mengikuti lengkung. */
+.tombol-retro-bulat {
+  border-radius: 9999px;
+}
+.tombol-retro-bulat::before {
+  left: 20%;
+  top: 12%;
+  width: 26%;
+  height: 9%;
+  transform: rotate(-35deg);
+}
+.tombol-retro-bulat::after {
+  left: 12%;
+  top: 30%;
+  width: 8%;
+  height: 8%;
+}
+/* Tombol ikon kecil: kilap mepet pojok agar tidak menutupi ikon. */
+.tombol-ikon::before {
+  left: 0.28rem;
+  top: 0.16rem;
+  width: 0.5rem;
+  height: 0.13rem;
+}
+.tombol-ikon::after {
+  left: 0.9rem;
+  top: 0.16rem;
+  width: 0.13rem;
+  height: 0.13rem;
+}
+/* Kartu dan menu besar (daftar KB, daftar tahap). */
+.menu-brutal {
+  --tr-garis: 3px;
+  --tr-geser: 5px;
+  --tr-pita: 6px;
+  color: var(--color-teks-gelap);
+}
+.menu-brutal.menu-netral {
+  --tr-tepi: var(--color-netral-garis);
+  background-color: var(--color-peran-submateri);
+}
+.tombol-ikon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+}
+
+/* Sudut tombol kecil lain ikut sudut neobrutalism.
+   Pilihan jawaban kuis (.tombol-opsi) dikecualikan karena berupa kartu jawaban yang teksnya panjang. */
+button:is(.rounded-lg, .rounded-md):not(.tombol-opsi) {
   border-radius: var(--tombol-radius);
-}
-button:is(.rounded-lg, .rounded-md).border-ink-300 {
-  border-color: var(--tombol-kedua-garis);
-  border-width: 2px;
-  transition: background-color 0.2s;
-}
-button:is(.rounded-lg, .rounded-md).border-ink-300:hover:not(:disabled) {
-  background-color: rgb(196 181 253 / 0.12);
-}
-
-/* Efek tekan (lihat lib/efekTekan.ts): kelas sedang-ditekan bertahan sebentar setelah klik
-   agar efeknya terlihat sebelum pindah halaman. */
-button:is(.rounded-lg, .rounded-md).border-ink-300 {
-  transition: background-color 0.2s, transform 0.08s;
-}
-button:is(.rounded-lg, .rounded-md).border-ink-300:active:not(:disabled),
-button:is(.rounded-lg, .rounded-md).border-ink-300.sedang-ditekan {
-  transform: scale(0.95);
-  background-color: rgb(196 181 253 / 0.22);
-}
-/* Kartu neobrutalism yang berupa tombol (mis. daftar KB): turun menutup bayangannya. */
-button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl) {
-  transition: transform 0.08s, box-shadow 0.08s;
-}
-button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl):active,
-button:is(.bg-surface, .bg-ink-100):is(.rounded-xl, .rounded-2xl).sedang-ditekan {
-  transform: translate(var(--kotak-geser-bayangan), var(--kotak-geser-bayangan));
-  box-shadow: 0 0 0 0 var(--kotak-bayangan);
 }
 
 /* :root {
@@ -642,22 +682,6 @@ code {
   background-color: rgb(10 10 10 / 0.9);
   border-radius: 0.5rem;
   padding: 0.25rem 0.625rem;
-}
-
-/* Tombol neobrutalism berwarna pastel selain tombol utama (mis. tombol tahap sebelumnya). */
-.tombol-brutal {
-  border: 2.5px solid var(--color-brand-dark);
-  box-shadow: var(--shadow-button);
-  transition: transform 0.08s, box-shadow 0.08s;
-}
-.tombol-brutal:hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 5px 5px 0 0 var(--color-brand-dark);
-}
-.tombol-brutal:active,
-.tombol-brutal.sedang-ditekan {
-  transform: translate(4px, 4px);
-  box-shadow: 0 0 0 0 var(--color-brand-dark);
 }
 
 /* ---------- Kotak simulasi interaktif ----------

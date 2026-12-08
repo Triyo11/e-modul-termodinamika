@@ -49,7 +49,7 @@ const rumusKunci = rangkuman.rumusKunci.flatMap((nomor) => {
     <button
       type="button"
       :disabled="!bisaDikirim"
-      class="rounded-lg bg-brand px-3 py-2 text-sm font-semibold text-brand-dark disabled:opacity-40"
+      class="rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 text-sm font-semibold"
       @click="terkirim = true"
     >
       Kirim kesimpulan dan buka rangkuman

@@ -702,7 +702,7 @@ onBeforeUnmount(() => {
             <span>Dinginkan</span>
             <button
               type="button"
-              class="rounded-md border border-ink-200 px-2 py-0.5 text-ink-600"
+              class="rounded-md tombol-retro tombol-retro-kecil tombol-retro-netral px-2 py-0.5"
               @click="pemanas[i] = 0"
             >
               Matikan
@@ -724,18 +724,18 @@ onBeforeUnmount(() => {
       </div>
 
       <div class="flex gap-2">
-        <button type="button" class="flex-1 rounded-lg bg-brand px-3 py-2 font-semibold text-brand-dark" @click="berjalan = !berjalan">
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 font-semibold" @click="berjalan = !berjalan">
           {{ berjalan ? "Jeda" : "Lanjutkan" }}
         </button>
         <button
           type="button"
-          class="flex-1 rounded-lg border px-3 py-2 font-medium"
-          :class="cepat ? 'border-accent-1 bg-accent-1/10 text-accent-1' : 'border-ink-300 text-ink-700'"
+          class="flex-1 rounded-lg tombol-retro tombol-retro-kecil px-3 py-2 font-medium"
+          :class="cepat ? 'bg-accent-1' : 'tombol-retro-netral'"
           @click="cepat = !cepat"
         >
           {{ cepat ? "Cepat ×4" : "Normal" }}
         </button>
-        <button type="button" class="flex-1 rounded-lg border border-ink-300 px-3 py-2 font-medium text-ink-700" @click="ulangi">
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium" @click="ulangi">
           Ulangi
         </button>
       </div>

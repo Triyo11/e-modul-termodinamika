@@ -215,14 +215,14 @@ const subtitleSekarang = computed(() => {
       <button
         v-if="layarPenuh"
         type="button"
-        class="tombol-keluar-layar-penuh absolute right-3 top-3 inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm font-semibold"
+        class="absolute right-3 top-3 inline-flex items-center gap-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-1.5 text-sm font-semibold"
         @click="aturLayarPenuh"
       >
         <PhCornersIn :size="18" weight="bold" aria-hidden="true" /> Keluar layar penuh
       </button>
     </div>
     <div v-if="urlYoutube && adaSubtitle && bisaLayarPenuh" class="flex justify-end">
-      <button type="button" class="tombol-ikon gap-1.5 px-3 py-1 text-sm font-semibold" @click="aturLayarPenuh">
+      <button type="button" class="tombol-retro tombol-retro-kecil tombol-retro-netral inline-flex items-center gap-1.5 rounded-lg px-3 py-1 text-sm font-semibold" @click="aturLayarPenuh">
         <PhCornersOut :size="18" weight="bold" aria-hidden="true" /> Layar penuh dengan subtitle
       </button>
     </div>
@@ -239,11 +239,11 @@ const subtitleSekarang = computed(() => {
         </li>
       </ol>
       <div class="flex flex-wrap gap-2">
-        <button type="button" class="tombol-ikon px-3 py-1" :disabled="tanda.length >= (blok.subtitle?.length ?? 0)" @click="tandaiBaris">
+        <button type="button" class="tombol-retro tombol-retro-kecil tombol-retro-netral rounded-lg px-3 py-1" :disabled="tanda.length >= (blok.subtitle?.length ?? 0)" @click="tandaiBaris">
           Tandai baris {{ Math.min(tanda.length + 1, blok.subtitle?.length ?? 0) }} mulai sekarang
         </button>
-        <button type="button" class="tombol-ikon px-3 py-1" @click="ulangTanda">Ulang</button>
-        <button v-if="tanda.length" type="button" class="tombol-ikon px-3 py-1" @click="salinHasil">
+        <button type="button" class="tombol-retro tombol-retro-kecil tombol-retro-netral rounded-lg px-3 py-1" @click="ulangTanda">Ulang</button>
+        <button v-if="tanda.length" type="button" class="tombol-retro tombol-retro-kecil tombol-retro-netral rounded-lg px-3 py-1" @click="salinHasil">
           {{ tersalin ? "Tersalin" : "Salin hasil" }}
         </button>
       </div>
@@ -274,9 +274,5 @@ const subtitleSekarang = computed(() => {
   font-size: clamp(1.1rem, 2.4vw, 1.8rem);
   padding: 0.25rem 0.9rem;
 }
-.tombol-keluar-layar-penuh {
-  background: rgba(0, 0, 0, 0.7);
-  color: #fff8ec;
-  border: 2px solid #fff8ec;
-}
+
 </style>

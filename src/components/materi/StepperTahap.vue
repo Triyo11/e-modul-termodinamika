@@ -90,8 +90,8 @@ const warnaAktif = computed(() =>
           @click="emit('pilih', null)"
         >
           <span
-            class="flex size-8 items-center justify-center rounded-full border-2 transition-colors"
-            :class="aktif === -1 ? 'border-brand-dark bg-brand text-brand-dark' : 'border-ink-300 bg-ink-50 text-ink-600'"
+            class="tombol-retro tombol-retro-kecil tombol-retro-bulat flex size-8 items-center justify-center"
+            :class="aktif === -1 ? 'bg-brand text-teks-gelap' : 'tombol-retro-netral'"
           >
             <PhHouse :size="16" weight="bold" />
           </span>
@@ -107,13 +107,13 @@ const warnaAktif = computed(() =>
           @click="emit('pilih', t.id)"
         >
           <span
-            class="relative flex size-8 items-center justify-center rounded-full border-2 text-sm font-bold transition-colors"
+            class="tombol-retro tombol-retro-kecil tombol-retro-bulat flex size-8 items-center justify-center text-sm font-bold"
             :class="
               aktif === i
-                ? 'border-brand-dark bg-brand text-brand-dark'
+                ? 'bg-brand text-teks-gelap'
                 : dibuka.includes(t.id)
-                  ? 'border-accent-4 bg-ink-50 text-accent-4-teks'
-                  : 'border-ink-300 bg-ink-50 text-ink-600'
+                  ? 'tombol-retro-netral text-accent-4-teks'
+                  : 'tombol-retro-netral'
             "
           >
             {{ i + 1 }}

@@ -571,14 +571,14 @@ onBeforeUnmount(() => {
       <div class="flex gap-2">
         <button
           type="button"
-          class="flex-1 rounded-lg bg-brand px-3 py-2 font-semibold text-brand-dark"
+          class="flex-1 rounded-lg tombol-retro tombol-retro-kecil bg-brand px-3 py-2 font-semibold"
           @click="berjalan = !berjalan"
         >
           {{ berjalan ? "Jeda" : "Lanjutkan" }}
         </button>
         <button
           type="button"
-          class="flex-1 rounded-lg border border-ink-300 px-3 py-2 font-medium text-ink-700"
+          class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium"
           @click="ulangi"
         >
           Ulangi
