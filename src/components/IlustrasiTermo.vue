@@ -8,6 +8,8 @@ const gigi = Array.from({ length: 8 }, (_, i) => i * 45);
 <template>
   <svg
     viewBox="0 0 360 220"
+    overflow="visible"
+    style="overflow: visible"
     role="img"
     aria-label="Ilustrasi termodinamika: diagram p–V, gas dalam silinder berpiston yang dipanaskan, termometer, dan roda gigi mesin kalor"
     fill="none"
