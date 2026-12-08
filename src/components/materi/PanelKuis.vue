@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
-import { PhExam, PhX } from "@phosphor-icons/vue";
+import { PhListChecks, PhX } from "@phosphor-icons/vue";
 import KuisBlok from "@/components/materi/KuisBlok.vue";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import { kunciJawabanPanel, soalKuisPanel } from "@/lib/kuisPanel";
@@ -67,17 +67,22 @@ onBeforeUnmount(() => {
 <template>
   <!-- Tombol mengambang, sejajar dengan tepi kanan kolom aplikasi -->
   <div class="pointer-events-none fixed inset-x-0 bottom-0 z-30 mx-auto flex w-full justify-end p-5 lg:w-2/3">
+    <!-- Tombol bulat ringkas: ikon daftar centang + lencana jumlah soal terjawab. -->
     <button
       ref="tombolBuka"
       type="button"
-      class="tombol-retro pointer-events-auto flex items-center gap-2 rounded-2xl bg-pastel-peach px-4 py-3 font-bold"
+      class="tombol-retro tombol-retro-bulat pointer-events-auto relative flex size-14 items-center justify-center bg-pastel-peach"
+      :aria-label="`Kuis: ${terjawab} dari ${soal.length} soal terjawab`"
+      title="Kuis"
       :aria-expanded="terbuka"
       aria-controls="panel-kuis"
       @click="buka"
     >
-      <PhExam :size="22" weight="bold" />
-      <span>Kuis</span>
-      <span class="rounded-full bg-teks-gelap px-2 py-0.5 text-xs font-bold text-ink-900">
+      <PhListChecks :size="28" weight="bold" aria-hidden="true" />
+      <span
+        aria-hidden="true"
+        class="absolute -right-2 -top-2 rounded-full border-2 border-brand-dark bg-teks-gelap px-1.5 text-[11px] font-bold leading-5 text-ink-900"
+      >
         {{ terjawab }}/{{ soal.length }}
       </span>
     </button>
