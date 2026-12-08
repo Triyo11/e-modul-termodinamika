@@ -63,20 +63,22 @@ const menuUtama = [
   container-type: inline-size;
 }
 
-/* ---- Tombol bergaya tombol game retro, versi datar 2D ----
-   Tanpa gradasi dan bayangan kabur: dudukan gelap datar, muka tombol satu warna dengan
-   bayangan bulan sabit bertepi tegas di bawah, dan kilap putih datar di kiri atas.
-   Saat ditekan, bayangan pindah ke atas dan kilap hilang (kesan tombol masuk). */
+/* ---- Tombol game retro datar + neobrutalism ----
+   Neobrutalism: garis tepi tebal, bayangan padat bergeser tanpa blur, warna datar.
+   Retro: pita bayangan bulan sabit bertepi tegas di bawah muka tombol dan kilap putih datar.
+   Saat ditekan, tombol bergeser menutup bayangannya dan pita pindah ke atas. */
 .warna-pink { --muka: #f9a8d4; --gelap: #e47db3; }
 .warna-kuning { --muka: #fde68a; --gelap: #e9c25a; }
 .warna-mint { --muka: #86efac; --gelap: #52cf83; }
 
 .tombol-arkade {
+  --geser: 0.2em;
   display: block;
-  padding: 0.16em; /* dudukan */
-  background: #1d1d22;
-  border: 0.06em solid #fff8ec;
   color: #141414;
+  background: var(--muka);
+  border: 0.1em solid var(--color-brand-dark);
+  box-shadow: var(--geser) var(--geser) 0 0 var(--color-brand-dark);
+  transition: transform 0.08s, box-shadow 0.08s;
   -webkit-tap-highlight-color: transparent;
 }
 .muka-tombol {
@@ -85,8 +87,6 @@ const menuUtama = [
   height: 100%;
   border-radius: inherit;
   gap: 0.2em;
-  background: var(--muka);
-  border: 0.06em solid #141414;
   box-shadow: inset 0 -0.16em 0 0 var(--gelap);
 }
 /* Kilap datar: satu kapsul dan satu titik putih */
@@ -115,12 +115,17 @@ const menuUtama = [
 .muka-tombol > * {
   position: relative;
 }
-.tombol-arkade:hover .muka-tombol {
-  background: color-mix(in srgb, var(--muka) 80%, white);
+.tombol-arkade:hover {
+  transform: translate(-0.05em, -0.05em);
+  box-shadow: calc(var(--geser) + 0.05em) calc(var(--geser) + 0.05em) 0 0 var(--color-brand-dark);
+}
+.tombol-arkade:active,
+.tombol-arkade.sedang-ditekan {
+  transform: translate(var(--geser), var(--geser));
+  box-shadow: 0 0 0 0 var(--color-brand-dark);
 }
 .tombol-arkade:active .muka-tombol,
 .tombol-arkade.sedang-ditekan .muka-tombol {
-  background: var(--muka);
   box-shadow: inset 0 0.16em 0 0 var(--gelap);
 }
 .tombol-arkade:active .muka-tombol::before,
@@ -128,10 +133,6 @@ const menuUtama = [
 .tombol-arkade.sedang-ditekan .muka-tombol::before,
 .tombol-arkade.sedang-ditekan .muka-tombol::after {
   opacity: 0;
-}
-.tombol-arkade:active .muka-tombol > *,
-.tombol-arkade.sedang-ditekan .muka-tombol > * {
-  transform: translateY(0.06em);
 }
 .tombol-arkade:focus-visible {
   outline: 3px solid var(--color-pastel-biru);
@@ -148,7 +149,8 @@ const menuUtama = [
   font-size: 6.4cqw;
 }
 .menu-lingkaran {
-  padding: 0.38em;
+  --geser: 0.26em;
+  border-width: clamp(2.5px, 0.11em, 4px);
 }
 .menu-lingkaran .muka-tombol {
   padding: 0 8%;
@@ -161,7 +163,8 @@ const menuUtama = [
   font-size: 4cqw;
 }
 .menu-kotak {
-  padding: 0.3em;
+  --geser: 0.34em;
+  border-width: clamp(2.5px, 0.17em, 4px);
 }
 .menu-kotak .muka-tombol {
   box-shadow: inset 0 -0.24em 0 0 var(--gelap);
