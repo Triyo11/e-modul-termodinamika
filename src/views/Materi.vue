@@ -179,7 +179,7 @@ const tujuan = computed(() =>
 </script>
 
 <template>
-  <div class="min-h-dvh text-ink-900 font-sans">
+  <div class="flex-1 text-ink-900 font-sans">
     <StepperTahap
       :kb="data.kb ?? kbAktif"
       :judul-kb="data.judul"

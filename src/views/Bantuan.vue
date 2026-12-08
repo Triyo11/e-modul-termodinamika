@@ -16,7 +16,7 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
 </script>
 
 <template>
-  <div class="min-h-dvh text-ink-900 px-5 py-6 pb-16 sm:px-8 lg:px-12">
+  <div class="flex-1 text-ink-900 px-5 py-6 pb-10 sm:px-8 lg:px-12">
     <h1 class="mb-5 text-2xl font-bold">Petunjuk Penggunaan</h1>
 
     <div class="flex flex-col gap-5">

@@ -29,7 +29,7 @@ function buka(kb: number | undefined) {
 </script>
 
 <template>
-  <div class="min-h-dvh text-ink-900 font-sans">
+  <div class="flex-1 text-ink-900 font-sans">
     <main class="px-5 py-8 pb-16 sm:px-8 lg:px-12">
       <section class="flex flex-col gap-7" aria-labelledby="judul-daftar-materi">
         <!-- Kepala kartu: tombol kembali + judul -->

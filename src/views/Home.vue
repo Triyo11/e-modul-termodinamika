@@ -31,8 +31,8 @@ const menuUtama = [
 </script>
 
 <template>
-  <div class="min-h-dvh text-ink-900">
-    <main class="px-5 py-8 pb-16 sm:px-8 lg:px-12">
+  <div class="flex-1 text-ink-900">
+    <main class="px-5 pt-6 pb-5 sm:px-8 sm:py-8 lg:px-12">
       <!-- Kotak judul berisi ilustrasi dan tiga menu utama -->
       <JudulEmodul>
         <nav aria-label="Menu utama" class="susunan-menu mx-auto">
@@ -59,8 +59,15 @@ const menuUtama = [
 .susunan-menu {
   position: relative;
   width: min(100%, 30rem);
+  margin-bottom: 0.5rem; /* ruang untuk bayangan tombol */
   aspect-ratio: 620 / 600;
   container-type: inline-size;
+}
+/* Di layar lebar, menu diperkecil bila tinggi layar pendek, supaya beranda muat tanpa digulir. */
+@media (min-width: 1024px) {
+  .susunan-menu {
+    width: min(100%, 30rem, max(18rem, calc((100dvh - var(--tinggi-kepala-beranda, 23rem)) * 620 / 600)));
+  }
 }
 
 /* ---- Tombol game retro datar + neobrutalism ----

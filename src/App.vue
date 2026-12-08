@@ -29,7 +29,7 @@ router.isReady().then(selesai, selesai);
 </script>
 
 <template>
-  <main class="mx-auto w-full lg:w-2/3">
+  <main class="mx-auto flex min-h-dvh w-full flex-col lg:w-2/3">
     <Transition
       leave-active-class="transition-opacity duration-200"
       leave-to-class="opacity-0"
