@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref } from "vue";
-import { PhCornersIn, PhCornersOut } from "@phosphor-icons/vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref } from "vue";
+import { PhCornersIn, PhCornersOut, PhPlay } from "@phosphor-icons/vue";
 import MediaKosong from "./MediaKosong.vue";
 import type { BlokVideo } from "@/types/kegiatan";
 
@@ -11,10 +11,33 @@ const adaPotongan = computed(() => props.blok.mulai != null || props.blok.selesa
 /** API pemutar dipakai untuk subtitle dan untuk menjaga video tetap di dalam potongan. */
 const pakaiApi = computed(() => !!props.blok.youtube && (adaSubtitle.value || adaPotongan.value));
 
+// ---- Sampul (fasad) ----
+// Sebelum diputar, e-modul menampilkan sampul sendiri (gambar sampul video + tombol putar), bukan
+// pratinjau YouTube yang memuat judul kanal, ikon salin tautan, dan tombol "Tonton di YouTube".
+// Pemutar YouTube baru dimuat setelah tombol putar ditekan, lalu langsung berjalan.
+const diputar = ref(false);
+const sampulGagal = ref(false);
+const gambarSampul = computed(
+  () => props.blok.poster ?? (props.blok.youtube ? `https://i.ytimg.com/vi/${encodeURIComponent(props.blok.youtube)}/hqdefault.jpg` : null),
+);
+function formatDetik(d: number) {
+  return `${Math.floor(d / 60)}:${String(Math.floor(d % 60)).padStart(2, "0")}`;
+}
+const keteranganPotongan = computed(() => {
+  const { mulai, selesai } = props.blok;
+  if (mulai == null && selesai == null) return "";
+  return `${formatDetik(mulai ?? 0)}–${selesai != null ? formatDetik(selesai) : "selesai"}`;
+});
+async function putar() {
+  diputar.value = true;
+  await nextTick();
+  void siapkanPemutar();
+}
+
 // Sematan YouTube mode privasi (youtube-nocookie). Video tidak diunduh; potongan diatur dengan start/end.
 const urlYoutube = computed(() => {
   if (!props.blok.youtube) return null;
-  const q = new URLSearchParams({ rel: "0", modestbranding: "1", hl: "id", playsinline: "1" });
+  const q = new URLSearchParams({ rel: "0", modestbranding: "1", hl: "id", playsinline: "1", autoplay: "1" });
   if (props.blok.mulai) q.set("start", String(props.blok.mulai));
   if (props.blok.selesai) q.set("end", String(props.blok.selesai));
   if (pakaiApi.value) {
@@ -58,8 +81,8 @@ function muatApiYoutube(): Promise<YTGlobal> {
   });
 }
 
-onMounted(async () => {
-  if (!pakaiApi.value || !bingkai.value) return;
+async function siapkanPemutar() {
+  if (!pakaiApi.value || !bingkai.value || pemutar) return;
   const awal = props.blok.mulai ?? 0;
   const akhir = props.blok.selesai;
   // Kembali ke awal potongan dan berhenti, supaya tombol putar/ulang memutar potongan lagi, bukan dari detik 0.
@@ -92,7 +115,7 @@ onMounted(async () => {
   } catch {
     /* API YouTube tidak dapat dimuat: video tetap dapat diputar tanpa subtitle */
   }
-});
+}
 
 onBeforeUnmount(() => {
   window.clearInterval(pengukur);
@@ -183,14 +206,44 @@ const subtitleSekarang = computed(() => {
 <template>
   <figure class="flex flex-col gap-2">
     <div ref="wadah" class="bingkai-media wadah-video relative w-full overflow-hidden rounded-xl" :style="rasioStyle">
+      <button
+        v-if="urlYoutube && !diputar"
+        type="button"
+        class="sampul-video group absolute inset-0 flex h-full w-full flex-col items-center justify-center gap-3"
+        :aria-label="`Putar video: ${blok.alt}`"
+        @click="putar"
+      >
+        <img
+          v-if="gambarSampul && !sampulGagal"
+          :src="gambarSampul"
+          alt=""
+          loading="lazy"
+          class="absolute inset-0 h-full w-full object-cover"
+          referrerpolicy="no-referrer"
+          @error="sampulGagal = true"
+        />
+        <span class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-black/10" aria-hidden="true"></span>
+        <span
+          class="tombol-retro tombol-retro-bulat relative flex size-16 items-center justify-center bg-pastel-pink text-teks-gelap sm:size-20"
+          aria-hidden="true"
+        >
+          <PhPlay :size="30" weight="fill" class="translate-x-0.5" />
+        </span>
+        <span
+          v-if="keteranganPotongan"
+          class="relative rounded-full bg-black/70 px-3 py-0.5 text-sm font-semibold text-ink-900"
+          aria-hidden="true"
+        >
+          Putar bagian {{ keteranganPotongan }}
+        </span>
+      </button>
       <iframe
-        v-if="urlYoutube"
+        v-else-if="urlYoutube"
         ref="bingkai"
         :src="urlYoutube"
         :title="blok.alt"
         class="h-full w-full"
-        :loading="pakaiApi ? undefined : 'lazy'"
-        :allow="'accelerometer; encrypted-media; gyroscope; picture-in-picture' + (adaSubtitle ? '' : '; fullscreen')"
+        :allow="'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture' + (adaSubtitle ? '' : '; fullscreen')"
         referrerpolicy="strict-origin-when-cross-origin"
         :allowfullscreen="!adaSubtitle"
       ></iframe>
@@ -257,6 +310,17 @@ const subtitleSekarang = computed(() => {
 </template>
 
 <style scoped>
+.sampul-video {
+  background: #111;
+}
+.sampul-video:hover .tombol-retro,
+.sampul-video:focus-visible .tombol-retro {
+  transform: translate(-1px, -1px) scale(1.06);
+}
+.sampul-video:focus-visible {
+  outline: 3px solid var(--color-pastel-biru);
+  outline-offset: -3px;
+}
 .subtitle-video {
   background: rgba(0, 0, 0, 0.78);
   color: #fff8ec;
