@@ -43,10 +43,7 @@ function buka(kb: number | undefined) {
           >
             <PhArrowLeft :size="22" weight="bold" />
           </button>
-          <div class="flex flex-col">
-            <h1 id="judul-daftar-materi" class="text-2xl font-extrabold leading-tight tracking-tight">Daftar Materi</h1>
-            <p class="text-sm text-ink-500">{{ daftarKegiatan.length }} kegiatan belajar termodinamika</p>
-          </div>
+          <h1 id="judul-daftar-materi" class="text-2xl font-extrabold leading-tight tracking-tight">Daftar Materi</h1>
         </header>
 
         <!-- Peta konsep -->
