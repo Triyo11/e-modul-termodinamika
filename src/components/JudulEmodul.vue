@@ -22,7 +22,7 @@ withDefaults(defineProps<{ ringkas?: boolean }>(), { ringkas: false });
             width="192"
             height="196"
             class="h-auto shrink-0"
-            :class="ringkas ? 'w-9' : 'w-12 sm:w-14'"
+            :class="ringkas ? 'w-12' : 'w-14 sm:w-24'"
           />
           <span
             class="label rounded-md bg-pastel-pink px-2.5 py-0.5 font-bold uppercase tracking-widest"

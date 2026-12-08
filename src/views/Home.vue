@@ -32,7 +32,7 @@ const menuUtama = [
 
 <template>
   <div class="flex-1 text-ink-900">
-    <main class="px-5 pt-6 pb-5 sm:px-8 sm:py-8 lg:px-12">
+    <main class="px-5 pt-5 pb-4 sm:px-8 sm:py-8 lg:px-12">
       <!-- Kotak judul berisi ilustrasi dan tiga menu utama -->
       <JudulEmodul>
         <nav aria-label="Menu utama" class="susunan-menu mx-auto">
@@ -140,6 +140,24 @@ const menuUtama = [
 .tombol-arkade.sedang-ditekan .muka-tombol::before,
 .tombol-arkade.sedang-ditekan .muka-tombol::after {
   opacity: 0;
+}
+/* Efek memantul: tombol naik-turun pelan bergantian. Memakai properti translate agar
+   tidak bertabrakan dengan transform efek tekan/hover. */
+.tombol-arkade {
+  animation: memantul-menu 2.4s ease-in-out infinite;
+}
+.menu-help { animation-delay: -0.8s; }
+.menu-about { animation-delay: -1.6s; }
+.tombol-arkade:hover,
+.tombol-arkade:active {
+  animation-play-state: paused;
+}
+@keyframes memantul-menu {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tombol-arkade { animation: none; }
 }
 .tombol-arkade:focus-visible {
   outline: 3px solid var(--color-pastel-biru);
