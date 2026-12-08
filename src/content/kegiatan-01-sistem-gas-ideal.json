@@ -172,55 +172,13 @@
         },
         {
           "tipe": "video",
-          "src": null,
-          "youtube": "gWmGNPRAMzU",
-          "mulai": 29,
-          "selesai": 65,
-          "subtitle": [
-            {
-              "mulai": 30.4,
-              "selesai": 33.2,
-              "teks": "Carmen: \"Awalnya saya mendongak karena...\""
-            },
-            {
-              "mulai": 33.2,
-              "selesai": 36.8,
-              "teks": "\"...saya kira ada yang jatuh, tapi ternyata kacanya pecah dari dalam ke luar.\""
-            },
-            {
-              "mulai": 36.8,
-              "selesai": 39.6,
-              "teks": "\"Saya kaget sekali, lalu saya...\""
-            },
-            {
-              "mulai": 39.6,
-              "selesai": 42.2,
-              "teks": "\"...sadar apa yang terjadi.\""
-            },
-            {
-              "mulai": 42.2,
-              "selesai": 46,
-              "teks": "Carmen tidak sengaja meninggalkan hairspray di dalam mobilnya."
-            },
-            {
-              "mulai": 46,
-              "selesai": 51,
-              "teks": "Ia bersyukur tidak ada orang di dalam mobil saat kejadian."
-            },
-            {
-              "mulai": 51,
-              "selesai": 58,
-              "teks": "Kaleng itu memang memuat peringatan, tetapi ia heran kaleng itu sanggup menembus kaca depan."
-            },
-            {
-              "mulai": 58,
-              "selesai": 65,
-              "teks": "Kaleng itu ada di jok belakang, sisi penumpang, dan terdorong cukup kuat hingga melesat sampai ke depan."
-            }
-          ],
-          "alt": "Berita tentang kaleng hairspray yang tertinggal di mobil pada hari panas, lalu meledak dan menembus kaca depan dari dalam.",
-          "caption": "Peristiwa nyata: kaleng hairspray yang tertinggal di jok belakang mobil pada hari panas meledak dan menancap di kaca depan (Vancouver, Washington, Mei 2017). Tidak ada gas yang ditambahkan ke dalam kaleng.",
-          "sumber": "KGW News, YouTube (2017)"
+          "src": "https://www.youtube.com/watch?v=pIviIBhVWlI",
+          "youtube": "pIviIBhVWlI",
+          "mulai": 30,
+          "selesai": 56,
+          "alt": "Berita tentang kaleng pengharum ruangan yang meledak karena terpapar suhu panas dari kompor yang ada di dekatnya.",
+          "caption": "Peristiwa nyata: kaleng pengharum ruangan meledak karena terpapar suhu panas dari kompor yang ada di dekatnya (Bogor, Jawa Barat, September 2023).",
+          "sumber": "tvOneNews, YouTube (2023)"
         },
         {
           "tipe": "teks",

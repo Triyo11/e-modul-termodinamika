@@ -9,7 +9,7 @@ const html = computed(() => renderTeksCampuran(props.blok.isi));
 
 <template>
   <div class="flex flex-col gap-2">
-    <h3 v-if="blok.subjudul" class="subjudul-materi text-lg font-bold leading-snug text-ink-900">{{ blok.subjudul }}</h3>
+    <h3 v-if="blok.subjudul" class="subjudul-materi text-xl font-bold leading-snug text-peran-tahap">{{ blok.subjudul }}</h3>
     <p class="teks-materi font-serif text-body leading-relaxed text-ink-800" v-html="html"></p>
   </div>
 </template>
