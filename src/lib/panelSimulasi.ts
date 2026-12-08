@@ -1,50 +1,57 @@
 import { reactive } from "vue";
-import type { BlokSimulasi, IdWidgetSimulasi } from "@/types/kegiatan";
+import type { Blok, BlokSimulasi, Layar } from "@/types/kegiatan";
 
 /**
- * Panel simulasi bersama (keputusan pengguna 8 Des 2026).
- * Setiap widget simulasi hanya punya SATU tampilan per KB, di panel samping (laptop) atau
- * panel bawah (HP). Blok simulasi di materi menjadi pemicu: langkah kerja + tombol "Buka simulasi".
- * Widget yang sudah pernah dibuka tetap hidup (v-show), jadi pengaturannya tidak hilang saat
- * panel ditutup atau saat murid berpindah tahap di KB yang sama.
+ * Panel simulasi (keputusan pengguna 8 Des 2026): simulasi interaktif beserta student
+ * e-worksheet yang dikerjakan bersamanya ditampilkan di panel tersendiri, seperti panel kuis.
+ * Di alur materi hanya ada kartu penunjuk dengan tombol pembuka panel.
+ *
+ * Satu "percobaan" = satu blok simulasi + blok-blok yang id-nya tercantum di `lembarKerja`.
+ * Widget simulasi yang sudah pernah dibuka tetap hidup selama di KB yang sama, jadi
+ * pengaturannya tidak hilang saat panel ditutup atau murid berpindah tahap.
  */
+export type Percobaan = { kunci: string; judulLayar: string; sim: BlokSimulasi; lembar: Blok[] };
+
 export const panelSimulasi = reactive({
   terbuka: false,
-  widget: null as IdWidgetSimulasi | null,
-  judul: "",
-  instruksi: [] as string[],
-  /** Penanda pemicu yang terakhir membuka panel (widget + langkah kerja). */
-  pemicu: "",
-  /** Widget yang sudah pernah dibuka di KB ini (urutan pertama dibuka). */
-  dimuat: [] as IdWidgetSimulasi[],
+  /** Kunci percobaan yang sedang ditampilkan. */
+  aktif: "",
 });
 
-function aturKelasHalaman(terbuka: boolean) {
-  document.documentElement.classList.toggle("sim-terbuka", terbuka);
+export function kunciPercobaan(layarId: string) {
+  return `sim:${layarId}`;
 }
 
-export function bukaSimulasi(blok: BlokSimulasi) {
-  panelSimulasi.widget = blok.widget;
-  panelSimulasi.judul = blok.judul ?? "Simulasi interaktif";
-  panelSimulasi.instruksi = blok.instruksi ?? [];
-  panelSimulasi.pemicu = kunciPemicu(blok);
-  if (!panelSimulasi.dimuat.includes(blok.widget)) panelSimulasi.dimuat.push(blok.widget);
+/** Percobaan berbasis simulasi dalam daftar layar (satu tahap), urut sesuai kemunculan. */
+export function daftarPercobaan(layar: Layar[]): Percobaan[] {
+  const hasil: Percobaan[] = [];
+  for (const l of layar) {
+    for (const b of l.blok) {
+      if (b.tipe !== "simulasi") continue;
+      const ids = new Set(b.lembarKerja ?? []);
+      hasil.push({
+        kunci: kunciPercobaan(l.id),
+        judulLayar: l.judul,
+        sim: b,
+        lembar: l.blok.filter((x) => "id" in x && typeof x.id === "string" && ids.has(x.id)),
+      });
+    }
+  }
+  return hasil;
+}
+
+/** Id blok yang dipindah ke panel simulasi (tidak ditampilkan di alur materi). */
+export function idDiPanel(layar: Layar): Set<string> {
+  const ids = new Set<string>();
+  for (const b of layar.blok) if (b.tipe === "simulasi") for (const id of b.lembarKerja ?? []) ids.add(id);
+  return ids;
+}
+
+export function bukaPanelSimulasi(kunci?: string) {
+  if (kunci) panelSimulasi.aktif = kunci;
   panelSimulasi.terbuka = true;
-  aturKelasHalaman(true);
 }
 
-export function tutupSimulasi() {
+export function tutupPanelSimulasi() {
   panelSimulasi.terbuka = false;
-  aturKelasHalaman(false);
-}
-
-/** Dipanggil saat KB berganti atau halaman materi ditinggalkan: semua simulasi dibuang. */
-export function kosongkanSimulasi() {
-  tutupSimulasi();
-  panelSimulasi.widget = null;
-  panelSimulasi.dimuat = [];
-}
-
-export function kunciPemicu(blok: BlokSimulasi) {
-  return `${blok.widget}|${(blok.instruksi ?? []).join("|")}`;
 }

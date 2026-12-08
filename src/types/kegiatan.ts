@@ -73,6 +73,7 @@ export interface BlokTabel {
 
 export interface BlokCallout {
   tipe: "callout";
+  id?: string;
   gaya: "hati-hati" | "ingat" | "tahukah" | string;
   judul?: string;
   isi: string;
@@ -86,6 +87,11 @@ export interface BlokSimulasi {
   judul?: string;
   /** Langkah kerja, ditampilkan sebagai daftar bernomor. */
   instruksi?: string[];
+  /**
+   * Id blok di layar yang sama (tabel data, isian, catatan) yang dikerjakan bersama simulasi.
+   * Blok-blok ini dipindah ke panel simulasi dan tidak tampil di alur materi.
+   */
+  lembarKerja?: string[];
 }
 
 export interface BlokRumus {

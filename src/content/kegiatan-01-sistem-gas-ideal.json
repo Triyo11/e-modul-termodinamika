@@ -336,6 +336,9 @@
             "Tumpukkan besi panas di atas balok bata yang masih dingin di meja.",
             "Centang Grafik suhu.",
             "Amati suhu kedua balok sampai tidak berubah lagi."
+          ],
+          "lembarKerja": [
+            "data-1-setimbang"
           ]
         },
         {
@@ -537,6 +540,11 @@
             "Pilih Suhu pada panel Jaga tetap.",
             "Atur jumlah partikel menjadi 50 dan lebar wadah menjadi 6,0 m. Tunggu jarum tekanan stabil, lalu catat jumlah partikel, lebar wadah, dan tekanan.",
             "Gandakan keduanya: jumlah partikel menjadi 100 dan lebar wadah menjadi 12,0 m. Tunggu jarum tekanan stabil, lalu catat lagi."
+          ],
+          "lembarKerja": [
+            "data-1-bagi",
+            "lkpd-1-21",
+            "lkpd-1-22"
           ]
         },
         {
@@ -863,10 +871,19 @@
             "Baca nilai \"Lebar wadah (mewakili volume)\".",
             "Pada setiap percobaan, pilih satu besaran di panel \"Jaga tetap (Volume, Suhu, atau Tekanan)\".",
             "Ubah satu besaran lain, lalu catat bagaimana besaran ketiga berubah."
+          ],
+          "lembarKerja": [
+            "catatan-1-volume",
+            "data-1-boyle",
+            "data-1-charles",
+            "data-1-gaylussac",
+            "data-1-avogadro",
+            "lkpd-1-6"
           ]
         },
         {
           "tipe": "callout",
+          "id": "catatan-1-volume",
           "gaya": "ingat",
           "judul": "Membaca volume di simulasi",
           "isi": "Tinggi dan kedalaman wadah di simulasi tidak berubah. Volume wadah sebanding dengan lebarnya, jadi lebar (m) dapat dipakai untuk mewakili volume."

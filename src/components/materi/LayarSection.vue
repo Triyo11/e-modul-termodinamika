@@ -5,6 +5,7 @@ import BlokRenderer from "./BlokRenderer.vue";
 import RangkumanBlok from "./RangkumanBlok.vue";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { nomorWorksheetKey } from "@/lib/worksheet";
+import { idDiPanel } from "@/lib/panelSimulasi";
 import { warnaTahap } from "@/lib/tahap";
 import type { Blok, Layar } from "@/types/kegiatan";
 
@@ -24,7 +25,7 @@ const nomorPerId = computed(() => {
     for (const b of l.blok) {
       const no = nomorWorksheet?.value.get(toRaw(b));
       if (!no) continue;
-      if ("id" in b) peta.set(b.id, no);
+      if ("id" in b && b.id) peta.set(b.id, no);
       if (b.tipe === "tugas-rancangan" || b.tipe === "tugas-rancangan-lanjutan")
         for (const s of b.langkah) peta.set(s.id, no);
     }
@@ -55,7 +56,10 @@ const nomorSoal = computed(() => {
 
 const kelompok = computed<Kelompok[]>(() => {
   const hasil: Kelompok[] = [];
+  // Blok yang dikerjakan bersama simulasi tampil di panel simulasi, bukan di alur materi.
+  const diPanel = idDiPanel(props.layar);
   for (const b of props.layar.blok) {
+    if ("id" in b && typeof b.id === "string" && diPanel.has(b.id)) continue;
     const pembahasan = TIPE_PEMBAHASAN.has(b.tipe);
     const akhir = hasil[hasil.length - 1];
     if (pembahasan && akhir?.pembahasan && !akhir.rangkumanSetelah) akhir.blok.push(b);

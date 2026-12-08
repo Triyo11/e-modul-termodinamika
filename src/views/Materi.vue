@@ -6,7 +6,6 @@ import LayarSection from "@/components/materi/LayarSection.vue";
 import StepperTahap from "@/components/materi/StepperTahap.vue";
 import PanelKuis from "@/components/materi/PanelKuis.vue";
 import PanelSimulasi from "@/components/materi/PanelSimulasi.vue";
-import { kosongkanSimulasi } from "@/lib/panelSimulasi";
 import { renderTeksCampuran } from "@/lib/mathText";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
 import { kegiatanKey } from "@/lib/tabelIsian";
@@ -31,9 +30,6 @@ const kbAktif = computed(() => {
 });
 
 const data = computed(() => cariKegiatanKb(kbAktif.value) ?? daftarKegiatan[0]!);
-// Simulasi di panel bersama hanya berlaku untuk satu KB.
-watch(kbAktif, () => kosongkanSimulasi());
-onBeforeUnmount(() => kosongkanSimulasi());
 provide(kegiatanKey, data);
 provide(
   nomorWorksheetKey,
@@ -361,8 +357,8 @@ const tujuan = computed(() =>
       </nav>
     </main>
 
-    <!-- Panel simulasi bersama (satu tampilan per widget per KB) -->
-    <PanelSimulasi />
+    <!-- Panel simulasi per tahap: simulasi + student e-worksheet yang dikerjakan bersamanya -->
+    <PanelSimulasi v-if="tahapAktif" :kegiatan="data" :layar="tahapAktif.layar" />
 
     <!-- Panel kuis per KB: tombol mengambang + panel samping -->
     <PanelKuis :kegiatan="data" />

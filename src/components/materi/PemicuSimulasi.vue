@@ -1,40 +1,42 @@
 <script setup lang="ts">
-import { computed } from "vue";
-import { PhPlay, PhX } from "@phosphor-icons/vue";
+import { computed, inject, toRaw } from "vue";
+import { PhArrowSquareOut } from "@phosphor-icons/vue";
 import type { BlokSimulasi } from "@/types/kegiatan";
-import { bukaSimulasi, kunciPemicu, panelSimulasi, tutupSimulasi } from "@/lib/panelSimulasi";
+import { kegiatanKey } from "@/lib/tabelIsian";
+import { nomorWorksheetKey } from "@/lib/worksheet";
+import { bukaPanelSimulasi, kunciPercobaan } from "@/lib/panelSimulasi";
 
-// Pengganti tampilan simulasi di dalam materi: langkah kerja untuk bagian ini + tombol pembuka panel.
+// Kartu penunjuk di alur materi: simulasi dan student e-worksheet-nya ada di panel simulasi.
 const props = defineProps<{ blok: BlokSimulasi }>();
+const kegiatan = inject(kegiatanKey, null);
+const nomorWorksheet = inject(nomorWorksheetKey, null);
 
-const sedangTerbuka = computed(() => panelSimulasi.terbuka && panelSimulasi.pemicu === kunciPemicu(props.blok));
+const layar = computed(() => kegiatan?.value.layar.find((l) => l.blok.some((b) => toRaw(b) === toRaw(props.blok))));
 
-function klik() {
-  if (sedangTerbuka.value) tutupSimulasi();
-  else bukaSimulasi(props.blok);
-}
+// Rentang nomor student e-worksheet yang ada di panel, mis. "1.10–1.12".
+const rentang = computed(() => {
+  const ids = new Set(props.blok.lembarKerja ?? []);
+  const nomor = (layar.value?.blok ?? [])
+    .filter((b) => "id" in b && typeof b.id === "string" && ids.has(b.id))
+    .map((b) => nomorWorksheet?.value.get(toRaw(b)))
+    .filter((n): n is string => !!n);
+  if (!nomor.length) return "";
+  return nomor.length === 1 ? nomor[0]! : `${nomor[0]}–${nomor[nomor.length - 1]}`;
+});
 </script>
 
 <template>
-  <div class="flex flex-col gap-3">
-    <div v-if="blok.instruksi?.length" class="rounded-xl bg-ink-100 p-4 text-base leading-relaxed text-ink-700">
-      <p class="mb-1.5 font-semibold text-ink-800">Langkah kerja</p>
-      <ol class="flex list-decimal flex-col gap-1 pl-5 marker:font-semibold marker:text-accent-1">
-        <li v-for="(langkah, i) in blok.instruksi" :key="i">{{ langkah }}</li>
-      </ol>
-    </div>
+  <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+    <p class="flex-1 text-base leading-relaxed text-ink-700">
+      Langkah kerja, simulasi<template v-if="rentang">, dan Student e-Worksheet {{ rentang }}</template>
+      ada di panel simulasi.
+    </p>
     <button
       type="button"
-      class="tombol-retro inline-flex items-center justify-center gap-2 self-start rounded-lg px-4 py-2.5 font-semibold"
-      :class="sedangTerbuka ? 'tombol-retro-netral' : 'bg-pastel-biru'"
-      :aria-pressed="sedangTerbuka"
-      @click="klik"
+      class="tombol-retro inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-lg bg-pastel-biru px-4 py-2.5 font-semibold sm:self-auto"
+      @click="layar && bukaPanelSimulasi(kunciPercobaan(layar.id))"
     >
-      <component :is="sedangTerbuka ? PhX : PhPlay" :size="18" weight="bold" aria-hidden="true" />
-      {{ sedangTerbuka ? "Tutup simulasi" : "Buka simulasi" }}
+      <PhArrowSquareOut :size="18" weight="bold" aria-hidden="true" /> Buka simulasi
     </button>
-    <p class="text-sm text-ink-500">
-      Simulasi terbuka di samping atau di bawah layar, jadi kamu bisa mengisi tabel sambil mengamatinya.
-    </p>
   </div>
 </template>
