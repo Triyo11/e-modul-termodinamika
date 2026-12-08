@@ -63,20 +63,19 @@ const menuUtama = [
   container-type: inline-size;
 }
 
-/* ---- Tombol bergaya tombol mesin game retro ----
-   Lapisan: dudukan gelap (bezel) → badan tombol yang menonjol (bayangan tebal di bawah)
-   → muka tombol cembung dengan kilap di kiri atas. Saat ditekan, tombol turun ke dudukannya. */
-.warna-pink { --muka: #f9a8d4; --terang: #fdd5ea; --gelap: #d9679f; --dasar: #9c3f6f; }
-.warna-kuning { --muka: #fde68a; --terang: #fff4c4; --gelap: #e0b53b; --dasar: #a37c14; }
-.warna-mint { --muka: #86efac; --terang: #c8f9d8; --gelap: #3fbf74; --dasar: #227a47; }
+/* ---- Tombol bergaya tombol game retro, versi datar 2D ----
+   Tanpa gradasi dan bayangan kabur: dudukan gelap datar, muka tombol satu warna dengan
+   bayangan bulan sabit bertepi tegas di bawah, dan kilap putih datar di kiri atas.
+   Saat ditekan, bayangan pindah ke atas dan kilap hilang (kesan tombol masuk). */
+.warna-pink { --muka: #f9a8d4; --gelap: #e47db3; }
+.warna-kuning { --muka: #fde68a; --gelap: #e9c25a; }
+.warna-mint { --muka: #86efac; --gelap: #52cf83; }
 
 .tombol-arkade {
-  --tebal: 0.075em; /* tinggi tonjolan tombol */
   display: block;
   padding: 0.16em; /* dudukan */
-  background: radial-gradient(circle at 50% 35%, #34343c, #16161a 70%);
-  border: 0.05em solid #fff8ec;
-  box-shadow: 0 0.06em 0 0 #fff8ec, 0 0.35em 0.5em rgb(0 0 0 / 0.55);
+  background: #1d1d22;
+  border: 0.06em solid #fff8ec;
   color: #141414;
   -webkit-tap-highlight-color: transparent;
 }
@@ -86,47 +85,53 @@ const menuUtama = [
   height: 100%;
   border-radius: inherit;
   gap: 0.2em;
-  border: 0.045em solid #141414;
-  background: radial-gradient(circle at 32% 26%, var(--terang) 0%, var(--muka) 38%, var(--gelap) 100%);
-  box-shadow:
-    0 var(--tebal) 0 0 var(--dasar),
-    0 var(--tebal) 0 0.045em #141414,
-    inset 0 -0.06em 0.08em rgb(0 0 0 / 0.18);
-  transform: translateY(calc(var(--tebal) * -1));
-  transition: transform 0.07s, box-shadow 0.07s, filter 0.15s;
+  background: var(--muka);
+  border: 0.06em solid #141414;
+  box-shadow: inset 0 -0.16em 0 0 var(--gelap);
 }
-/* Kilap plastik */
-.muka-tombol::before {
+/* Kilap datar: satu kapsul dan satu titik putih */
+.muka-tombol::before,
+.muka-tombol::after {
   content: "";
   position: absolute;
-  left: 14%;
-  top: 8%;
-  width: 42%;
-  height: 22%;
-  border-radius: 50%;
-  background: linear-gradient(rgb(255 255 255 / 0.75), rgb(255 255 255 / 0));
-  transform: rotate(-18deg);
+  background: #fffdf6;
   pointer-events: none;
+}
+.muka-tombol::before {
+  left: 16%;
+  top: 13%;
+  width: 22%;
+  height: 9%;
+  border-radius: 999px;
+  transform: rotate(-35deg);
+}
+.muka-tombol::after {
+  left: 12%;
+  top: 27%;
+  width: 6%;
+  height: 6%;
+  border-radius: 50%;
 }
 .muka-tombol > * {
   position: relative;
-  text-shadow: 0 0.03em 0 rgb(255 255 255 / 0.55);
 }
 .tombol-arkade:hover .muka-tombol {
-  filter: brightness(1.06);
-  transform: translateY(calc(var(--tebal) * -1.25));
-  box-shadow:
-    0 calc(var(--tebal) * 1.25) 0 0 var(--dasar),
-    0 calc(var(--tebal) * 1.25) 0 0.045em #141414,
-    inset 0 -0.06em 0.08em rgb(0 0 0 / 0.18);
+  background: color-mix(in srgb, var(--muka) 80%, white);
 }
 .tombol-arkade:active .muka-tombol,
 .tombol-arkade.sedang-ditekan .muka-tombol {
-  transform: translateY(0);
-  box-shadow:
-    0 0 0 0 var(--dasar),
-    0 0 0 0.045em #141414,
-    inset 0 0.06em 0.12em rgb(0 0 0 / 0.3);
+  background: var(--muka);
+  box-shadow: inset 0 0.16em 0 0 var(--gelap);
+}
+.tombol-arkade:active .muka-tombol::before,
+.tombol-arkade:active .muka-tombol::after,
+.tombol-arkade.sedang-ditekan .muka-tombol::before,
+.tombol-arkade.sedang-ditekan .muka-tombol::after {
+  opacity: 0;
+}
+.tombol-arkade:active .muka-tombol > *,
+.tombol-arkade.sedang-ditekan .muka-tombol > * {
+  transform: translateY(0.06em);
 }
 .tombol-arkade:focus-visible {
   outline: 3px solid var(--color-pastel-biru);
@@ -147,7 +152,6 @@ const menuUtama = [
 }
 .menu-lingkaran .muka-tombol {
   padding: 0 8%;
-  --tebal: 0.2em;
 }
 /* Kotak kecil: tombol ala tombol pilih (keycap) */
 .menu-kotak {
@@ -160,17 +164,24 @@ const menuUtama = [
   padding: 0.3em;
 }
 .menu-kotak .muka-tombol {
-  --tebal: 0.26em;
-  background:
-    linear-gradient(var(--terang), var(--muka) 45%, var(--gelap)) padding-box;
+  box-shadow: inset 0 -0.24em 0 0 var(--gelap);
+}
+.tombol-arkade.menu-kotak:active .muka-tombol,
+.tombol-arkade.menu-kotak.sedang-ditekan .muka-tombol {
+  box-shadow: inset 0 0.24em 0 0 var(--gelap);
 }
 .menu-kotak .muka-tombol::before {
-  left: 12%;
-  top: 7%;
-  width: 76%;
-  height: 16%;
-  border-radius: 999px;
+  left: 13%;
+  top: 11%;
+  width: 30%;
+  height: 9%;
   transform: none;
+}
+.menu-kotak .muka-tombol::after {
+  left: 48%;
+  top: 11%;
+  width: 9%;
+  height: 9%;
 }
 .menu-help {
   left: 1%;
