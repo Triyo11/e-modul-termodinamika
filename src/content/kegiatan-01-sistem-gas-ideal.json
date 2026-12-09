@@ -22,54 +22,37 @@
     {
       "kode": "1.1",
       "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu",
-      "kajianTeori": [
-        "4.a"
-      ]
+      "kajianTeori": ["4.a"]
     },
     {
       "kode": "1.2",
       "teks": "Mengklasifikasikan sistem terbuka, tertutup, dan terisolasi berdasarkan pertukaran massa dan energi pada benda nyata",
-      "kajianTeori": [
-        "2.a",
-        "Tabel 2.2"
-      ]
+      "kajianTeori": ["2.a", "Tabel 2.2"]
     },
     {
       "kode": "1.3",
       "teks": "Membedakan sifat intensif dan ekstensif dari variabel keadaan sistem",
-      "kajianTeori": [
-        "2.b"
-      ]
+      "kajianTeori": ["2.b"]
     },
     {
       "kode": "1.4",
       "teks": "Membedakan sifat makroskopis dan mikroskopis gas ideal berdasarkan postulat teori kinetik",
-      "kajianTeori": [
-        "1.a"
-      ]
+      "kajianTeori": ["1.a"]
     },
     {
       "kode": "1.5",
       "teks": "Menyelidiki hubungan p, V, T, dan n melalui simulasi untuk merumuskan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro",
-      "kajianTeori": [
-        "1.b"
-      ]
+      "kajianTeori": ["1.b"]
     },
     {
       "kode": "1.6",
       "teks": "Menerapkan persamaan pV = nRT untuk menganalisis perubahan keadaan gas dalam wadah tertutup dan merancang indikator tekanan untuk muatan kaleng aerosol",
-      "kajianTeori": [
-        "1.a",
-        "1.b"
-      ]
+      "kajianTeori": ["1.a", "1.b"]
     },
     {
       "kode": "1.7",
       "teks": "Mengevaluasi batas berlakunya model gas ideal dengan membandingkannya dengan gas nyata",
-      "kajianTeori": [
-        "1.c",
-        "Tabel 2.1"
-      ]
+      "kajianTeori": ["1.c", "Tabel 2.1"]
     }
   ],
   "fenomena": [
@@ -110,18 +93,12 @@
   "layar": [
     {
       "id": "l1",
-      "judul": "Kaleng aerosol di dalam kontainer yang panas",
+      "judul": "",
       "tahap": "konstruktivisme",
-      "stem": [
-        "S"
-      ],
+      "stem": ["S"],
       "indikatorTahap": {
-        "bk": [
-          "BK1"
-        ],
-        "li": [
-          "LI1"
-        ]
+        "bk": ["BK1"],
+        "li": ["LI1"]
       },
       "peranGuru": "Menyajikan skenario kaleng aerosol di dalam kontainer yang terjemur, lalu menggali pengetahuan awal murid.",
       "panduanGuru": {
@@ -162,8 +139,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Bayangkan ribuan kaleng semprot nyamuk, cat semprot, dan deodoran diangkut dalam kontainer baja, padahal label setiap kaleng aerosol meminta kaleng dijauhkan dari sinar matahari dan suhu di atas 50 °C. Saat kontainer menunggu berjam-jam di pelabuhan yang terik dengan udara luar sekitar 25 °C, udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C (kontainer putih sekitar 38 °C). Kaleng yang terlalu panas tekanannya naik hingga bisa pecah atau meledak.",
-          "subjudul": "Kaleng aerosol di pelabuhan yang panas"
+          "isi": "Ribuan kaleng semprot nyamuk, parfum badan, dan deodoran diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam di kapal kargo pengiriman atau saat masih di pelabuhan. Padahal label setiap kaleng aerosol meminta kaleng **dijauhkan dari sinar matahari atau terpapar suhu di atas 45-50 °C**. Saat kontainer menunggu berjam-jam di pelabuhan yang terik dengan suhu udara luar sekitar 25 °C, **udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C** (kontainer putih sekitar 38 °C). Kaleng yang terlalu panas bisa pecah atau meledak karena tekanannya naik.",
+          "subjudul": "Coba bayangkan ini"
         },
         {
           "tipe": "teks",
@@ -200,9 +177,7 @@
           "pertanyaan": "Catat pengamatanmu pada tiga langkah peragaan: botol digenggam, botol direndam air hangat, dan sumbat dilonggarkan. Apa yang terjadi pada air garam dan lampu di setiap langkah? Menurutmu, apa yang berubah dan apa yang tetap di dalam botol?",
           "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
           "baris": 5,
-          "indikatorVariabel": [
-            "BK1"
-          ]
+          "indikatorVariabel": ["BK1"]
         },
         {
           "tipe": "teks",
@@ -216,9 +191,7 @@
           "pertanyaan": "Apa dugaan awalmu tentang penyebab naiknya tekanan pada kaleng aerosol di dalam kontainer yang panas, padahal tidak ada gas yang ditambahkan ke dalam kaleng? Tuliskan dengan kata-katamu.",
           "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap Perbaikan dan Kesimpulan.",
           "baris": 4,
-          "indikatorVariabel": [
-            "BK1"
-          ]
+          "indikatorVariabel": ["BK1"]
         },
         {
           "tipe": "isian",
@@ -227,22 +200,16 @@
           "pertanyaan": "Rumuskan satu pertanyaan yang dapat diselidiki dari fenomena di atas. Sebutkan besaran yang berubah dan besaran yang tetap.",
           "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
           "baris": 3,
-          "indikatorVariabel": [
-            "BK1"
-          ]
+          "indikatorVariabel": ["BK1"]
         },
         {
           "tipe": "kebutuhan-informasi",
           "id": "lkpd-1-3",
           "pertanyaan": "Apa yang perlu kamu ketahui untuk menjawab pertanyaan masalah tadi?",
           "petunjuk": "Tuliskan minimal tiga informasi yang kamu butuhkan.",
-          "kolom": [
-            "Informasi yang saya butuhkan"
-          ],
+          "kolom": ["Informasi yang saya butuhkan"],
           "jumlahBaris": 3,
-          "indikatorVariabel": [
-            "LI1"
-          ]
+          "indikatorVariabel": ["LI1"]
         }
       ]
     },
@@ -250,17 +217,10 @@
       "id": "l2-setimbang",
       "judul": "Suhu dan kesetimbangan termal",
       "tahap": "inkuiri",
-      "stem": [
-        "S",
-        "T"
-      ],
+      "stem": ["S", "T"],
       "indikatorTahap": {
-        "bk": [
-          "BK3"
-        ],
-        "li": [
-          "LI2"
-        ]
+        "bk": ["BK3"],
+        "li": ["LI2"]
       },
       "peranGuru": "Membimbing murid mengamati aliran energi sampai suhu dua benda sama, lalu merumuskan Hukum Ke-Nol.",
       "panduanGuru": {
@@ -295,9 +255,7 @@
             "Centang Grafik suhu.",
             "Amati suhu kedua balok sampai tidak berubah lagi."
           ],
-          "lembarKerja": [
-            "data-1-setimbang"
-          ]
+          "lembarKerja": ["data-1-setimbang"]
         },
         {
           "tipe": "tabel-isian",
@@ -352,9 +310,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Gunakan Hukum Ke-Nol. Mengapa termometer badan harus dibiarkan beberapa saat sebelum dibaca? Benda manakah yang berperan sebagai benda C?",
           "baris": 4,
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         },
         {
           "tipe": "isian",
@@ -362,9 +318,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Terapkan Hukum Ke-Nol pada alat peragaan gurumu. Misalkan termometer di air rendaman sudah menunjukkan 45 °C ketika botol bersuhu kamar baru dimasukkan. Apakah tekanan udara di dalam botol langsung sesuai dengan suhu 45 °C? Kapan tekanan udara di dalam botol dapat dipakai sebagai penanda suhu air rendaman?",
           "petunjuk": "Tentukan benda mana yang berperan sebagai A, B, dan C, lalu pikirkan kapan udara di dalam botol setimbang termal dengan air.",
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         }
       ]
     },
@@ -372,17 +326,10 @@
       "id": "l2-sistem",
       "judul": "Sistem, lingkungan, dan sifat sistem",
       "tahap": "inkuiri",
-      "stem": [
-        "S",
-        "M"
-      ],
+      "stem": ["S", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK3"
-        ],
-        "li": [
-          "LI2"
-        ]
+        "bk": ["BK3"],
+        "li": ["LI2"]
       },
       "peranGuru": "Membimbing murid menetapkan sistem dan lingkungan pada alat peragaan serta membedakan sifat intensif dan ekstensif.",
       "panduanGuru": {
@@ -430,24 +377,9 @@
             "Contoh"
           ],
           "baris": [
-            [
-              "Terbuka",
-              "Ya",
-              "Ya",
-              "Air mendidih dalam panci terbuka"
-            ],
-            [
-              "Tertutup",
-              "Tidak",
-              "Ya",
-              "Gas dalam silinder berpiston"
-            ],
-            [
-              "Terisolasi",
-              "Tidak",
-              "Tidak",
-              "Kalorimeter ideal, termos ideal"
-            ]
+            ["Terbuka", "Ya", "Ya", "Air mendidih dalam panci terbuka"],
+            ["Tertutup", "Tidak", "Ya", "Gas dalam silinder berpiston"],
+            ["Terisolasi", "Tidak", "Tidak", "Kalorimeter ideal, termos ideal"]
           ],
           "sumber": "diadaptasi dari Giancoli (2014, hlm. 394)"
         },
@@ -457,18 +389,14 @@
           "format": "teks-panjang",
           "pertanyaan": "Terapkan definisi pada tabel di atas. Bumi menerima dan memancarkan energi dalam bentuk radiasi. Jika pertukaran massa Bumi dengan antariksa dianggap dapat diabaikan, termasuk jenis sistem apakah Bumi? Tuliskan langkah penalaranmu.",
           "baris": 4,
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-20",
           "format": "teks-panjang",
           "pertanyaan": "Pada peragaan, gurumu melonggarkan sumbat botol setelah air garam naik. Termasuk jenis sistem apakah udara di dalam botol sebelum dan sesudah sumbat dilonggarkan? Mengapa air garam kembali turun dan alat itu tidak lagi dapat dipakai sebagai penanda suhu?",
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         },
         {
           "tipe": "teks",
@@ -499,11 +427,7 @@
             "Atur jumlah partikel menjadi 50 dan lebar wadah menjadi 6,0 m. Tunggu jarum tekanan stabil, lalu catat jumlah partikel, lebar wadah, dan tekanan.",
             "Gandakan keduanya: jumlah partikel menjadi 100 dan lebar wadah menjadi 12,0 m. Tunggu jarum tekanan stabil, lalu catat lagi."
           ],
-          "lembarKerja": [
-            "data-1-bagi",
-            "lkpd-1-21",
-            "lkpd-1-22"
-          ]
+          "lembarKerja": ["data-1-bagi", "lkpd-1-21", "lkpd-1-22"]
         },
         {
           "tipe": "tabel-isian",
@@ -543,18 +467,9 @@
               "hitung": "N/L"
             }
           ],
-          "barisAwal": [
-            [
-              "Mula-mula"
-            ],
-            [
-              "Partikel dan lebar digandakan"
-            ]
-          ],
+          "barisAwal": [["Mula-mula"], ["Partikel dan lebar digandakan"]],
           "jumlahBaris": 2,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "isian",
@@ -581,9 +496,7 @@
             "Jumlah mol": "Menjadi setengah saat sistem dibagi",
             "Massa": "Menjadi setengah saat sistem dibagi"
           },
-          "indikatorVariabel": [
-            "LI4"
-          ]
+          "indikatorVariabel": ["LI4"]
         },
         {
           "tipe": "isian",
@@ -591,9 +504,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Dari hasil pengelompokan dan data simulasi, rumuskan aturan umum untuk membedakan dua kelompok besaran tersebut.",
           "baris": 4,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "teks",
@@ -606,17 +517,10 @@
       "id": "l2",
       "judul": "Model partikel gas ideal",
       "tahap": "inkuiri",
-      "stem": [
-        "S",
-        "T"
-      ],
+      "stem": ["S", "T"],
       "indikatorTahap": {
-        "bk": [
-          "BK3"
-        ],
-        "li": [
-          "LI2"
-        ]
+        "bk": ["BK3"],
+        "li": ["LI2"]
       },
       "peranGuru": "Membimbing murid menurunkan dugaan dari postulat teori kinetik.",
       "panduanGuru": {
@@ -651,10 +555,7 @@
           "tipe": "tabel",
           "judul": "Pernyataan teori kinetik gas ideal dan konsekuensinya",
           "mobile": "kartu",
-          "kolom": [
-            "Pernyataan",
-            "Konsekuensi"
-          ],
+          "kolom": ["Pernyataan", "Konsekuensi"],
           "baris": [
             [
               "Gas tersusun dari molekul yang sangat banyak dan bergerak acak",
@@ -744,10 +645,7 @@
             "Volume wadah",
             "Jumlah tumbukan molekul pada dinding per detik"
           ],
-          "kelompok": [
-            "Makroskopis",
-            "Mikroskopis"
-          ],
+          "kelompok": ["Makroskopis", "Mikroskopis"],
           "kunci": {
             "Tekanan gas": "Makroskopis",
             "Kelajuan sebuah molekul": "Mikroskopis",
@@ -756,9 +654,7 @@
             "Volume wadah": "Makroskopis",
             "Jumlah tumbukan molekul pada dinding per detik": "Mikroskopis"
           },
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         },
         {
           "tipe": "isian",
@@ -767,9 +663,7 @@
           "pertanyaan": "Gunakan pernyataan dan Persamaan 1.1. Udara kering berada di dalam wadah logam yang tertutup rapat. Jika suhu udara itu naik sementara volume wadah tetap, apa yang terjadi pada gerak molekul, tumbukan pada dinding, dan tekanan udara di dalam wadah? Tuliskan penalaranmu langkah demi langkah.",
           "petunjuk": "Mulailah dari pernyataan umum, lalu terapkan pada kasus wadah tertutup.",
           "baris": 5,
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         }
       ]
     },
@@ -777,17 +671,10 @@
       "id": "l3",
       "judul": "Menyelidiki hubungan p, V, T, dan n",
       "tahap": "inkuiri",
-      "stem": [
-        "S",
-        "T"
-      ],
+      "stem": ["S", "T"],
       "indikatorTahap": {
-        "bk": [
-          "BK3"
-        ],
-        "li": [
-          "LI2"
-        ]
+        "bk": ["BK3"],
+        "li": ["LI2"]
       },
       "peranGuru": "Membimbing pengendalian variabel, pencatatan data simulasi, dan strategi penelusuran sumber.",
       "panduanGuru": {
@@ -977,10 +864,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Bandingkan hasil Percobaan C dengan dugaan awal kamu tadi. Apakah data percobaan mendukung dugaan awalmu? Jelaskan baris data percobaan yang mana yang menjadi buktinya.",
           "baris": 4,
-          "indikatorVariabel": [
-            "BK3",
-            "LI2"
-          ]
+          "indikatorVariabel": ["BK3", "LI2"]
         },
         {
           "tipe": "isian",
@@ -989,9 +873,7 @@
           "pertanyaan": "Data simulasi kamu perlu dicocokkan dengan sumber tertulis. Sebelum membuka tautan di bawah, tentukan strategi penelusuran kamu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang akan kamu cari, dan jelaskan alasannya?",
           "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategi kamu bisa untuk menemukan sumber tersebut? Jika tidak, apa yang perlu diubah dari strategi tersebut?",
           "baris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "indikatorVariabel": ["LI2"]
         },
         {
           "tipe": "tautan-sumber",
@@ -1019,17 +901,10 @@
       "id": "l4",
       "judul": "Pertanyaanmu tentang hukum gas ideal",
       "tahap": "bertanya",
-      "stem": [
-        "S",
-        "M"
-      ],
+      "stem": ["S", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK2"
-        ],
-        "li": [
-          "LI1"
-        ]
+        "bk": ["BK2"],
+        "li": ["LI1"]
       },
       "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
       "panduanGuru": {
@@ -1115,9 +990,7 @@
           "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang tekanan kaleng aerosol yang memanas yang belum dapat kamu jawab.",
           "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
           "baris": 4,
-          "indikatorVariabel": [
-            "LI1"
-          ]
+          "indikatorVariabel": ["LI1"]
         },
         {
           "tipe": "isian",
@@ -1125,9 +998,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
           "baris": 5,
-          "indikatorVariabel": [
-            "BK2"
-          ]
+          "indikatorVariabel": ["BK2"]
         }
       ]
     },
@@ -1135,17 +1006,10 @@
       "id": "l4-klaim",
       "judul": "Benarkah ban yang diisi gas nitrogen lebih stabil?",
       "tahap": "masyarakat-belajar",
-      "stem": [
-        "S",
-        "M"
-      ],
+      "stem": ["S", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK2"
-        ],
-        "li": [
-          "LI3"
-        ]
+        "bk": ["BK2"],
+        "li": ["LI3"]
       },
       "peranGuru": "Memberi pertanyaan penuntun: \"Apakah persamaan gas ideal membedakan jenis gas?\"",
       "panduanGuru": {
@@ -1218,14 +1082,8 @@
               "pertanyaan": "Apakah sumber ini memuat informasi yang terbaru?"
             }
           ],
-          "pilihanPenilaian": [
-            "Ya",
-            "Tidak",
-            "Tidak jelas"
-          ],
-          "indikatorVariabel": [
-            "LI3"
-          ]
+          "pilihanPenilaian": ["Ya", "Tidak", "Tidak jelas"],
+          "indikatorVariabel": ["LI3"]
         },
         {
           "tipe": "isian",
@@ -1233,9 +1091,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Persamaan 1.2 tidak memuat besaran yang menunjukkan jenis gas. Apa artinya bagi kenaikan tekanan ban nitrogen dan ban udara biasa ketika keduanya memanas pada volume tetap?",
           "baris": 4,
-          "indikatorVariabel": [
-            "BK2"
-          ]
+          "indikatorVariabel": ["BK2"]
         },
         {
           "tipe": "isian",
@@ -1244,10 +1100,7 @@
           "pertanyaan": "Sumber s2 melaporkan uji selama satu tahun pada 31 pasang ban bertekanan awal 30 psi. Ban berisi udara rata-rata kehilangan 3,5 psi, sedangkan ban berisi nitrogen kehilangan 2,2 psi. Ubah ketiga angka itu ke kPa (1 psi = 6,895 kPa). Bagian mana dari klaim yang didukung data, dan bagian mana yang tidak?",
           "petunjuk": "Bedakan dua hal: tekanan yang hilang karena bocor perlahan, dan tekanan yang naik karena ban memanas.",
           "baris": 6,
-          "indikatorVariabel": [
-            "BK2",
-            "LI3"
-          ]
+          "indikatorVariabel": ["BK2", "LI3"]
         },
         {
           "tipe": "isian",
@@ -1255,10 +1108,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Sumber mana yang lebih dapat dipercaya untuk menilai klaim ini? Berikan alasan berdasarkan daftar periksa sumber dan Persamaan 1.2.",
           "baris": 5,
-          "indikatorVariabel": [
-            "BK2",
-            "LI3"
-          ]
+          "indikatorVariabel": ["BK2", "LI3"]
         }
       ]
     },
@@ -1266,17 +1116,10 @@
       "id": "l5",
       "judul": "Merancang indikator tekanan untuk kontainer kaleng aerosol",
       "tahap": "masyarakat-belajar",
-      "stem": [
-        "E",
-        "M"
-      ],
+      "stem": ["E", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK2"
-        ],
-        "li": [
-          "LI3"
-        ]
+        "bk": ["BK2"],
+        "li": ["LI3"]
       },
       "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing perancangan indikator tekanan selang-U.",
       "panduanGuru": {
@@ -1401,23 +1244,11 @@
           "tipe": "tabel",
           "judul": "Lembar spesifikasi dari perusahaan (rekaan)",
           "mobile": "kartu",
-          "kolom": [
-            "Butir",
-            "Nilai"
-          ],
+          "kolom": ["Butir", "Nilai"],
           "baris": [
-            [
-              "Suhu saat tabung acuan ditutup",
-              "27 °C"
-            ],
-            [
-              "Tekanan udara luar saat tabung ditutup",
-              "101 kPa"
-            ],
-            [
-              "Batas suhu pada label kaleng",
-              "50 °C"
-            ],
+            ["Suhu saat tabung acuan ditutup", "27 °C"],
+            ["Tekanan udara luar saat tabung ditutup", "101 kPa"],
+            ["Batas suhu pada label kaleng", "50 °C"],
             [
               "Indikator harus sudah menyala paling lambat pada suhu",
               "45 °C (agar petugas masih sempat bertindak)"
@@ -1426,10 +1257,7 @@
               "Indikator tidak boleh menyala di bawah suhu",
               "40 °C (agar tidak sering memberi peringatan palsu)"
             ],
-            [
-              "Cairan di selang-U",
-              "air garam, massa jenis 1.100 kg/m³"
-            ],
+            ["Cairan di selang-U", "air garam, massa jenis 1.100 kg/m³"],
             [
               "Panjang lengan selang-U yang muat di dinding kontainer",
               "paling panjang 80 cm"
@@ -1444,10 +1272,7 @@
           "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Label pada kaleng aerosol: \"Lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C.\" Peringatan ini diwajibkan aturan kaleng aerosol Uni Eropa (Council Directive 75/324/EEC). (2) Sebuah unggahan media sosial: \"Kaleng aerosol tidak akan meledak di bawah 100 °C karena dindingnya terbuat dari baja.\" Keterangan mana yang dapat dipakai untuk menentukan kapan indikator harus menyala? Apakah klaim dalam unggahan itu didukung bukti? Berikan alasanmu.",
           "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
           "baris": 5,
-          "indikatorVariabel": [
-            "BK2",
-            "LI3"
-          ]
+          "indikatorVariabel": ["BK2", "LI3"]
         },
         {
           "tipe": "tugas-rancangan",
@@ -1508,10 +1333,7 @@
           ],
           "produk": "Rancangan indikator berisi sketsa berlabel, tabel alternatif, hasil uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap aman, dan alasan pemilihan",
           "rubrik": "rubrik-1",
-          "indikatorVariabel": [
-            "BK2",
-            "LI3"
-          ]
+          "indikatorVariabel": ["BK2", "LI3"]
         },
         {
           "tipe": "rubrik",
@@ -1519,18 +1341,11 @@
           "id": "rubrik-1",
           "judul": "Rubrik rancangan indikator tekanan",
           "untuk": "rancangan-1",
-          "skala": [
-            4,
-            3,
-            2,
-            1
-          ],
+          "skala": [4, 3, 2, 1],
           "kriteria": [
             {
               "aspek": "Ketepatan konsep",
-              "indikatorVariabel": [
-                "BK3"
-              ],
+              "indikatorVariabel": ["BK3"],
               "deskriptor": {
                 "4": "Semua perhitungan memakai selisih tekanan dan tekanan mutlak secara tepat, suhu kelvin, dan satuan SI; cara menjaga kaleng tetap aman dijelaskan lewat suhu karena V dan n kaleng tetap",
                 "3": "Perhitungan benar, tetapi ada satu kesalahan konversi satuan",
@@ -1540,9 +1355,7 @@
             },
             {
               "aspek": "Kelayakan rancangan",
-              "indikatorVariabel": [
-                "BK2"
-              ],
+              "indikatorVariabel": ["BK2"],
               "deskriptor": {
                 "4": "Memenuhi kedua kriteria suhu, didukung hasil uji virtual, dibandingkan dengan sensor suhu biasa, dan perbaikannya mengatasi pengaruh perubahan tekanan udara luar",
                 "3": "Memenuhi kedua kriteria suhu dan didukung uji virtual, tetapi perbandingan dengan sensor suhu atau perbaikan terhadap perubahan tekanan luar belum ada",
@@ -1552,10 +1365,7 @@
             },
             {
               "aspek": "Penggunaan sumber",
-              "indikatorVariabel": [
-                "LI4",
-                "LI5"
-              ],
+              "indikatorVariabel": ["LI4", "LI5"],
               "deskriptor": {
                 "4": "Memadukan data simulasi, persamaan dari buku, label kaleng, dan spesifikasi perusahaan secara tepat serta mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
@@ -1614,9 +1424,7 @@
             }
           ],
           "jumlahBaris": 3,
-          "indikatorVariabel": [
-            "LI5"
-          ]
+          "indikatorVariabel": ["LI5"]
         },
         {
           "tipe": "tabel-isian",
@@ -1673,32 +1481,8 @@
             }
           ],
           "jumlahBaris": 7,
-          "barisAwal": [
-            [
-              "27"
-            ],
-            [
-              "35"
-            ],
-            [
-              "40"
-            ],
-            [
-              "45"
-            ],
-            [
-              "50"
-            ],
-            [
-              "55"
-            ],
-            [
-              "60"
-            ]
-          ],
-          "indikatorVariabel": [
-            "BK2"
-          ]
+          "barisAwal": [["27"], ["35"], ["40"], ["45"], ["50"], ["55"], ["60"]],
+          "indikatorVariabel": ["BK2"]
         }
       ]
     },
@@ -1706,19 +1490,10 @@
       "id": "l6",
       "judul": "Dari data menjadi hukum gas, dan batas berlakunya",
       "tahap": "pemodelan",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
+      "stem": ["S", "T", "E", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK4"
-        ],
-        "li": [
-          "LI4"
-        ]
+        "bk": ["BK4"],
+        "li": ["LI4"]
       },
       "peranGuru": "Mencontohkan langkah analisis data dan perhitungan suhu nyala indikator dengan persamaan gas ideal.",
       "panduanGuru": {
@@ -1750,9 +1525,7 @@
           "labelY": "p (kPa)",
           "garisTren": "linear-melalui-nol",
           "instruksi": "Amati grafik p terhadap 1/V dari data Percobaan A. Apakah titik-titiknya membentuk garis lurus yang melalui titik nol?",
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "grafik-data",
@@ -1764,9 +1537,7 @@
           "labelY": "V (m)",
           "garisTren": "linear-melalui-nol",
           "instruksi": "Amati grafik V terhadap T dari data Percobaan B. Ke mana garisnya mengarah jika diperpanjang ke suhu yang sangat rendah?",
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "grafik-data",
@@ -1778,9 +1549,7 @@
           "labelY": "p (kPa)",
           "garisTren": "linear-melalui-nol",
           "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Hubungan inilah yang dipakai untuk merancang indikator tekanan.",
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "isian",
@@ -1788,10 +1557,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Tuliskan pola umum yang kamu temukan dari keempat percobaan. Untuk setiap pola, sebutkan besaran yang dijaga tetap dan bukti dari tabel atau grafikmu.",
           "baris": 6,
-          "indikatorVariabel": [
-            "BK4",
-            "LI4"
-          ]
+          "indikatorVariabel": ["BK4", "LI4"]
         },
         {
           "tipe": "teks",
@@ -1859,11 +1625,7 @@
           "tipe": "tabel",
           "judul": "Perbedaan gas ideal dan gas nyata",
           "mobile": "kartu",
-          "kolom": [
-            "Aspek",
-            "Gas ideal",
-            "Gas nyata"
-          ],
+          "kolom": ["Aspek", "Gas ideal", "Gas nyata"],
           "baris": [
             [
               "Volume molekul",
@@ -1880,11 +1642,7 @@
               "Nol",
               "Tidak dapat diabaikan pada tekanan tinggi"
             ],
-            [
-              "Persamaan keadaan",
-              "$pV = nRT$",
-              "Persamaan van der Waals"
-            ],
+            ["Persamaan keadaan", "$pV = nRT$", "Persamaan van der Waals"],
             [
               "Kondisi berlaku",
               "Tekanan rendah, suhu tinggi",
@@ -1925,26 +1683,10 @@
             "Ramalan Persamaan 1.4 dari keadaan 27 °C"
           ],
           "baris": [
-            [
-              "27 °C",
-              "3,70 bar",
-              "3,70 bar"
-            ],
-            [
-              "45 °C",
-              "6,02 bar",
-              "3,92 bar"
-            ],
-            [
-              "50 °C",
-              "6,83 bar",
-              "3,98 bar"
-            ],
-            [
-              "60 °C",
-              "8,69 bar",
-              "4,11 bar"
-            ]
+            ["27 °C", "3,70 bar", "3,70 bar"],
+            ["45 °C", "6,02 bar", "3,92 bar"],
+            ["50 °C", "6,83 bar", "3,98 bar"],
+            ["60 °C", "8,69 bar", "4,11 bar"]
           ],
           "sumber": "Dihitung dari persamaan Antoine isobutana di NIST Chemistry WebBook (data Das et al., 1973)"
         },
@@ -1967,10 +1709,7 @@
           "format": "teks-panjang",
           "pertanyaan": "Rancangan indikatormu memadukan beberapa sumber informasi, yaitu data simulasi Percobaan C, persamaan dari buku (Persamaan 1.4 dan 1.5), label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
           "baris": 6,
-          "indikatorVariabel": [
-            "BK4",
-            "LI4"
-          ]
+          "indikatorVariabel": ["BK4", "LI4"]
         },
         {
           "tipe": "tugas-rancangan-lanjutan",
@@ -1983,9 +1722,7 @@
               "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu baris perhitungan lengkap dari tinggi kawat sampai suhu nyala lampu (seperti contoh di atas), hasil tabel uji virtual, perbandingan dengan sensor suhu, cara menjaga kaleng tetap aman, dan pola grafik yang mendasarinya."
             }
           ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
+          "indikatorVariabel": ["LI4"]
         }
       ]
     },
@@ -1993,19 +1730,10 @@
       "id": "l7",
       "judul": "Presentasi, perbaikan indikator, dan kesimpulan",
       "tahap": "refleksi",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
+      "stem": ["S", "T", "E", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK5"
-        ],
-        "li": [
-          "LI5"
-        ]
+        "bk": ["BK5"],
+        "li": ["LI5"]
       },
       "peranGuru": "Memberi pertanyaan refleksi dan umpan balik, serta memfasilitasi presentasi rancangan.",
       "panduanGuru": {
@@ -2038,9 +1766,7 @@
             "Ingat kembali tabel tekanan uap jenuh isobutana di tahap Pengolahan Data, lalu bandingkan kedua kolomnya. Mengapa tekanan kaleng aerosol tidak dapat diramalkan dengan model gas ideal, sedangkan udara kering di tabung acuan dapat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata di tahap yang sama.",
             "Mengapa indikator kelompokmu tetap tepat dipakai walaupun tekanan di dalam kaleng tidak mengikuti model gas ideal?"
           ],
-          "indikatorVariabel": [
-            "BK5"
-          ]
+          "indikatorVariabel": ["BK5"]
         },
         {
           "tipe": "isian",
@@ -2052,9 +1778,7 @@
           "satuan": "°C",
           "jawabanRujukan": 27,
           "toleransi": 1,
-          "indikatorVariabel": [
-            "LI5"
-          ]
+          "indikatorVariabel": ["LI5"]
         },
         {
           "tipe": "tugas-rancangan-lanjutan",
@@ -2067,10 +1791,7 @@
               "instruksi": "Indikator dapat menyala pada suhu biasa ketika tekanan udara luar turun. Apa akibatnya bagi petugas pengiriman? Perbaiki rancangan kelompokmu agar masalah ini teratasi, atau jelaskan mengapa sensor suhu biasa lebih layak, sekaligus perbaiki bagian yang mendapat tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya."
             }
           ],
-          "indikatorVariabel": [
-            "BK5",
-            "LI5"
-          ]
+          "indikatorVariabel": ["BK5", "LI5"]
         },
         {
           "tipe": "isian",
@@ -2080,10 +1801,7 @@
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
-          "indikatorVariabel": [
-            "BK5",
-            "LI5"
-          ]
+          "indikatorVariabel": ["BK5", "LI5"]
         }
       ]
     },
@@ -2091,19 +1809,10 @@
       "id": "l8",
       "judul": "Penilaian KB 1",
       "tahap": "penilaian-autentik",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
+      "stem": ["S", "T", "E", "M"],
       "indikatorTahap": {
-        "bk": [
-          "BK5"
-        ],
-        "li": [
-          "LI5"
-        ]
+        "bk": ["BK5"],
+        "li": ["LI5"]
       },
       "peranGuru": "Menilai student e-worksheet dan rancangan indikator tekanan dengan rubrik.",
       "panduanGuru": {
@@ -2147,9 +1856,7 @@
           ],
           "kunci": "b",
           "pembahasan": "Rumusan b menyebut variabel yang diubah (suhu), variabel yang diamati (tekanan), dan variabel yang dijaga tetap (volume dan jumlah gas). Rumusan lain tidak menyebut hubungan antarvariabel yang dapat diukur.",
-          "indikatorVariabel": [
-            "BK1"
-          ]
+          "indikatorVariabel": ["BK1"]
         },
         {
           "tipe": "kuis",
@@ -2176,9 +1883,7 @@
           ],
           "kunci": "d",
           "pembahasan": "Termometer berperan sebagai benda ketiga. Menurut Hukum Ke-Nol, kedua gelas setimbang termal karena masing-masing setimbang termal dengan termometer. Energi dalam bergantung juga pada banyaknya air, sehingga belum tentu sama.",
-          "indikatorVariabel": [
-            "BK5"
-          ]
+          "indikatorVariabel": ["BK5"]
         },
         {
           "tipe": "kuis",
@@ -2205,9 +1910,7 @@
           ],
           "kunci": "c",
           "pembahasan": "Tidak ada zat yang keluar atau masuk, tetapi kalor masuk ke gas. Sistem yang hanya mempertukarkan energi disebut sistem tertutup.",
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         },
         {
           "tipe": "kuis",
@@ -2234,9 +1937,7 @@
           ],
           "kunci": "d",
           "pembahasan": "Pola dari pembagian sistem menunjukkan dua kelompok: yang tetap (intensif) dan yang ikut terbagi (ekstensif).",
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "kuis",
@@ -2263,9 +1964,7 @@
           ],
           "kunci": "b",
           "pembahasan": "Persamaan 1.2 berlaku untuk semua gas yang berperilaku ideal. Pada volume dan jumlah mol tetap, tekanan mutlak sebanding dengan suhu mutlak, apa pun jenis gasnya.",
-          "indikatorVariabel": [
-            "BK2"
-          ]
+          "indikatorVariabel": ["BK2"]
         },
         {
           "tipe": "kuis",
@@ -2292,9 +1991,7 @@
           ],
           "kunci": "c",
           "pembahasan": "Volume dan jumlah mol tetap, sehingga berlaku Persamaan 1.4: $p_2 = 120 \\times \\dfrac{450}{300} = 180$ kPa.",
-          "indikatorVariabel": [
-            "BK3"
-          ]
+          "indikatorVariabel": ["BK3"]
         },
         {
           "tipe": "kuis",
@@ -2321,9 +2018,7 @@
           ],
           "kunci": "a",
           "pembahasan": "Hasil kali p × V pada keempat data sama, yaitu 600 kPa·L. Pola ini adalah Hukum Boyle (Persamaan 1.7).",
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "indikatorVariabel": ["BK4"]
         },
         {
           "tipe": "kuis",
@@ -2350,9 +2045,7 @@
           ],
           "kunci": "b",
           "pembahasan": "Pada tekanan rendah molekul saling berjauhan, sehingga volume molekul dan gaya tariknya dapat diabaikan. Di dekat titik cair, kedua hal itu tidak lagi dapat diabaikan.",
-          "indikatorVariabel": [
-            "BK5"
-          ]
+          "indikatorVariabel": ["BK5"]
         },
         {
           "tipe": "kuis",
@@ -2379,9 +2072,7 @@
           ],
           "kunci": "d",
           "pembahasan": "Menurut NHTSA, tekanan anjuran ditentukan pabrikan kendaraan dan tercantum pada label informasi ban atau buku manual. Angka di dinding ban adalah tekanan maksimum, bukan tekanan anjuran.",
-          "indikatorVariabel": [
-            "LI3"
-          ]
+          "indikatorVariabel": ["LI3"]
         },
         {
           "tipe": "kuis",
@@ -2408,9 +2099,7 @@
           ],
           "kunci": "c",
           "pembahasan": "Selisih tinggi $\\Delta h = 2 \\times 0{,}28 = 0{,}56$ m (Persamaan 1.6), sehingga $\\Delta p = 1100 \\times 9{,}8 \\times 0{,}56 \\approx 6{,}0$ kPa (Persamaan 1.5). Tekanan mutlak tabung saat lampu menyala 107 kPa. Persamaan 1.4 memberi $T_2 = 300 \\times 107/101 \\approx 318$ K, yaitu sekitar 45 °C. Pilihan a muncul jika perbandingan memakai suhu Celsius, pilihan b muncul jika Δh dianggap sama dengan x, dan pilihan d muncul jika 318 K tidak diubah kembali ke Celsius.",
-          "indikatorVariabel": [
-            "LI5"
-          ]
+          "indikatorVariabel": ["LI5"]
         },
         {
           "tipe": "kuis",
@@ -2437,9 +2126,7 @@
           ],
           "kunci": "c",
           "pembahasan": "Label kaleng dan lembar data keselamatan berasal langsung dari produsen dan memuat batas suhu penyimpanan. Kata kunci yang menyebut nama produk mempersempit hasil ke informasi yang benar-benar dibutuhkan.",
-          "indikatorVariabel": [
-            "LI2"
-          ]
+          "indikatorVariabel": ["LI2"]
         },
         {
           "tipe": "kuis",
@@ -2466,9 +2153,7 @@
           ],
           "kunci": "a",
           "pembahasan": "Ketiga informasi saling melengkapi. Label memberi batas, pengukuran menunjukkan kontainer cokelat sudah mencapai batas itu tanpa sisa pengaman, dan hubungan tekanan-suhu menjelaskan mengapa suhu yang lebih rendah berarti tekanan yang lebih jauh dari batas aman.",
-          "indikatorVariabel": [
-            "LI4"
-          ]
+          "indikatorVariabel": ["LI4"]
         }
       ]
     }
@@ -2507,13 +2192,7 @@
       }
     ],
     "literasiInformasi": "Klaim ban nitrogen perlu dipisah menjadi dua bagian. Uji Consumer Reports yang dikutip Edmunds menunjukkan ban nitrogen kehilangan tekanan sedikit lebih lambat (2,2 psi dibanding 3,5 psi dalam setahun), tetapi kenaikan tekanan akibat panas tidak bergantung pada jenis gas. Saat merancang indikator, batas suhu diambil dari label kaleng yang diwajibkan aturan resmi, bukan dari unggahan tanpa bukti.",
-    "rumusKunci": [
-      "1.1",
-      "1.2",
-      "1.4",
-      "1.5",
-      "1.10"
-    ],
+    "rumusKunci": ["1.1", "1.2", "1.4", "1.5", "1.10"],
     "berikutnya": "KB 2 membahas proses yang dialami gas pada diagram p-V dan Hukum Pertama Termodinamika, yang menghubungkan kalor, usaha, dan energi dalam."
   },
   "glosarium": [
