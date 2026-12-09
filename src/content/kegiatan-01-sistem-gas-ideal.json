@@ -182,22 +182,22 @@
         },
         {
           "tipe": "teks",
-          "isi": "Gurumu akan memperagakan model kecilnya: botol kaca kering berisi udara, disumbat rapat, disambung dengan selang ke selang-U berisi air garam. Botol akan digenggam, direndam di air panas, lalu sumbatnya dilonggarkan. Amati air garam dan lampu di setiap langkah; apa yang berubah dan apa yang tetap di dalam botol?",
-          "subjudul": "Peragaan dari gurumu"
+          "isi": "Botol kaca kering hanya berisi udara disumbat rapat lalu disambungkan dengan selang ke selang-U berisi air garam. Botol lalu diberi **tiga perlakuan: digenggam, direndam di air panas, dan ketika sumbatnya kemudian dilonggarkan**. Amati air garam dan lampu di setiap perlakuan. Apa yang berubah dan apa yang tetap di dalam botol?",
+          "subjudul": "Perhatikan peragaan dari gurumu"
         },
         {
           "tipe": "gambar",
           "src": "/media/kb1-peragaan-alarm-suhu.svg",
           "alt": "Botol kaca kering berisi udara ditutup sumbat karet, dijepit statif, dan direndam dalam air yang dipanaskan pembakar spiritus. Selang dari sumbat menuju selang-U berisi air garam di samping mistar. Dua kawat di lengan terbuka selang-U tersambung ke baterai, resistor, dan lampu LED. Setelah botol hangat, air garam di lengan dekat botol turun, di lengan terbuka naik sampai menyentuh kawat, dan lampu menyala.",
           "rasio": "4/3",
-          "caption": "Alat peragaan guru: botol tertutup, selang-U berisi air garam, dan lampu, dalam keadaan setelah botol hangat.",
+          "caption": "Ilustrasi alat peragaan",
           "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-16",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu pada tiga langkah peragaan: botol digenggam, botol direndam air hangat, dan sumbat dilonggarkan. Apa yang terjadi pada air garam dan lampu di setiap langkah? Menurutmu, apa yang berubah dan apa yang tetap di dalam botol?",
+          "pertanyaan": "Catat pengamatanmu pada tiga perlakuan: botol digenggam, botol direndam air hangat, dan sumbat lalu dilonggarkan. Apa yang terjadi pada air garam dan lampu di setiap perlakuan? Menurutmu, apa yang berubah dan apa yang tetap di dalam botol?",
           "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
           "baris": 5,
           "indikatorVariabel": [
@@ -206,14 +206,14 @@
         },
         {
           "tipe": "teks",
-          "isi": "Misalkan perusahaan rekaan itu meminta dua hal kepada kelompokmu: indikator yang menyalakan lampu sebelum muatan mencapai 50 °C, dan cara menjaga tekanan kaleng tetap jauh dari batas amannya. Kembangkan indikatornya dari alat peragaan, dengan mengingat bahwa kontainer tidak kedap udara dan muatannya memanas pelan selama berjam-jam. Tantangan ini dikerjakan di tahap Perancangan Solusi.",
+          "isi": "Kembali pada kasus ribuan kaleng aerosol dalam kontainer. Dengan mengadaptasi prinsip kerja pada alat peragaan, kelompokmu harus merancang dua hal: indikator lampu yang menyala sebelum suhu muatan mencapai 50 °C, dan cara menjaga agar tekanan udara dalam kaleng tetap jauh dari batas amannya. Perlu diingat bahwa kontainer tidak kedap udara dan muatannya memanas secara pelan-pelan selama berjam-jam. Tantangan ini dikerjakan di tahap Perancangan Solusi.",
           "subjudul": "Tantangan untuk kelompokmu"
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-1",
           "format": "teks-panjang",
-          "pertanyaan": "Apa dugaan awalmu tentang penyebab naiknya tekanan pada kaleng aerosol di dalam kontainer yang panas, padahal tidak ada gas yang ditambahkan ke dalam kaleng? Tuliskan dengan kata-katamu.",
+          "pertanyaan": "Apa dugaan awalmu tentang penyebab naiknya tekanan pada kaleng aerosol di dalam kontainer yang panas, padahal tidak ada gas yang ditambahkan ke dalam kaleng?",
           "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap Perbaikan dan Kesimpulan.",
           "baris": 4,
           "indikatorVariabel": [
@@ -237,7 +237,7 @@
           "pertanyaan": "Apa yang perlu kamu ketahui untuk menjawab pertanyaan masalah tadi?",
           "petunjuk": "Tuliskan minimal tiga informasi yang kamu butuhkan.",
           "kolom": [
-            "Informasi yang saya butuhkan"
+            "Informasi"
           ],
           "jumlahBaris": 3,
           "indikatorVariabel": [
