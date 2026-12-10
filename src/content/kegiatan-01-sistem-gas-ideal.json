@@ -505,8 +505,8 @@
         {
           "tipe": "gambar",
           "src": "/media/kb1-bagi-sistem.svg",
-          "rasio": "480/304",
-          "alt": "Kiri: wadah berisi 16 partikel gas dengan V = 2,0 liter, n = 0,080 mol, p = 100 kilopascal, T = 300 kelvin. Kanan: wadah yang sama disekat di tengah sehingga setiap bagian berisi 8 partikel yang sama rapat; setiap bagian memiliki V = 1,0 liter dan n = 0,040 mol, sedangkan p tetap 100 kilopascal dan T tetap 300 kelvin.",
+          "rasio": "480/210",
+          "alt": "Kiri: wadah berisi 16 partikel gas. Kanan: wadah yang sama disekat di tengah sehingga setiap bagian berisi 8 partikel yang tetap sama rapat.",
           "caption": "Wadah gas sebelum dan sesudah disekat menjadi dua bagian yang sama.",
           "sumber": "ilustrasi penulis"
         },
