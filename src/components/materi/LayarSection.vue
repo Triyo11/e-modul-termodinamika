@@ -7,6 +7,7 @@ import { kegiatanKey } from "@/lib/tabelIsian";
 import { nomorWorksheetKey } from "@/lib/worksheet";
 import { idDiPanel } from "@/lib/panelSimulasi";
 import type { Blok, Layar } from "@/types/kegiatan";
+import { warnaTahap } from "@/lib/tahap.ts";
 
 const props = defineProps<{
   layar: Layar;
@@ -96,7 +97,7 @@ function susunBaris(daftar: Blok[]): Baris[] {
 }
 
 // Judul layar sedang dinonaktifkan pengguna (lihat template). Bila diaktifkan lagi, pulihkan:
-// const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
+const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
 
 
 // Mode guru: buka halaman dengan ?guru=1 agar panduan guru tampil.
@@ -108,7 +109,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
   <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6">
     <header class="flex flex-col gap-1">
       <!-- Label tahap dan huruf STEM tampil di penunjuk tahap (StepperTahap) di atas. -->
-      <!-- <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2> -->
+      <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2>
     </header>
 
     <details
