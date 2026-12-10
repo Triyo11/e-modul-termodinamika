@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 342" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif">
 <defs>
 <marker id="e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FDBA8C"/></marker>
 <marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5EEAD4"/></marker>
 </defs>
-<rect width="480" height="352" fill="#161616"/>
+<rect width="480" height="342" fill="#161616"/>
 <line x1="160" y1="14" x2="160" y2="262" stroke="#2C2C33" stroke-width="1.5"/><line x1="320" y1="14" x2="320" y2="262" stroke="#2C2C33" stroke-width="1.5"/>
 <!-- TERBUKA: panci tanpa tutup -->
-<text x="80" y="26" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">Sistem terbuka</text><text x="80" y="44" fill="#BDB8AF" font-size="12" text-anchor="middle">panci tanpa tutup</text>
+<text x="80" y="32" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">Sistem terbuka</text>
 <path d="M38,122 v80 a10,10 0 0 0 10,10 h64 a10,10 0 0 0 10,-10 v-80" fill="none" stroke="#FFF8EC" stroke-width="2.5"/>
 <rect x="41" y="147" width="78" height="62" rx="5" fill="#93C5FD" opacity=".35"/>
 <line x1="68" y1="130" x2="60" y2="82" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" marker-end="url(#s)"/>
@@ -15,7 +15,7 @@
 <line x1="80" y1="252" x2="80" y2="220" stroke="#FDBA8C" stroke-width="3" stroke-linecap="round" marker-end="url(#e)"/>
 <text x="80" y="266" fill="#FDBA8C" font-size="12" text-anchor="middle">kalor masuk</text>
 <!-- TERTUTUP: botol bersumbat -->
-<text x="240" y="26" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">Sistem tertutup</text><text x="240" y="44" fill="#BDB8AF" font-size="12" text-anchor="middle">botol bersumbat</text>
+<text x="240" y="32" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">Sistem tertutup</text>
 <rect x="210" y="124" width="60" height="88" rx="12" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/>
 <rect x="225" y="104" width="30" height="22" rx="4" fill="#8B6B4A"/>
 <circle cx="230" cy="157" r="3" fill="#F9A8D4"/><circle cx="252" cy="177" r="3" fill="#F9A8D4"/><circle cx="236" cy="194" r="3" fill="#F9A8D4"/><circle cx="256" cy="146" r="3" fill="#F9A8D4"/>
@@ -25,7 +25,7 @@
 <line x1="240" y1="252" x2="240" y2="220" stroke="#FDBA8C" stroke-width="3" stroke-linecap="round" marker-end="url(#e)"/>
 <text x="240" y="266" fill="#FDBA8C" font-size="12" text-anchor="middle">kalor masuk</text>
 <!-- TERISOLASI: termos ideal -->
-<text x="400" y="26" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">Sistem terisolasi</text><text x="400" y="44" fill="#BDB8AF" font-size="12" text-anchor="middle">termos ideal</text>
+<text x="400" y="32" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">Sistem terisolasi</text>
 <rect x="360" y="104" width="80" height="112" rx="14" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/>
 <rect x="370" y="116" width="60" height="90" rx="10" fill="none" stroke="#BDB8AF" stroke-width="1.5" stroke-dasharray="5 4"/>
 <rect x="378" y="154" width="44" height="44" rx="6" fill="#93C5FD" opacity=".35"/>
@@ -35,5 +35,6 @@
 <line x1="400" y1="248" x2="400" y2="224" stroke="#FDBA8C" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 4"/>
 <circle cx="400" cy="234" r="9" fill="#161616" stroke="#FCA5A5" stroke-width="2"/><path d="M396,230 l8,8 M404,230 l-8,8" stroke="#FCA5A5" stroke-width="2.2" stroke-linecap="round"/>
 <text x="400" y="266" fill="#FDBA8C" font-size="12" text-anchor="middle">kalor tidak masuk</text>
-<rect x="10" y="274" width="140" height="70" rx="10" fill="#1F1F24" stroke="#3A3A42" stroke-width="1.5"/><text x="80" y="291" fill="#BDB8AF" font-size="11" text-anchor="middle">dapat melewati batas?</text><text x="28" y="313" fill="#5EEAD4" font-size="13" font-weight="700">massa</text><path d="M94,308 l4,5 l9,-10" fill="none" stroke="#5EEAD4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="114" y="313" fill="#FFF8EC" font-size="12">ya</text><text x="28" y="334" fill="#FDBA8C" font-size="13" font-weight="700">energi</text><path d="M94,329 l4,5 l9,-10" fill="none" stroke="#FDBA8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="114" y="334" fill="#FFF8EC" font-size="12">ya</text><rect x="170" y="274" width="140" height="70" rx="10" fill="#1F1F24" stroke="#3A3A42" stroke-width="1.5"/><text x="240" y="291" fill="#BDB8AF" font-size="11" text-anchor="middle">dapat melewati batas?</text><text x="188" y="313" fill="#5EEAD4" font-size="13" font-weight="700">massa</text><path d="M255,303 l10,10 M265,303 l-10,10" stroke="#FCA5A5" stroke-width="2.6" stroke-linecap="round"/><text x="274" y="313" fill="#FFF8EC" font-size="12">tidak</text><text x="188" y="334" fill="#FDBA8C" font-size="13" font-weight="700">energi</text><path d="M254,329 l4,5 l9,-10" fill="none" stroke="#FDBA8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="274" y="334" fill="#FFF8EC" font-size="12">ya</text><rect x="330" y="274" width="140" height="70" rx="10" fill="#1F1F24" stroke="#3A3A42" stroke-width="1.5"/><text x="400" y="291" fill="#BDB8AF" font-size="11" text-anchor="middle">dapat melewati batas?</text><text x="348" y="313" fill="#5EEAD4" font-size="13" font-weight="700">massa</text><path d="M415,303 l10,10 M425,303 l-10,10" stroke="#FCA5A5" stroke-width="2.6" stroke-linecap="round"/><text x="434" y="313" fill="#FFF8EC" font-size="12">tidak</text><text x="348" y="334" fill="#FDBA8C" font-size="13" font-weight="700">energi</text><path d="M415,324 l10,10 M425,324 l-10,10" stroke="#FCA5A5" stroke-width="2.6" stroke-linecap="round"/><text x="434" y="334" fill="#FFF8EC" font-size="12">tidak</text>
+<text x="240" y="288" fill="#BDB8AF" font-size="12.5" text-anchor="middle">Apa yang dapat melewati batas sistem?</text>
+<rect x="10" y="298" width="140" height="38" rx="10" fill="#1F1F24" stroke="#3A3A42" stroke-width="1.5"/><text x="80" y="323" font-size="14" font-weight="700" text-anchor="middle"><tspan fill="#5EEAD4">massa</tspan><tspan fill="#FFF8EC"> dan </tspan><tspan fill="#FDBA8C">energi</tspan></text><rect x="170" y="298" width="140" height="38" rx="10" fill="#1F1F24" stroke="#3A3A42" stroke-width="1.5"/><text x="240" y="323" font-size="14" font-weight="700" text-anchor="middle"><tspan fill="#FFF8EC">hanya </tspan><tspan fill="#FDBA8C">energi</tspan></text><rect x="330" y="298" width="140" height="38" rx="10" fill="#1F1F24" stroke="#3A3A42" stroke-width="1.5"/><text x="400" y="323" font-size="14" font-weight="700" text-anchor="middle"><tspan fill="#FFF8EC">tidak ada</tspan></text>
 </svg>

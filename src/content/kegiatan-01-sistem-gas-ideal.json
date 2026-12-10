@@ -424,8 +424,8 @@
         {
           "tipe": "gambar",
           "src": "/media/kb1-jenis-sistem.svg",
-          "alt": "Tiga jenis sistem. Sistem terbuka (panci tanpa tutup): uap keluar dan kalor masuk, jadi massa dan energi dapat melewati batas. Sistem tertutup (botol bersumbat): zat tidak keluar tetapi kalor masuk, jadi hanya energi yang dapat melewati batas. Sistem terisolasi (termos ideal): zat tidak keluar dan kalor tidak masuk, jadi massa dan energi tidak dapat melewati batas.",
-          "rasio": "480/352",
+          "alt": "Tiga jenis sistem. Sistem terbuka: uap keluar dan kalor masuk, sehingga massa dan energi dapat melewati batas. Sistem tertutup: zat tidak keluar tetapi kalor masuk, sehingga hanya energi yang dapat melewati batas. Sistem terisolasi: zat tidak keluar dan kalor tidak masuk, sehingga tidak ada yang dapat melewati batas.",
+          "rasio": "480/346",
           "caption": "Sistem terbuka, sistem tertutup, dan sistem terisolasi dibedakan menurut apa yang dapat melewati batasnya.",
           "sumber": "ilustrasi penulis"
         },
