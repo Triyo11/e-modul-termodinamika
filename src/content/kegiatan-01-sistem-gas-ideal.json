@@ -488,22 +488,67 @@
         {
           "tipe": "teks",
           "subjudul": "Variabel keadaan",
-          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Untuk mengenali sifat setiap variabel, bayangkan sistem dibagi menjadi dua bagian yang sama."
+          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Apakah semua variabel ini ikut berubah ketika ukuran sistem berubah? Untuk mengetahuinya, bayangkan sistem dibagi menjadi dua bagian yang sama."
         },
         {
           "tipe": "contoh",
           "judul": "Uji \"membagi sistem menjadi dua\"",
-          "soal": "Sebuah wadah berisi 2,0 L gas ideal bertekanan 100 kPa dan bersuhu 300 K. Wadah disekat tepat di tengah menjadi dua bagian yang sama. Besaran apa saja yang berubah pada setiap bagian?",
+          "soal": "Sebuah wadah berisi 2,0 L gas ideal (0,080 mol) bertekanan 100 kPa dan bersuhu 300 K. Wadah disekat tepat di tengah menjadi dua bagian yang sama. Apakah semua variabel keadaan pada setiap bagian ikut terbagi dua?",
           "langkah": [
-            "Hitung jumlah mol mula-mula: $n = \\dfrac{pV}{RT} = \\dfrac{(1{,}0 \\times 10^{5})(2{,}0 \\times 10^{-3})}{(8{,}314)(300)} \\approx 0{,}080$ mol.",
-            "Setiap bagian kini bervolume 1,0 L dan berisi sekitar 0,040 mol.",
-            "Molekul di setiap bagian tetap sama rapat dan sama cepat geraknya, sehingga tekanan tetap 100 kPa dan suhu tetap 300 K.",
-            "Kesimpulan: V dan n menjadi setengah, sedangkan p dan T tidak berubah."
+            "Perhatikan gambar di bawah. Sekat tidak memindahkan partikel, sehingga setiap bagian berisi separuh jumlah partikel dalam separuh ruang.",
+            "Volume dan jumlah zat ikut terbagi dua: setiap bagian bervolume 1,0 L dan berisi 0,040 mol.",
+            "Partikel di setiap bagian tetap sama rapat dan sama cepat geraknya, sehingga tekanan tetap 100 kPa dan suhu tetap 300 K.",
+            "Kesimpulan: variabel keadaan terbagi menjadi dua kelompok, yaitu yang ikut berubah ketika ukuran sistem berubah (V dan n) dan yang tidak (p dan T)."
+          ],
+          "catatan": "Jumlah mol mula-mula diperoleh dari persamaan gas ideal: $n = \\dfrac{pV}{RT} = \\dfrac{(1{,}0 \\times 10^{5})(2{,}0 \\times 10^{-3})}{(8{,}314)(300)} \\approx 0{,}080$ mol."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-bagi-sistem.svg",
+          "rasio": "480/304",
+          "alt": "Kiri: wadah berisi 16 partikel gas dengan V = 2,0 liter, n = 0,080 mol, p = 100 kilopascal, T = 300 kelvin. Kanan: wadah yang sama disekat di tengah sehingga setiap bagian berisi 8 partikel yang sama rapat; setiap bagian memiliki V = 1,0 liter dan n = 0,040 mol, sedangkan p tetap 100 kilopascal dan T tetap 300 kelvin.",
+          "caption": "Wadah gas sebelum dan sesudah disekat menjadi dua bagian yang sama.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Perbandingan variabel keadaan sebelum dan sesudah disekat",
+          "kolom": [
+            "Variabel",
+            "Sebelum disekat",
+            "Setiap bagian",
+            "Ikut terbagi dua?"
+          ],
+          "baris": [
+            [
+              "Volume (V)",
+              "2,0 L",
+              "1,0 L",
+              "Ya"
+            ],
+            [
+              "Jumlah zat (n)",
+              "0,080 mol",
+              "0,040 mol",
+              "Ya"
+            ],
+            [
+              "Tekanan (p)",
+              "100 kPa",
+              "100 kPa",
+              "Tidak"
+            ],
+            [
+              "Suhu (T)",
+              "300 K",
+              "300 K",
+              "Tidak"
+            ]
           ]
         },
         {
           "tipe": "teks",
-          "isi": "Kamu dapat melakukan uji yang sama dengan simulasi, tetapi ke arah sebaliknya: sistem diperbesar dua kali."
+          "isi": "Ujilah pola ini dengan simulasi ke arah sebaliknya: perbesar sistem menjadi dua kali, lalu amati variabel mana yang ikut berubah."
         },
         {
           "tipe": "simulasi",
