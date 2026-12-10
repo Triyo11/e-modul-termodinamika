@@ -1113,7 +1113,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Hubungan yang kamu temukan dari data percobaan dirangkum dalam satu persamaan keadaan, yaitu **hukum gas ideal**.",
+          "isi": "Hubungan yang kamu temukan dari data percobaan di simulasi interaktif dapat dirangkum dalam satu persamaan keadaan, yaitu **hukum gas ideal**.",
           "subjudul": "Hukum gas ideal"
         },
         {
@@ -1167,14 +1167,14 @@
         },
         {
           "tipe": "teks",
-          "isi": "Setelah menyelidiki hukum gas ideal, giliranmu bertanya. Pertanyaan yang baik membantu kelompokmu memahami konsep sebelum merancang.",
-          "subjudul": "Giliranmu bertanya"
+          "isi": "Setelah menyelidiki hukum gas ideal, giliranmu untuk membuat pertanyaan. Pertanyaan yang baik bisa membantu kelompokmu memahami konsep sebelum melakukan perancangan solusi.",
+          "subjudul": "Buatlah pertanyaan"
         },
         {
           "tipe": "isian",
           "id": "tanya-1-1",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang tekanan kaleng aerosol yang memanas yang belum dapat kamu jawab.",
+          "pertanyaan": "Tuliskan satu pertanyaan tentang hasil penyelidikanmu atau tentang tekanan kaleng aerosol yang memanas yang belum dapat kamu jawab.",
           "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
           "baris": 4,
           "indikatorVariabel": [
@@ -1185,7 +1185,7 @@
           "tipe": "isian",
           "id": "tanya-1-2",
           "format": "teks-panjang",
-          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
+          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Lalu jawab dengan konsep atau data dari hasil penyelidikan tadi. Tuliskan pertanyaan itu beserta jawaban yang menurutmu benar.",
           "baris": 5,
           "indikatorVariabel": [
             "BK2"
@@ -1228,7 +1228,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Sebelum merancang, nilai klaim berikut bersama kelompokmu dengan daftar periksa sumber dan konsep yang sudah dipelajari. Seberapa jauh klaim itu dapat dipercaya?"
+          "isi": "Sebelum melakukan perancangan solusi, berikan penilaian pada klaim berikut bersama kelompokmu. Seberapa jauh klaim itu dapat dipercaya?"
         },
         {
           "tipe": "klaim-uji",
