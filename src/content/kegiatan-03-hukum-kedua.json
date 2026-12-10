@@ -323,7 +323,7 @@
         {
           "tipe": "simulasi",
           "widget": "difusi",
-          "judul": "Simulasi difusi gas",
+          "judul": "Arah aliran kalor dan Hukum Kedua",
           "instruksi": [
             "Atur jumlah partikel biru di sisi kiri dan partikel merah di sisi kanan.",
             "Ketuk Angkat sekat.",
@@ -1277,7 +1277,7 @@
         {
           "tipe": "simulasi",
           "widget": "efek-rumah-kaca",
-          "judul": "Simulasi efek rumah kaca",
+          "judul": "Neraca energi Bumi",
           "instruksi": [
             "Ketuk Nyalakan sinar Matahari.",
             "Pilih Zaman es dan tunggu sampai suhu permukaan stabil. Catat suhunya.",

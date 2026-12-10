@@ -331,7 +331,7 @@
         {
           "tipe": "simulasi",
           "widget": "partikel-gas",
-          "judul": "Simulasi partikel gas",
+          "judul": "Menggambar proses pada diagram p-V",
           "instruksi": [
             "Atur jumlah partikel dalam wadah dengan slider Jumlah partikel.",
             "Pilih Tidak ada pada panel Jaga tetap.",

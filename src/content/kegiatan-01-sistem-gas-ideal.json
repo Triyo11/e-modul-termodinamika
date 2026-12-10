@@ -493,7 +493,7 @@
         {
           "tipe": "simulasi",
           "widget": "partikel-gas",
-          "judul": "Simulasi partikel gas",
+          "judul": "Sistem, lingkungan, dan sifat sistem",
           "instruksi": [
             "Pilih Suhu pada panel Jaga tetap.",
             "Atur jumlah partikel menjadi 50 dan lebar wadah menjadi 6,0 m. Tunggu jarum tekanan stabil, lalu catat jumlah partikel, lebar wadah, dan tekanan.",
@@ -823,7 +823,7 @@
         {
           "tipe": "simulasi",
           "widget": "partikel-gas",
-          "judul": "Simulasi partikel gas",
+          "judul": "Menyelidiki hubungan p, V, T, dan n",
           "instruksi": [
             "Atur jumlah partikel dalam wadah dengan slider \"Jumlah partikel\".",
             "Baca nilai \"Lebar wadah (mewakili volume)\".",
