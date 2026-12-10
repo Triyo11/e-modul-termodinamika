@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, ref, toRaw, watch, inject, type Component } from "vue";
-import { PhFlask, PhX } from "@phosphor-icons/vue";
+import { PhX } from "@phosphor-icons/vue";
 import BlokRenderer from "@/components/materi/BlokRenderer.vue";
 import SimulasiDifusi from "@/components/simulasi/SimulasiDifusi.vue";
 import SimulasiEfekRumahKaca from "@/components/simulasi/SimulasiEfekRumahKaca.vue";
@@ -8,11 +8,11 @@ import SimulasiEnergiTermal from "@/components/simulasi/SimulasiEnergiTermal.vue
 import SimulasiPartikelGas from "@/components/simulasi/SimulasiPartikelGas.vue";
 import type { IdWidgetSimulasi, Kegiatan, Layar } from "@/types/kegiatan";
 import { nomorWorksheetKey } from "@/lib/worksheet";
-import { daftarPercobaan, panelSimulasi, tutupPanelSimulasi, bukaPanelSimulasi } from "@/lib/panelSimulasi";
+import { daftarPercobaan, panelSimulasi, tutupPanelSimulasi } from "@/lib/panelSimulasi";
 
 /**
- * Panel simulasi per tahap, bentuknya sama dengan panel kuis: tombol mengambang di atas tombol
- * kuis membuka panel yang bergeser masuk dari kanan. Isinya: pilihan percobaan (bila lebih dari
+ * Panel simulasi per tahap, bentuknya sama dengan panel kuis: dibuka dari tombol "Buka simulasi"
+ * pada kartu simulasi di materi, lalu bergeser masuk dari kanan. Isinya: pilihan percobaan (bila lebih dari
  * satu), langkah kerja, simulasi, dan student e-worksheet yang dikerjakan bersama simulasi.
  */
 const props = defineProps<{ kegiatan: Kegiatan; layar: Layar[] }>();
@@ -39,21 +39,8 @@ watch(
   },
 );
 
-const tombolBuka = ref<HTMLButtonElement | null>(null);
 const tombolTutup = ref<HTMLButtonElement | null>(null);
 const isiPanel = ref<HTMLElement | null>(null);
-
-// Setiap panel hanya memuat satu simulasi. Tombol mengambang membuka simulasi yang kartunya
-// paling dekat di atas tengah layar (atau kartu pertama bila belum ada yang terlewati).
-function bukaPercobaanTerdekat() {
-  const tengah = window.innerHeight / 2;
-  let pilihan = percobaan.value[0]?.kunci;
-  for (const p of percobaan.value) {
-    const el = document.querySelector(`[data-percobaan="${p.kunci}"]`);
-    if (el && el.getBoundingClientRect().top <= tengah) pilihan = p.kunci;
-  }
-  bukaPanelSimulasi(pilihan);
-}
 
 function saatTombol(e: KeyboardEvent) {
   if (e.key === "Escape") tutupPanelSimulasi();
@@ -69,7 +56,8 @@ watch(
 
     } else {
       window.removeEventListener("keydown", saatTombol);
-      tombolBuka.value?.focus();
+      // Fokus kembali ke tombol "Buka simulasi" yang terakhir ditekan.
+      (document.querySelector(`[data-percobaan="${aktif.value?.kunci}"] button`) as HTMLElement | null)?.focus();
     }
   },
 );
@@ -99,25 +87,6 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <!-- Tombol mengambang, di atas tombol kuis -->
-  <div
-    v-if="percobaan.length"
-    class="pointer-events-none fixed inset-x-0 bottom-[5.5rem] z-30 mx-auto flex w-full justify-end px-5 lg:w-2/3"
-  >
-    <button
-      ref="tombolBuka"
-      type="button"
-      class="tombol-retro tombol-retro-bulat pointer-events-auto relative flex size-14 items-center justify-center bg-pastel-biru"
-      :aria-label="`Buka simulasi interaktif terdekat`"
-      title="Simulasi interaktif"
-      :aria-expanded="panelSimulasi.terbuka"
-      aria-controls="panel-simulasi"
-      @click="bukaPercobaanTerdekat"
-    >
-      <PhFlask :size="28" weight="bold" aria-hidden="true" />
-    </button>
-  </div>
-
   <!-- Latar gelap; diketuk = panel tertutup -->
   <Transition
     enter-active-class="transition-opacity duration-200"
