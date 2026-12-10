@@ -424,8 +424,8 @@
         {
           "tipe": "gambar",
           "src": "/media/kb1-jenis-sistem.svg",
-          "alt": "Tiga jenis sistem. Sistem terbuka: uap keluar dan kalor masuk, sehingga massa dan energi dapat melewati batas. Sistem tertutup: zat tidak keluar tetapi kalor masuk, sehingga hanya energi yang dapat melewati batas. Sistem terisolasi: zat tidak keluar dan kalor tidak masuk, sehingga tidak ada yang dapat melewati batas.",
-          "rasio": "480/346",
+          "alt": "Tiga jenis sistem. Sistem terbuka: uap keluar dan kalor masuk. Sistem tertutup: zat tidak keluar tetapi kalor masuk. Sistem terisolasi: zat tidak keluar dan kalor tidak masuk.",
+          "rasio": "480/278",
           "caption": "Sistem terbuka, sistem tertutup, dan sistem terisolasi dibedakan menurut apa yang dapat melewati batasnya.",
           "sumber": "ilustrasi penulis"
         },
