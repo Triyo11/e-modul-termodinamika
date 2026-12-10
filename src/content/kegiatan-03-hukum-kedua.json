@@ -777,22 +777,26 @@
             {
               "id": "penulis",
               "aspek": "Penulis",
-              "pertanyaan": "Siapa penulisnya? Dari mana angka penghematan berasal?"
+              "isian": "Siapa penulisnya, dan dari mana angka penghematan berasal?",
+              "pertanyaan": "Apakah asal angka penghematan itu jelas?"
             },
             {
               "id": "tujuan",
               "aspek": "Tujuan",
-              "pertanyaan": "Apakah sumber ini memberi informasi, mempromosikan produk, atau melaporkan penelitian?"
+              "isian": "Apakah sumber ini memberi informasi, mempromosikan produk, atau melaporkan penelitian? Apa tandanya?",
+              "pertanyaan": "Apakah sumber ini bebas dari kepentingan menjual?"
             },
             {
               "id": "bukti",
               "aspek": "Bukti",
-              "pertanyaan": "Apakah kondisi pengujian dijelaskan (kapasitas AC, suhu, lama uji, pembanding)?"
+              "isian": "Kondisi pengujian apa saja yang disebutkan (kapasitas AC, suhu, lama uji, pembanding)?",
+              "pertanyaan": "Apakah kondisi pengujiannya cukup lengkap untuk diperiksa ulang?"
             },
             {
               "id": "kebaruan",
               "aspek": "Kebaruan",
-              "pertanyaan": "Kapan sumber ini terbit? Apakah teknologinya masih sebanding?"
+              "isian": "Kapan sumber ini terbit?",
+              "pertanyaan": "Apakah teknologinya masih sebanding dengan AC sekarang?"
             }
           ],
           "pilihanPenilaian": [

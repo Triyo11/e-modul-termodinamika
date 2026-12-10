@@ -11,6 +11,19 @@ const penilaian = useJawabanTersimpan<Record<string, Record<string, string>>>(
   {},
 );
 
+/** Isian teks per sumber per aspek, mis. { s1: { penulis: "Auto2000, diler resmi" } }. */
+const isian = useJawabanTersimpan<Record<string, Record<string, string>>>(
+  `${props.kegiatanId}:${props.blok.id}:isian`,
+  {},
+);
+
+function tulis(sumberId: string, aspekId: string, teks: string) {
+  isian.value = {
+    ...isian.value,
+    [sumberId]: { ...isian.value[sumberId], [aspekId]: teks },
+  };
+}
+
 function nilai(sumberId: string, aspekId: string, pilihan: string) {
   penilaian.value = {
     ...penilaian.value,
@@ -57,7 +70,21 @@ function tanggal(t?: string) {
       </div>
 
       <div v-for="p in blok.daftarPeriksa" :key="p.id" class="flex flex-col gap-1.5 border-t border-ink-100 pt-2">
-        <p class="text-sm text-ink-800">
+        <template v-if="p.isian">
+          <label :for="`${blok.id}-${s.id}-${p.id}`" class="text-sm text-ink-800">
+            <span class="font-semibold">{{ p.aspek }}.</span> {{ p.isian }}
+          </label>
+          <textarea
+            :id="`${blok.id}-${s.id}-${p.id}`"
+            :value="isian[s.id]?.[p.id] ?? ''"
+            rows="2"
+            placeholder="Tulis temuanmu dari sumber ini..."
+            class="w-full resize-y rounded-lg border border-ink-200 p-2 text-sm text-ink-800 outline-none focus:border-accent"
+            @input="tulis(s.id, p.id, ($event.target as HTMLTextAreaElement).value)"
+          ></textarea>
+          <p class="text-sm text-ink-800">{{ p.pertanyaan }}</p>
+        </template>
+        <p v-else class="text-sm text-ink-800">
           <span class="font-semibold">{{ p.aspek }}.</span> {{ p.pertanyaan }}
         </p>
         <div class="flex flex-wrap gap-2">

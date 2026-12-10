@@ -712,22 +712,26 @@
             {
               "id": "penulis",
               "aspek": "Penulis",
-              "pertanyaan": "Siapa penulisnya? Apakah keahliannya sesuai dengan topik energi?"
+              "isian": "Siapa penulis atau penerbitnya?",
+              "pertanyaan": "Apakah keahliannya sesuai dengan topik energi?"
             },
             {
               "id": "tujuan",
               "aspek": "Tujuan",
-              "pertanyaan": "Apakah sumber ini melaporkan, menilai, atau mempromosikan klaim?"
+              "isian": "Apakah sumber ini melaporkan, menilai, atau mempromosikan klaim? Apa tandanya?",
+              "pertanyaan": "Apakah sumber ini bersikap netral terhadap klaim?"
             },
             {
               "id": "bukti",
               "aspek": "Bukti",
+              "isian": "Bukti apa yang dimuat sumber ini (peragaan, pernyataan, pengukuran, atau alasan ilmiah)?",
               "pertanyaan": "Apakah ada hasil uji independen yang dapat diperiksa?"
             },
             {
               "id": "kebaruan",
               "aspek": "Kebaruan",
-              "pertanyaan": "Kapan sumber ini terbit? Apakah ada informasi lebih baru yang mengubah penilaian?"
+              "isian": "Kapan sumber ini terbit atau diperbarui?",
+              "pertanyaan": "Apakah informasinya masih berlaku sekarang?"
             }
           ],
           "pilihanPenilaian": [

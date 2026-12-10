@@ -211,7 +211,8 @@ export interface BlokKlaimUji {
   klaim: string;
   konteks?: string;
   sumber: SumberKlaim[];
-  daftarPeriksa: { id: string; aspek: string; pertanyaan: string }[];
+  /** isian: pertanyaan terbuka yang dijawab dengan teks; pertanyaan: penilaian yang dijawab dengan pilihanPenilaian. */
+  daftarPeriksa: { id: string; aspek: string; isian?: string; pertanyaan: string }[];
   pilihanPenilaian: string[];
   indikatorVariabel?: string[];
 }
