@@ -3,8 +3,8 @@
 <rect width="480" height="330" fill="#161616"/>
 <!-- Keterangan termometer C di atas, tidak bertumpuk dengan gelas -->
 <rect x="125" y="16" width="230" height="50" rx="10" fill="none" stroke="#BDB8AF" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="240" y="37" fill="#BDB8AF" font-size="13" text-anchor="middle">termometer yang sama (benda C)</text>
-<text x="240" y="55" fill="#BDB8AF" font-size="13" text-anchor="middle">dicelupkan bergantian</text>
+<text x="240" y="37" fill="#BDB8AF" font-size="13" text-anchor="middle">termometer yang sama</text>
+<text x="240" y="55" fill="#BDB8AF" font-size="13" text-anchor="middle">dicelupkan secara bergantian</text>
 <path d="M125,41 C100,41 95,60 95,88" fill="none" stroke="#BDB8AF" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#n)"/>
 <path d="M355,41 C380,41 385,60 385,88" fill="none" stroke="#BDB8AF" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#n)"/>
 <defs><marker id="n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#BDB8AF"/></marker></defs>
