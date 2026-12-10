@@ -1062,16 +1062,16 @@
             {
               "judul": "Fisika untuk SMA/MA Kelas XI",
               "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (2022)",
-              "url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Fisika-BS-KLS-XI.pdf",
-              "kegunaan": "Buku teks resmi. Bab 7, subbab Hukum-Hukum tentang Gas, hlm. 177–181",
+              "url": "https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
+              "kegunaan": "Buku teks resmi. Pilih Baca Online atau Unduh PDF, lalu buka Bab 7, subbab Hukum-Hukum tentang Gas, hlm. 177–181",
               "bahasa": "Indonesia"
             },
             {
-              "judul": "College Physics 2e, 13.3 The Ideal Gas Law",
-              "penerbit": "OpenStax (2022)",
-              "url": "https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
-              "kegunaan": "Contoh 13.6 menghitung kenaikan tekanan ban akibat kenaikan suhu pada volume tetap",
-              "bahasa": "Inggris"
+              "judul": "Hukum-hukum gas",
+              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 31 Oktober 2026)",
+              "url": "https://id.wikipedia.org/wiki/Hukum-hukum_gas",
+              "kegunaan": "Ringkasan Hukum Boyle, Charles, Gay-Lussac, Avogadro, dan hukum gas gabungan beserta persamaannya",
+              "bahasa": "Indonesia"
             }
           ]
         }
@@ -2667,15 +2667,15 @@
     "Das, T. R., Reed, C. O., Jr., & Eubank, P. T. (1973). PVT surface and thermodynamic properties of isobutane. Journal of Chemical and Engineering Data, 18(3), 253–262. https://doi.org/10.1021/je60058a001",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
+    "Hukum-hukum gas. (2026, 31 Oktober). Dalam Wikipedia bahasa Indonesia. https://id.wikipedia.org/wiki/Hukum-hukum_gas",
     "Montoya, R. (2018, 19 Desember). Should you fill your car's tires with nitrogen? Edmunds. https://www.edmunds.com/car-buying/should-you-fill-your-cars-tires-with-nitrogen.html",
     "National Highway Traffic Safety Administration. (t.t.). Tire safety: Everything rides on it. https://www.nhtsa.gov/document/tire-safety-everything-rides-it",
     "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
-    "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Fisika-BS-KLS-XI.pdf",
+    "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
     "Setiawan, M. F. (2023, 7 September). Polres Bogor menangani dampak ledakan tabung gas elpiji di Bogor. ANTARA Kalimantan Barat. https://kalbar.antaranews.com/berita/548472/polres-bogor-menangani-dampak-ledakan-tabung-gas-elpiji-di-bogor",
     "Transport Information Service, German Insurance Association. (t.t.). Climate. https://www.tis-gdv.de/?p=10745",
-    "Urone, P. P., & Hinrichs, R. (2022). College physics 2e. OpenStax. https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ]
 }
