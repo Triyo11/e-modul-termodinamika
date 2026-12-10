@@ -722,23 +722,23 @@
             ],
             [
               "2",
-              "Molekul bergerak secara acak."
+              "Molekul bergerak ke segala arah secara acak dengan kelajuan yang beragam."
             ],
             [
               "3",
-              "Molekul saling berjauhan."
+              "Jarak rata-rata antarmolekul jauh lebih besar daripada ukuran molekul, sehingga volume molekul dapat diabaikan terhadap volume ruang gas."
             ],
             [
               "4",
-              "Volume molekul dapat diabaikan terhadap volume ruang gas."
+              "Gerak molekul mengikuti hukum-hukum mekanika klasik (hukum Newton)."
             ],
             [
               "5",
-              "Molekul hanya berinteraksi saat bertumbukan."
+              "Gaya antarmolekul diabaikan, kecuali saat bertumbukan. Di antara dua tumbukan, molekul bergerak lurus dengan kecepatan tetap."
             ],
             [
               "6",
-              "Tumbukan antarmolekul dan dengan dinding bersifat lenting sempurna."
+              "Tumbukan antarmolekul dan dengan dinding wadah bersifat lenting sempurna dan berlangsung sangat singkat dibandingkan selang waktu antartumbukan."
             ]
           ],
           "sumber": "diadaptasi dari Giancoli (2014, hlm. 373) dan Sang et al. (2014, hlm. 353)"
