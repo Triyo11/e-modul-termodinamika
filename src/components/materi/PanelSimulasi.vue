@@ -43,6 +43,18 @@ const tombolBuka = ref<HTMLButtonElement | null>(null);
 const tombolTutup = ref<HTMLButtonElement | null>(null);
 const isiPanel = ref<HTMLElement | null>(null);
 
+// Setiap panel hanya memuat satu simulasi. Tombol mengambang membuka simulasi yang kartunya
+// paling dekat di atas tengah layar (atau kartu pertama bila belum ada yang terlewati).
+function bukaPercobaanTerdekat() {
+  const tengah = window.innerHeight / 2;
+  let pilihan = percobaan.value[0]?.kunci;
+  for (const p of percobaan.value) {
+    const el = document.querySelector(`[data-percobaan="${p.kunci}"]`);
+    if (el && el.getBoundingClientRect().top <= tengah) pilihan = p.kunci;
+  }
+  bukaPanelSimulasi(pilihan);
+}
+
 function saatTombol(e: KeyboardEvent) {
   if (e.key === "Escape") tutupPanelSimulasi();
 }
@@ -54,9 +66,7 @@ watch(
       window.addEventListener("keydown", saatTombol);
       await nextTick();
       tombolTutup.value?.focus();
-      document
-        .querySelector('#panel-simulasi nav [aria-current="true"]')
-        ?.scrollIntoView({ inline: "center", block: "nearest" });
+
     } else {
       window.removeEventListener("keydown", saatTombol);
       tombolBuka.value?.focus();
@@ -69,9 +79,7 @@ watch(
   async () => {
     await nextTick();
     isiPanel.value?.scrollTo({ top: 0 });
-    document
-      .querySelector('#panel-simulasi nav [aria-current="true"]')
-      ?.scrollIntoView({ inline: "center", block: "nearest" });
+
   },
 );
 // Pindah KB: panel ditutup dan simulasi dimulai dari awal.
@@ -100,20 +108,13 @@ onBeforeUnmount(() => {
       ref="tombolBuka"
       type="button"
       class="tombol-retro tombol-retro-bulat pointer-events-auto relative flex size-14 items-center justify-center bg-pastel-biru"
-      :aria-label="`Simulasi interaktif: ${percobaan.length} percobaan di tahap ini`"
+      :aria-label="`Buka simulasi interaktif terdekat`"
       title="Simulasi interaktif"
       :aria-expanded="panelSimulasi.terbuka"
       aria-controls="panel-simulasi"
-      @click="bukaPanelSimulasi()"
+      @click="bukaPercobaanTerdekat"
     >
       <PhFlask :size="28" weight="bold" aria-hidden="true" />
-      <span
-        v-if="percobaan.length > 1"
-        aria-hidden="true"
-        class="absolute -right-2 -top-2 rounded-full border-2 border-brand-dark bg-teks-gelap px-1.5 text-[11px] font-bold leading-5 text-ink-900"
-      >
-        {{ percobaan.length }}
-      </span>
     </button>
   </div>
 
@@ -144,8 +145,7 @@ onBeforeUnmount(() => {
       <header class="flex items-start gap-3 border-b-[3px] border-brand-dark bg-pastel-biru px-5 py-4 text-teks-gelap">
         <div class="flex min-w-0 flex-1 flex-col gap-0.5">
           <span class="text-xs font-bold uppercase tracking-widest">Simulasi interaktif · KB {{ kegiatan.kb }}</span>
-          <h2 id="judul-panel-simulasi" class="text-xl font-extrabold leading-tight">{{ aktif?.sim.judul ?? "Simulasi" }}</h2>
-          <p class="mt-0.5 text-sm font-semibold">{{ aktif?.judulLayar }}</p>
+          <h2 id="judul-panel-simulasi" class="text-xl font-extrabold leading-tight">{{ aktif?.sim.judul ?? aktif?.judulLayar ?? "Simulasi" }}</h2>
         </div>
         <button
           ref="tombolTutup"
@@ -158,25 +158,6 @@ onBeforeUnmount(() => {
           <PhX :size="20" weight="bold" class="text-teks-gelap" />
         </button>
       </header>
-
-      <!-- Pilihan percobaan bila tahap ini punya lebih dari satu -->
-      <nav
-        v-if="percobaan.length > 1"
-        aria-label="Pilih percobaan"
-        class="flex shrink-0 gap-3 overflow-x-auto border-b-2 border-ink-200 px-5 py-3"
-      >
-        <button
-          v-for="(p, i) in percobaan"
-          :key="p.kunci"
-          type="button"
-          class="tombol-retro tombol-retro-kecil shrink-0 rounded-lg px-3 py-1.5 text-left text-sm font-semibold"
-          :class="p.kunci === aktif?.kunci ? 'bg-pastel-biru text-teks-gelap' : 'tombol-retro-netral'"
-          :aria-current="p.kunci === aktif?.kunci ? 'true' : undefined"
-          @click="panelSimulasi.aktif = p.kunci"
-        >
-          {{ i + 1 }}. {{ p.judulLayar }}
-        </button>
-      </nav>
 
       <div ref="isiPanel" class="flex min-h-0 flex-1 flex-col gap-6 overflow-y-auto overscroll-contain px-5 py-5">
         <div v-if="aktif?.sim.instruksi?.length" class="rounded-xl bg-ink-100 p-4 text-base leading-relaxed text-ink-700">

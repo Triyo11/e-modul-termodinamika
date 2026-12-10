@@ -6,7 +6,6 @@ import RangkumanBlok from "./RangkumanBlok.vue";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { nomorWorksheetKey } from "@/lib/worksheet";
 import { idDiPanel } from "@/lib/panelSimulasi";
-import { warnaTahap } from "@/lib/tahap";
 import type { Blok, Layar } from "@/types/kegiatan";
 
 const props = defineProps<{
@@ -95,8 +94,8 @@ function susunBaris(daftar: Blok[]): Baris[] {
   return hasil;
 }
 
-// Warna judul tahap dari warnaTahap (satu warna untuk semua tahap sejak 7 Des 2026).
-const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
+// Judul layar sedang dinonaktifkan pengguna (lihat template). Bila diaktifkan lagi, pulihkan:
+// const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
 
 
 // Mode guru: buka halaman dengan ?guru=1 agar panduan guru tampil.
