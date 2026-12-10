@@ -15,7 +15,7 @@ const html = computed(() => renderTeksCampuran(props.blok.isi));
     <figcaption v-if="blok.label" class="mb-1.5 pl-9 text-xs font-bold uppercase tracking-widest text-peran-konsep sm:pl-10">
       {{ blok.label }}
     </figcaption>
-    <blockquote class="font-judul text-lg font-semibold leading-relaxed text-ink-900 sm:text-xl" v-html="html"></blockquote>
+    <blockquote class="font-judul text-body font-semibold leading-relaxed text-ink-900" v-html="html"></blockquote>
   </figure>
 </template>
 
