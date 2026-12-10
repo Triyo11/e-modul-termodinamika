@@ -766,8 +766,8 @@
         {
           "tipe": "gambar",
           "src": "/media/kb1-suhu-gerak-molekul.svg",
-          "alt": "Dua wadah gas. Pada suhu rendah panah kelajuan molekul pendek, pada suhu tinggi panah kelajuan molekul panjang",
-          "rasio": "480/300",
+          "alt": "Animasi dua wadah gas. Pada suhu rendah, molekul bergerak lambat dan memantul pada dinding wadah. Pada suhu tinggi, molekul bergerak jauh lebih cepat.",
+          "rasio": "480/274",
           "caption": "Pada suhu yang lebih tinggi, molekul bergerak lebih cepat.",
           "sumber": "ilustrasi penulis"
         },
