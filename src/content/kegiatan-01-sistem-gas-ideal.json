@@ -432,7 +432,7 @@
         {
           "tipe": "teks",
           "subjudul": "Jenis-jenis sistem",
-          "isi": "Sistem dibedakan menurut apa yang dapat melewati batasnya. **Sistem terbuka** bertukar massa dan energi dengan lingkungan, **sistem tertutup** hanya bertukar energi, sedangkan **sistem terisolasi** tidak bertukar keduanya dan dalam praktik hanya dapat didekati."
+          "isi": "Sistem dapat dibedakan menurut apa yang dapat melewati batasnya. **Sistem terbuka** bertukar massa dan energi dengan lingkungan, **sistem tertutup** hanya bertukar energi, sedangkan pada **sistem terisolasi** massa dan energi tidak dapat melewati batas. Sistem terisolasi adalah sistem ideal dan susah untuk direalisasikan."
         },
         {
           "tipe": "tabel",
@@ -449,19 +449,19 @@
               "Terbuka",
               "Ya",
               "Ya",
-              "Air mendidih dalam panci terbuka"
+              "Air mendidih dengan panci terbuka"
             ],
             [
               "Tertutup",
               "Tidak",
               "Ya",
-              "Gas dalam silinder berpiston"
+              "Panci presto pada pemanasan awal"
             ],
             [
               "Terisolasi",
               "Tidak",
               "Tidak",
-              "Kalorimeter ideal, termos ideal"
+              "Termos air panas ideal"
             ]
           ],
           "sumber": "diadaptasi dari Giancoli (2014, hlm. 394)"
@@ -470,7 +470,7 @@
           "tipe": "isian",
           "id": "lkpd-1-19",
           "format": "teks-panjang",
-          "pertanyaan": "Terapkan definisi pada tabel di atas. Bumi menerima dan memancarkan energi dalam bentuk radiasi. Jika pertukaran massa Bumi dengan antariksa dianggap dapat diabaikan, termasuk jenis sistem apakah Bumi? Tuliskan langkah penalaranmu.",
+          "pertanyaan": "Terapkan definisi dari tabel di atas. Bumi memantulkan energi dari matahari dalam bentuk radiasi. Jika pertukaran massa Bumi dengan antariksa dianggap dapat diabaikan, termasuk jenis sistem apakah Bumi?",
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
@@ -480,7 +480,7 @@
           "tipe": "isian",
           "id": "lkpd-1-20",
           "format": "teks-panjang",
-          "pertanyaan": "Pada peragaan, gurumu melonggarkan sumbat botol setelah air garam naik. Termasuk jenis sistem apakah udara di dalam botol sebelum dan sesudah sumbat dilonggarkan? Mengapa air garam kembali turun dan alat itu tidak lagi dapat dipakai sebagai penanda suhu?",
+          "pertanyaan": "Pada proses peragaan, sumbat pada botol dilonggarkan setelah air garam naik. Termasuk jenis sistem apakah udara di dalam botol sebelum dan sesudah sumbat dilonggarkan? Mengapa air garam kembali turun dan alat itu tidak lagi dapat dipakai sebagai penanda suhu?",
           "indikatorVariabel": [
             "BK3"
           ]
