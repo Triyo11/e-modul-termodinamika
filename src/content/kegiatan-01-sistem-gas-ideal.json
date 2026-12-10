@@ -505,10 +505,11 @@
         {
           "tipe": "gambar",
           "src": "/media/kb1-bagi-sistem.svg",
-          "rasio": "480/210",
+          "rasio": "480/226",
           "alt": "Kiri: wadah berisi 16 partikel gas. Kanan: wadah yang sama disekat di tengah sehingga setiap bagian berisi 8 partikel yang tetap sama rapat.",
           "caption": "Wadah gas sebelum dan sesudah disekat menjadi dua bagian yang sama.",
-          "sumber": "ilustrasi penulis"
+          "sumber": "ilustrasi penulis",
+          "lebarMaks": 583
         },
         {
           "tipe": "tabel",

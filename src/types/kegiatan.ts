@@ -9,6 +9,8 @@ export interface BlokGambar {
   src: string | null;
   alt: string;
   rasio?: string;
+  /** Lebar maksimum bingkai (px), agar teks di dalam SVG tidak membesar melebihi teks isi. */
+  lebarMaks?: number;
   caption?: string;
   sumber?: string | null;
   status?: string;
