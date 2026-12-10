@@ -335,8 +335,23 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Kesetimbangan termal dan Hukum Ke-Nol",
-          "isi": "**Transfer energi kalor berhenti** tepat saat **suhu kedua benda sama**. Keadaan ini disebut **kesetimbangan termal**. Menurut **Hukum Ke-Nol Termodinamika**, jika A dan B masing-masing setimbang termal dengan C, maka A dan B pun setimbang termal. Termometer berperan sebagai C, sehingga suhu benda A dan benda B dapat dibandingkan meskipun keduanya tidak bersentuhan."
+          "subjudul": "Kesetimbangan termal",
+          "isi": "**Transfer energi kalor berhenti** tepat saat **suhu kedua benda sama**. Keadaan ini disebut **kesetimbangan termal**."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Hukum Ke-Nol Termodinamika",
+          "kotakBaru": true,
+          "isi": "Kesetimbangan termal menjadi dasar cara kita membandingkan suhu dua benda. Aturannya dirumuskan dalam **Hukum Ke-Nol Termodinamika**."
+        },
+        {
+          "tipe": "kutipan",
+          "label": "Bunyi Hukum Ke-Nol Termodinamika",
+          "isi": "Jika benda A dan benda B masing-masing berada dalam kesetimbangan termal dengan benda C, maka benda A dan benda B juga berada dalam kesetimbangan termal."
+        },
+        {
+          "tipe": "teks",
+          "isi": "Termometer berperan sebagai benda C, sehingga suhu benda A dan benda B dapat dibandingkan meskipun keduanya tidak bersentuhan."
         },
         {
           "tipe": "gambar",

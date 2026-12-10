@@ -41,7 +41,7 @@ function teksPanduan(teks: string) {
 // ---------- Pengelompokan blok ----------
 // Blok materi pembahasan yang berurutan (teks, foto, video, animasi, tabel, rumus, contoh, callout)
 // dikumpulkan dalam satu kotak pembahasan. Blok lain (worksheet, simulasi, kuis, dsb.) berdiri sendiri.
-const TIPE_PEMBAHASAN = new Set<Blok["tipe"]>(["teks", "gambar", "video", "animasi", "tabel", "rumus", "contoh", "callout"]);
+const TIPE_PEMBAHASAN = new Set<Blok["tipe"]>(["teks", "gambar", "video", "animasi", "tabel", "rumus", "contoh", "callout", "kutipan"]);
 type Kelompok = { pembahasan: boolean; blok: Blok[]; rangkumanSetelah: boolean };
 
 // Nomor soal kuis di tahap Evaluasi Pemahaman (penilaian autentik), urut sesuai kemunculan di layar.
@@ -61,7 +61,8 @@ const kelompok = computed<Kelompok[]>(() => {
     if ("id" in b && typeof b.id === "string" && diPanel.has(b.id)) continue;
     const pembahasan = TIPE_PEMBAHASAN.has(b.tipe);
     const akhir = hasil[hasil.length - 1];
-    if (pembahasan && akhir?.pembahasan && !akhir.rangkumanSetelah) akhir.blok.push(b);
+    const kotakBaru = b.tipe === "teks" && b.kotakBaru === true;
+    if (pembahasan && akhir?.pembahasan && !akhir.rangkumanSetelah && !kotakBaru) akhir.blok.push(b);
     else hasil.push({ pembahasan, blok: [b], rangkumanSetelah: false });
     // Rangkuman tampil setelah blok tertentu: kelompok ditutup di blok itu.
     if ("id" in b && b.id === kegiatan?.value.rangkuman?.tampilSetelah) hasil[hasil.length - 1]!.rangkumanSetelah = true;

@@ -5,6 +5,7 @@ import TeksBlok from "./TeksBlok.vue";
 import IsianBlok from "./IsianBlok.vue";
 import TabelBlok from "./TabelBlok.vue";
 import CalloutBlok from "./CalloutBlok.vue";
+import KutipanBlok from "./KutipanBlok.vue";
 import PenandaIndikator from "./PenandaIndikator.vue";
 import PemicuSimulasi from "./PemicuSimulasi.vue";
 import RumusBlok from "./RumusBlok.vue";
@@ -47,6 +48,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPena
     <IsianBlok v-else-if="blok.tipe === 'isian'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TabelBlok v-else-if="blok.tipe === 'tabel'" :blok="blok" :kegiatan-id="kegiatanId" />
     <CalloutBlok v-else-if="blok.tipe === 'callout'" :blok="blok" />
+    <KutipanBlok v-else-if="blok.tipe === 'kutipan'" :blok="blok" />
     <KotakSimulasi v-else-if="blok.tipe === 'simulasi'" :judul="blok.judul">
       <PemicuSimulasi :blok="blok" />
     </KotakSimulasi>

@@ -38,6 +38,16 @@ export interface BlokTeks {
   subjudul?: string;
   /** Paragraf; istilah penting ditandai **tebal**, rumus ditulis $...$. */
   isi: string;
+  /** true = mulai kotak materi baru (topik berbeda dari paragraf sebelumnya). */
+  kotakBaru?: boolean;
+}
+
+/** Kutipan: bunyi hukum, definisi resmi, atau pernyataan penting yang ditonjolkan. */
+export interface BlokKutipan {
+  tipe: "kutipan";
+  /** Label kecil di atas kutipan, mis. "Bunyi Hukum Ke-Nol Termodinamika". */
+  label?: string;
+  isi: string;
 }
 
 export interface BlokIsian {
@@ -317,6 +327,7 @@ export type Blok =
   | BlokRefleksi
   | BlokRubrik
   | BlokTeks
+  | BlokKutipan
   | BlokIsian
   | BlokTabel
   | BlokCallout
