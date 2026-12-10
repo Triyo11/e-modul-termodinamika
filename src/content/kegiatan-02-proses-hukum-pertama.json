@@ -89,7 +89,7 @@
         "teks": "Isobarik berlangsung pada tekanan tetap. Isokhorik berlangsung pada volume tetap sehingga W = 0 dan Q = ΔU. Isotermal berlangsung pada suhu tetap sehingga ΔU = 0 dan Q = W. Adiabatik berlangsung tanpa pertukaran kalor sehingga W = −ΔU dan memenuhi pV^γ = konstan (Persamaan 2.6)."
       }
     ],
-    "literasiInformasi": "Klaim mesin energi gratis Orbo dapat diuji dengan Hukum Pertama: alat yang bekerja dalam siklus tidak dapat menghasilkan usaha tanpa menerima energi. Putusan 22 ahli yang dikutip blog sains lebih kuat daripada pameran alat, walaupun penulis blog bukan fisikawan. Catatan museum tentang mesin udara panas dapat dipakai sebagai bukti sejarah, sedangkan klaim bahwa hampir semua panas menjadi tenaga pompa bertentangan dengan perhitungan Hukum Pertama.",
+    "literasiInformasi": "Klaim generator tanpa bahan bakar dapat diuji dengan Hukum Pertama: alat yang bekerja dalam siklus tidak dapat menghasilkan usaha tanpa menerima energi. Peragaan di depan pejabat bukan pengukuran energi; yang menentukan adalah bukti uji yang dapat diperiksa, bukan siapa yang mendukung klaim. Catatan museum tentang mesin udara panas dapat dipakai sebagai bukti sejarah, sedangkan klaim bahwa hampir semua panas menjadi tenaga pompa bertentangan dengan perhitungan Hukum Pertama.",
     "rumusKunci": [
       "2.1",
       "2.2",
@@ -158,11 +158,11 @@
     }
   ],
   "referensi": [
-    "Boran, M. (2009, 15 Desember). Steorn's free energy device goes on display. Silicon Republic. https://www.siliconrepublic.com/?p=441623",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
+    "HaInfo. (2014, 17 Oktober). Atasi limbah pabrik & elektrikfikasi, melalui dua alat ini. HaInfo: Portal Berita Komunitas. https://infohikmatuliman.wordpress.com/2014/10/17/atasi-limbah-pabrik-elektrikfikasi-melalui-dua-alat-ini/",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
     "Ingenium. (t.t.). Engine, hot air (Artifact no. 1977.0612.001). Ingenium – Canada's Museums of Science and Innovation. https://collections.ingeniumcanada.org/en/id/1977.0612.001",
-    "Novella, S. (2009, 29 Juni). The jury is in for Steorn – No free energy. NeuroLogica Blog. https://theness.com/neurologicablog/the-jury-is-in-for-steorn-no-free-energy/",
+    "Kasim, M. F. (2014, 13 September). Mengulas generator tanpa bahan bakar Kang Dicky. Kompasiana. https://www.kompasiana.com/mfkasim/54f5d849a33311a2518b4708/mengulas-generator-tanpa-bahan-bakar-kang-dicky",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
@@ -171,7 +171,8 @@
   "catatanPengembang": [
     "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 2 baru 'Proses Termodinamika dan Hukum Pertama' menggabungkan KB 3 lama (diagram p-V, usaha, empat proses), energi dalam dan kesepakatan tanda dari KB 2 lama l5, serta Hukum Pertama dan klaim energi gratis dari KB 4 lama. Orientasi masalah baru: pompa air bertenaga udara panas (Kelompok Tani Sumber Rejeki, rekaan) dengan peragaan mesin spuit (claude/kb2-prototipe-mesin-spuit.md). Angka skenario dipakai sesuai draf (tandon 200 L setinggi 2 m, 80 °C/30 °C, tabung maks 20 L, sambungan 20 kPa) atas persetujuan pengguna 7 Des 2026; akan diperbarui setelah data uji pengguna ada.",
     "Kunci rancangan dihitung dengan model sederhana isobarik (ΔV = V(T₂/T₁ − 1)), bukan model lengkap di catatan prototipe (ΔV = V(1 − T₁/T₂)). Untuk tabung 20 L, 30 → 80 °C: ΔV ≈ 3,30 L, 61 pemanasan untuk 200 L, W = pΔV ≈ 399 J, Q = 7/2 pΔV ≈ 1,40 kJ, usaha angkat ≈ 65 J (≈ 4,6%). Kalor total untuk 200 L ≈ 3,5 × 121 × 200 J ≈ 84,7 kJ, tidak bergantung pada ukuran tabung.",
-    "Fakta mesin udara panas untuk memompa air: Ingenium artifact 1977.0612.001 (dicek 7 Des 2026). Klaim kabut botol soda (KB 3 lama), orientasi tabung udara pemadam, dan rancangan indikator pengisian panas tidak dipakai lagi. Kuis 12 soal: kuis-2-1 baru (BK1), sisanya dari kuis-4-2, 3-3, 4-3, 3-4, 2-5, 3-5, 3-6, 4-6, 3-7, 3-9, 3-10."
+    "Fakta mesin udara panas untuk memompa air: Ingenium artifact 1977.0612.001 (dicek 7 Des 2026). Klaim kabut botol soda (KB 3 lama), orientasi tabung udara pemadam, dan rancangan indikator pengisian panas tidak dipakai lagi. Kuis 12 soal: kuis-2-1 baru (BK1), sisanya dari kuis-4-2, 3-3, 4-3, 3-4, 2-5, 3-5, 3-6, 4-6, 3-7, 3-9, 3-10.",
+    "10 Des 2026 (keputusan pengguna: semua sumber berbahasa Indonesia): klaim-2 Orbo/Steorn diganti Generator Tanpa Bahan Bakar (Balaruna) Dicky Zainal Arifin, 2014. s1 HaInfo (portal komunitas Hikmatul Iman, 17 Okt 2014, menyalin berita Pemprov Jabar; memuat klaim overunity dan 600 W). s2 Kompasiana M. F. Kasim (13 Sep 2014). Callout 'Putusan juri' diganti 'Mana uji independennya?'. Kedua tautan dicek dapat dibuka 10 Des 2026."
   ],
   "layar": [
     {
@@ -660,16 +661,17 @@
       "panduanGuru": {
         "kegiatan": [
           "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
-          "Membacakan klaim alat Orbo.",
-          "Meminta murid menilai kedua sumber dengan daftar periksa dan membaca putusan juri.",
-          "Meminta murid menunjukkan pelanggaran Hukum Pertama ({lkpd-2-14}) dan menilai keahlian penulis s2 ({lkpd-2-15})."
+          "Membacakan klaim Generator Tanpa Bahan Bakar. Tekankan bahwa yang dinilai adalah klaim dan buktinya, bukan pribadi penemunya.",
+          "Meminta murid menilai kedua sumber dengan daftar periksa dan membaca catatan tentang uji independen.",
+          "Meminta murid menunjukkan pelanggaran Hukum Pertama ({lkpd-2-14}) dan membandingkan dukungan pejabat dengan bukti ({lkpd-2-15})."
         ],
         "pertanyaanPemantik": [
           "Hukum mana yang dilanggar jika klaim itu benar?",
-          "Apakah gelar penulis lebih penting daripada bukti yang dikutipnya?"
+          "Apakah dukungan pejabat lebih penting daripada bukti pengukuran?"
         ],
         "antisipasi": [
-          "Murid langsung menolak s2 karena penulisnya dokter. Arahkan ke bukti yang dikutip, yaitu putusan 22 ahli."
+          "Murid menganggap klaim benar karena alatnya diperagakan di depan pejabat. Arahkan ke pertanyaan: apakah ada pengukuran energi yang masuk dan keluar oleh pihak yang tidak terlibat?",
+          "Murid menolak s2 karena penulisnya masih mahasiswa. Arahkan ke alasan fisika yang dipakainya."
         ]
       },
       "blok": [
@@ -681,28 +683,29 @@
         {
           "tipe": "klaim-uji",
           "id": "klaim-2",
-          "klaim": "Alat Orbo buatan perusahaan Steorn menyediakan energi gratis secara terus-menerus.",
-          "konteks": "Perusahaan Steorn dari Irlandia mengumumkan klaim ini dan memamerkan alatnya kepada publik. Bandingkan dua sumber berikut.",
+          "klaim": "Generator Tanpa Bahan Bakar (Balaruna) dapat menghasilkan listrik terus-menerus tanpa bahan bakar.",
+          "konteks": "Pada 2014, Dicky Zainal Arifin memperagakan generator ini di hadapan Wakil Gubernur Jawa Barat. Ia menyebut prinsipnya overunity: listrik yang dihasilkan kembali mengisi alat itu sendiri tanpa pernah habis. Bandingkan dua sumber berikut.",
           "sumber": [
             {
               "id": "s1",
-              "judul": "Steorn's free energy device goes on display",
-              "penerbit": "Silicon Republic",
-              "penulis": "Marie Boran",
-              "tanggal": "2009-12-15",
-              "url": "https://www.siliconrepublic.com/?p=441623",
-              "jenis": "Berita teknologi",
-              "bahasa": "Inggris"
+              "judul": "Atasi Limbah Pabrik & Elektrikfikasi, Melalui Dua Alat Ini",
+              "penerbit": "HaInfo: Portal Berita Komunitas Hikmatul Iman",
+              "penulis": "akun kontributor \"keportase\"",
+              "tanggal": "2014-10-17",
+              "url": "https://infohikmatuliman.wordpress.com/2014/10/17/atasi-limbah-pabrik-elektrikfikasi-melalui-dua-alat-ini/",
+              "jenis": "Portal berita komunitas yang dipimpin penemu alat, menyalin berita Pemprov Jawa Barat",
+              "bahasa": "Indonesia"
             },
             {
               "id": "s2",
-              "judul": "The Jury Is In For Steorn – No Free Energy",
-              "penerbit": "NeuroLogica Blog",
-              "penulis": "Steven Novella (dokter)",
-              "tanggal": "2009-06-29",
-              "url": "https://theness.com/neurologicablog/the-jury-is-in-for-steorn-no-free-energy/",
-              "jenis": "Blog sains yang mengutip putusan juri ahli",
-              "bahasa": "Inggris"
+              "judul": "Mengulas Generator Tanpa Bahan Bakar Kang Dicky",
+              "penerbit": "Kompasiana",
+              "penulis": "Muhammad Firmansyah Kasim (mahasiswa fisika, University of Oxford)",
+              "tanggal": "2014-09-13",
+              "tanggalPembaruan": "2017-07-12",
+              "url": "https://www.kompasiana.com/mfkasim/54f5d849a33311a2518b4708/mengulas-generator-tanpa-bahan-bakar-kang-dicky",
+              "jenis": "Tulisan blog warga yang mengulas klaim dari sisi fisika",
+              "bahasa": "Indonesia"
             }
           ],
           "daftarPeriksa": [
@@ -739,8 +742,8 @@
         {
           "tipe": "callout",
           "gaya": "tahukah",
-          "judul": "Putusan juri",
-          "isi": "Steorn meminta 22 ahli internasional menguji klaimnya. Putusan juri yang dikutip s2 berbunyi: \"The unanimous verdict of the Jury is that Steorn's attempts to demonstrate the claim have not shown the production of energy.\" Perhatikan tanggal s1 dan s2: alat itu tetap dipamerkan setelah putusan juri keluar."
+          "judul": "Mana uji independennya?",
+          "isi": "Perhatikan bukti dalam kedua sumber. s1 memuat peragaan alat, dukungan pejabat, dan pernyataan penemu bahwa alat itu menghasilkan hingga 600 watt, tetapi tidak memuat pengukuran oleh pihak yang tidak terlibat. s2 menilai klaim dengan hukum termodinamika, tetapi juga tidak mengukur alatnya. Bukti apa yang diperlukan agar klaim seperti ini dapat diterima?"
         },
         {
           "tipe": "isian",
@@ -757,7 +760,7 @@
           "tipe": "isian",
           "id": "lkpd-2-15",
           "format": "teks-panjang",
-          "pertanyaan": "Penulis s2 adalah seorang dokter, bukan fisikawan. Apakah hal itu membuat s2 tidak dapat dipercaya? Nilailah dengan memperhatikan bukti yang dikutipnya.",
+          "pertanyaan": "s1 memuat dukungan Wakil Gubernur Jawa Barat, sedangkan penulis s2 adalah mahasiswa fisika. Apakah dukungan pejabat membuat klaim lebih dapat dipercaya? Nilailah dengan memperhatikan bukti yang dimuat setiap sumber.",
           "baris": 4,
           "indikatorVariabel": [
             "BK2",
