@@ -110,7 +110,7 @@
   "layar": [
     {
       "id": "l1",
-      "judul": "",
+      "judul": "Kaleng aerosol di kontainer panas",
       "tahap": "konstruktivisme",
       "stem": [
         "S"
@@ -282,7 +282,7 @@
         {
           "tipe": "teks",
           "subjudul": "Suhu dan termometer",
-          "isi": "Air garam pada peragaan naik perlahan, karena udara di dalam botol perlu waktu untuk ikut memanas. Derajat panas benda disebut **suhu** dan diukur dengan **termometer**. Apa yang terjadi ketika dua benda bersuhu berbeda bersentuhan? Amati di simulasi berikut."
+          "isi": "Derajat panas suatu benda disebut **suhu** dan diukur dengan alat **termometer**. Apa yang terjadi ketika dua benda yang memiliki suhu berbeda saling bersentuhan? Untuk menjawab itu, lakukan pengamatan dengan simulasi **suhu dan kesetimbangan termal** berikut."
         },
         {
           "tipe": "simulasi",
