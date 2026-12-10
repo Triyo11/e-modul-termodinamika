@@ -89,7 +89,7 @@
         "teks": "Mesin kalor yang menggerakkan mesin pendingin paling banyak mengambil e_C·K_C kali kalor dari sumber panas. Kalor minimum dari sumber panas sama dengan kalor yang bocor dibagi e_C·K_C. Penyekat yang lebih baik dan sumber panas yang lebih panas mengurangi kebutuhan bahan bakar, sedangkan udara yang makin panas akibat perubahan iklim menambahnya."
       }
     ],
-    "literasiInformasi": "Rentang suhu vaksin diambil dari daftar istilah prakualifikasi WHO, bukan dari unggahan media sosial. Angka \"hemat hingga 60%\" untuk AC inverter tidak menyebut kondisi uji, sedangkan eksperimen dengan kondisi yang dijelaskan menghasilkan penghematan sekitar 24%. Angka penghematan hanya bermakna jika kondisi ujinya diketahui.",
+    "literasiInformasi": "Rentang suhu vaksin diambil dari siaran pers Kementerian Kesehatan yang merujuk Permenkes Nomor 12 Tahun 2017, bukan dari unggahan media sosial. Angka \"hemat hingga 60%\" untuk AC inverter tidak menyebut kondisi uji, sedangkan eksperimen dengan kondisi yang dijelaskan menghasilkan penghematan sekitar 24%. Angka penghematan hanya bermakna jika kondisi ujinya diketahui.",
     "rumusKunci": [
       "3.1",
       "3.2",
@@ -156,19 +156,21 @@
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
-    "Kizuna. (2025, Desember). Japanese technology to improve last-mile vaccine transport. Pemerintah Jepang. https://www.japan.go.jp/kizuna/2025/12/improve_last_mile_vaccine_transport.html",
+    "Kementerian Kesehatan Republik Indonesia. (2017, 26 April). Pemerintah sediakan rantai dingin (cold chain) untuk menjaga kualitas vaksin. https://www.kemkes.go.id/id/pemerintah-sediakan-rantai-dingin-cold-chain-menjaga-kualitas-vaksin",
+    "Kementerian Kesehatan Republik Indonesia. (2023, 28 Januari). Kemenkes perkuat rantai logistik vaksin untuk daerah terpencil. https://www.kemkes.go.id/id/kemenkes-perkuat-rantai-logistik-vaksin-untuk-daerah-terpencil",
+    "Mesin stirling. (2026, 8 November). Dalam Wikipedia bahasa Indonesia. https://id.wikipedia.org/wiki/Mesin_stirling",
     "Prayoga, R. (2026, 12 Januari). AC Daikin tipe ini klaim hemat listrik 60 persen. VIVA. https://techno.viva.co.id/elektronik/23790-ac-daikin-tipe-ini-klaim-hemat-listrik-60-persen",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
     "Wellid, I., Hikmat, Y. P., & Sumeru, K. (2019). Kaji eksperimental perbandingan kinerja pengkondisi udara antara menggunakan inverter dan non-inverter. EDUSAINTEK, 3. https://prosiding.unimus.ac.id/index.php/edusaintek/article/view/314",
-    "World Health Organization. (t.t.). WHO prequalification: Glossary. https://extranet.who.int/prequal/content/glossary",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
     "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 3 baru 'Hukum Kedua dan Penerapannya' menggabungkan Hukum Kedua, reversibel-ireversibel, dan entropi dari KB 4 lama dengan mesin kalor dan pompa kalor dari KB 5 lama. Orientasi masalah baru: pendingin vaksin di Puskesmas Pembantu Pulau Rangas (rekaan) dengan peragaan mesin Stirling kaleng dua arah (claude/kb3-prototipe-stirling-kaleng.md). Angka skenario dipakai sesuai draf (ruang vaksin 5 °C, udara 32 °C, bocor 10 W atau 5 W, sumber 100 °C atau 150 °C) atas persetujuan pengguna 7 Des 2026.",
     "Kunci: K_C = 278/27 ≈ 10,30. Sumber 100 °C: e_C ≈ 0,182, e_C·K_C ≈ 1,88, kalor minimum ≈ 460 kJ/hari (bocor 10 W) atau 230 kJ (5 W). Sumber 150 °C: e_C ≈ 0,279, e_C·K_C ≈ 2,87, ≈ 301 kJ (10 W) atau 150 kJ (5 W). Mode pendingin mesin Stirling kaleng BELUM diuji; kuis-3-8 ditulis sebagai pengandaian ('Misalkan').",
-    "Sumber dicek 7 Des 2026: WHO prequalification glossary (rentang +2 °C sampai +8 °C); Kizuna Des 2025 (lemari vaksin 25 L dengan FPSC; vaksin sering diangkut tanpa pendingin). Rancangan sensor kabin mobil, sensor dan peneduh unit luar AC, serta tabel emisi tidak dipakai lagi. Klaim AC inverter dipertahankan. Kuis 12 soal: kuis-3-1, 3-4, 3-8 baru; sisanya dari kuis-5-2, 5-3, 5-4, 4-4, 5-5, 5-6, 5-7, 5-9, 5-10."
+    "Sumber dicek 7 Des 2026: WHO prequalification glossary (rentang +2 °C sampai +8 °C); Kizuna Des 2025 (lemari vaksin 25 L dengan FPSC; vaksin sering diangkut tanpa pendingin). Rancangan sensor kabin mobil, sensor dan peneduh unit luar AC, serta tabel emisi tidak dipakai lagi. Klaim AC inverter dipertahankan. Kuis 12 soal: kuis-3-1, 3-4, 3-8 baru; sisanya dari kuis-5-2, 5-3, 5-4, 4-4, 5-5, 5-6, 5-7, 5-9, 5-10.",
+    "10 Des 2026 (permintaan pengguna: semua sumber berbahasa Indonesia): WHO prequalification glossary diganti Kementerian Kesehatan (2017, Permenkes 12/2017: 2–8 °C untuk vaksin sensitif beku); Kizuna (2025) diganti Kementerian Kesehatan (2023, tantangan geografis sampai puskesmas terujung) dan Wikipedia bahasa Indonesia 'Mesin stirling' (dapat bekerja sebagai pompa kalor). Klaim 'lemari vaksin 25 L dengan pendingin Stirling' dan 'vaksin dibawa tangan tanpa pendingin' dihapus karena tidak ada sumber berbahasa Indonesia yang memuatnya."
   ],
   "layar": [
     {
@@ -189,7 +191,7 @@
       "peranGuru": "Menyajikan masalah kontekstual dan peragaan mesin Stirling kaleng, lalu memancing dugaan awal murid.",
       "panduanGuru": {
         "kegiatan": [
-          "Menegaskan bahwa Puskesmas Pembantu Pulau Rangas dan permintaannya adalah skenario rekaan, sedangkan rentang suhu vaksin dari WHO dan pendingin Stirling untuk vaksin adalah fakta bersumber.",
+          "Menegaskan bahwa Puskesmas Pembantu Pulau Rangas dan permintaannya adalah skenario rekaan, sedangkan rentang suhu vaksin dari Kementerian Kesehatan dan kemampuan mesin Stirling bekerja sebagai pompa kalor adalah fakta bersumber.",
           "Memperagakan mesin Stirling kaleng dalam dua cara: bagian bawah dipanaskan sementara bagian atas didinginkan air, lalu tanpa api dengan roda gila diputar tangan sambil mengukur suhu bagian bawah silinder.",
           "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal ({lkpd-3-2}) tanpa langsung dikoreksi.",
           "Menyampaikan tantangan rancangan pendingin vaksin. Tantangan ini dikerjakan kelompok di tahap Perancangan Solusi.",
@@ -207,7 +209,7 @@
         {
           "tipe": "teks",
           "subjudul": "Vaksin perlu tetap dingin",
-          "isi": "Vaksin harus disimpan pada +2 °C sampai +8 °C agar tetap ampuh, sesuai syarat lemari vaksin WHO (WHO, t.t.). Di daerah terpencil, vaksin sering diangkut tanpa pendingin, bahkan dibawa tangan berjam-jam pada suhu di atas rentang itu (Kizuna, 2025)."
+          "isi": "Banyak vaksin, misalnya hepatitis B dan DPT-HB-Hib, harus disimpan pada suhu 2 sampai 8 °C dan tidak boleh membeku agar tidak rusak (Kementerian Kesehatan, 2017). Keadaan geografis Indonesia membuat vaksin tidak mudah sampai ke puskesmas terujung dengan mutu yang tetap terjaga (Kementerian Kesehatan, 2023)."
         },
         {
           "tipe": "teks",
@@ -216,7 +218,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Mungkin saja: sudah ada lemari vaksin seukuran kotak pendingin 25 liter yang memakai pendingin Stirling (Kizuna, 2025). Mesin Stirling bekerja dua arah; dipanaskan, ia menghasilkan gerak, sedangkan jika digerakkan, ia memindahkan kalor dan mendinginkan."
+          "isi": "Mungkin saja. Mesin Stirling bekerja dua arah. Jika dipanaskan, mesin ini menghasilkan gerak. Sebaliknya, jika digerakkan dengan energi mekanik, mesin ini dapat bekerja sebagai pompa kalor yang memindahkan kalor dan mendinginkan (Mesin stirling, 2026)."
         },
         {
           "tipe": "teks",
@@ -577,18 +579,25 @@
               "bahasa": "Indonesia"
             },
             {
-              "judul": "Japanese technology to improve last-mile vaccine transport",
-              "penerbit": "Kizuna, Pemerintah Jepang (Desember 2025)",
-              "url": "https://www.japan.go.jp/kizuna/2025/12/improve_last_mile_vaccine_transport.html",
-              "kegunaan": "Lemari vaksin 25 liter dengan pendingin Stirling dan masalah pengangkutan vaksin di daerah terpencil",
-              "bahasa": "Inggris"
+              "judul": "Pemerintah Sediakan Rantai Dingin (Cold Chain) untuk Menjaga Kualitas Vaksin",
+              "penerbit": "Kementerian Kesehatan RI (26 April 2017)",
+              "url": "https://www.kemkes.go.id/id/pemerintah-sediakan-rantai-dingin-cold-chain-menjaga-kualitas-vaksin",
+              "kegunaan": "Suhu penyimpanan vaksin menurut Permenkes Nomor 12 Tahun 2017: 2 sampai 8 °C untuk vaksin yang tidak boleh beku",
+              "bahasa": "Indonesia"
             },
             {
-              "judul": "WHO Prequalification: Glossary",
-              "penerbit": "World Health Organization",
-              "url": "https://extranet.who.int/prequal/content/glossary",
-              "kegunaan": "Rentang suhu penyimpanan vaksin +2 °C sampai +8 °C dan batas penyimpangannya",
-              "bahasa": "Inggris"
+              "judul": "Kemenkes Perkuat Rantai Logistik Vaksin untuk Daerah Terpencil",
+              "penerbit": "Kementerian Kesehatan RI (28 Januari 2023)",
+              "url": "https://www.kemkes.go.id/id/kemenkes-perkuat-rantai-logistik-vaksin-untuk-daerah-terpencil",
+              "kegunaan": "Tantangan geografis dalam menjaga mutu vaksin sampai puskesmas terujung",
+              "bahasa": "Indonesia"
+            },
+            {
+              "judul": "Mesin stirling",
+              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 8 November 2026)",
+              "url": "https://id.wikipedia.org/wiki/Mesin_stirling",
+              "kegunaan": "Cara kerja mesin Stirling dan kemampuannya bekerja sebagai pompa kalor jika digerakkan energi mekanik",
+              "bahasa": "Indonesia"
             }
           ]
         }
@@ -909,7 +918,7 @@
               "tungku kayu, sekitar 100 °C; atau pemekat sinar matahari, sekitar 150 °C"
             ]
           ],
-          "sumber": "data rekaan untuk keperluan pembelajaran; rentang suhu vaksin dari WHO"
+          "sumber": "data rekaan untuk keperluan pembelajaran; rentang suhu vaksin dari Kementerian Kesehatan (2017)"
         },
         {
           "tipe": "contoh",
@@ -927,8 +936,8 @@
           "tipe": "isian",
           "id": "lkpd-3-11",
           "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Daftar istilah prakualifikasi WHO: rentang suhu yang dapat diterima untuk menyimpan vaksin adalah +2 °C sampai +8 °C. (2) Sebuah unggahan media sosial: \"Vaksin cukup disimpan di kotak berisi es batu, makin dingin makin awet.\" Keterangan mana yang dapat dipakai untuk menentukan suhu ruang vaksin? Apakah unggahan itu didukung bukti? Berikan alasanmu.",
-          "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif. Perhatikan juga batas bawah rentang suhu WHO.",
+          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Siaran pers Kementerian Kesehatan: menurut Permenkes Nomor 12 Tahun 2017, vaksin yang sensitif beku disimpan pada suhu 2 sampai 8 °C dan tidak boleh beku. (2) Sebuah unggahan media sosial: \"Vaksin cukup disimpan di kotak berisi es batu, makin dingin makin awet.\" Keterangan mana yang dapat dipakai untuk menentukan suhu ruang vaksin? Apakah unggahan itu didukung bukti? Berikan alasanmu.",
+          "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif. Perhatikan juga batas bawah rentang suhu dari Kementerian Kesehatan.",
           "baris": 5,
           "indikatorVariabel": [
             "BK2",
@@ -1036,7 +1045,7 @@
                 "LI5"
               ],
               "deskriptor": {
-                "4": "Memadukan rentang suhu vaksin dari WHO, keterangan pendingin Stirling, spesifikasi Puskesmas, dan persamaan dari buku secara tepat serta mencantumkan sumbernya lengkap",
+                "4": "Memadukan rentang suhu vaksin dari Kementerian Kesehatan, keterangan mesin Stirling sebagai pompa kalor, spesifikasi Puskesmas, dan persamaan dari buku secara tepat serta mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"

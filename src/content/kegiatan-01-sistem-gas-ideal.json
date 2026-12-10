@@ -1222,7 +1222,7 @@
           "Sumber mana yang menunjukkan data ujinya?"
         ],
         "antisipasi": [
-          "Murid menganggap sumber berbahasa Indonesia otomatis lebih tepercaya atau sebaliknya. Kembalikan ke aspek bukti."
+          "Murid menganggap artikel berita otomatis lebih tepercaya daripada situs diler, atau sebaliknya. Kembalikan ke aspek bukti: apakah ada hasil uji yang dapat diperiksa?"
         ]
       },
       "blok": [
@@ -1248,14 +1248,13 @@
             },
             {
               "id": "s2",
-              "judul": "Should You Fill Your Car's Tires With Nitrogen?",
-              "penerbit": "Edmunds",
-              "penulis": "Ronald Montoya",
-              "tanggal": "2012-09-04",
-              "tanggalPembaruan": "2018-12-19",
-              "url": "https://www.edmunds.com/car-buying/should-you-fill-your-cars-tires-with-nitrogen.html",
-              "jenis": "Artikel saran konsumen yang mengutip uji Consumer Reports",
-              "bahasa": "Inggris"
+              "judul": "Apa Perbedaan Angin Biasa dan Nitrogen pada Ban Kendaraan? Ini Kelebihan dan Kekurangannya",
+              "penerbit": "Akurat.co",
+              "penulis": "Taqiyuddin Abdurrahman Leboe (reporter magang); editor Ratu Tiara",
+              "tanggal": "2026-11-22",
+              "url": "https://www.akurat.co/otomotif/908864/apa-perbedaan-angin-biasa-dan-nitrogen-pada-ban-kendaraan-ini-kelebihan-dan-kekurangannya",
+              "jenis": "Artikel berita otomotif yang mengutip uji Consumer Reports",
+              "bahasa": "Indonesia"
             }
           ],
           "daftarPeriksa": [
@@ -1303,7 +1302,7 @@
           "tipe": "isian",
           "id": "lkpd-1-8",
           "format": "teks-panjang",
-          "pertanyaan": "Sumber s2 melaporkan uji selama satu tahun pada 31 pasang ban bertekanan awal 30 psi. Ban berisi udara rata-rata kehilangan 3,5 psi, sedangkan ban berisi nitrogen kehilangan 2,2 psi. Ubah ketiga angka itu ke kPa (1 psi = 6,895 kPa). Bagian mana dari klaim yang didukung data, dan bagian mana yang tidak?",
+          "pertanyaan": "Sumber s2 mengutip uji Consumer Reports selama satu tahun: ban berisi udara rata-rata kehilangan tekanan 3,5 psi, sedangkan ban berisi nitrogen kehilangan 2,2 psi. Ubah kedua angka itu ke kPa (1 psi = 6,895 kPa), lalu hitung selisihnya. Bagian mana dari klaim yang didukung data, dan bagian mana yang tidak?",
           "petunjuk": "Bedakan dua hal: tekanan yang hilang karena bocor perlahan, dan tekanan yang naik karena ban memanas.",
           "baris": 6,
           "indikatorVariabel": [
@@ -2568,7 +2567,7 @@
         "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.11). Propelan gas cair di dalam kaleng aerosol adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
       }
     ],
-    "literasiInformasi": "Klaim ban nitrogen perlu dipisah menjadi dua bagian. Uji Consumer Reports yang dikutip Edmunds menunjukkan ban nitrogen kehilangan tekanan sedikit lebih lambat (2,2 psi dibanding 3,5 psi dalam setahun), tetapi kenaikan tekanan akibat panas tidak bergantung pada jenis gas. Saat merancang indikator, batas suhu diambil dari label kaleng yang diwajibkan aturan resmi, bukan dari unggahan tanpa bukti.",
+    "literasiInformasi": "Klaim ban nitrogen perlu dipisah menjadi dua bagian. Uji Consumer Reports yang dikutip Akurat.co menunjukkan ban nitrogen kehilangan tekanan sedikit lebih lambat (2,2 psi dibanding 3,5 psi dalam setahun), tetapi kenaikan tekanan akibat panas tidak bergantung pada jenis gas. Saat merancang indikator, batas suhu diambil dari label kaleng yang diwajibkan aturan resmi, bukan dari unggahan tanpa bukti.",
     "rumusKunci": [
       "1.1",
       "1.2",
@@ -2668,7 +2667,7 @@
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
     "Hukum-hukum gas. (2026, 31 Oktober). Dalam Wikipedia bahasa Indonesia. https://id.wikipedia.org/wiki/Hukum-hukum_gas",
-    "Montoya, R. (2018, 19 Desember). Should you fill your car's tires with nitrogen? Edmunds. https://www.edmunds.com/car-buying/should-you-fill-your-cars-tires-with-nitrogen.html",
+    "Leboe, T. A. (2026, 22 November). Apa perbedaan angin biasa dan nitrogen pada ban kendaraan? Ini kelebihan dan kekurangannya. Akurat.co. https://www.akurat.co/otomotif/908864/apa-perbedaan-angin-biasa-dan-nitrogen-pada-ban-kendaraan-ini-kelebihan-dan-kekurangannya",
     "National Highway Traffic Safety Administration. (t.t.). Tire safety: Everything rides on it. https://www.nhtsa.gov/document/tire-safety-everything-rides-it",
     "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
