@@ -488,17 +488,17 @@
         {
           "tipe": "teks",
           "subjudul": "Variabel keadaan",
-          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Apakah semua variabel ini ikut berubah ketika ukuran sistem berubah? Untuk mengetahuinya, bayangkan sistem dibagi menjadi dua bagian yang sama."
+          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Apakah semua variabel ini ikut berubah ketika ukuran sistem berubah?"
         },
         {
           "tipe": "contoh",
-          "judul": "Uji \"membagi sistem menjadi dua\"",
-          "soal": "Sebuah wadah berisi 2,0 L gas ideal (0,080 mol) bertekanan 100 kPa dan bersuhu 300 K. Wadah disekat tepat di tengah menjadi dua bagian yang sama. Apakah semua variabel keadaan pada setiap bagian ikut terbagi dua?",
+          "judul": "Contoh kasus \"membagi sistem menjadi dua\"",
+          "soal": "Sebuah wadah berisi 2,0 L gas ideal (0,080 mol) bertekanan 100 kPa dan bersuhu 300 K. Wadah diberi sekat tepat di tengah, membagi wadah menjadi dua bagian yang sama besar. Apakah semua variabel keadaan pada setiap bagian ikut terbagi dua?",
           "langkah": [
-            "Perhatikan gambar di bawah. Sekat tidak memindahkan partikel, sehingga setiap bagian berisi separuh jumlah partikel dalam separuh ruang.",
-            "Volume dan jumlah zat ikut terbagi dua: setiap bagian bervolume 1,0 L dan berisi 0,040 mol.",
+            "Perhatikan gambar di bawah. Sekat tidak memindahkan partikel, sehingga setiap bagian berisi jumlah partikel yang sama banyak.",
+            "Volume dan jumlah zat ikut terbagi dua, yaitu setiap bagian bervolume 1,0 L dan berisi 0,040 mol.",
             "Partikel di setiap bagian tetap sama rapat dan sama cepat geraknya, sehingga tekanan tetap 100 kPa dan suhu tetap 300 K.",
-            "Kesimpulan: variabel keadaan terbagi menjadi dua kelompok, yaitu yang ikut berubah ketika ukuran sistem berubah (V dan n) dan yang tidak (p dan T)."
+            "Kesimpulannya variabel keadaan terbagi menjadi dua kelompok, yaitu **V dan n** yang ikut **berubah** ketika ukuran sistem berubah dan **p dan T** yang **tidak berubah**."
           ],
           "catatan": "Jumlah mol mula-mula diperoleh dari persamaan gas ideal: $n = \\dfrac{pV}{RT} = \\dfrac{(1{,}0 \\times 10^{5})(2{,}0 \\times 10^{-3})}{(8{,}314)(300)} \\approx 0{,}080$ mol."
         },
@@ -549,7 +549,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Ujilah pola ini dengan simulasi ke arah sebaliknya: perbesar sistem menjadi dua kali, lalu amati variabel mana yang ikut berubah."
+          "isi": "Ujilah pola ini dengan simulasi **sistem, lingkungan, dan sifat sistem** yang ada di bawah ke arah sebaliknya, yaitu perbesar sistem menjadi dua kali, lalu amati variabel apa saja yang ikut berubah."
         },
         {
           "tipe": "simulasi",
@@ -659,7 +659,7 @@
         {
           "tipe": "teks",
           "subjudul": "Sifat intensif dan sifat ekstensif",
-          "isi": "Besaran yang tidak bergantung pada banyaknya zat, seperti tekanan, suhu, dan massa jenis, disebut **sifat intensif**. Besaran yang sebanding dengan banyaknya zat, seperti massa, volume, dan jumlah mol, disebut **sifat ekstensif**."
+          "isi": "Besaran yang **tidak bergantung** pada banyaknya zat, seperti tekanan, suhu, dan massa jenis, memiliki **sifat intensif**. Besaran yang **bergantung** pada banyaknya zat, seperti massa, volume, dan jumlah mol, memiliki **sifat ekstensif**."
         }
       ]
     },
@@ -697,7 +697,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Satu sentimeter kubik udara pada 0 °C dan 1 atm berisi sekitar $2{,}7 \\times 10^{19}$ molekul. Meski mustahil diamati satu per satu, perilaku gas secara keseluruhan dapat diramalkan dengan model sederhana bernama **teori kinetik gas**.",
+          "isi": "Satu sentimeter kubik udara pada 0 °C dan 1 atm berisi sekitar $2{,}7 \\times 10^{19}$ molekul. Meskipun mustahil untuk mengamatinya satu per satu, perilaku gas secara keseluruhan dapat diprediksi dengan model sederhana **teori kinetik gas**.",
           "subjudul": "Gas tersusun atas sangat banyak molekul"
         },
         {
@@ -748,7 +748,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Setiap tumbukan memberi dorongan kecil ke dinding. Jutaan tumbukan tiap detik terkumpul menjadi gaya yang tetap, dan gaya per satuan luas inilah yang terukur sebagai **tekanan** gas.",
+          "isi": "Setiap molekul menumbuk atau memberi dorongan kecil ke dinding. Jutaan tumbukan dari molekul ke dinding tiap detik terkumpul menjadi gaya yang tetap. Gaya per satuan luas inilah yang terukur sebagai **tekanan gas**.",
           "subjudul": "Tumbukan molekul menghasilkan tekanan"
         },
         {
