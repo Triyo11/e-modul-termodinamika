@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, provide, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
-import { PhArrowLeft, PhArrowRight, PhCheck, PhFlagCheckered, PhPlay } from "@phosphor-icons/vue";
+import { PhArrowLeft, PhArrowRight, PhFlagCheckered } from "@phosphor-icons/vue";
 import LayarSection from "@/components/materi/LayarSection.vue";
 import StepperTahap from "@/components/materi/StepperTahap.vue";
+import JalurTahap from "@/components/materi/JalurTahap.vue";
 import PanelKuis from "@/components/materi/PanelKuis.vue";
 import PanelSimulasi from "@/components/materi/PanelSimulasi.vue";
 import { renderTeksCampuran } from "@/lib/mathText";
@@ -15,8 +16,6 @@ import {
   bacaTahapTerakhir,
   catatTahapDibuka,
   kelompokkanTahap,
-  namaSintaks,
-  penjelasTahap,
 } from "@/lib/tahap";
 
 const KUNCI_KB_TERAKHIR = "materi:kb-terakhir";
@@ -228,49 +227,16 @@ const tujuan = computed(() =>
       <section class="flex flex-col gap-3" aria-labelledby="judul-daftar-tahap">
         <h2 id="judul-daftar-tahap" class="text-xl font-semibold text-ink-900">Tahap pembelajaran</h2>
 
-        <button
-          v-if="tahapLanjutan"
-          type="button"
-          class="flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-3 font-semibold"
-          @click="bukaTahap(tahapLanjutan.id)"
-        >
-          <PhPlay :size="18" weight="fill" />
-          <template v-if="tahapTerakhir && tahapLanjutan.id === tahapTerakhir">
-            Lanjutkan: Tahap {{ daftarTahap.indexOf(tahapLanjutan) + 1 }} · {{ tahapLanjutan.label }}
-          </template>
-          <template v-else>Mulai dari Tahap 1 · {{ tahapLanjutan.label }}</template>
-        </button>
 
-        <ol class="mt-2 flex flex-col gap-3">
-          <li v-for="(t, i) in daftarTahap" :key="t.id">
-            <button
-              type="button"
-              class="tombol-retro tombol-retro-netral flex w-full items-center gap-3 rounded-xl p-3 text-left"
-              @click="bukaTahap(t.id)"
-            >
-              <span
-                class="flex size-9 shrink-0 items-center justify-center rounded-full border-2 text-sm font-bold"
-                :class="tahapDibuka.includes(t.id) ? 'border-accent-4 text-accent-4-teks' : 'border-ink-300 text-ink-600'"
-              >
-                {{ i + 1 }}
-              </span>
-              <span class="flex flex-1 flex-col">
-                <span class="text-xs font-semibold uppercase tracking-wide text-ink-500">
-                  {{ t.label }}<template v-if="modeGuru && namaSintaks[t.id]"> · {{ namaSintaks[t.id] }}</template>
-                </span>
-                <span class="font-medium text-ink-900">{{ t.layar.map((l) => l.judul).join(" · ") }}</span>
-                <span v-if="penjelasTahap[t.id]" class="mt-0.5 text-sm text-ink-600">{{ penjelasTahap[t.id] }}</span>
-              </span>
-              <PhCheck
-                v-if="tahapDibuka.includes(t.id)"
-                :size="18"
-                weight="bold"
-                class="shrink-0 text-accent-4-teks"
-                aria-label="Sudah dibuka"
-              />
-            </button>
-          </li>
-        </ol>
+        <JalurTahap
+          class="mt-2"
+          :tahap="daftarTahap"
+          :dibuka="tahapDibuka"
+          :sorot="tahapLanjutan?.id ?? null"
+          :lanjutkan="!!tahapTerakhir && tahapLanjutan?.id === tahapTerakhir"
+          :mode-guru="modeGuru"
+          @pilih="bukaTahap"
+        />
       </section>
 
       <section v-if="data.glosarium.length" class="flex flex-col gap-3">
