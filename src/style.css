@@ -79,31 +79,20 @@
 }
 
 /* ---------- Latar aplikasi ----------
-   Pola titik putih (opasitas 50%) ditambah pendar pastel samar di sudut. Lapisan ini menempel
-   di layar (fixed), memenuhi seluruh layar perangkat, dan berada di belakang semua isi halaman.
-   ATUR DI SINI: warna/ukuran titik di background-image, jarak antartitik di background-size. */
-body::before,
-body::after {
+   Gradasi indigo dengan pendar magenta di kanan atas dan biru di kiri bawah (desain D, 12 Des 2026).
+   Ornamen bintang dan pola titik dihapus. Lapisan ini menempel di layar (fixed), memenuhi seluruh
+   layar perangkat, dan berada di belakang semua isi halaman.
+   ATUR DI SINI: warna pendar di radial-gradient, warna dasar di linear-gradient. */
+body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-}
-body::before {
-  /* Ornamen kilau (plus kuning dan lavender, butiran salju biru) seperti pada ilustrasi judul,
-     ditebar memenuhi layar di atas pola titik. */
   background-image:
-    url("/media/ornamen-latar.svg"),
-    radial-gradient(circle, rgba(255, 255, 255, 0.5) 1.2px, transparent 1.7px);
-  background-size: 900px 900px, 24px 24px;
-  background-position: center top, center top;
-}
-body::after {
-  background-image:
-    radial-gradient(40rem 30rem at 0% 0%, rgb(196 181 253 / 0.13), transparent 70%),
-    radial-gradient(36rem 28rem at 100% 100%, rgb(249 168 212 / 0.10), transparent 70%),
-    radial-gradient(28rem 22rem at 100% 0%, rgb(134 239 172 / 0.06), transparent 70%);
+    radial-gradient(60rem 45rem at 100% 0%, #5b2a63 0%, transparent 65%),
+    radial-gradient(50rem 40rem at 0% 100%, #1d3557 0%, transparent 65%),
+    linear-gradient(160deg, #1b1836, #221b3a);
 }
 
 /* ---------- Kotak neobrutalism ----------
