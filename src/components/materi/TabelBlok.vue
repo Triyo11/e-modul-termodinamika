@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { PhLockSimple } from "@phosphor-icons/vue";
+import { PhCheckCircle, PhLockSimple, PhXCircle } from "@phosphor-icons/vue";
 import { renderTeksCampuran } from "@/lib/mathText";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import { tabelLengkap, useCariBlok, type BarisTabel } from "@/lib/tabelIsian";
@@ -20,8 +20,16 @@ const dibuka = useJawabanTersimpan<boolean>(
 const terkunci = computed(() => !!sumber && !dibuka.value);
 const sumberLengkap = computed(() => !!sumber && tabelLengkap(sumber, isianSumber.value));
 
-const baris = computed(() =>
-  props.blok.baris.map((sel) => sel.map((cell) => renderTeksCampuran(cell))),
+// Sel yang isinya persis "Ya" atau "Tidak" diberi ikon dan warna (kata tetap tampil untuk
+// pembaca layar dan cetak hitam-putih).
+type Sel = { html: string; yaTidak: "ya" | "tidak" | null };
+const baris = computed<Sel[][]>(() =>
+  props.blok.baris.map((sel) =>
+    sel.map((cell) => {
+      const t = cell.trim().toLowerCase();
+      return { html: renderTeksCampuran(cell), yaTidak: t === "ya" ? "ya" : t === "tidak" ? "tidak" : null };
+    }),
+  ),
 );
 const kolom = computed(() => props.blok.kolom.map((k) => renderTeksCampuran(k)));
 </script>
@@ -55,7 +63,8 @@ const kolom = computed(() => props.blok.kolom.map((k) => renderTeksCampuran(k)))
         <dl class="flex flex-col gap-1.5">
           <div v-for="(sel, j) in baris1" :key="j" class="flex flex-col gap-0.5">
             <dt class="text-xs font-medium uppercase tracking-wide text-ink-500" v-html="kolom[j]"></dt>
-            <dd class="text-sm text-ink-800" v-html="sel"></dd>
+            <dd v-if="sel.yaTidak" class="text-sm"><span :class="['sel-ya-tidak', `sel-${sel.yaTidak}`]"><PhCheckCircle v-if="sel.yaTidak === 'ya'" :size="18" weight="fill" aria-hidden="true" /><PhXCircle v-else :size="18" weight="fill" aria-hidden="true" /><span v-html="sel.html"></span></span></dd>
+            <dd v-else class="text-sm text-ink-800" v-html="sel.html"></dd>
           </div>
         </dl>
       </div>
@@ -70,7 +79,16 @@ const kolom = computed(() => props.blok.kolom.map((k) => renderTeksCampuran(k)))
         </thead>
         <tbody>
           <tr v-for="(baris1, i) in baris" :key="i" class="border-b border-ink-100">
-            <td v-for="(sel, j) in baris1" :key="j" class="py-2 pr-4 align-top text-ink-700" v-html="sel"></td>
+            <template v-for="(sel, j) in baris1" :key="j">
+              <td v-if="sel.yaTidak" class="py-2 pr-4 align-top">
+                <span :class="['sel-ya-tidak', `sel-${sel.yaTidak}`]">
+                  <PhCheckCircle v-if="sel.yaTidak === 'ya'" :size="18" weight="fill" aria-hidden="true" />
+                  <PhXCircle v-else :size="18" weight="fill" aria-hidden="true" />
+                  <span v-html="sel.html"></span>
+                </span>
+              </td>
+              <td v-else class="py-2 pr-4 align-top text-ink-700" v-html="sel.html"></td>
+            </template>
           </tr>
         </tbody>
       </table>
@@ -79,3 +97,18 @@ const kolom = computed(() => props.blok.kolom.map((k) => renderTeksCampuran(k)))
     </template>
   </div>
 </template>
+
+<style scoped>
+.sel-ya-tidak {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+.sel-ya {
+  color: var(--color-pastel-mint);
+}
+.sel-tidak {
+  color: #fca5a5;
+}
+</style>
