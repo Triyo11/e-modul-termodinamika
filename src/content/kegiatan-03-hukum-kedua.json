@@ -86,7 +86,7 @@
       },
       {
         "tp": "3.5",
-        "teks": "Mesin kalor yang menggerakkan mesin pendingin paling banyak mengambil e_C·K_C kali kalor dari sumber panas. Kalor minimum dari sumber panas sama dengan kalor yang bocor dibagi e_C·K_C. Penyekat yang lebih baik dan sumber panas yang lebih panas mengurangi kebutuhan bahan bakar, sedangkan udara yang makin panas akibat perubahan iklim menambahnya."
+        "teks": "Pendingin bertenaga panas, misalnya mesin kalor yang menggerakkan mesin pendingin, paling banyak mengambil e_C·K_C kali kalor dari sumber panas. Kalor minimum dari sumber panas sama dengan kalor yang bocor dibagi e_C·K_C. Penyekat yang lebih baik dan sumber panas yang lebih panas mengurangi kebutuhan bahan bakar, sedangkan udara yang makin panas akibat perubahan iklim menambahnya."
       }
     ],
     "literasiInformasi": "Rentang suhu vaksin diambil dari siaran pers Kementerian Kesehatan yang merujuk Permenkes Nomor 12 Tahun 2017, bukan dari unggahan media sosial. Angka \"hemat hingga 60%\" untuk AC inverter tidak menyebut kondisi uji, sedangkan eksperimen dengan kondisi yang dijelaskan menghasilkan penghematan sekitar 24%. Angka penghematan hanya bermakna jika kondisi ujinya diketahui.",
@@ -170,7 +170,8 @@
     "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 3 baru 'Hukum Kedua dan Penerapannya' menggabungkan Hukum Kedua, reversibel-ireversibel, dan entropi dari KB 4 lama dengan mesin kalor dan pompa kalor dari KB 5 lama. Orientasi masalah baru: pendingin vaksin di Puskesmas Pembantu Pulau Rangas (rekaan) dengan peragaan mesin Stirling kaleng dua arah (claude/kb3-prototipe-stirling-kaleng.md). Angka skenario dipakai sesuai draf (ruang vaksin 5 °C, udara 32 °C, bocor 10 W atau 5 W, sumber 100 °C atau 150 °C) atas persetujuan pengguna 7 Des 2026.",
     "Kunci: K_C = 278/27 ≈ 10,30. Sumber 100 °C: e_C ≈ 0,182, e_C·K_C ≈ 1,88, kalor minimum ≈ 460 kJ/hari (bocor 10 W) atau 230 kJ (5 W). Sumber 150 °C: e_C ≈ 0,279, e_C·K_C ≈ 2,87, ≈ 301 kJ (10 W) atau 150 kJ (5 W). Mode pendingin mesin Stirling kaleng BELUM diuji; kuis-3-8 ditulis sebagai pengandaian ('Misalkan').",
     "Sumber dicek 7 Des 2026: WHO prequalification glossary (rentang +2 °C sampai +8 °C); Kizuna Des 2025 (lemari vaksin 25 L dengan FPSC; vaksin sering diangkut tanpa pendingin). Rancangan sensor kabin mobil, sensor dan peneduh unit luar AC, serta tabel emisi tidak dipakai lagi. Klaim AC inverter dipertahankan. Kuis 12 soal: kuis-3-1, 3-4, 3-8 baru; sisanya dari kuis-5-2, 5-3, 5-4, 4-4, 5-5, 5-6, 5-7, 5-9, 5-10.",
-    "10 Des 2026 (permintaan pengguna: semua sumber berbahasa Indonesia): WHO prequalification glossary diganti Kementerian Kesehatan (2017, Permenkes 12/2017: 2–8 °C untuk vaksin sensitif beku); Kizuna (2025) diganti Kementerian Kesehatan (2023, tantangan geografis sampai puskesmas terujung) dan Wikipedia bahasa Indonesia 'Mesin stirling' (dapat bekerja sebagai pompa kalor). Klaim 'lemari vaksin 25 L dengan pendingin Stirling' dan 'vaksin dibawa tangan tanpa pendingin' dihapus karena tidak ada sumber berbahasa Indonesia yang memuatnya."
+    "10 Des 2026 (permintaan pengguna: semua sumber berbahasa Indonesia): WHO prequalification glossary diganti Kementerian Kesehatan (2017, Permenkes 12/2017: 2–8 °C untuk vaksin sensitif beku); Kizuna (2025) diganti Kementerian Kesehatan (2023, tantangan geografis sampai puskesmas terujung) dan Wikipedia bahasa Indonesia 'Mesin stirling' (dapat bekerja sebagai pompa kalor). Klaim 'lemari vaksin 25 L dengan pendingin Stirling' dan 'vaksin dibawa tangan tanpa pendingin' dihapus karena tidak ada sumber berbahasa Indonesia yang memuatnya.",
+    "14 Des 2026 (keputusan pengguna): perancangan solusi KB 3 dibuat terbuka. Bentuk dan cara kerja pendingin ditentukan kelompok, asalkan energinya dari panas; batas e_C·K_C berlaku untuk pendingin bertenaga panas apa pun di antara tiga suhu reservoir. Dihapus: teks 'Cara kerja pendingin vaksin' dan gambar kb3-pendingin-vaksin.svg di l4. Tantangan l1, panduan guru l1 dan l4, contoh soal (ditandai model perhitungan), rancangan-3 (masalah, kriteria, batasan, r3-1 s.d. r3-3), rubrik-3, data-3-vaksin (kolom gagasan), data-3-uji-vaksin (judul Tabel uji rancangan), r3-4, refleksi-3, dan rangkuman disesuaikan. Peragaan mesin Stirling kaleng dipertahankan sebagai peragaan konsep."
   ],
   "layar": [
     {
@@ -194,7 +195,7 @@
           "Menegaskan bahwa Puskesmas Pembantu Pulau Rangas dan permintaannya adalah skenario rekaan, sedangkan rentang suhu vaksin dari Kementerian Kesehatan dan kemampuan mesin Stirling bekerja sebagai pompa kalor adalah fakta bersumber.",
           "Memperagakan mesin Stirling kaleng dalam dua cara: bagian bawah dipanaskan sementara bagian atas didinginkan air, lalu tanpa api dengan roda gila diputar tangan sambil mengukur suhu bagian bawah silinder.",
           "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal ({lkpd-3-2}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan rancangan pendingin vaksin. Tantangan ini dikerjakan kelompok di tahap Perancangan Solusi.",
+          "Menyampaikan tantangan rancangan pendingin vaksin. Bentuk alatnya belum ditentukan; biarkan murid mengemukakan gagasan sendiri. Peragaan mesin Stirling kaleng menunjukkan konsep mesin kalor dan pompa kalor, bukan alat yang harus ditiru. Tantangan ini dikerjakan kelompok di tahap Perancangan Solusi.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-3-3}) dan daftar informasi yang dibutuhkan ({lkpd-3-4})."
         ],
         "pertanyaanPemantik": [
@@ -256,7 +257,7 @@
         {
           "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Misalkan petugas puskesmas meminta kelompokmu merancang pendingin vaksin bertenaga panas: mesin kalor yang dipanaskan tungku atau matahari menggerakkan mesin pendingin yang menjaga ruang vaksin 5 °C. Di tahap Perancangan Solusi, perkirakan kalor paling sedikit yang dibutuhkan per hari dan pilih sumber panas yang layak."
+          "isi": "Misalkan petugas puskesmas meminta kelompokmu merancang pendingin vaksin bertenaga panas yang menjaga ruang vaksin 5 °C. Energinya harus berasal dari panas tungku atau matahari, sedangkan bentuk dan cara kerjanya bebas kamu tentukan bersama kelompokmu. Di tahap Perancangan Solusi, perkirakan kalor paling sedikit yang dibutuhkan per hari dan pilih sumber panas yang layak."
         },
         {
           "tipe": "isian",
@@ -857,13 +858,14 @@
           "LI3"
         ]
       },
-      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing perancangan pendingin vaksin bertenaga panas.",
+      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing kelompok merancang pendingin vaksin bertenaga panas menurut gagasannya sendiri.",
       "panduanGuru": {
         "kegiatan": [
           "Membacakan permintaan Puskesmas Pembantu rekaan dan lembar spesifikasinya, lalu membagi empat peran kelompok.",
-          "Mengerjakan contoh mesin kalor yang menggerakkan mesin pendingin, dan menegaskan bahwa hasilnya adalah batas terbaik.",
+          "Menegaskan bahwa bentuk pendingin bebas dipilih kelompok, asalkan energinya berasal dari panas. Ajak kelompok menuliskan beberapa gagasan sebelum memilih tiga alternatif. Jangan memberikan contoh alat jadi.",
+          "Mengerjakan contoh batas terbaik pendingin bertenaga panas, dan menegaskan bahwa contoh itu model perhitungan, bukan bentuk alat yang harus ditiru.",
           "Meminta penelusur informasi menilai keterangan yang dapat dipakai ({lkpd-3-11}).",
-          "Membimbing kelompok mengisi tabel alternatif, menguji alternatif terpilih pada beberapa suhu udara, dan mengaitkan hasilnya dengan perubahan iklim."
+          "Membimbing kelompok mengisi tabel alternatif, menghitung alternatif terpilih pada beberapa suhu udara, dan mengaitkan hasilnya dengan perubahan iklim."
         ],
         "pertanyaanPemantik": [
           "Mengapa penyekat tambahan mengurangi kalor yang dibutuhkan dari tungku?",
@@ -871,22 +873,15 @@
           "Mengapa sumber panas yang lebih panas lebih menguntungkan?"
         ],
         "antisipasi": [
-          "Murid membagi kalor bocor dengan K saja dan lupa efisiensi mesin kalor. Ingatkan bahwa usaha untuk mesin pendingin harus dihasilkan dulu oleh mesin kalor."
+          "Kelompok langsung meniru mesin Stirling kaleng tanpa memikirkan pilihan lain. Minta mereka menuliskan beberapa gagasan dulu, lalu memilih dengan kriteria.",
+          "Murid membagi kalor bocor dengan K saja dan lupa efisiensi mesin kalor. Ingatkan bahwa energi untuk memindahkan kalor dari ruang vaksin berasal dari sumber panas, sehingga batasnya memuat e_C dan K_C sekaligus."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Cara kerja pendingin vaksin",
-          "isi": "Pendingin ini terdiri atas dua mesin. **Mesin kalor** menerima kalor dari sumber panas, membuang sebagian ke udara, dan menghasilkan usaha untuk menggerakkan **mesin pendingin**, yang mengambil kalor dari ruang vaksin lalu membuangnya ke udara. Suhu vaksin tetap jika kalor yang diambil sama dengan kalor yang bocor masuk."
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb3-pendingin-vaksin.svg",
-          "alt": "Skema pendingin vaksin bertenaga panas: sumber panas memberi kalor ke mesin kalor, usahanya menggerakkan mesin pendingin yang mengambil kalor dari ruang vaksin 5 °C; kedua mesin membuang kalor ke udara 32 °C",
-          "rasio": "480/330",
-          "caption": "Skema pendingin vaksin bertenaga panas (skenario rekaan).",
-          "sumber": "ilustrasi penulis"
+          "subjudul": "Hal yang perlu diperhatikan",
+          "isi": "Pendinginmu boleh bekerja dengan cara apa saja, asalkan energinya berasal dari panas. Apa pun bentuknya, alat itu menerima kalor dari sumber panas, membuang kalor ke udara luar, dan mengambil kalor dari ruang vaksin. Suhu vaksin tetap jika kalor yang diambil sama dengan kalor yang bocor masuk. Hukum Kedua membatasi berapa banyak kalor yang dapat diambil dari ruang vaksin untuk setiap joule kalor dari sumber panas."
         },
         {
           "tipe": "tabel",
@@ -926,15 +921,15 @@
         },
         {
           "tipe": "contoh",
-          "judul": "Contoh soal: mesin kalor yang menggerakkan mesin pendingin",
-          "soal": "Sebuah mesin Carnot bekerja di antara sumber panas 100 °C dan udara 32 °C. Usahanya dipakai seluruhnya untuk menggerakkan mesin pendingin Carnot yang menjaga ruang vaksin 5 °C dengan membuang kalor ke udara 32 °C. Untuk setiap 100 J kalor dari tungku, berapa kalor paling banyak yang dapat diambil dari ruang vaksin?",
+          "judul": "Contoh soal: batas terbaik pendingin bertenaga panas",
+          "soal": "Sebagai model perhitungan, bayangkan sebuah mesin Carnot bekerja di antara sumber panas 100 °C dan udara 32 °C. Usahanya dipakai seluruhnya untuk menggerakkan mesin pendingin Carnot yang menjaga ruang vaksin 5 °C dengan membuang kalor ke udara 32 °C. Untuk setiap 100 J kalor dari tungku, berapa kalor paling banyak yang dapat diambil dari ruang vaksin?",
           "langkah": [
             "Ubah ke kelvin: sumber panas 373 K, udara 305 K, ruang vaksin 278 K.",
             "Efisiensi mesin Carnot, seperti pada widget siklus Carnot: $e_C = 1 - \\dfrac{305}{373} \\approx 0{,}182$, sehingga usahanya paling banyak $W = 0{,}182 \\times 100 \\approx 18{,}2$ J.",
             "Koefisien performansi pendingin Carnot: $K_C = \\dfrac{278}{305 - 278} = \\dfrac{278}{27} \\approx 10{,}3$.",
             "Kalor yang dapat diambil dari ruang vaksin: $Q_C = K_C\\,W \\approx 10{,}3 \\times 18{,}2 \\approx 188$ J."
           ],
-          "catatan": "Gabungan keduanya memberi $\\dfrac{Q_{\\text{vaksin}}}{Q_{\\text{tungku}}} \\le e_C K_C$. Mesin nyata selalu di bawah batas ini, jadi kalor dari tungku yang sebenarnya dibutuhkan lebih besar."
+          "catatan": "Gabungan keduanya memberi $\\dfrac{Q_{\\text{vaksin}}}{Q_{\\text{tungku}}} \\le e_C K_C$. Batas ini berlaku untuk pendingin bertenaga panas apa pun yang bekerja di antara ketiga suhu itu, bagaimanapun bentuknya. Alat nyata selalu di bawah batas ini, jadi kalor dari tungku yang sebenarnya dibutuhkan lebih besar."
         },
         {
           "tipe": "isian",
@@ -952,18 +947,19 @@
           "tipe": "tugas-rancangan",
           "id": "rancangan-3",
           "judul": "Pendingin vaksin bertenaga panas untuk Puskesmas Pembantu",
-          "masalah": "Puskesmas Pembantu di pulau tanpa listrik harus menyimpan vaksin pada 5 °C selama 24 jam, sementara udara luar 32 °C. Rancanglah pendingin vaksin yang terdiri atas mesin kalor bertenaga panas dan mesin pendingin yang digerakkannya. Pilih sumber panas dan jenis dinding kotak, lalu hitung kalor paling sedikit yang dibutuhkan dari sumber panas setiap hari.",
+          "masalah": "Puskesmas Pembantu di pulau tanpa listrik harus menyimpan vaksin pada 5 °C selama 24 jam, sementara udara luar 32 °C. Rancanglah pendingin vaksin yang energinya berasal dari panas. Bentuk dan cara kerjanya bebas kamu tentukan bersama kelompokmu. Pilih sumber panas dan cara mengurangi kalor yang bocor, lalu hitung kalor paling sedikit yang dibutuhkan dari sumber panas setiap hari.",
           "kriteria": [
             "Ruang vaksin dijaga 5 °C, di dalam rentang +2 °C sampai +8 °C",
             "Kalor yang bocor selama 24 jam dapat dipindahkan keluar",
-            "Kalor minimum dari sumber panas dihitung dengan efisiensi dan koefisien performansi Carnot",
+            "Aliran energi alat digambarkan dari sumber panas sampai ruang vaksin",
+            "Kalor minimum dari sumber panas dihitung dengan batas Hukum Kedua (efisiensi dan koefisien performansi Carnot)",
             "Alternatif dibandingkan, termasuk pengaruh penyekat dan suhu sumber panas",
             "Dijelaskan mengapa kebutuhan nyata lebih besar daripada perhitungan dan bagaimana udara yang makin panas memengaruhinya"
           ],
           "batasan": [
-            "Mesin kalor dan mesin pendingin dianggap mesin Carnot, sehingga hasilnya adalah batas terbaik",
+            "Batas terbaik dihitung dengan menganggap alat bekerja seperti mesin Carnot, sehingga hasilnya adalah kalor paling sedikit yang dibutuhkan",
             "Kalor yang bocor masuk ke ruang vaksin dianggap tetap sepanjang hari",
-            "Mesin kalor dan mesin pendingin membuang kalor ke udara luar",
+            "Alat membuang kalor ke udara luar",
             "Suhu sumber panas dan suhu udara dianggap tetap"
           ],
           "peranKelompok": [
@@ -977,11 +973,11 @@
             },
             {
               "peran": "Penguji",
-              "tugas": "Menguji alternatif terpilih dengan tabel uji virtual untuk beberapa suhu udara"
+              "tugas": "Menghitung alternatif terpilih dengan tabel uji rancangan untuk beberapa suhu udara"
             },
             {
               "peran": "Penyaji",
-              "tugas": "Menyusun diagram aliran energi dan menyajikan rancangan kelompok"
+              "tugas": "Menyusun sketsa dan diagram aliran energi, lalu menyajikan rancangan kelompok"
             }
           ],
           "langkah": [
@@ -989,19 +985,19 @@
               "id": "r3-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah Puskesmas Pembantu dengan kata-kata kelompokmu. Sebutkan reservoir panas dan reservoir dingin untuk mesin kalor dan untuk mesin pendingin. Hitung kalor yang bocor masuk ke ruang vaksin selama 24 jam."
+              "instruksi": "Tuliskan masalah Puskesmas Pembantu dengan kata-kata kelompokmu. Sebutkan sumber panas, ruang yang didinginkan, dan tempat kalor dibuang. Hitung kalor yang bocor masuk ke ruang vaksin selama 24 jam."
             },
             {
               "id": "r3-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat diagram aliran energi rancanganmu, dari sumber panas sampai ruang vaksin, dengan panah Q_H, W, dan Q_C untuk kedua mesin. Isi tabel Alternatif rancangan di bawah dengan tiga pasangan sumber panas dan jenis dinding yang berbeda."
+              "instruksi": "Kumpulkan gagasan pendingin bertenaga panas sebanyak mungkin, lalu pilih tiga alternatif yang berbeda, misalnya dalam cara kerja alat, sumber panas, atau cara mengurangi kalor yang bocor. Buat sketsa setiap alternatif dan diagram aliran energinya, dari sumber panas sampai ruang vaksin, dengan panah kalor dan usaha. Isi tabel Alternatif rancangan di bawah."
             },
             {
               "id": "r3-3",
               "tahap": "analisis-kelayakan",
               "format": "teks-panjang",
-              "instruksi": "Pilih satu alternatif dan ujilah dengan Tabel uji virtual. Bagaimana kalor minimum berubah ketika udara luar makin panas? Bandingkan ketiga alternatif. Putuskan alternatif mana yang paling layak dan berikan alasan, termasuk pertimbangan bahan bakar dan cuaca."
+              "instruksi": "Pilih satu alternatif dan hitunglah dengan Tabel uji rancangan. Bagaimana kalor minimum berubah ketika udara luar makin panas? Bandingkan ketiga alternatif. Putuskan alternatif mana yang paling layak dan berikan alasan, termasuk pertimbangan bahan bakar dan cuaca."
             }
           ]
         },
@@ -1024,7 +1020,7 @@
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Reservoir setiap mesin ditetapkan dengan benar; efisiensi dan koefisien performansi Carnot, kalor bocor per hari, dan kalor minimum dihitung dengan suhu kelvin dan satuan yang tepat",
+                "4": "Sumber panas, ruang vaksin, dan udara luar ditetapkan dengan benar pada diagram aliran energi; efisiensi dan koefisien performansi Carnot, kalor bocor per hari, dan kalor minimum dihitung dengan suhu kelvin dan satuan yang tepat",
                 "3": "Perhitungan benar, tetapi ada satu kesalahan konversi satuan",
                 "2": "Rumus dipakai, tetapi suhu dalam Celsius atau reservoir tertukar",
                 "1": "Konsep dan perhitungan keliru"
@@ -1036,8 +1032,8 @@
                 "BK2"
               ],
               "deskriptor": {
-                "4": "Alternatif terpilih memenuhi kriteria, didukung hasil uji virtual pada beberapa suhu udara, dibandingkan dengan alternatif lain, dan dijelaskan mengapa kebutuhan nyata lebih besar daripada batas Carnot",
-                "3": "Memenuhi kriteria dan didukung uji virtual, tetapi perbandingan alternatif atau batas Carnot belum dibahas",
+                "4": "Alternatif terpilih memenuhi kriteria, didukung hasil tabel uji rancangan pada beberapa suhu udara, dibandingkan dengan alternatif lain, dan dijelaskan mengapa kebutuhan nyata lebih besar daripada batas Carnot",
+                "3": "Memenuhi kriteria dan didukung hasil tabel uji rancangan, tetapi perbandingan alternatif atau batas Carnot belum dibahas",
                 "2": "Kelayakan tidak didukung hasil uji",
                 "1": "Rancangan tidak memenuhi kriteria"
               }
@@ -1061,8 +1057,14 @@
           "tipe": "tabel-isian",
           "id": "data-3-vaksin",
           "judul": "Alternatif rancangan",
-          "instruksi": "Isi suhu sumber panas dan daya kalor bocor untuk tiga alternatif. Kolom lain dihitung otomatis untuk ruang vaksin 5 °C (278 K) dan udara 32 °C (305 K).",
+          "instruksi": "Tuliskan tiga gagasan kelompokmu, lalu isi suhu sumber panas dan daya kalor bocor setiap alternatif. Kolom lain dihitung otomatis untuk ruang vaksin 5 °C (278 K) dan udara 32 °C (305 K).",
           "kolom": [
+            {
+              "kunci": "gagasan",
+              "label": "Gagasan pendingin",
+              "satuan": "",
+              "tipe": "teks"
+            },
             {
               "kunci": "ts",
               "label": "Suhu sumber panas",
@@ -1112,7 +1114,7 @@
         {
           "tipe": "tabel-isian",
           "id": "data-3-uji-vaksin",
-          "judul": "Tabel uji virtual",
+          "judul": "Tabel uji rancangan",
           "instruksi": "Ketik suhu sumber panas dan kalor bocor alternatif terpilih pada setiap baris. Setiap baris memakai suhu udara luar yang berbeda. Amati perubahan kalor minimum dari sumber panas.",
           "kolom": [
             {
@@ -1405,7 +1407,7 @@
               "id": "r3-4",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Sajikan rancangan kelompokmu: diagram aliran energi berlabel, satu baris perhitungan lengkap dari kalor bocor sampai kalor minimum dari sumber panas, hasil tabel uji virtual, dan perbandingan ketiga alternatif."
+              "instruksi": "Sajikan rancangan kelompokmu: diagram aliran energi berlabel, satu perhitungan lengkap dari kalor bocor sampai kalor minimum dari sumber panas, hasil tabel uji rancangan, dan perbandingan ketiga alternatif."
             }
           ],
           "indikatorVariabel": [
@@ -1461,7 +1463,7 @@
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin Stirling memerlukan bagian yang didinginkan, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
-            "Menurut hasil uji virtualmu, apa akibat udara yang makin panas karena perubahan iklim bagi kebutuhan bahan bakar pendingin vaksin?"
+            "Menurut hasil tabel uji rancanganmu, apa akibat udara yang makin panas karena perubahan iklim bagi kebutuhan bahan bakar pendingin vaksin?"
           ],
           "indikatorVariabel": [
             "BK5"

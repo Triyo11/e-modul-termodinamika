@@ -78,7 +78,7 @@
       },
       {
         "tp": "2.3",
-        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pemanasan udara bertekanan tetap, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara, dan bagian yang mengangkat air lebih kecil lagi. Kalor total untuk mengisi tandon hampir tidak bergantung pada ukuran tabung, karena volume air total yang harus didorong sama."
+        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pemanasan udara bertekanan tetap, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara, dan bagian yang mengangkat air lebih kecil lagi. Kalor total untuk mengisi tandon hampir tidak bergantung pada ukuran wadah udara, karena volume air total yang harus didorong sama."
       },
       {
         "tp": "2.4",
@@ -172,7 +172,8 @@
     "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 2 baru 'Proses Termodinamika dan Hukum Pertama' menggabungkan KB 3 lama (diagram p-V, usaha, empat proses), energi dalam dan kesepakatan tanda dari KB 2 lama l5, serta Hukum Pertama dan klaim energi gratis dari KB 4 lama. Orientasi masalah baru: pompa air bertenaga udara panas (Kelompok Tani Sumber Rejeki, rekaan) dengan peragaan mesin spuit (claude/kb2-prototipe-mesin-spuit.md). Angka skenario dipakai sesuai draf (tandon 200 L setinggi 2 m, 80 °C/30 °C, tabung maks 20 L, sambungan 20 kPa) atas persetujuan pengguna 7 Des 2026; akan diperbarui setelah data uji pengguna ada.",
     "Kunci rancangan dihitung dengan model sederhana isobarik (ΔV = V(T₂/T₁ − 1)), bukan model lengkap di catatan prototipe (ΔV = V(1 − T₁/T₂)). Untuk tabung 20 L, 30 → 80 °C: ΔV ≈ 3,30 L, 61 pemanasan untuk 200 L, W = pΔV ≈ 399 J, Q = 7/2 pΔV ≈ 1,40 kJ, usaha angkat ≈ 65 J (≈ 4,6%). Kalor total untuk 200 L ≈ 3,5 × 121 × 200 J ≈ 84,7 kJ, tidak bergantung pada ukuran tabung.",
     "Fakta mesin udara panas untuk memompa air: Ingenium artifact 1977.0612.001 (dicek 7 Des 2026). Klaim kabut botol soda (KB 3 lama), orientasi tabung udara pemadam, dan rancangan indikator pengisian panas tidak dipakai lagi. Kuis 12 soal: kuis-2-1 baru (BK1), sisanya dari kuis-4-2, 3-3, 4-3, 3-4, 2-5, 3-5, 3-6, 4-6, 3-7, 3-9, 3-10.",
-    "10 Des 2026 (keputusan pengguna: semua sumber berbahasa Indonesia): klaim-2 Orbo/Steorn diganti Generator Tanpa Bahan Bakar (Balaruna) Dicky Zainal Arifin, 2014. s1 HaInfo (portal komunitas Hikmatul Iman, 17 Okt 2014, menyalin berita Pemprov Jabar; memuat klaim overunity dan 600 W). s2 Kompasiana M. F. Kasim (13 Sep 2014). Callout 'Putusan juri' diganti 'Mana uji independennya?'. Kedua tautan dicek dapat dibuka 10 Des 2026."
+    "10 Des 2026 (keputusan pengguna: semua sumber berbahasa Indonesia): klaim-2 Orbo/Steorn diganti Generator Tanpa Bahan Bakar (Balaruna) Dicky Zainal Arifin, 2014. s1 HaInfo (portal komunitas Hikmatul Iman, 17 Okt 2014, menyalin berita Pemprov Jabar; memuat klaim overunity dan 600 W). s2 Kompasiana M. F. Kasim (13 Sep 2014). Callout 'Putusan juri' diganti 'Mana uji independennya?'. Kedua tautan dicek dapat dibuka 10 Des 2026.",
+    "14 Des 2026 (keputusan pengguna): perancangan solusi KB 2 dibuat terbuka. Bentuk dan cara kerja pompa ditentukan kelompok, asalkan tenaganya dari udara yang dipanaskan lalu didinginkan. Dihapus: gambar kb2-pompa-udara-panas.svg di l1 (skema solusi) dan teks 'Cara kerja pompa' di l4. Tantangan l1, panduan guru l1 dan l4, lembar spesifikasi, contoh soal (ditandai sebagai contoh perhitungan), rancangan-2 (masalah, kriteria, batasan, r2-1 s.d. r2-3), rubrik-2, data-2-pompa (kolom gagasan dan tekanan diisi murid), data-2-uji-pompa (judul Tabel uji rancangan), r2-4, l6, dan rangkuman disesuaikan. Peragaan mesin spuit dipertahankan sebagai peragaan konsep."
   ],
   "layar": [
     {
@@ -196,7 +197,7 @@
           "Menegaskan bahwa Kelompok Tani Sumber Rejeki dan permintaannya adalah skenario rekaan, sedangkan pompa air bertenaga udara panas pada masa lalu adalah fakta bersumber (koleksi museum Ingenium).",
           "Memperagakan mesin spuit: labu berisi udara direndam di air yang dipanaskan pembakar spiritus, lalu piston spuit yang diberi beban terangkat. Setelah itu labu dipindahkan ke air dingin.",
           "Meminta murid mencatat pengamatan ({lkpd-2-1}) dan dugaan awal ({lkpd-2-2}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan rancangan pompa air. Tantangan ini dikerjakan kelompok di tahap Perancangan Solusi.",
+          "Menyampaikan tantangan rancangan pompa air. Bentuk pompanya belum ditentukan; biarkan murid mengemukakan gagasan sendiri. Peragaan mesin spuit hanya menunjukkan bahwa udara yang dipanaskan dapat melakukan usaha, bukan contoh pompa yang harus ditiru. Tantangan ini dikerjakan kelompok di tahap Perancangan Solusi.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-2-3}) dan daftar informasi yang dibutuhkan ({lkpd-2-4})."
         ],
         "pertanyaanPemantik": [
@@ -217,14 +218,6 @@
           "tipe": "teks",
           "subjudul": "Mesin udara panas",
           "isi": "Lebih dari seratus tahun lalu, mesin udara panas sudah dipakai untuk memompa air. Udara di dalamnya dipanaskan dari luar hingga memuai dan mendorong piston, lalu didinginkan lagi; perubahan tekanan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb2-pompa-udara-panas.svg",
-          "alt": "Skema pompa air bertenaga udara panas: tungku memanaskan tabung udara, udara yang memuai mendorong air sungai melalui pipa dan katup searah ke tandon setinggi 2 meter",
-          "rasio": "480/330",
-          "caption": "Gagasan pompa air bertenaga udara panas untuk kebun (skenario rekaan).",
-          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "teks",
@@ -262,7 +255,7 @@
         {
           "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Misalkan kelompok tani itu meminta kelompokmu merancang pompa air bertenaga udara panas dari gagasan peragaan tadi untuk mengisi tandon 200 liter setinggi 2 meter. Perkirakan air yang terangkat tiap pemanasan, jumlah pemanasan, dan kalor yang dibutuhkan di tahap Perancangan Solusi."
+          "isi": "Misalkan kelompok tani itu meminta kelompokmu merancang pompa air bertenaga udara panas untuk mengisi tandon 200 liter setinggi 2 meter. Bentuk dan cara kerja pompanya bebas kamu tentukan bersama kelompokmu. Di tahap Perancangan Solusi, perkirakan air yang terangkat tiap pemanasan, jumlah pemanasan, dan kalor yang dibutuhkan."
         },
         {
           "tipe": "isian",
@@ -789,28 +782,30 @@
           "LI3"
         ]
       },
-      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing perancangan pompa air bertenaga udara panas.",
+      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing kelompok merancang pompa air bertenaga udara panas menurut gagasannya sendiri.",
       "panduanGuru": {
         "kegiatan": [
           "Membacakan permintaan kelompok tani rekaan dan lembar spesifikasinya, lalu membagi empat peran kelompok.",
-          "Menjelaskan model satu pemanasan: udara di dalam tabung dipanaskan dari 30 °C pada tekanan tetap, sehingga volume air yang terdorong sama dengan pertambahan volume udara.",
-          "Memeriksa perhitungan tekanan di dalam tabung (tekanan udara luar ditambah ρgh) dan contoh soal sebelum kelompok mengisi tabel alternatif.",
-          "Membimbing kelompok menguji alternatif terpilih dengan tabel uji virtual dan membandingkan kalor total ketiga alternatif."
+          "Menegaskan bahwa bentuk pompa bebas dipilih kelompok, asalkan tenaganya berasal dari udara yang dipanaskan tungku lalu didinginkan kembali. Ajak kelompok menuliskan beberapa gagasan sebelum memilih tiga alternatif. Jangan memberikan contoh pompa jadi.",
+          "Memeriksa perhitungan tekanan yang harus dihasilkan udara agar air sampai ke tandon (tekanan udara luar ditambah ρgh) dan contoh soal sebelum kelompok mengisi tabel alternatif.",
+          "Membimbing kelompok menggambarkan proses udara di pompanya pada diagram p-V, menghitung alternatif terpilih dengan tabel uji rancangan, dan membandingkan kalor total ketiga alternatif."
         ],
         "pertanyaanPemantik": [
-          "Mengapa tekanan udara di dalam tabung tetap selama air didorong naik?",
-          "Jika tabung diperbesar dua kali, apa yang terjadi pada air per pemanasan dan pada jumlah pemanasan?",
-          "Mengapa kalor total untuk mengisi tandon hampir sama untuk tabung kecil dan tabung besar?"
+          "Tekanan berapa yang harus dihasilkan udara agar air sampai ke tandon setinggi 2 m?",
+          "Proses apa yang dialami udara di dalam pompamu selama mendorong air? Bagaimana lintasannya pada diagram p-V?",
+          "Jika wadah udara diperbesar dua kali, apa yang terjadi pada air per pemanasan dan pada jumlah pemanasan?",
+          "Mengapa kalor total untuk mengisi tandon hampir sama untuk wadah udara kecil dan besar?"
         ],
         "antisipasi": [
+          "Kelompok langsung meniru peragaan mesin spuit tanpa menyesuaikannya dengan tandon setinggi 2 m. Minta mereka menuliskan beberapa gagasan dulu, lalu memilih dengan kriteria.",
           "Murid memakai tekanan terukur 19,6 kPa sebagai tekanan gas pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak, sedangkan usaha mengangkat air memakai tekanan kolom air."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Cara kerja pompa",
-          "isi": "Agar mudah dibuat, pompa ini tidak memakai piston. Air sungai mengisi bagian bawah tabung udara; saat tungku memanaskan udara di bagian atas, udara memuai dan mendorong air melalui katup searah ke tandon. Selama air naik, tekanan udara di dalam tabung tetap, yaitu tekanan udara luar ditambah tekanan kolom air setinggi tandon, jadi pemanasan ini mendekati **proses isobarik**. Setelah tabung didinginkan air sungai, udara menyusut dan air sungai masuk lagi lewat katup searah yang lain."
+          "subjudul": "Hal yang perlu diperhatikan",
+          "isi": "Pompamu boleh berbentuk apa saja, asalkan tenaganya berasal dari udara yang dipanaskan tungku lalu didinginkan kembali. Agar air sampai ke tandon setinggi 2 m, udara yang memuai harus mendorong dengan tekanan paling sedikit sebesar tekanan udara luar ditambah tekanan kolom air ($\\rho g h$). Gambarkan proses yang dialami udara di dalam pompamu pada diagram p-V, lalu tentukan usaha dan kalornya dengan Hukum Pertama."
         },
         {
           "tipe": "tabel",
@@ -830,19 +825,19 @@
               "2,0 m"
             ],
             [
-              "Suhu udara di dalam tabung saat dipanaskan tungku",
+              "Suhu udara di dalam pompa saat dipanaskan tungku",
               "paling tinggi 80 °C"
             ],
             [
-              "Suhu udara di dalam tabung setelah didinginkan air sungai",
+              "Suhu udara di dalam pompa setelah didinginkan air sungai",
               "30 °C"
             ],
             [
-              "Volume tabung udara yang tersedia",
+              "Volume wadah udara yang tersedia",
               "paling besar 20 L"
             ],
             [
-              "Tekanan terukur yang masih ditahan sambungan dan katup",
+              "Tekanan terukur yang masih ditahan sambungan pipa",
               "paling besar 20 kPa"
             ],
             [
@@ -855,16 +850,16 @@
         {
           "tipe": "contoh",
           "judul": "Contoh soal: satu kali pemanasan",
-          "soal": "Tabung berisi 10 L udara pada 30 °C. Udara dipanaskan sampai 80 °C sambil mendorong air ke tandon setinggi 2,0 m. Berapa liter air terangkat, berapa usaha yang dilakukan udara, dan berapa kalor yang dibutuhkan?",
+          "soal": "Sebagai contoh perhitungan, 10 L udara bersuhu 30 °C dipanaskan sampai 80 °C sambil mendorong air secara langsung ke tandon setinggi 2,0 m. Berapa liter air terangkat, berapa usaha yang dilakukan udara, dan berapa kalor yang dibutuhkan?",
           "langkah": [
-            "Tekanan di dalam tabung: $p = 101 + \\rho g h = 101 + \\dfrac{(1000)(9{,}8)(2{,}0)}{1000} \\approx 121$ kPa.",
+            "Tekanan udara selama mendorong air: $p = 101 + \\rho g h = 101 + \\dfrac{(1000)(9{,}8)(2{,}0)}{1000} \\approx 121$ kPa.",
             "Pada tekanan tetap, $\\dfrac{V_2}{T_2} = \\dfrac{V_1}{T_1}$, sehingga $V_2 = 10 \\times \\dfrac{353}{303} \\approx 11{,}65$ L dan $\\Delta V \\approx 1{,}65$ L. Air yang terangkat sekitar 1,65 L.",
             "Usaha oleh udara pada tekanan tetap sama dengan luas persegi panjang di bawah lintasan isobarik: $W = p\\,\\Delta V = 121 \\times 1{,}65 \\approx 200$ J, karena 1 kPa·L = 1 J.",
             "Perubahan energi dalam udara diatomik: $\\Delta U = \\tfrac{5}{2} nR\\Delta T = \\tfrac{5}{2} p\\,\\Delta V \\approx 499$ J.",
             "Hukum Pertama (Persamaan 2.2): $Q = \\Delta U + W \\approx 499 + 200 = 699$ J.",
             "Usaha untuk mengangkat air hanya $\\rho g h\\,\\Delta V = 19{,}6 \\times 1{,}65 \\approx 32$ J, sekitar 4,6% dari kalor yang diserap."
           ],
-          "catatan": "Sisa usaha oleh udara dipakai untuk mendorong udara luar. Kalor terbesar justru dipakai untuk menaikkan energi dalam udara, yang dilepas lagi saat tabung didinginkan."
+          "catatan": "Sisa usaha oleh udara dipakai untuk mendorong udara luar. Kalor terbesar justru dipakai untuk menaikkan energi dalam udara, yang dilepas lagi saat udara didinginkan. Contoh ini memakai udara yang mendorong air secara langsung; pompa rancanganmu boleh bekerja dengan cara lain, tetapi langkah perhitungannya serupa."
         },
         {
           "tipe": "isian",
@@ -882,19 +877,20 @@
           "tipe": "tugas-rancangan",
           "id": "rancangan-2",
           "judul": "Pompa air bertenaga udara panas untuk kebun",
-          "masalah": "Kelompok tani ingin mengisi tandon 200 liter setinggi 2 meter tanpa listrik, dengan panas dari tungku ranting. Rancanglah pompa air yang memakai tabung udara: udara di dalam tabung dipanaskan sehingga memuai dan mendorong air naik ke tandon melalui katup searah, lalu didinginkan kembali agar air sungai masuk lagi ke tabung. Tentukan ukuran tabung dan suhu pemanasan, lalu perkirakan jumlah pemanasan dan kalor yang dibutuhkan.",
+          "masalah": "Kelompok tani ingin mengisi tandon 200 liter setinggi 2 meter tanpa listrik, dengan panas dari tungku ranting. Rancanglah pompa air yang tenaganya berasal dari udara yang dipanaskan tungku lalu didinginkan kembali. Bentuk dan cara kerja pompanya bebas kamu tentukan bersama kelompokmu. Tentukan ukuran wadah udara dan suhu pemanasan, lalu perkirakan jumlah pemanasan dan kalor yang dibutuhkan untuk mengisi tandon.",
           "kriteria": [
             "Tandon 200 L setinggi 2 m dapat terisi",
-            "Volume tabung, suhu pemanasan, dan tekanan terukur berada dalam batasan kelompok tani",
-            "Volume air per pemanasan dihitung dengan persamaan gas ideal pada tekanan tetap",
+            "Volume wadah udara, suhu pemanasan, dan tekanan terukur berada dalam batasan kelompok tani",
+            "Proses yang dialami udara di dalam pompa digambarkan pada diagram p-V",
+            "Volume yang didorong per pemanasan dihitung dengan persamaan gas ideal sesuai proses yang dialami udara",
             "Usaha, perubahan energi dalam, dan kalor setiap pemanasan dihitung dengan Hukum Pertama",
             "Dijelaskan mengapa hanya sebagian kecil kalor menjadi usaha mengangkat air"
           ],
           "batasan": [
-            "Udara di dalam tabung berperilaku sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$)",
-            "Selama air didorong naik, tekanan udara di dalam tabung dianggap tetap, yaitu tekanan udara luar ditambah tekanan kolom air setinggi 2 m",
-            "Setiap pemanasan dimulai dari 30 °C, dan seluruh udara di dalam tabung bersuhu sama",
-            "Kalor yang terbuang untuk memanaskan dinding tabung dan yang bocor ke udara luar diabaikan pada perhitungan dasar"
+            "Udara di dalam pompa berperilaku sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$)",
+            "Tekanan udara selama mendorong air dihitung dari tekanan udara luar ditambah tekanan yang harus dilawan, misalnya kolom air setinggi 2 m",
+            "Setiap pemanasan dimulai dari 30 °C, dan seluruh udara di dalam wadah bersuhu sama",
+            "Kalor yang terbuang untuk memanaskan dinding wadah dan yang bocor ke udara luar diabaikan pada perhitungan dasar"
           ],
           "peranKelompok": [
             {
@@ -907,7 +903,7 @@
             },
             {
               "peran": "Penguji",
-              "tugas": "Menguji alternatif terpilih dengan tabel uji virtual dan memeriksanya terhadap kriteria"
+              "tugas": "Menghitung alternatif terpilih dengan tabel uji rancangan dan memeriksanya terhadap kriteria"
             },
             {
               "peran": "Penyaji",
@@ -919,19 +915,19 @@
               "id": "r2-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah kelompok tani dengan kata-kata kelompokmu. Sebutkan sistemnya, besaran yang berubah, dan besaran yang dianggap tetap selama air didorong naik. Hitung tekanan udara di dalam tabung selama air didorong naik, lalu periksa apakah sambungan masih kuat menahannya."
+              "instruksi": "Tuliskan masalah kelompok tani dengan kata-kata kelompokmu. Sebutkan sistemnya, besaran yang berubah, dan besaran yang dianggap tetap selama air didorong naik. Hitung tekanan yang harus dihasilkan udara agar air sampai ke tandon, lalu periksa apakah sambungan pipa masih kuat menahannya."
             },
             {
               "id": "r2-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa pompa yang menunjukkan tungku, tabung udara, pipa, dua katup searah, dan tandon. Gambarkan juga satu pemanasan sebagai lintasan pada diagram p-V. Isi tabel Alternatif rancangan di bawah dengan tiga pasangan volume tabung dan suhu pemanasan yang berbeda."
+              "instruksi": "Kumpulkan gagasan pompa sebanyak mungkin, lalu pilih tiga gagasan yang berbeda sebagai alternatif. Untuk setiap alternatif, buat sketsa berlabel yang menunjukkan tungku, wadah udara, jalan air dari sungai ke tandon, dan cara mencegah air mengalir balik. Gambarkan satu pemanasan sebagai lintasan pada diagram p-V. Isi tabel Alternatif rancangan di bawah."
             },
             {
               "id": "r2-3",
               "tahap": "analisis-kelayakan",
               "format": "teks-panjang",
-              "instruksi": "Pilih satu alternatif dan ujilah dengan Tabel uji virtual. Apakah semua batasan terpenuhi? Bandingkan jumlah pemanasan dan kalor total untuk mengisi tandon pada ketiga alternatif. Apa yang kamu temukan tentang kalor total? Putuskan alternatif mana yang paling layak dan berikan alasan."
+              "instruksi": "Pilih satu alternatif dan hitunglah dengan Tabel uji rancangan. Apakah semua batasan terpenuhi? Bandingkan jumlah pemanasan dan kalor total untuk mengisi tandon pada ketiga alternatif. Apa yang kamu temukan tentang kalor total? Putuskan alternatif mana yang paling layak dan berikan alasan."
             }
           ]
         },
@@ -954,9 +950,9 @@
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Pemanasan dimodelkan sebagai proses isobarik; volume air, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama secara tepat",
+                "4": "Proses yang dialami udara dimodelkan sesuai cara kerja pompa dan digambarkan pada diagram p-V; volume yang didorong, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama secara tepat",
                 "3": "Perhitungan benar, tetapi ada satu kesalahan konversi satuan",
-                "2": "Proses dikenali sebagai isobarik, tetapi perhitungan memakai suhu Celsius, tekanan terukur sebagai tekanan mutlak, atau Hukum Pertama dengan tanda keliru",
+                "2": "Proses tidak sesuai dengan cara kerja pompa, atau perhitungan memakai suhu Celsius, tekanan terukur sebagai tekanan mutlak, atau Hukum Pertama dengan tanda keliru",
                 "1": "Konsep dan perhitungan keliru"
               }
             },
@@ -966,8 +962,8 @@
                 "BK2"
               ],
               "deskriptor": {
-                "4": "Semua batasan terpenuhi, didukung hasil uji virtual, alternatif dibandingkan berdasarkan jumlah pemanasan dan kalor total, dan dijelaskan mengapa kalor total hampir tidak bergantung pada ukuran tabung",
-                "3": "Semua batasan terpenuhi dan didukung uji virtual, tetapi perbandingan alternatif belum lengkap",
+                "4": "Semua batasan terpenuhi, didukung hasil tabel uji rancangan, ketiga alternatif dibandingkan berdasarkan jumlah pemanasan dan kalor total, dan dijelaskan mengapa kalor total hampir tidak bergantung pada ukuran wadah udara",
+                "3": "Semua batasan terpenuhi dan didukung hasil tabel uji rancangan, tetapi perbandingan alternatif belum lengkap",
                 "2": "Ada batasan yang tidak diperiksa atau kelayakan tidak didukung hasil uji",
                 "1": "Rancangan melanggar batasan kelompok tani"
               }
@@ -991,11 +987,17 @@
           "tipe": "tabel-isian",
           "id": "data-2-pompa",
           "judul": "Alternatif rancangan",
-          "instruksi": "Isi volume tabung dan suhu pemanasan untuk tiga alternatif. Kolom lain dihitung otomatis untuk tekanan tetap 121 kPa (101 kPa ditambah tekanan kolom air 2 m) dan suhu awal 30 °C (303 K).",
+          "instruksi": "Tuliskan tiga gagasan pompa kelompokmu, lalu isi volume wadah udara, suhu pemanasan, dan tekanan mutlak udara selama memuai. Kolom lain dihitung otomatis untuk udara yang memuai pada tekanan tetap mulai dari 30 °C (303 K). Jika air didorong langsung ke tandon setinggi 2 m, tekanannya 121 kPa. Jika udara di pompamu tidak memuai pada tekanan tetap, hitunglah sendiri dengan diagram p-V.",
           "kolom": [
             {
+              "kunci": "gagasan",
+              "label": "Gagasan pompa",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
               "kunci": "V",
-              "label": "Volume tabung",
+              "label": "Volume wadah udara",
               "satuan": "L",
               "tipe": "angka"
             },
@@ -1003,6 +1005,12 @@
               "kunci": "tc",
               "label": "Suhu pemanasan",
               "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "p",
+              "label": "Tekanan mutlak udara selama memuai",
+              "satuan": "kPa",
               "tipe": "angka"
             },
             {
@@ -1014,7 +1022,7 @@
             },
             {
               "kunci": "dV",
-              "label": "Air terangkat per pemanasan (ΔV)",
+              "label": "Volume yang didorong per pemanasan (ΔV)",
               "satuan": "L",
               "tipe": "hitung",
               "hitung": "V*(TK/303-1)"
@@ -1031,14 +1039,14 @@
               "label": "Usaha oleh udara per pemanasan (pΔV)",
               "satuan": "J",
               "tipe": "hitung",
-              "hitung": "121*dV"
+              "hitung": "p*dV"
             },
             {
               "kunci": "Q",
               "label": "Kalor per pemanasan",
               "satuan": "J",
               "tipe": "hitung",
-              "hitung": "3.5*121*dV"
+              "hitung": "3.5*p*dV"
             },
             {
               "kunci": "Qtot",
@@ -1056,8 +1064,8 @@
         {
           "tipe": "tabel-isian",
           "id": "data-2-uji-pompa",
-          "judul": "Tabel uji virtual",
-          "instruksi": "Ketik volume tabung alternatif terpilih pada setiap baris. Setiap baris memakai tinggi tandon yang berbeda. Kolom Sisa kekuatan sambungan harus bernilai nol atau positif agar sambungan tidak bocor.",
+          "judul": "Tabel uji rancangan",
+          "instruksi": "Ketik volume wadah udara alternatif terpilih pada setiap baris. Setiap baris memakai tinggi tandon yang berbeda, dan perhitungannya untuk udara yang mendorong air secara langsung sampai 80 °C. Kolom Sisa kekuatan sambungan harus bernilai nol atau positif agar sambungan tidak bocor.",
           "kolom": [
             {
               "kunci": "h",
@@ -1067,7 +1075,7 @@
             },
             {
               "kunci": "V",
-              "label": "Volume tabung",
+              "label": "Volume wadah udara",
               "satuan": "L",
               "tipe": "angka"
             },
@@ -1489,7 +1497,7 @@
             {
               "id": "r2-4",
               "tahap": "menyajikan",
-              "instruksi": "Sajikan rancangan pompa kelompokmu: sketsa berlabel, diagram p-V satu pemanasan, satu baris perhitungan lengkap dari volume tabung sampai kalor per pemanasan, hasil tabel uji virtual, dan perbandingan kalor total ketiga alternatif.",
+              "instruksi": "Sajikan rancangan pompa kelompokmu: sketsa berlabel, diagram p-V satu pemanasan, satu perhitungan lengkap dari volume wadah udara sampai kalor per pemanasan, hasil tabel uji rancangan, dan perbandingan kalor total ketiga alternatif.",
               "format": "unggah-atau-teks"
             }
           ],
@@ -1526,8 +1534,8 @@
           "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
         ],
         "pertanyaanPemantik": [
-          "Mengapa kalor total untuk mengisi tandon hampir tidak bergantung pada ukuran tabung?",
-          "Ke mana perginya energi dalam udara saat tabung didinginkan?"
+          "Mengapa kalor total untuk mengisi tandon hampir tidak bergantung pada ukuran wadah udara?",
+          "Ke mana perginya energi dalam udara saat udara didinginkan?"
         ],
         "antisipasi": [
           "Murid menyimpulkan bahwa energi hilang. Tegaskan bahwa energi tidak hilang, tetapi berpindah ke air pendingin dan lingkungan sebagai kalor."
@@ -1558,7 +1566,7 @@
             {
               "id": "r2-5",
               "tahap": "memperbaiki",
-              "instruksi": "Perbaiki rancangan berdasarkan umpan balik kelompok lain. Misalnya, pertimbangkan kalor yang terbuang untuk memanaskan dinding tabung setiap kali pemanasan, atau kelompok tani yang ingin memindahkan tandon lebih tinggi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya.",
+              "instruksi": "Perbaiki rancangan berdasarkan umpan balik kelompok lain. Misalnya, pertimbangkan kalor yang terbuang untuk memanaskan dinding wadah udara setiap kali pemanasan, atau kelompok tani yang ingin memindahkan tandon lebih tinggi. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya.",
               "format": "teks-panjang"
             }
           ],
@@ -1571,7 +1579,7 @@
           "tipe": "isian",
           "id": "lkpd-2-13",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V, Hukum Pertama, dan ciri keempat proses termodinamika. Jelaskan proses yang dialami udara di dalam tabung pompa selama satu kali pemanasan dan pendinginan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V, Hukum Pertama, dan ciri keempat proses termodinamika. Jelaskan proses yang dialami udara di dalam pompa rancanganmu selama satu kali pemanasan dan pendinginan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
           "baris": 6,
           "wajibSumber": true,
           "minSumber": 2,
