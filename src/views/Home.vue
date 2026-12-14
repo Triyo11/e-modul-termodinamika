@@ -7,21 +7,21 @@ import { PhRocketLaunch, PhQuestion, PhInfo } from "@phosphor-icons/vue";
 // Posisi dalam persen terhadap wadah berukuran tetap (rasio 620 : 600), jadi susunannya sama di HP dan laptop.
 const menuUtama = [
   {
-    judul: "Start learning!",
+    judul: "Mulai belajar!",
     tujuan: "materi",
     ikon: PhRocketLaunch,
-    warna: "warna-pink",
+    warna: "warna-biru",
     bentuk: "menu-lingkaran",
   },
   {
-    judul: "Help",
+    judul: "Petunjuk",
     tujuan: "petunjuk-penggunaan",
     ikon: PhQuestion,
     warna: "warna-kuning",
     bentuk: "menu-kotak menu-help",
   },
   {
-    judul: "About",
+    judul: "Tentang",
     tujuan: "profil",
     ikon: PhInfo,
     warna: "warna-mint",
@@ -75,6 +75,7 @@ const menuUtama = [
    Retro: pita bayangan bulan sabit bertepi tegas di bawah muka tombol dan kilap putih datar.
    Saat ditekan, tombol bergeser menutup bayangannya dan pita pindah ke atas. */
 .warna-pink { --muka: #f9a8d4; --gelap: #e47db3; }
+.warna-biru { --muka: #93c5fd; --gelap: #5ea0e9; }
 .warna-kuning { --muka: #fde68a; --gelap: #e9c25a; }
 .warna-mint { --muka: #86efac; --gelap: #52cf83; }
 
