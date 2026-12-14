@@ -526,10 +526,10 @@
           "langkah": [
             "Perhatikan gambar di bawah. Sekat dipasang tegak dan tidak memindahkan air, sehingga setiap bagian berisi separuh air dengan kedalaman yang tetap 0,5 m.",
             "Volume dan jumlah air ikut terbagi dua, yaitu setiap bagian berisi 1.000 L air bermassa 1.000 kg.",
-            "Air di kedua bagian tidak dipanaskan atau didinginkan, sehingga suhunya tetap 28 °C. Tekanan air di dasar kolam hanya bergantung pada kedalaman ($p = \\rho g h$), bukan pada luas kolam, sehingga tetap sekitar 4,9 kPa.",
+            "Air di kedua bagian tidak dipanaskan atau didinginkan, sehingga suhunya tetap 28 °C. Kedalaman air di setiap bagian juga tidak berubah, sehingga tekanan air di dasar kolam tetap sama seperti sebelum disekat.",
             "Kesimpulannya variabel keadaan terbagi menjadi dua kelompok, yaitu **volume dan jumlah zat** yang ikut **berubah** ketika ukuran sistem berubah, serta **tekanan dan suhu** yang **tidak berubah**."
           ],
-          "catatan": "Sistem yang diamati adalah air kolam; ikan hanya bagian dari cerita. Ukuran kolam dan suhunya adalah angka rekaan. Tekanan di dasar kolam: $p = \\rho g h = (1000)(9{,}8)(0{,}5) \\approx 4{,}9$ kPa (tekanan hidrostatis, tanpa tekanan udara luar)."
+          "catatan": "Sistem yang diamati adalah air kolam; ikan hanya bagian dari cerita. Ukuran kolam dan suhunya adalah angka rekaan."
         },
         {
           "tipe": "gambar",
@@ -564,8 +564,8 @@
             ],
             [
               "Tekanan di dasar kolam (p)",
-              "4,9 kPa",
-              "4,9 kPa",
+              "p",
+              "p (sama)",
               "Tidak"
             ],
             [
