@@ -1252,7 +1252,7 @@
           "tipe": "teks",
           "variasi": "B",
           "subjudul": "Variasi B: turbin uap kaleng",
-          "isi": "Kaleng minuman berisi sedikit air (± 20 mL) diberi dua lubang kecil miring di sisi yang berlawanan, lalu digantung dengan benang di atas nyala api. Air mendidih menjadi uap; uap menyembur keluar dari kedua lubang dan mendorong kaleng berputar, seperti kincir dorong. Kipas kertas dipasang pada benang penggantung. Ini **mesin kalor terbuka**: zat kerjanya (uap) dibuang ke udara, dan udara itulah **reservoir dinginnya**."
+          "isi": "Kaleng minuman yang belum dibuka diberi dua lubang kecil miring di sisi yang berlawanan, dikosongkan lewat lubang itu, dibilas, lalu diisi sedikit air (± 10–20 mL). Kaleng digantung dengan benang di atas nyala pembakar. Air mendidih menjadi uap; uap menyembur keluar dari kedua lubang dan mendorong kaleng berputar, seperti kincir dorong. Kipas kertas dipasang pada benang penggantung. Ini **mesin kalor terbuka**: zat kerjanya (uap) dibuang ke udara, dan udara itulah **reservoir dinginnya**."
         },
         {
           "tipe": "rumus",
@@ -1292,23 +1292,23 @@
           ],
           "baris": [
             [
-              "Kaleng minuman kosong dengan tutup cincin",
+              "Kaleng minuman yang belum dibuka, cincin pembukanya masih ada",
               "1"
             ],
             [
-              "Paku kecil untuk membuat dua lubang miring",
+              "Paku payung untuk membuat dua lubang miring",
               "1"
             ],
             [
-              "Benang tahan panas atau kawat penggantung, statif",
+              "Benang, kili-kili pancing, dan statif",
               "1 set"
             ],
             [
-              "Lilin atau pembakar spiritus",
+              "Pembakar spiritus (lilin mungkin kurang panas)",
               "1–2"
             ],
             [
-              "Neraca, stopwatch, termometer",
+              "Neraca, stopwatch, termometer, penjepit",
               "1 set"
             ]
           ]
@@ -1318,7 +1318,7 @@
           "variasi": "B",
           "gaya": "hati-hati",
           "judul": "Keselamatan variasi B",
-          "isi": "Uap dan kaleng sangat panas. Pastikan kedua lubang tidak tersumbat sebelum dipanaskan, jangan biarkan air habis, dan jangan mengarahkan semburan uap ke orang."
+          "isi": "Uap dan kaleng sangat panas. Pastikan kedua lubang tidak tersumbat sebelum dipanaskan, jangan biarkan air habis, jangan mengarahkan semburan uap ke orang, dan pegang kaleng dengan penjepit."
         },
         {
           "tipe": "tugas-rancangan",
