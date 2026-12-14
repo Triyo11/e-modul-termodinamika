@@ -3,34 +3,22 @@ import { computed } from "vue";
 import { PhArrowSquareOut, PhMagnifyingGlass, PhPlus, PhTrash } from "@phosphor-icons/vue";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import { renderTeksCampuran } from "@/lib/mathText";
-import type { BlokPenelusuran, JenisDokumenPenelusuran } from "@/types/kegiatan";
+import type { BlokPenelusuran } from "@/types/kegiatan";
 
 const props = defineProps<{ blok: BlokPenelusuran; kegiatanId: string }>();
 
-type Sumber = { judul: string; url: string; pembuat: string; isi: string };
+type Sumber = { judul: string; url: string; pembuat: string; jenis: string; isi: string };
 type Isian = {
   masalah: string;
   kataKunci: string;
-  jenis: string[];
-  alasan: string;
   riwayat: { q: string; waktu: string }[];
   sumber: Sumber[];
 };
-const sumberKosong = (): Sumber => ({ judul: "", url: "", pembuat: "", isi: "" });
-
-const BAWAAN: JenisDokumenPenelusuran[] = [
-  { kode: "pdf", label: "Berkas PDF (laporan, buku, dokumen resmi)", operator: "filetype:pdf" },
-  { kode: "pemerintah", label: "Situs pemerintah Indonesia", operator: "site:go.id" },
-  { kode: "akademik", label: "Situs perguruan tinggi atau jurnal Indonesia", operator: "site:ac.id" },
-  { kode: "berita", label: "Berita", tbm: "nws" },
-];
-const pilihanJenis = computed(() => props.blok.jenisDokumen ?? BAWAAN);
+const sumberKosong = (): Sumber => ({ judul: "", url: "", pembuat: "", jenis: "", isi: "" });
 
 const isian = useJawabanTersimpan<Isian>(`${props.kegiatanId}:${props.blok.id}`, {
   masalah: "",
   kataKunci: "",
-  jenis: [],
-  alasan: "",
   riwayat: [],
   sumber: [sumberKosong()],
 });
@@ -40,10 +28,8 @@ const d = computed<Isian>(() => {
   return {
     masalah: v.masalah ?? "",
     kataKunci: v.kataKunci ?? "",
-    jenis: Array.isArray(v.jenis) ? v.jenis : [],
-    alasan: v.alasan ?? "",
     riwayat: Array.isArray(v.riwayat) ? v.riwayat : [],
-    sumber: Array.isArray(v.sumber) && v.sumber.length ? v.sumber : [sumberKosong()],
+    sumber: Array.isArray(v.sumber) && v.sumber.length ? v.sumber.map((x) => ({ ...sumberKosong(), ...x })) : [sumberKosong()],
   };
 });
 function ubah(perubahan: Partial<Isian>) {
@@ -61,16 +47,7 @@ function hapusSumber(i: number) {
   const sumber = d.value.sumber.filter((_, j) => j !== i);
   ubah({ sumber: sumber.length ? sumber : [sumberKosong()] });
 }
-function alihJenis(kode: string) {
-  const jenis = d.value.jenis.includes(kode) ? d.value.jenis.filter((k) => k !== kode) : [...d.value.jenis, kode];
-  ubah({ jenis });
-}
-
-const jenisTerpilih = computed(() => pilihanJenis.value.filter((j) => d.value.jenis.includes(j.kode)));
-const kueri = computed(() =>
-  [d.value.kataKunci.trim(), ...jenisTerpilih.value.map((j) => j.operator).filter(Boolean)].join(" ").trim(),
-);
-const tbm = computed(() => jenisTerpilih.value.find((j) => j.tbm)?.tbm);
+const kueri = computed(() => d.value.kataKunci.trim());
 const siapCari = computed(() => d.value.masalah.trim().length > 0 && d.value.kataKunci.trim().length > 0);
 
 function cari() {
@@ -78,9 +55,8 @@ function cari() {
   const url = new URL("https://www.google.com/search");
   url.searchParams.set("q", kueri.value);
   url.searchParams.set("hl", "id");
-  if (tbm.value) url.searchParams.set("tbm", tbm.value);
   window.open(url.toString(), "_blank", "noopener");
-  ubah({ riwayat: [...d.value.riwayat, { q: kueri.value + (tbm.value ? " [berita]" : ""), waktu: new Date().toISOString() }] });
+  ubah({ riwayat: [...d.value.riwayat, { q: kueri.value, waktu: new Date().toISOString() }] });
 }
 
 function jam(waktu: string) {
@@ -133,38 +109,8 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
       <p class="text-xs text-ink-500">Tanda kutip membuat Google mencari frasa itu persis, misalnya "kaleng aerosol".</p>
     </div>
 
-    <fieldset class="flex flex-col gap-1.5">
-      <legend class="mb-1.5 text-sm font-semibold text-ink-800">3. Jenis dokumen yang kamu cari</legend>
-      <div class="flex flex-wrap gap-2">
-        <button
-          v-for="j in pilihanJenis"
-          :key="j.kode"
-          type="button"
-          role="checkbox"
-          :aria-checked="d.jenis.includes(j.kode)"
-          class="rounded-lg tombol-retro tombol-retro-kecil px-3 py-1.5 text-sm"
-          :class="d.jenis.includes(j.kode) ? 'bg-pastel-biru text-teks-gelap' : 'tombol-retro-netral'"
-          @click="alihJenis(j.kode)"
-        >
-          {{ j.label }}
-        </button>
-      </div>
-      <p class="text-xs text-ink-500">Boleh memilih lebih dari satu, atau tidak memilih sama sekali untuk mencari semua jenis.</p>
-      <label :for="id('alasan')" class="mt-1 text-sm text-ink-700">Mengapa jenis dokumen itu yang paling tepat?</label>
-      <textarea
-        :id="id('alasan')"
-        :value="d.alasan"
-        rows="2"
-        class="w-full resize-y rounded-lg border border-ink-200 p-2.5 text-md text-ink-800 outline-none focus:border-accent"
-        @input="ubah({ alasan: ($event.target as HTMLTextAreaElement).value })"
-      ></textarea>
-    </fieldset>
 
-    <div class="flex flex-col gap-2 rounded-lg border border-dashed border-ink-300 bg-surface p-3">
-      <p class="text-sm font-semibold text-ink-800">4. Kueri yang akan dicari</p>
-      <code class="block break-words rounded-md bg-ink-100 px-2.5 py-2 font-mono text-sm text-ink-900">{{
-        kueri || "(tulis kata kunci dulu)"
-      }}</code>
+    <div class="-mt-2 flex flex-col gap-2">
       <div class="flex flex-wrap items-center gap-3">
         <button
           type="button"
@@ -186,13 +132,13 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
             <span class="text-xs text-ink-500"> · {{ jam(r.waktu) }}</span>
           </li>
         </ol>
-        <p class="mt-1 text-xs text-ink-500">Hasilnya kurang cocok? Ubah kata kunci atau jenis dokumen, lalu cari lagi.</p>
+        <p class="mt-1 text-xs text-ink-500">Hasilnya kurang cocok? Ubah kata kunci, lalu cari lagi.</p>
       </div>
     </div>
 
     <div class="flex flex-col gap-2">
       <p class="text-sm font-semibold text-ink-800">
-        5. Sumber yang kamu pilih
+        3. Sumber yang kamu pilih
         <span class="font-normal text-ink-500">(minimal {{ blok.minSumber ?? 1 }})</span>
       </p>
       <div v-for="(s, i) in d.sumber" :key="i" class="flex flex-col gap-2 rounded-lg border border-ink-100 p-3">
@@ -234,6 +180,16 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
           rel="noopener noreferrer"
           class="tautan-dalam self-start text-xs"
         >Buka sumber ini</a>
+        <label class="flex flex-col gap-1 text-xs text-ink-600">
+          Jenis dokumen ini dan alasan kamu memilihnya
+          <textarea
+            :value="s.jenis"
+            rows="2"
+            placeholder="Misalnya: dokumen resmi dari produsen, karena..."
+            class="resize-y rounded-lg border border-ink-200 p-2 text-sm text-ink-800 outline-none focus:border-accent"
+            @input="ubahSumber(i, 'jenis', ($event.target as HTMLTextAreaElement).value)"
+          ></textarea>
+        </label>
         <label class="flex flex-col gap-1 text-xs text-ink-600">
           Bagian yang menjawab pertanyaanmu
           <textarea

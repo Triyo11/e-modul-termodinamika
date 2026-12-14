@@ -357,20 +357,10 @@ export interface BlokPilihVariasi {
  */
 export type Blok = BlokDasar & { variasi?: string; versi?: string };
 
-/** Pilihan jenis dokumen pada blok penelusuran, beserta operator pencarian Google yang ditambahkan. */
-export interface JenisDokumenPenelusuran {
-  kode: string;
-  label: string;
-  /** Ditambahkan ke kueri, mis. "filetype:pdf" atau "site:go.id". */
-  operator?: string;
-  /** Mode hasil Google, mis. "nws" untuk berita. */
-  tbm?: string;
-}
-
 /**
- * Penelusuran mandiri: murid menulis pertanyaan penelusuran, kata kunci, dan jenis dokumen.
- * E-modul menyusun kueri Google, membuka hasilnya di tab baru, mencatat riwayat kueri,
- * lalu murid mencatat sumber yang dipilihnya.
+ * Penelusuran mandiri: murid menulis pertanyaan penelusuran dan kata kunci. E-modul membuka hasil Google
+ * di tab baru dan mencatat riwayat kueri, lalu murid mencatat sumber yang dipilihnya beserta jenis
+ * dokumen dan alasan memilihnya.
  */
 export interface BlokPenelusuran {
   tipe: "penelusuran";
@@ -378,8 +368,6 @@ export interface BlokPenelusuran {
   judul?: string;
   pengantar?: string;
   petunjuk?: string;
-  /** Bawaan: semua jenis, PDF, situs pemerintah, situs perguruan tinggi, berita. */
-  jenisDokumen?: JenisDokumenPenelusuran[];
   minSumber?: number;
   indikatorVariabel?: string[];
 }
