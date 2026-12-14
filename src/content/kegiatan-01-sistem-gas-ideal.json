@@ -156,6 +156,11 @@
       },
       "blok": [
         {
+          "tipe": "teks",
+          "isi": "Ribuan kaleng aerosol seperti kaleng semprot nyamuk, parfum badan, dan deodoran yang diimpor itu diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam selama dalam perjalanan.",
+          "subjudul": "Orientasi masalah"
+        },
+        {
           "tipe": "gambar",
           "src": "/media/kb1-kontainer-aerosol.jpeg",
           "alt": "Kontainer baja cokelat berisi tumpukan kaleng aerosol berdiri di bawah matahari. Bagian atas kontainer paling panas.",
@@ -165,8 +170,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Ribuan kaleng aerosol seperti kaleng semprot nyamuk, parfum badan, dan deodoran yang diimpor itu diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam selama dalam perjalanan.",
-          "subjudul": "Orientasi masalah"
+          "isi": "Padahal **kaleng aerosol tidak boleh terpapar suhu hingga di atas 45-50 °C**. Selama dalam perjalanan dengan suhu udara luar sekitar 25 °C dan terpapar sinar matahari terik, **udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C** (kontainer putih sekitar 38 °C). Kaleng aerosol yang terlalu panas bisa meledak karena tekanan udara di dalamnya meningkat.",
+          "subjudul": ""
         },
         {
           "tipe": "gambar",
@@ -175,11 +180,6 @@
           "rasio": "4/3",
           "caption": "Label peringatan pada kaleng aerosol berisi semprot nyamuk.",
           "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "teks",
-          "isi": "Padahal **kaleng aerosol tidak boleh terpapar suhu hingga di atas 45-50 °C**. Selama dalam perjalanan dengan suhu udara luar sekitar 25 °C dan terpapar sinar matahari terik, **udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C** (kontainer putih sekitar 38 °C). Kaleng aerosol yang terlalu panas bisa meledak karena tekanan udara di dalamnya meningkat.",
-          "subjudul": ""
         },
         {
           "tipe": "teks",
