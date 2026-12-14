@@ -108,7 +108,8 @@
     "Revisi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 1 menjadi 'Sistem Termodinamika dan Gas Ideal'. Layar baru di tahap penyelidikan: 'Suhu dan kesetimbangan termal' (dari KB 4 lama l2: simulasi energi termal, data-4-setimbang menjadi data-1-setimbang, lkpd-4-4 menjadi lkpd-1-17, ditambah lkpd-1-18 tentang alat peragaan) dan 'Sistem, lingkungan, dan sifat sistem' (dari KB 2 lama l2 dan l5: tabel jenis sistem, lkpd-2-5 menjadi lkpd-1-19, contoh membagi sistem, data-2-bagi menjadi data-1-bagi, lkpd-2-8/2-9 menjadi lkpd-1-21/1-22 tanpa butir energi dalam, ditambah lkpd-1-20 tentang sumbat dilonggarkan). TP baru 1.1 (Hukum Ke-Nol), 1.2 (jenis sistem), 1.3 (intensif/ekstensif); TP lama 1.1–1.4 menjadi 1.4–1.7. Kuis 12 soal: kuis-1-1..1-7, 1-9, 1-10 ditambah kuis-1-11 (dari kuis-4-5), 1-12 (dari 2-3), 1-13 (dari 2-4); kuis-1-8 dilepas. Semua tahap diberi subjudul dan istilah tebal; ilustrasi baru kb1-hukum-ke-nol dan kb1-jenis-sistem.",
     "14 Des 2026 (keputusan pengguna): rangkaian lampu (dua kawat, baterai, resistor, LED) dikeluarkan dari peragaan tahap pengenalan masalah agar tahap itu hanya memuat unsur S dan tidak memberikan solusi sebelum tahap perancangan. Gambar kb1-peragaan-alarm-suhu.svg diganti kb1-peragaan-botol-selang-u.svg (keadaan awal, tanpa lampu dan tanpa label naik/turun). Teks pengantar, lkpd-1-16, teks tantangan, dan panduan guru l1 disesuaikan; rangkaian lampu tetap ada di tahap masyarakat belajar (l5). Panduan guru l1 juga dikoreksi: video yang ditayangkan adalah berita kaleng pengharum ruangan di Bogor, bukan kaleng hairspray di mobil. Lanjutan 14 Des 2026 (pengguna): alat peragaan hanya untuk memperagakan hubungan tekanan, volume, dan suhu, bukan petunjuk rancangan; penyebutan lampu dihapus dari panduan guru l1, dan saran memperagakan prototipe berlampu di panduan guru l5 dihapus.",
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 1 dibuat terbuka agar murid bebas merancang. Tugas rancangan menjadi 'tanda peringatan suhu' yang bentuknya ditentukan kelompok, dengan syarat cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Dihapus: ilustrasi kb1-indikator-selang-u.svg, teks cara kerja indikator selang-U, Persamaan 1.5 (Δp = ρgΔh) dan 1.6 (Δh = 2x), baris air garam dan lengan selang-U di lembar spesifikasi, serta glosarium 'Indikator tekanan selang-U' dan 'Tabung acuan'. Persamaan 1.7–1.11 dinomori ulang menjadi 1.5–1.9. Tabel data-1-katup dan data-1-uji-katup diganti data-1-alternatif dan data-1-uji-rancangan (kolom tekanan untuk V tetap dan perbandingan volume untuk p tetap). Kriteria, batasan, langkah r1-1 s.d. r1-5, rubrik-1, contoh di l6, lkpd-1-14, lkpd-1-15, refleksi-1, lkpd-1-11, kuis-1-7, panduan guru l5–l7, dan rangkuman TP 1.6 disesuaikan. Teks TP 1.6 diubah menjadi 'merancang tanda peringatan suhu untuk muatan kaleng aerosol' (disetujui pengguna); dokumen tesis perlu disesuaikan.",
-    "14 Des 2026 (keputusan pengguna): tujuan perancangan solusi adalah pemahaman konsep, bukan kreativitas. Setiap KB memakai 3 variasi rancangan yang sudah ditentukan (cara kerja berbeda) untuk 3 kelompok penyaji, masing-masing dianalisis 2 kelompok penganalisis (9 kelompok per kelas). Luaran: rancangan, perhitungan, dan prototipe yang diuji. KB 1: A selang-U berkawat (isokhorik, Δp = ρgΔh, Δh = 2x; kawat 20,3–28,1 cm), B tetes cairan di selang mendatar (isobarik, ΔV = V₁(T₂/T₁ − 1) = A x; botol 50 mL, selang 4 mm: 17,2–23,9 cm), C katup berpemberat (isokhorik sampai ambang, Δp A = m g; lubang 3 mm: 3,2–4,4 g). Blok bertanda 'variasi' ditampilkan lewat blok pilih-variasi (variasi-1). Rubrik-1: rancangan bekerja (BK2), penjelasan konsep dan perhitungan (BK3), penggunaan sumber (LI4, LI5). Lembar penganalisis: lkpd-1-20 (hitung mandiri) dan lkpd-1-21 (analisis presentasi). Tugas menjaga kaleng tetap aman tetap ada."
+    "14 Des 2026 (keputusan pengguna): tujuan perancangan solusi adalah pemahaman konsep, bukan kreativitas. Setiap KB memakai 3 variasi rancangan yang sudah ditentukan (cara kerja berbeda) untuk 3 kelompok penyaji, masing-masing dianalisis 2 kelompok penganalisis (9 kelompok per kelas). Luaran: rancangan, perhitungan, dan prototipe yang diuji. KB 1: A selang-U berkawat (isokhorik, Δp = ρgΔh, Δh = 2x; kawat 20,3–28,1 cm), B tetes cairan di selang mendatar (isobarik, ΔV = V₁(T₂/T₁ − 1) = A x; botol 50 mL, selang 4 mm: 17,2–23,9 cm), C katup berpemberat (isokhorik sampai ambang, Δp A = m g; lubang 3 mm: 3,2–4,4 g). Blok bertanda 'variasi' ditampilkan lewat blok pilih-variasi (variasi-1). Rubrik-1: rancangan bekerja (BK2), penjelasan konsep dan perhitungan (BK3), penggunaan sumber (LI4, LI5). Lembar penganalisis: lkpd-1-20 (hitung mandiri) dan lkpd-1-21 (analisis presentasi). Tugas menjaga kaleng tetap aman tetap ada.",
+    "14 Des 2026 (permintaan pengguna): tugas LI2 di layar l3 dirombak karena tidak ada kebutuhan nyata untuk menelusuri. Kebutuhan kini lahir dari celah simulasi: wadah simulasi hanya berisi gas, sedangkan isi kaleng aerosol tidak tertulis di label. lkpd-1-12 = rencana penelusuran isi kaleng (dokumen LDK/SDS, kata kunci, Bagian 3 dan 2); tautan diganti dua LDK WD-40 berbahasa Indonesia (Aerosol: CO2 2–3%; Specialist Degreaser: LPG 20–30%; keduanya P410+P412 batas 50 °C); lkpd-1-23 (BK3, LI4) membandingkan komposisi dan menjembatani ke teks propelan dan tabel isobutana di l6. lkpd-1-6 dikode ulang BK3 saja. Tautan buku Fisika XI dan Wikipedia Hukum-hukum gas dipindah ke l6 setelah teks Hukum-hukum gas."
   ],
   "layar": [
     {
@@ -888,15 +889,20 @@
           "Mencontohkan cara memakai panel Jaga tetap pada simulasi partikel gas, lalu membagi kelompok untuk Percobaan A sampai D.",
           "Berkeliling memeriksa bahwa setiap kelompok hanya mengubah satu besaran dan menahan besaran lain tetap.",
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
-          "Meminta murid menentukan strategi penelusuran (kata kunci, jenis sumber, bagian yang dibaca) sebelum membuka tautan sumber ({lkpd-1-12})."
+          "Menunjukkan celah simulasi: wadah di simulasi hanya berisi gas, sedangkan isi kaleng aerosol belum diketahui. Tunjukkan label kaleng asli yang hanya menulis isi bertekanan.",
+          "Meminta murid merencanakan penelusuran isi kaleng (dokumen, kata kunci, bagian yang dibaca) sebelum membuka tautan ({lkpd-1-12}). Jawaban yang diharapkan: lembar data keselamatan (LDK/SDS) dari produsen, kata kunci nama produk ditambah lembar data keselamatan, Bagian 3 Komposisi dan Bagian 2 Identifikasi bahaya.",
+          "Meminta murid membandingkan komposisi dua kaleng ({lkpd-1-23}). WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C. Jawaban nomor (3) belum perlu dinilai benar atau salah; dibahas di tahap Pengolahan Data."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
-          "Kata kunci apa yang akan kamu ketik untuk memastikan hasil Percobaan C di buku?"
+          "Apakah wadah di simulasi sama dengan kaleng aerosol? Apa yang belum kamu ketahui tentang isi kaleng?",
+          "Siapa yang paling tahu isi sebuah produk, dan di dokumen apa ia menuliskannya?"
         ],
         "antisipasi": [
           "Tekanan di simulasi bersifat ilustratif. Tekankan bahwa yang dipakai adalah polanya, bukan angkanya.",
-          "Pada Percobaan B dan D suhu dapat ikut berubah. Minta murid mencatatnya, bukan menghapus datanya."
+          "Pada Percobaan B dan D suhu dapat ikut berubah. Minta murid mencatatnya, bukan menghapus datanya.",
+          "Murid hanya menulis kata kunci umum seperti isi kaleng aerosol. Tanyakan sumber mana yang wajib dibuat produsen, lalu arahkan ke lembar data keselamatan.",
+          "Murid bingung karena Bagian 9 WD-40 Aerosol mencantumkan tekanan uap 0,023 kPa. Jelaskan bahwa angka itu untuk cairan pelumasnya, bukan tekanan di dalam kaleng."
         ]
       },
       "blok": [
@@ -1064,16 +1070,21 @@
           "pertanyaan": "Bandingkan hasil Percobaan C dengan dugaan awal kamu tadi. Apakah data percobaan mendukung dugaan awalmu? Jelaskan baris data percobaan yang mana yang menjadi buktinya.",
           "baris": 4,
           "indikatorVariabel": [
-            "BK3",
-            "LI2"
+            "BK3"
           ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Apa isi kaleng aerosol?",
+          "kotakBaru": true,
+          "isi": "Hasil Percobaan C akan kamu pakai untuk kaleng aerosol. Tetapi wadah di simulasi hanya berisi gas. Label kaleng hanya menulis **isi bertekanan**, tanpa menyebut isinya. Sebelum memakai pola Percobaan C, kamu perlu tahu apa sebenarnya yang ada di dalam kaleng. Lihat kembali daftar informasi yang kamu butuhkan di awal kegiatan."
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-12",
           "format": "teks-panjang",
-          "pertanyaan": "Data simulasi kamu perlu dicocokkan dengan sumber tertulis. Sebelum membuka tautan di bawah, tentukan strategi penelusuran kamu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang akan kamu cari, dan jelaskan alasannya?",
-          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategi kamu bisa untuk menemukan sumber tersebut? Jika tidak, apa yang perlu diubah dari strategi tersebut?",
+          "pertanyaan": "Rencanakan cara mengetahui isi sebuah kaleng aerosol. (1) Dokumen apa yang secara resmi memuat isi dan bahaya suatu produk kimia? (2) Kata kunci apa yang akan kamu ketik di mesin pencari? (3) Bagian mana dari dokumen itu yang akan kamu baca?",
+          "petunjuk": "Pikirkan siapa yang paling tahu isi kaleng itu. Setelah membuka tautan di bawah, periksa apakah rencanamu tepat dan tuliskan apa yang perlu diubah.",
           "baris": 5,
           "indikatorVariabel": [
             "LI2"
@@ -1081,22 +1092,34 @@
         },
         {
           "tipe": "tautan-sumber",
-          "judul": "Sumber tertulis untuk penyelidikan ini",
+          "judul": "Lembar data keselamatan dua kaleng aerosol",
           "daftar": [
             {
-              "judul": "Fisika untuk SMA/MA Kelas XI",
-              "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (2022)",
-              "url": "https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
-              "kegunaan": "Buku teks resmi. Pilih Baca Online atau Unduh PDF, lalu buka Bab 7, subbab Hukum-Hukum tentang Gas, hlm. 177–181",
+              "judul": "Lembar Data Keselamatan WD-40 Aerosol",
+              "penerbit": "WD-40 Company (dibuat 13 April 2018)",
+              "url": "https://wd40.asia/app/uploads/2024/02/SDS_WD-40-Aerosol-Indonesia.pdf",
+              "kegunaan": "Bagian 2 memuat peringatan bahaya dan batas suhu, Bagian 3 memuat komposisi isi kaleng",
               "bahasa": "Indonesia"
             },
             {
-              "judul": "Hukum-hukum gas",
-              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 31 Oktober 2026)",
-              "url": "https://id.wikipedia.org/wiki/Hukum-hukum_gas",
-              "kegunaan": "Ringkasan Hukum Boyle, Charles, Gay-Lussac, Avogadro, dan hukum gas gabungan beserta persamaannya",
+              "judul": "Lembar Data Keselamatan WD-40 Specialist Automotive Machine & Engine Degreaser",
+              "penerbit": "WD-40 Company (dibuat 13 Oktober 2017)",
+              "url": "https://wd40.asia/app/uploads/2024/02/SDS_WD-40_Specialist_Automotive_Machine_Engine_Degreaser-Indonesia.pdf",
+              "kegunaan": "Bagian 2 memuat peringatan bahaya dan batas suhu, Bagian 3 memuat komposisi isi kaleng",
               "bahasa": "Indonesia"
             }
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-23",
+          "format": "teks-panjang",
+          "pertanyaan": "Bandingkan Bagian 3 (komposisi) kedua lembar data keselamatan. (1) Kaleng mana yang isinya mirip wadah di simulasi, yaitu berisi gas, dan kaleng mana yang berisi gas cair? (2) Batas suhu berapa yang tertulis di Bagian 2 kedua dokumen? (3) Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kedua kaleng? Berikan alasanmu.",
+          "petunjuk": "Gas cair ditulis sebagai liquefied petroleum gas atau LPG (propana, butana, isobutana). Jawaban nomor (3) akan kamu periksa lagi di tahap Pengolahan Data.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "BK3",
+            "LI4"
           ]
         }
       ]
@@ -2316,6 +2339,26 @@
           "subjudul": "Hukum-hukum gas"
         },
         {
+          "tipe": "tautan-sumber",
+          "judul": "Sumber tertulis tentang hukum-hukum gas",
+          "daftar": [
+            {
+              "judul": "Fisika untuk SMA/MA Kelas XI",
+              "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (2022)",
+              "url": "https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
+              "kegunaan": "Buku teks resmi. Pilih Baca Online atau Unduh PDF, lalu buka Bab 7, subbab Hukum-Hukum tentang Gas, hlm. 177–181",
+              "bahasa": "Indonesia"
+            },
+            {
+              "judul": "Hukum-hukum gas",
+              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 31 Oktober 2026)",
+              "url": "https://id.wikipedia.org/wiki/Hukum-hukum_gas",
+              "kegunaan": "Ringkasan Hukum Boyle, Charles, Gay-Lussac, Avogadro, dan hukum gas gabungan beserta persamaannya",
+              "bahasa": "Indonesia"
+            }
+          ]
+        },
+        {
           "tipe": "rumus",
           "nomor": "1.5",
           "tex": "p_1 V_1 = p_2 V_2",
@@ -2429,7 +2472,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kebanyakan kaleng aerosol memakai propelan gas cair seperti isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
+          "isi": "Lembar data keselamatan yang kamu baca menunjukkan bahwa tidak semua kaleng aerosol hanya berisi gas. Banyak kaleng memakai propelan gas cair seperti propana, butana, dan isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng seperti itu sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
           "subjudul": "Propelan di dalam kaleng aerosol"
         },
         {
@@ -3203,6 +3246,8 @@
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
     "Setiawan, M. F. (2023, 7 September). Polres Bogor menangani dampak ledakan tabung gas elpiji di Bogor. ANTARA Kalimantan Barat. https://kalbar.antaranews.com/berita/548472/polres-bogor-menangani-dampak-ledakan-tabung-gas-elpiji-di-bogor",
     "Transport Information Service, German Insurance Association. (t.t.). Climate. https://www.tis-gdv.de/?p=10745",
+    "WD-40 Company. (2017). Lembar data keselamatan WD-40 Specialist Automotive Machine & Engine Degreaser. https://wd40.asia/app/uploads/2024/02/SDS_WD-40_Specialist_Automotive_Machine_Engine_Degreaser-Indonesia.pdf",
+    "WD-40 Company. (2018). Lembar data keselamatan WD-40 Aerosol. https://wd40.asia/app/uploads/2024/02/SDS_WD-40-Aerosol-Indonesia.pdf",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ]
 }
