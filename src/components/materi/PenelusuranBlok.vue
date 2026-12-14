@@ -11,7 +11,6 @@ type Sumber = { judul: string; url: string; pembuat: string; jenis: string; isi:
 type Isian = {
   masalah: string;
   kataKunci: string;
-  riwayat: { q: string; waktu: string }[];
   sumber: Sumber[];
 };
 const sumberKosong = (): Sumber => ({ judul: "", url: "", pembuat: "", jenis: "", isi: "" });
@@ -19,7 +18,6 @@ const sumberKosong = (): Sumber => ({ judul: "", url: "", pembuat: "", jenis: ""
 const isian = useJawabanTersimpan<Isian>(`${props.kegiatanId}:${props.blok.id}`, {
   masalah: "",
   kataKunci: "",
-  riwayat: [],
   sumber: [sumberKosong()],
 });
 // Jaga bentuk data lama atau rusak.
@@ -28,7 +26,6 @@ const d = computed<Isian>(() => {
   return {
     masalah: v.masalah ?? "",
     kataKunci: v.kataKunci ?? "",
-    riwayat: Array.isArray(v.riwayat) ? v.riwayat : [],
     sumber: Array.isArray(v.sumber) && v.sumber.length ? v.sumber.map((x) => ({ ...sumberKosong(), ...x })) : [sumberKosong()],
   };
 });
@@ -56,13 +53,8 @@ function cari() {
   url.searchParams.set("q", kueri.value);
   url.searchParams.set("hl", "id");
   window.open(url.toString(), "_blank", "noopener");
-  ubah({ riwayat: [...d.value.riwayat, { q: kueri.value, waktu: new Date().toISOString() }] });
 }
 
-function jam(waktu: string) {
-  const t = new Date(waktu);
-  return isNaN(t.getTime()) ? "" : t.toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-}
 function urlAman(u: string) {
   try {
     const x = new URL(u.trim());
@@ -123,16 +115,6 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
         </button>
         <span v-if="!siapCari" class="text-xs text-ink-500">Isi pertanyaan dan kata kunci untuk mulai mencari.</span>
         <span v-else class="text-xs text-ink-500">Hasil terbuka di tab baru. Kembali ke tab ini untuk mencatat sumbermu.</span>
-      </div>
-      <div v-if="d.riwayat.length" class="mt-1">
-        <p class="text-xs font-semibold uppercase tracking-wide text-ink-500">Riwayat pencarianmu</p>
-        <ol class="mt-1 list-decimal pl-5 text-sm text-ink-700">
-          <li v-for="(r, i) in d.riwayat" :key="i">
-            <span class="font-mono">{{ r.q }}</span>
-            <span class="text-xs text-ink-500"> · {{ jam(r.waktu) }}</span>
-          </li>
-        </ol>
-        <p class="mt-1 text-xs text-ink-500">Hasilnya kurang cocok? Ubah kata kunci, lalu cari lagi.</p>
       </div>
     </div>
 

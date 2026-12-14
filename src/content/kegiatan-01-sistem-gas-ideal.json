@@ -892,7 +892,7 @@
           "Menunjukkan celah simulasi: wadah di simulasi hanya berisi gas, sedangkan isi kaleng aerosol belum diketahui. Tunjukkan label kaleng asli yang hanya menulis isi bertekanan.",
           "Meminta murid merencanakan penelusuran isi kaleng (dokumen, kata kunci, bagian yang dibaca) sebelum membuka tautan ({lkpd-1-12}). Jawaban yang diharapkan: lembar data keselamatan (LDK/SDS) dari produsen, kata kunci nama produk ditambah lembar data keselamatan, Bagian 3 Komposisi dan Bagian 2 Identifikasi bahaya.",
           "Meminta murid membandingkan komposisi dua kaleng ({lkpd-1-23}). WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C. Jawaban nomor (3) belum perlu dinilai benar atau salah; dibahas di tahap Pengolahan Data.",
-          "Versi 2 (?versi=2): tugas lkpd-1-12, tautan lembar data keselamatan, dan lkpd-1-23 diganti penelusuran mandiri ({telusur-1-1}) dan analisis sumber ({lkpd-1-24}). Murid menulis pertanyaan dan kata kunci; e-modul membuka Google di tab baru dan mencatat riwayat kueri. Untuk setiap sumber, murid menulis jenis dokumen dan alasan memilihnya. Periksa apakah murid sampai pada lembar data keselamatan produsen, dan minta murid yang hanya menemukan blog atau forum untuk mengubah strateginya."
+          "Versi 2 (?versi=2): tugas lkpd-1-12, tautan lembar data keselamatan, dan lkpd-1-23 diganti penelusuran mandiri ({telusur-1-1}) dan analisis sumber ({lkpd-1-24}). Murid menulis pertanyaan dan kata kunci; e-modul membuka hasil Google di tab baru. Untuk setiap sumber, murid menulis jenis dokumen dan alasan memilihnya. Periksa apakah murid sampai pada lembar data keselamatan produsen, dan minta murid yang hanya menemukan blog atau forum untuk mengubah strateginya."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
@@ -1132,7 +1132,7 @@
           "id": "telusur-1-1",
           "judul": "Telusuri sendiri isi kaleng aerosol",
           "pengantar": "Cari sendiri di internet apa isi sebuah kaleng aerosol. Tulis pertanyaanmu dan kata kuncinya, lalu catat sumber yang menurutmu paling dapat dipercaya beserta alasannya.",
-          "petunjuk": "Pikirkan siapa yang paling tahu isi kaleng itu dan dokumen apa yang wajib ia buat. Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi. Riwayat pencarianmu tersimpan.",
+          "petunjuk": "Pikirkan siapa yang paling tahu isi kaleng itu dan dokumen apa yang wajib ia buat. Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
           "minSumber": 1,
           "indikatorVariabel": [
             "LI2"
