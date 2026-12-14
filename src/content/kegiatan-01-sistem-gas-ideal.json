@@ -110,7 +110,7 @@
   "layar": [
     {
       "id": "l1",
-      "judul": "Yuk kenali dulu permasalahannya",
+      "judul": "",
       "tahap": "konstruktivisme",
       "stem": [
         "S"
@@ -154,21 +154,34 @@
       "blok": [
         {
           "tipe": "gambar",
-          "src": "/media/kb1-kontainer-aerosol.svg",
-          "alt": "Kontainer baja cokelat berisi tumpukan kaleng aerosol berdiri di bawah matahari. Bagian atas kontainer paling panas. Label kaleng: lindungi dari sinar matahari, jangan terpapar suhu di atas 50 °C.",
+          "src": "/media/kb1-kontainer-aerosol.jpeg",
+          "alt": "Kontainer baja cokelat berisi tumpukan kaleng aerosol berdiri di bawah matahari. Bagian atas kontainer paling panas.",
           "rasio": "4/3",
           "caption": "Ilustrasi kontainer berisi kaleng aerosol yang menunggu di pelabuhan di bawah terik matahari.",
           "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "teks",
-          "isi": "Ribuan kaleng aerosol seperti kaleng semprot nyamuk, parfum badan, dan deodoran yang diimpor itu diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam selama dalam perjalanan. Padahal **kaleng aerosol tidak boleh terpapar suhu hingga di atas 45-50 °C**. Selama dalam perjalanan dengan suhu udara luar sekitar 25 °C dan terpapar sinar matahari terik, **udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C** (kontainer putih sekitar 38 °C). Kaleng aerosol yang terlalu panas bisa meledak karena tekanan udara di dalamnya meningkat.",
-          "subjudul": "Bayangkan hal ini"
+          "isi": "Ribuan kaleng aerosol seperti kaleng semprot nyamuk, parfum badan, dan deodoran yang diimpor itu diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam selama dalam perjalanan.",
+          "subjudul": "Orientasi masalah"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-label-aerosol.jpeg",
+          "alt": "Kaleng aerosol berisi semprot nyamuk. Label peringatan: jangan disemprotkan ke api atau benda panas, jangan dibakar, jangan ditusuk atau dibuka paksa, jangan disimpan di suhu di atas 50 °C.",
+          "rasio": "4/3",
+          "caption": "Label peringatan pada kaleng aerosol berisi semprot nyamuk.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Padahal **kaleng aerosol tidak boleh terpapar suhu hingga di atas 45-50 °C**. Selama dalam perjalanan dengan suhu udara luar sekitar 25 °C dan terpapar sinar matahari terik, **udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C** (kontainer putih sekitar 38 °C). Kaleng aerosol yang terlalu panas bisa meledak karena tekanan udara di dalamnya meningkat.",
+          "subjudul": ""
         },
         {
           "tipe": "teks",
           "isi": "Pada September 2023, penghuni rumah di Bogor, Jawa Barat, menyemprotkan pengharum ruangan di dapur dan **meletakkan kalengnya di samping kompor**. Lalu dia menyalakan kompor untuk merebus air. Sekitar lima menit kemudian terjadi ledakan. **Panas dari kompor menaikkan suhu gas di dalam kaleng pengharum ruangan. Akibatnya, tekanan udara di dalam kaleng juga ikut naik**. Kondisi tersebut bisa membuat kaleng meledak karena tekanan gas di dalamnya tinggi.",
-          "subjudul": "Simak berita ini"
+          "subjudul": "Simak peristiwa nyata"
         },
         {
           "tipe": "video",
@@ -182,8 +195,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Botol kaca kering hanya berisi udara disumbat rapat lalu disambungkan dengan selang ke selang-U berisi air garam. Botol lalu diberi **tiga perlakuan: digenggam, direndam di air panas, dan ketika sumbatnya kemudian dilonggarkan**. Amati air garam dan lampu di setiap perlakuan.",
-          "subjudul": "Perhatikan alat peragaan"
+          "isi": "Perhatikan alat peragaan sederhana di samping. Botol kaca kering hanya berisi udara disumbat rapat lalu disambungkan dengan selang ke selang-U berisi air garam. Botol lalu diberi **tiga perlakuan: digenggam, direndam di air panas, dan ketika sumbatnya kemudian dilonggarkan**. Amati air garam dan lampu di setiap perlakuan.",
+          "subjudul": "Amati fenomena"
         },
         {
           "tipe": "gambar",
@@ -206,7 +219,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kembali pada kasus ribuan kaleng aerosol di dalam kontainer. Dengan mengadaptasi prinsip kerja pada alat peragaan, kelompokmu harus **merancang dua hal: indikator lampu yang menyala sebelum suhu muatan mencapai 50 °C** dan **cara menjaga agar tekanan udara dalam kaleng tetap jauh dari batas amannya**. Perlu diingat bahwa kontainer tidak kedap udara dan muatannya memanas secara perlahan.",
+          "isi": "Kembali pada kasus tumpukan kaleng aerosol di dalam kontainer. Dengan mengadaptasi prinsip kerja pada alat peragaan, kelompokmu harus **merancang dua hal: indikator lampu yang menyala sebelum suhu muatan mencapai 50 °C** dan **cara menjaga agar tekanan udara dalam kaleng tetap jauh dari batas amannya**. Perlu diingat bahwa kontainer tidak kedap udara dan muatannya memanas secara perlahan.",
           "subjudul": "Tantangan untuk kelompokmu"
         },
         {

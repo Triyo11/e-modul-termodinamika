@@ -13,7 +13,7 @@ const rasioStyle = {
 <template>
   <figure class="flex flex-col gap-2">
     <div class="bingkai-media overflow-hidden max-h-80 lg:max-h-96 w-full rounded-xl" :class="{ 'mx-auto': blok.lebarMaks }" :style="rasioStyle">
-      <img v-if="blok.src" :src="blok.src" :alt="blok.alt" class="h-full w-full object-contain" loading="lazy" />
+      <img v-if="blok.src" :src="blok.src" :alt="blok.alt" class="h-full w-full object-cover" loading="lazy" />
       <MediaKosong v-else jenis="gambar" :alt="blok.alt" />
     </div>
     <figcaption v-if="blok.caption" class="keterangan-media text-sm text-ink-600">
