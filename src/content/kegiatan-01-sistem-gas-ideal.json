@@ -264,7 +264,7 @@
     },
     {
       "id": "l2-setimbang",
-      "judul": "",
+      "judul": "Suhu dan kesetimbangan termal",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -367,7 +367,7 @@
             "minBaris": 2,
             "samaKolom": ["Tbesi", "Tbata"],
             "toleransi": 1,
-            "pesan": "Bagian ini terbuka setelah kamu menjalankan simulasi suhu dan kesetimbangan termal, lalu mencatat di tabel pengamatan sampai suhu besi dan suhu bata sama."
+            "pesan": "Bagian ini terbuka setelah kamu menjalankan simulasi dan mengisi tabel pengamatannya."
           },
           "isi": "**Kesetimbangan termal** adalah kondisi dimana **tidak ada pertukaran energi** kalor yang terjadi. Hal itu terjadi ketika **temperatur dua benda atau lebih yang berinteraksi sudah sama**. Kesetimbangan termal menjadi dasar untuk membandingkan suhu pada dua benda atau lebih. Aturannya dirumuskan dalam **Hukum Ke-Nol Termodinamika**."
         },
@@ -450,7 +450,7 @@
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb1-jenis-sistem.svg",
+          "src": "/media/kb1-jenis-sistem.jpeg",
           "alt": "Tiga jenis sistem. Sistem terbuka: uap keluar dan kalor masuk. Sistem tertutup: zat tidak keluar tetapi kalor masuk. Sistem terisolasi: zat tidak keluar dan kalor tidak masuk.",
           "rasio": "480/278",
           "caption": "Sistem terbuka, sistem tertutup, dan sistem terisolasi dibedakan menurut apa yang dapat melewati batasnya.",
@@ -464,7 +464,6 @@
         {
           "tipe": "tabel",
           "judul": "Jenis-jenis sistem termodinamika",
-          "mobile": "kartu",
           "kolom": [
             "Jenis sistem",
             "Pertukaran massa",
