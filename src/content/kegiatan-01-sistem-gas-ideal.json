@@ -158,7 +158,7 @@
         {
           "tipe": "teks",
           "isi": "Ribuan kaleng aerosol seperti kaleng semprot nyamuk, parfum badan, dan deodoran yang diimpor itu diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam selama dalam perjalanan.",
-          "subjudul": "Orientasi masalah"
+          "subjudul": "Memahami masalah"
         },
         {
           "tipe": "gambar",
@@ -184,7 +184,7 @@
         {
           "tipe": "teks",
           "isi": "Pada September 2023, penghuni rumah di Bogor, Jawa Barat, menyemprotkan pengharum ruangan di dapur dan **meletakkan kalengnya di samping kompor**. Lalu dia menyalakan kompor untuk merebus air. Sekitar lima menit kemudian terjadi ledakan. **Panas dari kompor menaikkan suhu gas di dalam kaleng pengharum ruangan. Akibatnya, tekanan udara di dalam kaleng juga ikut naik**. Kondisi tersebut bisa membuat kaleng meledak karena tekanan gas di dalamnya tinggi.",
-          "subjudul": "Simak peristiwa nyata"
+          "subjudul": "Menyimak peristiwa nyata"
         },
         {
           "tipe": "video",
@@ -199,7 +199,7 @@
         {
           "tipe": "teks",
           "isi": "Perhatikan alat peragaan sederhana di samping. Botol kaca kering hanya berisi udara disumbat rapat lalu disambungkan dengan selang ke selang-U berisi air garam. Botol lalu diberi **tiga perlakuan: digenggam, direndam di air panas, dan ketika sumbatnya kemudian dilonggarkan**. Amati permukaan air garam di kedua lengan selang-U pada setiap perlakuan.",
-          "subjudul": "Amati fenomena"
+          "subjudul": "Mengamati fenomena"
         },
         {
           "tipe": "gambar",
@@ -264,7 +264,7 @@
     },
     {
       "id": "l2-setimbang",
-      "judul": "Suhu dan kesetimbangan termal",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -295,6 +295,14 @@
         ]
       },
       "blok": [
+        {
+          "tipe": "gambar",
+          "src": "/media/kb2-segelas-esteh.jpeg",
+          "alt": "Segelas es teh di warung makan yang menunjukkan reaksi ketika dua benda memiliki suhu yang berbeda.",
+          "rasio": "4/3",
+          "caption": "Ilustrasi segelas es teh di warung makan.",
+          "sumber": "ilustrasi penulis"
+        },
         {
           "tipe": "teks",
           "subjudul": "Suhu dan termometer",
