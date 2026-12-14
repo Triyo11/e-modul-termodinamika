@@ -575,12 +575,13 @@
         },
         {
           "tipe": "teks",
-          "isi": "Ujilah pola ini dengan simulasi **sistem, lingkungan, dan sifat sistem** yang ada di bawah ke arah sebaliknya, yaitu perbesar sistem menjadi dua kali, lalu amati variabel apa saja yang ikut berubah."
+          "isi": "Tekan tombol **'Buka simulasi'** untuk menguji pola tabel di atas dengan arah sebaliknya, yaitu perbesar sistem menjadi dua kali, lalu amati variabel apa saja yang ikut berubah."
         },
         {
           "tipe": "simulasi",
           "widget": "partikel-gas",
           "judul": "Sistem, lingkungan, dan sifat sistem",
+          "sematkan": true,
           "instruksi": [
             "Pilih Suhu pada panel Jaga tetap.",
             "Atur jumlah partikel menjadi 50 dan lebar wadah menjadi 6,0 m. Tunggu jarum tekanan stabil, lalu catat jumlah partikel, lebar wadah, dan tekanan.",
