@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Peragaan burung minum</title>
+<desc id="d">Mainan burung minum dari kaca berdiri tegak pada penyangganya. Bola bawah (perut) berisi cairan berwarna, tabung kaca menghubungkannya ke bola atas (kepala) yang berlapis kain dan berparuh. Di depan paruh ada gelas berisi air. Di samping ada lampu meja untuk bagian peragaan berikutnya.</desc>
+<rect width="480" height="340" fill="#161616"/>
+<line x1="10" y1="300" x2="470" y2="300" stroke="#BDB8AF" stroke-width="3"/>
+<!-- penyangga -->
+<path d="M170,300 L200,180 L230,300" fill="none" stroke="#BDB8AF" stroke-width="4"/>
+<rect x="155" y="292" width="90" height="8" rx="3" fill="#5E5E5E"/>
+<circle cx="200" cy="180" r="5" fill="#BDB8AF"/>
+<!-- tabung -->
+<line x1="200" y1="236" x2="200" y2="98" stroke="#FFF8EC" stroke-width="6"/>
+<line x1="200" y1="236" x2="200" y2="165" stroke="#F9A8D4" stroke-width="3"/>
+<!-- perut -->
+<circle cx="200" cy="250" r="32" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/>
+<path d="M170,260 a32,32 0 0 0 60,0 z" fill="#F9A8D4" opacity=".85"/>
+<!-- kepala -->
+<circle cx="200" cy="80" r="24" fill="#86EFAC" opacity=".4" stroke="#FFF8EC" stroke-width="2.5"/>
+<path d="M222,76 L262,88 L222,90 z" fill="#FDBA8C"/>
+<rect x="178" y="48" width="44" height="9" rx="2" fill="#5E5E5E"/>
+<rect x="187" y="24" width="26" height="25" rx="2" fill="#5E5E5E"/>
+<!-- label kiri -->
+<g fill="#FFF8EC" font-size="14">
+<text x="20" y="72">kepala berlapis</text><text x="20" y="90">kain (dibasahi)</text>
+<text x="20" y="160">tabung kaca</text><text x="20" y="178">berisi cairan</text>
+<text x="20" y="246">perut</text><text x="20" y="264">(bola bawah)</text>
+</g>
+<g stroke="#BDB8AF" stroke-width="1.2" stroke-dasharray="3 3">
+<line x1="125" y1="80" x2="174" y2="80"/><line x1="112" y1="168" x2="194" y2="168"/><line x1="112" y1="252" x2="166" y2="252"/>
+</g>
+<!-- gelas -->
+<path d="M262,190 v100 a8,8 0 0 0 8,8 h56 a8,8 0 0 0 8,-8 v-100" fill="none" stroke="#FFF8EC" stroke-width="2.5"/>
+<rect x="265" y="214" width="66" height="81" rx="5" fill="#93C5FD" opacity=".35"/>
+<text x="298" y="324" fill="#FFF8EC" font-size="14" text-anchor="middle">gelas air</text>
+<!-- lampu -->
+<rect x="380" y="290" width="70" height="10" rx="3" fill="#5E5E5E"/>
+<line x1="415" y1="290" x2="415" y2="190" stroke="#5E5E5E" stroke-width="5"/>
+<line x1="415" y1="190" x2="385" y2="160" stroke="#5E5E5E" stroke-width="5"/>
+<path d="M358,150 l40,-10 l10,30 l-40,10 z" fill="#FDE68A" stroke="#FFF8EC" stroke-width="1.5"/>
+<text x="415" y="324" fill="#FFF8EC" font-size="14" text-anchor="middle">lampu meja</text>
+</svg>
