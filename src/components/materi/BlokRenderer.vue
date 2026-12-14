@@ -25,6 +25,7 @@ import DiagramPVBlok from "./DiagramPVBlok.vue";
 import WidgetCarnotBlok from "./WidgetCarnotBlok.vue";
 import KotakSimulasi from "./KotakSimulasi.vue";
 import PilihVariasiBlok from "./PilihVariasiBlok.vue";
+import PenelusuranBlok from "./PenelusuranBlok.vue";
 import type { Blok } from "@/types/kegiatan";
 
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
@@ -68,6 +69,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPena
       :blok="blok"
       :kegiatan-id="kegiatanId"
     />
+    <PenelusuranBlok v-else-if="blok.tipe === 'penelusuran'" :blok="blok" :kegiatan-id="kegiatanId" />
     <GrafikDataBlok v-else-if="blok.tipe === 'grafik-data'" :blok="blok" :kegiatan-id="kegiatanId" />
     <RefleksiBlok v-else-if="blok.tipe === 'refleksi'" :blok="blok" :kegiatan-id="kegiatanId" />
     <RubrikBlok v-else-if="blok.tipe === 'rubrik'" :blok="blok" />

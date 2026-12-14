@@ -9,6 +9,7 @@ import { idDiPanel } from "@/lib/panelSimulasi";
 import type { Blok, Layar } from "@/types/kegiatan";
 import { warnaTahap } from "@/lib/tahap.ts";
 import { useVariasiTerpilih } from "@/lib/variasi";
+import { tampilDiVersi, useVersi } from "@/lib/versi";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import { sumberSyarat, syaratTerpenuhi } from "@/lib/kunciBagian";
 import { PhLockSimple } from "@phosphor-icons/vue";
@@ -21,6 +22,7 @@ const props = defineProps<{
 const kegiatan = inject(kegiatanKey, null);
 // Blok bertanda variasi hanya tampil jika variasinya sedang dipilih (lihat PilihVariasiBlok).
 const variasi = useVariasiTerpilih(props.kegiatanId);
+const versi = useVersi();
 const nomorWorksheet = inject(nomorWorksheetKey, null);
 
 // Panduan guru boleh merujuk blok dengan {id}, mis. "{lkpd-1-12}" atau "{r1-4}".
@@ -68,7 +70,9 @@ const modeGuru = computed(() => route.query.guru !== undefined);
 // Blok teks atau tautan sumber dengan "kunci" dan semua blok setelahnya baru tampil setelah syaratnya
 // terpenuhi (mis. tabel pengamatan simulasi atau jawaban isian sudah terisi). Mode guru (?guru=1) selalu membuka.
 const indeksKunci = computed(() =>
-  props.layar.blok.findIndex((b) => (b.tipe === "teks" || b.tipe === "tautan-sumber") && !!b.kunci),
+  props.layar.blok.findIndex(
+    (b) => (b.tipe === "teks" || b.tipe === "tautan-sumber") && !!b.kunci && tampilDiVersi(b, versi.value),
+  ),
 );
 const blokKunci = computed(() => {
   const b = props.layar.blok[indeksKunci.value];
@@ -103,6 +107,7 @@ const kelompok = computed<Kelompok[]>(() => {
     if (terkunci.value && ib >= indeksKunci.value) break;
     if ("id" in b && typeof b.id === "string" && diPanel.has(b.id)) continue;
     if (b.variasi && b.variasi !== variasi.value) continue;
+    if (!tampilDiVersi(b, versi.value)) continue;
     const akhir = hasil[hasil.length - 1];
     // Simulasi yang disematkan masuk ke kotak paragraf sebelumnya, lalu kotak itu ditutup.
     if (b.tipe === "simulasi" && b.sematkan && akhir?.pembahasan && !akhir.rangkumanSetelah && !akhir.tutup) {
@@ -180,7 +185,7 @@ const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?
       </template>
     </details>
 
-    <template v-for="(k, i) in kelompok" :key="`${layar.id}-${i}-${variasi}`">
+    <template v-for="(k, i) in kelompok" :key="`${layar.id}-${i}-${variasi}-${versi}`">
       <div v-if="k.pembahasan" class="kotak-pembahasan flex flex-col gap-6">
         <template v-for="(r, j) in susunBaris(k.blok)" :key="j">
           <div v-if="'pasangan' in r" class="grid items-center gap-5 lg:grid-cols-2 lg:gap-8">

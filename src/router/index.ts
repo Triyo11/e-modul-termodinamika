@@ -78,4 +78,11 @@ const router = createRouter({
   },
 });
 
+// Versi e-modul (?versi=2) dibawa ke halaman berikutnya, supaya tidak hilang saat murid berpindah halaman.
+router.beforeEach((to, from) => {
+  if (from.query.versi !== undefined && to.query.versi === undefined) {
+    return { ...to, query: { ...to.query, versi: from.query.versi } };
+  }
+});
+
 export default router;

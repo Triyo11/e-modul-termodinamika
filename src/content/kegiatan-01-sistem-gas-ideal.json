@@ -891,7 +891,8 @@
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
           "Menunjukkan celah simulasi: wadah di simulasi hanya berisi gas, sedangkan isi kaleng aerosol belum diketahui. Tunjukkan label kaleng asli yang hanya menulis isi bertekanan.",
           "Meminta murid merencanakan penelusuran isi kaleng (dokumen, kata kunci, bagian yang dibaca) sebelum membuka tautan ({lkpd-1-12}). Jawaban yang diharapkan: lembar data keselamatan (LDK/SDS) dari produsen, kata kunci nama produk ditambah lembar data keselamatan, Bagian 3 Komposisi dan Bagian 2 Identifikasi bahaya.",
-          "Meminta murid membandingkan komposisi dua kaleng ({lkpd-1-23}). WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C. Jawaban nomor (3) belum perlu dinilai benar atau salah; dibahas di tahap Pengolahan Data."
+          "Meminta murid membandingkan komposisi dua kaleng ({lkpd-1-23}). WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C. Jawaban nomor (3) belum perlu dinilai benar atau salah; dibahas di tahap Pengolahan Data.",
+          "Versi 2 (?versi=2): tugas lkpd-1-12, tautan lembar data keselamatan, dan lkpd-1-23 diganti penelusuran mandiri ({telusur-1-1}) dan analisis sumber ({lkpd-1-24}). Murid menulis pertanyaan, kata kunci, dan jenis dokumen; e-modul menyusun kueri, membuka Google di tab baru, dan mencatat riwayat kueri. Periksa apakah murid sampai pada lembar data keselamatan produsen, dan minta murid yang hanya menemukan blog atau forum untuk mengubah strateginya."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
@@ -1088,7 +1089,8 @@
           "baris": 5,
           "indikatorVariabel": [
             "LI2"
-          ]
+          ],
+          "versi": "1"
         },
         {
           "tipe": "tautan-sumber",
@@ -1108,7 +1110,8 @@
               "kegunaan": "Bagian 2 memuat peringatan bahaya dan batas suhu, Bagian 3 memuat komposisi isi kaleng",
               "bahasa": "Indonesia"
             }
-          ]
+          ],
+          "versi": "1"
         },
         {
           "tipe": "isian",
@@ -1116,6 +1119,32 @@
           "format": "teks-panjang",
           "pertanyaan": "Bandingkan Bagian 3 (komposisi) kedua lembar data keselamatan. (1) Kaleng mana yang isinya mirip wadah di simulasi, yaitu berisi gas, dan kaleng mana yang berisi gas cair? (2) Batas suhu berapa yang tertulis di Bagian 2 kedua dokumen? (3) Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kedua kaleng? Berikan alasanmu.",
           "petunjuk": "Gas cair ditulis sebagai liquefied petroleum gas atau LPG (propana, butana, isobutana). Jawaban nomor (3) akan kamu periksa lagi di tahap Pengolahan Data.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "BK3",
+            "LI4"
+          ],
+          "versi": "1"
+        },
+        {
+          "tipe": "penelusuran",
+          "versi": "2",
+          "id": "telusur-1-1",
+          "judul": "Telusuri sendiri isi kaleng aerosol",
+          "pengantar": "Cari sendiri di internet apa isi sebuah kaleng aerosol. Mulailah dari pertanyaanmu, pilih kata kunci dan jenis dokumen, lalu catat sumber yang menurutmu paling dapat dipercaya.",
+          "petunjuk": "Pikirkan siapa yang paling tahu isi kaleng itu dan dokumen apa yang wajib ia buat. Jika hasil pertama kurang cocok, ubah kata kunci atau jenis dokumen lalu cari lagi. Riwayat pencarianmu tersimpan.",
+          "minSumber": 1,
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "versi": "2",
+          "id": "lkpd-1-24",
+          "format": "teks-panjang",
+          "pertanyaan": "Berdasarkan sumber yang kamu temukan: (1) Apa saja isi kaleng aerosol itu? Apakah isinya hanya gas seperti wadah di simulasi, atau ada gas cair? (2) Batas suhu berapa yang tertulis di sumbermu? (3) Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kaleng itu? Berikan alasanmu.",
+          "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban. Jawaban nomor (3) akan kamu periksa lagi di tahap Pengolahan Data.",
           "baris": 6,
           "indikatorVariabel": [
             "BK3",
@@ -2468,7 +2497,14 @@
         {
           "tipe": "teks",
           "isi": "Lembar data keselamatan yang kamu baca menunjukkan bahwa tidak semua kaleng aerosol hanya berisi gas. Banyak kaleng memakai propelan gas cair seperti propana, butana, dan isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng seperti itu sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
-          "subjudul": "Propelan di dalam kaleng aerosol"
+          "subjudul": "Propelan di dalam kaleng aerosol",
+          "versi": "1"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Sumber yang kamu temukan saat menelusuri isi kaleng menunjukkan bahwa tidak semua kaleng aerosol hanya berisi gas. Banyak kaleng memakai propelan gas cair seperti propana, butana, dan isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng seperti itu sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
+          "subjudul": "Propelan di dalam kaleng aerosol",
+          "versi": "2"
         },
         {
           "tipe": "tabel",

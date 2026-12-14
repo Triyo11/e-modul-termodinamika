@@ -349,7 +349,40 @@ export interface BlokPilihVariasi {
 }
 
 /** Field bersama: blok bertanda variasi (mis. "A") hanya tampil jika variasi itu dipilih di blok pilih-variasi. */
-export type Blok = BlokDasar & { variasi?: string };
+/**
+ * Field bersama:
+ * - variasi (mis. "A"): blok hanya tampil jika variasi itu dipilih di blok pilih-variasi.
+ * - versi (mis. "2"): blok hanya tampil di versi e-modul itu. Versi dipilih dengan ?versi=2 di URL;
+ *   tanpa parameter berarti versi "1". Blok tanpa versi tampil di semua versi.
+ */
+export type Blok = BlokDasar & { variasi?: string; versi?: string };
+
+/** Pilihan jenis dokumen pada blok penelusuran, beserta operator pencarian Google yang ditambahkan. */
+export interface JenisDokumenPenelusuran {
+  kode: string;
+  label: string;
+  /** Ditambahkan ke kueri, mis. "filetype:pdf" atau "site:go.id". */
+  operator?: string;
+  /** Mode hasil Google, mis. "nws" untuk berita. */
+  tbm?: string;
+}
+
+/**
+ * Penelusuran mandiri: murid menulis pertanyaan penelusuran, kata kunci, dan jenis dokumen.
+ * E-modul menyusun kueri Google, membuka hasilnya di tab baru, mencatat riwayat kueri,
+ * lalu murid mencatat sumber yang dipilihnya.
+ */
+export interface BlokPenelusuran {
+  tipe: "penelusuran";
+  id: string;
+  judul?: string;
+  pengantar?: string;
+  petunjuk?: string;
+  /** Bawaan: semua jenis, PDF, situs pemerintah, situs perguruan tinggi, berita. */
+  jenisDokumen?: JenisDokumenPenelusuran[];
+  minSumber?: number;
+  indikatorVariabel?: string[];
+}
 
 export type BlokDasar =
   | BlokDiagramPV
@@ -375,7 +408,8 @@ export type BlokDasar =
   | BlokContoh
   | BlokKuis
   | BlokAnimasi
-  | BlokPilihVariasi;
+  | BlokPilihVariasi
+  | BlokPenelusuran;
 
 export interface Layar {
   id: string;

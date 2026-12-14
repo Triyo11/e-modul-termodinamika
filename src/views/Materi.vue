@@ -11,6 +11,7 @@ import { jangkarPersamaan, renderTeksCampuran } from "@/lib/mathText";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { hitungNomorWorksheet, nomorWorksheetKey } from "@/lib/worksheet";
+import { versiDariQuery } from "@/lib/versi";
 import {
   bacaTahapDibuka,
   bacaTahapTerakhir,
@@ -33,7 +34,7 @@ const data = computed(() => cariKegiatanKb(kbAktif.value) ?? daftarKegiatan[0]!)
 provide(kegiatanKey, data);
 provide(
   nomorWorksheetKey,
-  computed(() => hitungNomorWorksheet(data.value)),
+  computed(() => hitungNomorWorksheet(data.value, versiDariQuery(route.query.versi))),
 );
 
 // Mode guru: buka halaman dengan ?guru=1 (sama seperti panduan guru di LayarSection).
