@@ -26,7 +26,13 @@ export function renderTeksCampuran(teks: string): string {
         }
       }
       // Istilah penting ditulis **istilah** di konten dan ditampilkan tebal.
-      return escapeHtml(bagian).replace(/\*\*(.+?)\*\*/g, '<strong class="istilah">$1</strong>');
+      // Tautan ke bagian lain ditulis [teks](#jangkar), mis. [Persamaan 1.1](#persamaan-1-1).
+      return escapeHtml(bagian)
+        .replace(/\*\*(.+?)\*\*/g, '<strong class="istilah">$1</strong>')
+        .replace(
+          /\[([^\]]+)\]\(#([a-z0-9-]+)\)/g,
+          '<a class="tautan-dalam" href="#$2" data-jangkar="$2">$1</a>',
+        );
     })
     .join("");
 }
@@ -38,4 +44,9 @@ export function renderTexInline(tex: string): string {
   } catch {
     return escapeHtml(tex);
   }
+}
+
+/** Id elemen (jangkar) untuk blok rumus bernomor, mis. "1.1" → "persamaan-1-1". */
+export function jangkarPersamaan(nomor: string): string {
+  return `persamaan-${nomor.replace(/\./g, "-")}`;
 }

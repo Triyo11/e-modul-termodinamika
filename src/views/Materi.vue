@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, provide, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
-import { PhArrowLeft, PhArrowRight, PhFlagCheckered } from "@phosphor-icons/vue";
+import { PhArrowLeft, PhArrowRight, PhArrowUUpLeft, PhFlagCheckered } from "@phosphor-icons/vue";
 import LayarSection from "@/components/materi/LayarSection.vue";
 import StepperTahap from "@/components/materi/StepperTahap.vue";
 import JalurTahap from "@/components/materi/JalurTahap.vue";
 import PanelKuis from "@/components/materi/PanelKuis.vue";
 import PanelSimulasi from "@/components/materi/PanelSimulasi.vue";
-import { renderTeksCampuran } from "@/lib/mathText";
+import { jangkarPersamaan, renderTeksCampuran } from "@/lib/mathText";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { hitungNomorWorksheet, nomorWorksheetKey } from "@/lib/worksheet";
@@ -15,6 +15,7 @@ import {
   bacaTahapDibuka,
   bacaTahapTerakhir,
   catatTahapDibuka,
+  idTahapLayar,
   kelompokkanTahap,
 } from "@/lib/tahap";
 
@@ -141,12 +142,72 @@ function hentikanPemulihan() {
     sedangMemulihkan = false;
   }
 }
+// ---------- Tautan ke bagian lain ([teks](#jangkar) di konten) ----------
+// Jangkar di halaman tahap yang sama digulir langsung; jangkar di tahap lain dibuka dulu tahapnya.
+let jangkarTertunda: string | null = null;
+// Asal tautan, supaya murid bisa kembali ke soal yang sedang dikerjakan.
+const asalTautan = ref<{ halaman: string; y: number; jangkar: string; elemen: HTMLElement } | null>(null);
+function kembaliKeAsal() {
+  const asal = asalTautan.value;
+  if (!asal) return;
+  asalTautan.value = null;
+  if (asal.halaman !== kunciHalaman.value) {
+    router.back();
+    return;
+  }
+  idPemulihan++;
+  window.scrollTo({ top: asal.y, behavior: "smooth" });
+  if (asal.elemen.isConnected) asal.elemen.focus({ preventScroll: true });
+}
+function tahapJangkar(jangkar: string): string | undefined {
+  for (const l of data.value.layar) {
+    for (const b of l.blok) {
+      if (b.tipe === "rumus" && b.nomor && jangkarPersamaan(b.nomor) === jangkar) return idTahapLayar(l);
+      if ("id" in b && b.id === jangkar) return idTahapLayar(l);
+    }
+  }
+  return undefined;
+}
+function sorotJangkar(jangkar: string) {
+  const id = ++idPemulihan;
+  sedangMemulihkan = false;
+  const mulai = performance.now();
+  const coba = () => {
+    if (id !== idPemulihan) return;
+    const el = document.getElementById(jangkar);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      el.classList.remove("sorot-jangkar");
+      void el.offsetWidth;
+      el.classList.add("sorot-jangkar");
+      window.setTimeout(() => el.classList.remove("sorot-jangkar"), 2200);
+      return;
+    }
+    if (performance.now() - mulai < 1500) requestAnimationFrame(coba);
+  };
+  requestAnimationFrame(coba);
+}
+function saatKlikTautan(e: MouseEvent) {
+  const a = (e.target as HTMLElement | null)?.closest?.("a[data-jangkar]") as HTMLAnchorElement | null;
+  if (!a) return;
+  e.preventDefault();
+  const jangkar = a.dataset.jangkar!;
+  asalTautan.value = { halaman: kunciHalaman.value, y: window.scrollY, jangkar, elemen: a };
+  if (document.getElementById(jangkar)) return sorotJangkar(jangkar);
+  const tahap = tahapJangkar(jangkar);
+  if (!tahap) return;
+  jangkarTertunda = jangkar;
+  buka(kbAktif.value, tahap);
+}
+
 onMounted(() => {
+  document.addEventListener("click", saatKlikTautan);
   window.addEventListener("scroll", saatGulir, { passive: true });
   window.addEventListener("wheel", hentikanPemulihan, { passive: true });
   window.addEventListener("touchstart", hentikanPemulihan, { passive: true });
 });
 onBeforeUnmount(() => {
+  document.removeEventListener("click", saatKlikTautan);
   idPemulihan++;
   window.removeEventListener("scroll", saatGulir);
   window.removeEventListener("wheel", hentikanPemulihan);
@@ -166,6 +227,14 @@ watch(
     tahapTerakhir.value = bacaTahapTerakhir(kb);
 
     // Baca posisi sebelum konten berganti, lalu pulihkan setelah konten halaman baru tampil.
+    if (!jangkarTertunda && asalTautan.value && asalTautan.value.halaman !== halaman) asalTautan.value = null;
+    if (jangkarTertunda) {
+      // Dibuka dari tautan ke bagian lain: langsung ke bagian itu, bukan ke posisi gulir terakhir.
+      const j = jangkarTertunda;
+      jangkarTertunda = null;
+      nextTick(() => sorotJangkar(j));
+      return;
+    }
     const target = bacaPosisi(halaman);
     sedangMemulihkan = true;
     nextTick(() => pulihkanPosisi(target));
@@ -328,5 +397,14 @@ const tujuan = computed(() =>
 
     <!-- Panel kuis per KB: tombol mengambang + panel samping -->
     <PanelKuis :kegiatan="data" />
+    <div v-if="asalTautan" class="fixed bottom-5 left-1/2 z-40 -translate-x-1/2">
+      <button
+        type="button"
+        class="tombol-retro inline-flex items-center gap-2 rounded-lg bg-pastel-kuning px-4 py-2.5 text-sm font-semibold"
+        @click="kembaliKeAsal"
+      >
+        <PhArrowUUpLeft :size="18" weight="bold" aria-hidden="true" /> Kembali ke soal
+      </button>
+    </div>
   </div>
 </template>

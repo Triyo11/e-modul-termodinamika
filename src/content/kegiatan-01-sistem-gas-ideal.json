@@ -740,6 +740,7 @@
         },
         {
           "tipe": "tabel",
+          "id": "tabel-asumsi-gas-ideal",
           "judul": "Asumsi gas ideal dalam teori kinetik gas",
           "kolom": [
             "No.",
@@ -856,7 +857,7 @@
           "tipe": "isian",
           "id": "lkpd-1-5",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan asumsi gas ideal dan Persamaan 1.1. Sebuah wadah logam yang tertutup rapat berisi udara kering. Jika suhu udara itu dibuat naik sementara volume wadah tetap, apa yang terjadi pada gerak molekul, tumbukan pada dinding, dan tekanan udara di dalam wadah?",
+          "pertanyaan": "Gunakan [asumsi gas ideal](#tabel-asumsi-gas-ideal) dan [Persamaan 1.1](#persamaan-1-1). Sebuah wadah logam yang tertutup rapat berisi udara kering. Jika suhu udara itu dibuat naik sementara volume wadah tetap, apa yang terjadi pada gerak molekul, tumbukan pada dinding, dan tekanan udara di dalam wadah?",
           "petunjuk": "Mulailah dari asumsi gas ideal, lalu terapkan pada kasus wadah tertutup.",
           "baris": 5,
           "indikatorVariabel": [

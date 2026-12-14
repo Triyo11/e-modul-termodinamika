@@ -755,3 +755,41 @@ code {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-judul);
 }
+
+/* Tautan ke bagian lain di dalam teks konten: [teks](#jangkar). */
+.tautan-dalam {
+  color: var(--color-pastel-biru);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1.5px;
+  cursor: pointer;
+}
+.tautan-dalam:hover {
+  text-decoration-style: solid;
+}
+.tautan-dalam:focus-visible {
+  outline: 2px solid var(--color-pastel-biru);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+/* Bagian yang dituju tautan disorot sebentar. */
+.sorot-jangkar {
+  animation: sorot-jangkar 2.2s ease-out;
+  border-radius: 0.75rem;
+}
+@keyframes sorot-jangkar {
+  0%,
+  40% {
+    box-shadow: 0 0 0 3px var(--color-pastel-kuning);
+  }
+  100% {
+    box-shadow: 0 0 0 3px transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sorot-jangkar {
+    animation: none;
+    box-shadow: 0 0 0 3px var(--color-pastel-kuning);
+  }
+}

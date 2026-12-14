@@ -90,6 +90,8 @@ export interface BlokIsian {
 
 export interface BlokTabel {
   tipe: "tabel";
+  /** Jangkar untuk tautan [teks](#id) dari bagian lain. */
+  id?: string;
   judul?: string;
   mobile?: "kartu" | string;
   kolom: string[];
