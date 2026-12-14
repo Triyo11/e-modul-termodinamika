@@ -10,8 +10,7 @@ import type { Blok, Layar } from "@/types/kegiatan";
 import { warnaTahap } from "@/lib/tahap.ts";
 import { useVariasiTerpilih } from "@/lib/variasi";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
-import { syaratTerpenuhi } from "@/lib/kunciBagian";
-import type { BarisTabel } from "@/lib/tabelIsian";
+import { sumberSyarat, syaratTerpenuhi } from "@/lib/kunciBagian";
 import { PhLockSimple } from "@phosphor-icons/vue";
 
 const props = defineProps<{
@@ -66,20 +65,34 @@ const route = useRoute();
 const modeGuru = computed(() => route.query.guru !== undefined);
 
 // ---------- Bagian terkunci ----------
-// Blok teks dengan "kunci" dan semua blok setelahnya baru tampil setelah syaratnya terpenuhi
-// (mis. tabel pengamatan simulasi sudah terisi). Mode guru (?guru=1) selalu membuka.
-const indeksKunci = computed(() => props.layar.blok.findIndex((b) => b.tipe === "teks" && !!b.kunci));
+// Blok teks atau tautan sumber dengan "kunci" dan semua blok setelahnya baru tampil setelah syaratnya
+// terpenuhi (mis. tabel pengamatan simulasi atau jawaban isian sudah terisi). Mode guru (?guru=1) selalu membuka.
+const indeksKunci = computed(() =>
+  props.layar.blok.findIndex((b) => (b.tipe === "teks" || b.tipe === "tautan-sumber") && !!b.kunci),
+);
 const blokKunci = computed(() => {
   const b = props.layar.blok[indeksKunci.value];
-  return b?.tipe === "teks" ? b : undefined;
+  return b?.tipe === "teks" || b?.tipe === "tautan-sumber" ? b : undefined;
 });
-const isianKunci = computed(() =>
-  blokKunci.value?.kunci ? useJawabanTersimpan<BarisTabel[]>(`${props.kegiatanId}:${blokKunci.value.kunci.tabel}`, []) : null,
-);
+const judulKunci = computed(() => {
+  const b = blokKunci.value;
+  return b?.tipe === "teks" ? b.subjudul : b?.judul;
+});
+const pesanKunci = computed(() => {
+  const k = blokKunci.value?.kunci;
+  if (k?.pesan) return k.pesan;
+  return k?.isian
+    ? "Isi dulu Student e-Worksheet di atas untuk membuka bagian ini."
+    : "Selesaikan simulasi di atas dan isi tabel pengamatannya untuk membuka bagian ini.";
+});
+const jawabanKunci = computed(() => {
+  const sumber = blokKunci.value?.kunci ? sumberSyarat(blokKunci.value.kunci) : null;
+  return sumber ? useJawabanTersimpan<unknown>(`${props.kegiatanId}:${sumber.id}`, sumber.awal) : null;
+});
 const terkunci = computed(() => {
   const syarat = blokKunci.value?.kunci;
   if (!syarat || modeGuru.value) return false;
-  return !syaratTerpenuhi(syarat, props.layar, isianKunci.value?.value ?? []);
+  return !syaratTerpenuhi(syarat, props.layar, jawabanKunci.value?.value);
 });
 
 const kelompok = computed<Kelompok[]>(() => {
@@ -197,12 +210,12 @@ const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?
       <RangkumanBlok v-if="k.rangkumanSetelah" />
     </template>
     <div v-if="terkunci && blokKunci" class="kotak-pembahasan kotak-terkunci flex flex-col items-start gap-3" role="status">
-      <h3 v-if="blokKunci.subjudul" class="subjudul-materi text-xl font-bold leading-snug text-peran-tahap">
-        {{ blokKunci.subjudul }}
+      <h3 v-if="judulKunci" class="subjudul-materi text-xl font-bold leading-snug text-peran-tahap">
+        {{ judulKunci }}
       </h3>
       <p class="flex items-start gap-2 text-base leading-relaxed text-ink-700">
         <PhLockSimple :size="22" weight="bold" class="mt-0.5 shrink-0" aria-hidden="true" />
-        <span>{{ blokKunci.kunci?.pesan ?? "Selesaikan simulasi di atas dan isi tabel pengamatannya untuk membuka bagian ini." }}</span>
+        <span>{{ pesanKunci }}</span>
       </p>
     </div>
   </section>

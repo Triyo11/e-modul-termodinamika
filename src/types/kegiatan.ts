@@ -47,16 +47,18 @@ export interface BlokTeks {
 }
 
 /**
- * Syarat membuka bagian terkunci: tabel isian (di panel simulasi) sudah terisi.
- * minBaris = jumlah baris yang semua kolom angkanya terisi.
- * samaKolom = dua kolom yang nilainya harus sama (selisih <= toleransi) pada salah satu baris,
- * mis. suhu besi dan suhu bata saat setimbang.
+ * Syarat membuka bagian terkunci. Pakai salah satu:
+ * - tabel: tabel isian (mis. di panel simulasi) sudah terisi. minBaris = jumlah baris yang semua kolom
+ *   angkanya terisi; samaKolom = dua kolom yang nilainya harus sama (selisih <= toleransi) pada salah satu baris.
+ * - isian: jawaban isian teks sudah ditulis, paling sedikit minKarakter huruf (bawaan 20).
  */
 export interface SyaratKunci {
-  tabel: string;
+  tabel?: string;
+  isian?: string;
   minBaris?: number;
   samaKolom?: [string, string];
   toleransi?: number;
+  minKarakter?: number;
   pesan?: string;
 }
 
@@ -210,6 +212,8 @@ export interface TautanSumber {
 export interface BlokTautanSumber {
   tipe: "tautan-sumber";
   judul?: string;
+  /** Blok ini dan semua blok setelahnya di layar yang sama terkunci sampai syaratnya terpenuhi. */
+  kunci?: SyaratKunci;
   daftar: TautanSumber[];
 }
 
