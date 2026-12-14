@@ -1077,7 +1077,7 @@
           "tipe": "teks",
           "subjudul": "Apa isi kaleng aerosol?",
           "kotakBaru": true,
-          "isi": "Hasil Percobaan C akan kamu pakai untuk kaleng aerosol. Tetapi wadah di simulasi hanya berisi gas. Label kaleng hanya menulis **isi bertekanan**, tanpa menyebut isinya. Sebelum memakai pola Percobaan C, kamu perlu tahu apa sebenarnya yang ada di dalam kaleng. Lihat kembali daftar informasi yang kamu butuhkan di awal kegiatan."
+          "isi": "Hasil Percobaan C akan kamu pakai untuk kaleng aerosol. Tetapi wadah di simulasi hanya berisi gas. Label kaleng hanya menulis **isi bertekanan**, tanpa menyebut isinya. Sebelum memakai pola Percobaan C, kamu perlu tahu apa sebenarnya yang ada di dalam kaleng."
         },
         {
           "tipe": "isian",
@@ -1093,11 +1093,6 @@
         {
           "tipe": "tautan-sumber",
           "judul": "Lembar data keselamatan dua kaleng aerosol",
-          "kunci": {
-            "isian": "lkpd-1-12",
-            "minKarakter": 30,
-            "pesan": "Tautan lembar data keselamatan terbuka setelah kamu menuliskan rencana penelusuranmu di Student e-Worksheet di atas."
-          },
           "daftar": [
             {
               "judul": "Lembar Data Keselamatan WD-40 Aerosol",
