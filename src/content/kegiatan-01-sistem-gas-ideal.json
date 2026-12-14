@@ -533,7 +533,7 @@
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb1-kolam-bersekat.svg",
+          "src": "/media/kb1-kolam-bersekat.jpeg",
           "alt": "Penampang samping kolam berisi air dan ikan. Sekat papan dipasang tegak di tengah sehingga kolam terbagi menjadi dua bagian yang sama besar.",
           "rasio": "480/250",
           "caption": "Kolam ikan yang diberi sekat papan tepat di tengah.",
@@ -689,7 +689,7 @@
         {
           "tipe": "teks",
           "subjudul": "Sifat intensif dan sifat ekstensif",
-          "isi": "Besaran yang **tidak bergantung** pada banyaknya zat, seperti tekanan, suhu, dan massa jenis, memiliki **sifat intensif**. Besaran yang **bergantung** pada banyaknya zat, seperti massa, volume, dan jumlah mol, memiliki **sifat ekstensif**."
+          "isi": "Besaran yang **tidak bergantung** pada banyaknya zat, seperti **tekanan, suhu, dan massa jenis**, memiliki sifat **intensif**. Besaran yang **bergantung** pada banyaknya zat, seperti **massa, volume, dan jumlah mol**, memiliki sifat **ekstensif**."
         }
       ]
     },
