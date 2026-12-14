@@ -365,7 +365,10 @@
           "kunci": {
             "tabel": "data-1-setimbang",
             "minBaris": 2,
-            "samaKolom": ["Tbesi", "Tbata"],
+            "samaKolom": [
+              "Tbesi",
+              "Tbata"
+            ],
             "toleransi": 1,
             "pesan": "Bagian ini terbuka setelah kamu menjalankan simulasi dan mengisi tabel pengamatannya."
           },
@@ -514,7 +517,15 @@
         {
           "tipe": "teks",
           "subjudul": "Variabel keadaan",
-          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Apakah semua variabel ini ikut berubah ketika ukuran sistem berubah?"
+          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Sebelum dipijahkan, induk ikan jantan dan betina dipisahkan (Perangin Angin, 2013). Bayangkan kolamnya hanya satu, lalu kolam itu diberi sekat di tengah. Air di setiap bagian tinggal separuhnya, tetapi air di kedua bagian tetap sama hangatnya. Kolam ini hanya perumpamaan. Hal serupa dapat kita uji pada gas: jika wadah gas disekat menjadi dua, variabel keadaan mana yang ikut terbagi dua dan mana yang tetap?"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-kolam-bersekat.svg",
+          "alt": "Penampang samping kolam berisi air dan ikan. Sekat papan dipasang tegak di tengah sehingga kolam terbagi menjadi dua bagian yang sama besar.",
+          "rasio": "480/250",
+          "caption": "Perumpamaan: kolam ikan yang diberi sekat di tengah.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "contoh",
@@ -3200,6 +3211,7 @@
     "Leboe, T. A. (2026, 22 November). Apa perbedaan angin biasa dan nitrogen pada ban kendaraan? Ini kelebihan dan kekurangannya. Akurat.co. https://www.akurat.co/otomotif/908864/apa-perbedaan-angin-biasa-dan-nitrogen-pada-ban-kendaraan-ini-kelebihan-dan-kekurangannya",
     "National Highway Traffic Safety Administration. (t.t.). Tire safety: Everything rides on it. https://www.nhtsa.gov/document/tire-safety-everything-rides-it",
     "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
+    "Perangin Angin, K. (2013). Teknik pembenihan ikan: Kelas XI semester 3. Direktorat Pembinaan Sekolah Menengah Kejuruan, Kementerian Pendidikan dan Kebudayaan. https://mirror.unpad.ac.id/bse/Kurikulum_2013/Kelas_11_SMK_Teknik_Pembenihan_Ikan_3.pdf",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kolam ikan yang diberi sekat di tengah</title>
+<desc id="d">Penampang samping kolam berisi air dan ikan. Sebuah sekat papan dipasang tegak di tengah kolam sehingga kolam terbagi menjadi dua bagian yang sama besar, masing-masing berisi separuh air dan sebagian ikan.</desc>
+<rect width="480" height="250" fill="#161616"/>
+<!-- tanah -->
+<path d="M20,80 H40 V215 H440 V80 H460" fill="none" stroke="#BDB8AF" stroke-width="3"/>
+<!-- air -->
+<rect x="42" y="100" width="396" height="113" fill="#93C5FD" opacity=".22"/>
+<path d="M42,100 q12,-5 24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t12,0" fill="none" stroke="#93C5FD" stroke-width="2"/>
+<g transform="translate(80,128) scale(1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#FDBA8C"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#FDBA8C"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(140,160) scale(-1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#FDBA8C"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#FDBA8C"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(105,185) scale(1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#FDBA8C"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#FDBA8C"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(185,140) scale(-1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#FDBA8C"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#FDBA8C"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(300,135) scale(1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#93C5FD"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#93C5FD"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(360,170) scale(-1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#93C5FD"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#93C5FD"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(390,128) scale(1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#93C5FD"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#93C5FD"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g><g transform="translate(330,190) scale(-1,1)"><ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#93C5FD"/><path d="M-12,0 L-22,-7 L-22,7 Z" fill="#93C5FD"/><circle cx="8" cy="-1.5" r="1.6" fill="#161616"/></g>
+<!-- sekat -->
+<rect x="234" y="62" width="12" height="153" fill="#C4B5FD" stroke="#FFF8EC" stroke-width="1.5"/>
+<line x1="246" y1="62" x2="300" y2="40" stroke="#BDB8AF" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="304" y="40" fill="#FFF8EC" font-size="14">sekat papan</text>
+<text x="140" y="238" fill="#FFF8EC" font-size="14" text-anchor="middle">bagian 1</text>
+<text x="340" y="238" fill="#FFF8EC" font-size="14" text-anchor="middle">bagian 2</text>
+<text x="24" y="40" fill="#BDB8AF" font-size="13">air kolam</text>
+<line x1="70" y1="45" x2="90" y2="104" stroke="#BDB8AF" stroke-width="1.2" stroke-dasharray="3 3"/>
+</svg>
