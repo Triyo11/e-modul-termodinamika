@@ -1100,6 +1100,11 @@
         {
           "tipe": "tautan-sumber",
           "judul": "Lembar data keselamatan dua kaleng aerosol",
+          "kunci": {
+            "isian": "lkpd-1-12",
+            "minKarakter": 30,
+            "pesan": "Tautan lembar data keselamatan terbuka setelah kamu menuliskan rencana penelusuranmu di Student e-Worksheet di atas."
+          },
           "daftar": [
             {
               "judul": "Lembar Data Keselamatan WD-40 Aerosol",
