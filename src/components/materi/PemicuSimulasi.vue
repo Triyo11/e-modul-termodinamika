@@ -29,7 +29,7 @@ const rentang = computed(() => {
 <template>
   <div
     v-if="sematkan"
-    class="-mt-2 flex flex-wrap items-center gap-x-4 gap-y-2"
+    class="-mt-2 flex flex-wrap items-center gap-x-4 gap-y-2 justify-end"
     :data-percobaan="layar ? kunciPercobaan(layar.id) : undefined"
   >
     <button
@@ -39,9 +39,6 @@ const rentang = computed(() => {
     >
       <PhArrowSquareOut :size="18" weight="bold" aria-hidden="true" /> Buka simulasi
     </button>
-    <p class="text-sm leading-snug text-ink-600">
-      Langkah kerja<template v-if="rentang"> dan Student e-Worksheet {{ rentang }}</template> ada di panel simulasi.
-    </p>
   </div>
   <div v-else class="flex flex-col gap-3 sm:flex-row sm:items-center" :data-percobaan="layar ? kunciPercobaan(layar.id) : undefined">
     <p class="flex-1 text-base leading-relaxed text-ink-700">

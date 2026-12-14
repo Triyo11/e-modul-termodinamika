@@ -306,7 +306,7 @@
         {
           "tipe": "teks",
           "subjudul": "Suhu dan termometer",
-          "isi": "Derajat panas suatu benda disebut **suhu** dan diukur dengan alat **termometer**. Apa yang terjadi ketika dua benda yang memiliki suhu berbeda saling bersentuhan? Untuk menjawab itu, lakukan pengamatan dengan simulasi **suhu dan kesetimbangan termal** berikut."
+          "isi": "Derajat panas suatu benda disebut **suhu** dan diukur dengan alat **termometer**. Apa yang terjadi ketika dua benda yang memiliki suhu berbeda saling bersentuhan? Untuk menjawab itu, tekan tombol **'Buka simulasi'** di bawah."
         },
         {
           "tipe": "simulasi",
@@ -360,14 +360,9 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Kesetimbangan termal",
-          "isi": "**Transfer energi kalor berhenti** tepat saat **suhu kedua benda sama**. Keadaan ini disebut **kesetimbangan termal**."
-        },
-        {
-          "tipe": "teks",
           "subjudul": "Hukum Ke-Nol Termodinamika",
           "kotakBaru": true,
-          "isi": "Kesetimbangan termal menjadi dasar untuk membandingkan suhu pada dua benda atau lebih. Aturannya dirumuskan dalam **Hukum Ke-Nol Termodinamika**."
+          "isi": "**Kesetimbangan termal** adalah kondisi dimana **tidak ada pertukaran energi** kalor yang terjadi. Hal itu terjadi ketika **temperatur dua benda atau lebih yang berinteraksi sudah sama**. Kesetimbangan termal menjadi dasar untuk membandingkan suhu pada dua benda atau lebih. Aturannya dirumuskan dalam **Hukum Ke-Nol Termodinamika**."
         },
         {
           "tipe": "kutipan",
