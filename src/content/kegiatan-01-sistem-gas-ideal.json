@@ -1126,7 +1126,7 @@
     },
     {
       "id": "l4",
-      "judul": "Pertanyaanmu tentang hukum gas ideal",
+      "judul": "Ayo Bertanya!",
       "tahap": "bertanya",
       "stem": [
         "S",
@@ -1161,7 +1161,7 @@
         {
           "tipe": "teks",
           "isi": "Hubungan yang kamu temukan dari data percobaan di simulasi interaktif dapat dirangkum dalam satu persamaan keadaan, yaitu **hukum gas ideal**.",
-          "subjudul": "Hukum gas ideal"
+          "subjudul": ""
         },
         {
           "tipe": "rumus",
@@ -1211,11 +1211,6 @@
               "satuan": "J/K"
             }
           ]
-        },
-        {
-          "tipe": "teks",
-          "isi": "Setelah menyelidiki hukum gas ideal, giliranmu untuk membuat pertanyaan. Pertanyaan yang baik bisa membantu kelompokmu memahami konsep sebelum melakukan perancangan solusi.",
-          "subjudul": "Buatlah pertanyaan"
         },
         {
           "tipe": "isian",
