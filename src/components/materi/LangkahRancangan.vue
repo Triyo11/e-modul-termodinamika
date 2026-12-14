@@ -8,6 +8,7 @@ const props = defineProps<{ langkah: LangkahRancangan; kegiatanId: string; tugas
 const labelTahap: Record<string, string> = {
   "menetapkan-masalah": "Menetapkan masalah",
   merancang: "Merancang",
+  "menguji-prototipe": "Merakit dan menguji prototipe",
   "analisis-kelayakan": "Analisis kelayakan",
   menyajikan: "Menyajikan",
   memperbaiki: "Memperbaiki",

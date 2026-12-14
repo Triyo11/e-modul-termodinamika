@@ -20,11 +20,26 @@ const TIPE_WORKSHEET = new Set<Blok["tipe"]>([
 export function hitungNomorWorksheet(kegiatan: Kegiatan): Map<Blok, string> {
   const nomor = new Map<Blok, string>();
   let n = 0;
+  // Blok bertanda variasi (A, B, C) dinomori sejajar: setiap variasi melanjutkan dari nomor yang sama,
+  // lalu blok tanpa variasi berikutnya melanjutkan dari nomor variasi terbesar.
+  let perVariasi = new Map<string, number>();
+  const tulis = (blok: Blok, k: number) =>
+    nomor.set(toRaw(blok), kegiatan.kb === undefined ? String(k) : `${kegiatan.kb}.${k}`);
   for (const layar of kegiatan.layar) {
     for (const blok of layar.blok) {
       if (!TIPE_WORKSHEET.has(blok.tipe)) continue;
+      if (blok.variasi) {
+        const k = (perVariasi.get(blok.variasi) ?? n) + 1;
+        perVariasi.set(blok.variasi, k);
+        tulis(blok, k);
+        continue;
+      }
+      if (perVariasi.size) {
+        n = Math.max(n, ...perVariasi.values());
+        perVariasi = new Map();
+      }
       n += 1;
-      nomor.set(toRaw(blok), kegiatan.kb === undefined ? String(n) : `${kegiatan.kb}.${n}`);
+      tulis(blok, n);
     }
   }
   return nomor;

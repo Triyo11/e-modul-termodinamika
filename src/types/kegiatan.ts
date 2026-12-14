@@ -315,7 +315,19 @@ export interface BlokWidgetCarnot {
   instruksi?: string;
 }
 
-export type Blok =
+/** Pemilih variasi rancangan: blok lain yang memiliki field `variasi` hanya tampil jika variasinya dipilih. */
+export interface BlokPilihVariasi {
+  tipe: "pilih-variasi";
+  id: string;
+  judul?: string;
+  petunjuk?: string;
+  pilihan: { kode: string; nama: string; ringkas?: string }[];
+}
+
+/** Field bersama: blok bertanda variasi (mis. "A") hanya tampil jika variasi itu dipilih di blok pilih-variasi. */
+export type Blok = BlokDasar & { variasi?: string };
+
+export type BlokDasar =
   | BlokDiagramPV
   | BlokWidgetCarnot
   | BlokGambar
@@ -338,7 +350,8 @@ export type Blok =
   | BlokRumus
   | BlokContoh
   | BlokKuis
-  | BlokAnimasi;
+  | BlokAnimasi
+  | BlokPilihVariasi;
 
 export interface Layar {
   id: string;

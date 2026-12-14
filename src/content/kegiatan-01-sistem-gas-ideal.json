@@ -107,7 +107,8 @@
     "7 Des 2026 (contoh tata letak buku pelajaran, permintaan pengguna): teks pembahasan diberi subjudul dan istilah penting bertanda **tebal**; tiga ilustrasi penulis ditambahkan (kb1-molekul-1cm3, kb1-suhu-gerak-molekul, kb1-variabel-kontrol). Paragraf baru 'Suhu dan gerak molekul' merangkum Persamaan 1.1 (energi kinetik translasi rata-rata sebanding suhu mutlak). Di layar lebar, paragraf dan media yang bersebelahan tampil dua kolom zig-zag. Revisi 7 Des: cetak tebal hanya untuk istilah penting atau kata kunci (teori kinetik gas, tekanan, suhu mutlak, energi kinetik translasi rata-rata, variabel bebas, variabel kontrol, variabel terikat).",
     "Revisi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 1 menjadi 'Sistem Termodinamika dan Gas Ideal'. Layar baru di tahap penyelidikan: 'Suhu dan kesetimbangan termal' (dari KB 4 lama l2: simulasi energi termal, data-4-setimbang menjadi data-1-setimbang, lkpd-4-4 menjadi lkpd-1-17, ditambah lkpd-1-18 tentang alat peragaan) dan 'Sistem, lingkungan, dan sifat sistem' (dari KB 2 lama l2 dan l5: tabel jenis sistem, lkpd-2-5 menjadi lkpd-1-19, contoh membagi sistem, data-2-bagi menjadi data-1-bagi, lkpd-2-8/2-9 menjadi lkpd-1-21/1-22 tanpa butir energi dalam, ditambah lkpd-1-20 tentang sumbat dilonggarkan). TP baru 1.1 (Hukum Ke-Nol), 1.2 (jenis sistem), 1.3 (intensif/ekstensif); TP lama 1.1–1.4 menjadi 1.4–1.7. Kuis 12 soal: kuis-1-1..1-7, 1-9, 1-10 ditambah kuis-1-11 (dari kuis-4-5), 1-12 (dari 2-3), 1-13 (dari 2-4); kuis-1-8 dilepas. Semua tahap diberi subjudul dan istilah tebal; ilustrasi baru kb1-hukum-ke-nol dan kb1-jenis-sistem.",
     "14 Des 2026 (keputusan pengguna): rangkaian lampu (dua kawat, baterai, resistor, LED) dikeluarkan dari peragaan tahap pengenalan masalah agar tahap itu hanya memuat unsur S dan tidak memberikan solusi sebelum tahap perancangan. Gambar kb1-peragaan-alarm-suhu.svg diganti kb1-peragaan-botol-selang-u.svg (keadaan awal, tanpa lampu dan tanpa label naik/turun). Teks pengantar, lkpd-1-16, teks tantangan, dan panduan guru l1 disesuaikan; rangkaian lampu tetap ada di tahap masyarakat belajar (l5). Panduan guru l1 juga dikoreksi: video yang ditayangkan adalah berita kaleng pengharum ruangan di Bogor, bukan kaleng hairspray di mobil. Lanjutan 14 Des 2026 (pengguna): alat peragaan hanya untuk memperagakan hubungan tekanan, volume, dan suhu, bukan petunjuk rancangan; penyebutan lampu dihapus dari panduan guru l1, dan saran memperagakan prototipe berlampu di panduan guru l5 dihapus.",
-    "14 Des 2026 (keputusan pengguna): perancangan solusi KB 1 dibuat terbuka agar murid bebas merancang. Tugas rancangan menjadi 'tanda peringatan suhu' yang bentuknya ditentukan kelompok, dengan syarat cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Dihapus: ilustrasi kb1-indikator-selang-u.svg, teks cara kerja indikator selang-U, Persamaan 1.5 (Δp = ρgΔh) dan 1.6 (Δh = 2x), baris air garam dan lengan selang-U di lembar spesifikasi, serta glosarium 'Indikator tekanan selang-U' dan 'Tabung acuan'. Persamaan 1.7–1.11 dinomori ulang menjadi 1.5–1.9. Tabel data-1-katup dan data-1-uji-katup diganti data-1-alternatif dan data-1-uji-rancangan (kolom tekanan untuk V tetap dan perbandingan volume untuk p tetap). Kriteria, batasan, langkah r1-1 s.d. r1-5, rubrik-1, contoh di l6, lkpd-1-14, lkpd-1-15, refleksi-1, lkpd-1-11, kuis-1-7, panduan guru l5–l7, dan rangkuman TP 1.6 disesuaikan. Teks TP 1.6 diubah menjadi 'merancang tanda peringatan suhu untuk muatan kaleng aerosol' (disetujui pengguna); dokumen tesis perlu disesuaikan."
+    "14 Des 2026 (keputusan pengguna): perancangan solusi KB 1 dibuat terbuka agar murid bebas merancang. Tugas rancangan menjadi 'tanda peringatan suhu' yang bentuknya ditentukan kelompok, dengan syarat cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Dihapus: ilustrasi kb1-indikator-selang-u.svg, teks cara kerja indikator selang-U, Persamaan 1.5 (Δp = ρgΔh) dan 1.6 (Δh = 2x), baris air garam dan lengan selang-U di lembar spesifikasi, serta glosarium 'Indikator tekanan selang-U' dan 'Tabung acuan'. Persamaan 1.7–1.11 dinomori ulang menjadi 1.5–1.9. Tabel data-1-katup dan data-1-uji-katup diganti data-1-alternatif dan data-1-uji-rancangan (kolom tekanan untuk V tetap dan perbandingan volume untuk p tetap). Kriteria, batasan, langkah r1-1 s.d. r1-5, rubrik-1, contoh di l6, lkpd-1-14, lkpd-1-15, refleksi-1, lkpd-1-11, kuis-1-7, panduan guru l5–l7, dan rangkuman TP 1.6 disesuaikan. Teks TP 1.6 diubah menjadi 'merancang tanda peringatan suhu untuk muatan kaleng aerosol' (disetujui pengguna); dokumen tesis perlu disesuaikan.",
+    "14 Des 2026 (keputusan pengguna): tujuan perancangan solusi adalah pemahaman konsep, bukan kreativitas. Setiap KB memakai 3 variasi rancangan yang sudah ditentukan (cara kerja berbeda) untuk 3 kelompok penyaji, masing-masing dianalisis 2 kelompok penganalisis (9 kelompok per kelas). Luaran: rancangan, perhitungan, dan prototipe yang diuji. KB 1: A selang-U berkawat (isokhorik, Δp = ρgΔh, Δh = 2x; kawat 20,3–28,1 cm), B tetes cairan di selang mendatar (isobarik, ΔV = V₁(T₂/T₁ − 1) = A x; botol 50 mL, selang 4 mm: 17,2–23,9 cm), C katup berpemberat (isokhorik sampai ambang, Δp A = m g; lubang 3 mm: 3,2–4,4 g). Blok bertanda 'variasi' ditampilkan lewat blok pilih-variasi (variasi-1). Rubrik-1: rancangan bekerja (BK2), penjelasan konsep dan perhitungan (BK3), penggunaan sumber (LI4, LI5). Lembar penganalisis: lkpd-1-20 (hitung mandiri) dan lkpd-1-21 (analisis presentasi). Tugas menjaga kaleng tetap aman tetap ada."
   ],
   "layar": [
     {
@@ -1344,7 +1345,7 @@
     },
     {
       "id": "l5",
-      "judul": "Merancang tanda peringatan suhu untuk kontainer kaleng aerosol",
+      "judul": "Merancang dan menguji tanda peringatan suhu",
       "tahap": "masyarakat-belajar",
       "stem": [
         "E",
@@ -1358,25 +1359,25 @@
           "LI3"
         ]
       },
-      "peranGuru": "Membagi peran kelompok, memeriksa pemahaman konsep, dan membimbing kelompok merancang tanda peringatan suhu menurut gagasannya sendiri.",
+      "peranGuru": "Membagi kelompok penyaji dan penganalisis, memeriksa perhitungan, dan mendampingi perakitan serta pengujian prototipe.",
       "panduanGuru": {
         "kegiatan": [
+          "Membagi peran kelompok. Dengan 9 kelompok di kelas, setiap KB memiliki 3 kelompok penyaji (satu untuk setiap variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji di KB 1, KB 2, dan KB 3 agar setiap kelompok menyaji satu kali.",
           "Mengulas contoh soal ban untuk menegaskan beda tekanan terukur dan tekanan mutlak.",
-          "Memperkenalkan permintaan perusahaan rekaan dan lembar spesifikasinya, lalu membagi empat peran kelompok.",
           "Meminta penelusur informasi menilai keterangan mana yang dapat dipakai untuk menentukan batas suhu ({lkpd-1-13}).",
-          "Menegaskan bahwa bentuk tanda peringatan bebas dipilih kelompok, asalkan cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Ajak kelompok menuliskan beberapa gagasan sebelum memilih tiga alternatif, lalu periksa apakah setiap alternatif menyebutkan besaran gas yang berubah dan besaran yang dijaga tetap. Jangan memberikan contoh alat jadi.",
-          "Membimbing kelompok menghitung alternatif terpilih dengan tabel uji rancangan, membandingkannya dengan alternatif lain dan sensor suhu biasa, serta menyusun cara menjaga kaleng tetap dingin."
+          "Menyiapkan bahan setiap variasi sebelum pelajaran. Variasi A dan B memakai rangkaian LED; variasi C memakai kelereng dan plastisin. Air rendaman cukup dipanaskan sampai ± 50 °C.",
+          "Memeriksa tabel hitung setiap kelompok penyaji sebelum perakitan, lalu mendampingi uji prototipe. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-1-20})."
         ],
         "pertanyaanPemantik": [
-          "Mengapa tekanan udara di dalam kontainer hampir sama dengan tekanan udara luar?",
-          "Ketika suhu naik, besaran gas apa yang berubah? Bagaimana perubahan itu dapat dijadikan tanda yang terlihat atau terdengar oleh petugas?",
+          "Besaran apa yang tetap dan besaran apa yang berubah pada udara di alat kelompokmu?",
+          "Mengapa hitungan dengan suhu Celsius memberi hasil yang keliru?",
           "Volume dan jumlah gas di dalam kaleng tetap. Besaran apa yang masih dapat diubah untuk menurunkan tekanannya?"
         ],
         "antisipasi": [
-          "Kelompok langsung memilih satu gagasan atau meniru alat peragaan tanpa menyesuaikannya dengan keadaan kontainer. Minta mereka menuliskan beberapa gagasan dulu, lalu memilih dengan kriteria.",
-          "Kelompok memakai hukum gas yang tidak sesuai dengan alatnya, misalnya Hukum Gay-Lussac untuk alat yang volume gasnya berubah. Minta mereka menyebutkan dulu besaran yang dijaga tetap pada alatnya.",
-          "Murid lupa mengubah suhu ke kelvin atau tekanan terukur ke tekanan mutlak. Arahkan ke kolom hitung tabel uji rancangan.",
-          "Murid mengusulkan membuang udara dari kontainer untuk mengurangi tekanan kaleng. Ingatkan bahwa dinding kaleng menahan selisih tekanan dalam dan luar; tekanan luar yang lebih rendah justru memperbesar selisih itu."
+          "Variasi A: murid menganggap Δh sama dengan x. Minta mereka menandai pada sketsa bahwa satu lengan turun x dan lengan lain naik x.",
+          "Variasi B: tetes pecah atau tersangkut. Pastikan selang kering di dalam dan tetes cukup panjang (± 1 cm).",
+          "Variasi C: katup bocor sebelum suhu batas. Haluskan tepi lubang dengan amplas dan periksa kerapatan dengan menggenggam botol.",
+          "Murid mengusulkan membuang udara dari kontainer untuk mengurangi tekanan kaleng. Ingatkan bahwa dinding kaleng menahan selisih tekanan dalam dan luar."
         ]
       },
       "blok": [
@@ -1422,8 +1423,8 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Hal yang perlu diperhatikan",
-          "isi": "Kontainer tidak kedap udara, sehingga tekanan udara di dalamnya hampir sama dengan udara luar walaupun kontainer memanas. Kaleng berbeda: volume dan jumlah gasnya tetap, jadi tekanannya naik ketika suhunya naik. Pikirkan besaran gas apa yang benar-benar berubah ketika muatan memanas, lalu manfaatkan perubahan itu sebagai tanda peringatan. Bentuk alat dan cara memberi tandanya bebas kamu tentukan bersama kelompokmu."
+          "subjudul": "Pembagian kelompok",
+          "isi": "Di tahap ini ada dua peran kelompok. **Kelompok penyaji** (tiga kelompok) masing-masing mendapat satu variasi tanda peringatan, lalu merancang, menghitung, merakit, dan menguji prototipenya. **Kelompok penganalisis** (dua kelompok untuk setiap variasi) menghitung sendiri variasi yang dianalisisnya dengan tabel hitung yang sama, lalu menyiapkan pertanyaan untuk kelompok penyaji. Hasil analisis dipakai saat presentasi di tahap Perbaikan dan Kesimpulan."
         },
         {
           "tipe": "tabel",
@@ -1455,12 +1456,12 @@
               "40 °C (agar tidak sering memberi peringatan palsu)"
             ],
             [
-              "Cara kerja alat",
-              "bekerja sendiri selama kontainer menunggu, tanpa diawasi terus-menerus"
+              "Panjang selang yang muat di dinding kontainer",
+              "paling panjang 80 cm"
             ],
             [
-              "Pemasangan",
-              "di dalam kontainer, di antara atau di dekat tumpukan kaleng; kaleng tidak boleh dibuka"
+              "Cara kerja alat",
+              "bekerja sendiri selama kontainer menunggu, tanpa diawasi terus-menerus"
             ]
           ],
           "sumber": "data rekaan untuk keperluan pembelajaran; batas 50 °C sesuai label peringatan kaleng aerosol yang sebenarnya"
@@ -1478,23 +1479,111 @@
           ]
         },
         {
+          "tipe": "pilih-variasi",
+          "id": "variasi-1",
+          "judul": "Pilih variasi kelompokmu",
+          "petunjuk": "Kelompok penyaji memilih variasi yang ditugaskan guru. Kelompok penganalisis memilih variasi yang akan dianalisisnya. Kartu tugas, tabel hitung, dan tabel uji di bawah mengikuti pilihan ini.",
+          "pilihan": [
+            {
+              "kode": "A",
+              "nama": "Indikator selang-U berkawat",
+              "ringkas": "Tekanan naik, air garam menyentuh kawat, LED menyala"
+            },
+            {
+              "kode": "B",
+              "nama": "Indikator tetes cairan",
+              "ringkas": "Volume memuai, tetes bergeser ke kawat, LED menyala"
+            },
+            {
+              "kode": "C",
+              "nama": "Katup berpemberat",
+              "ringkas": "Tekanan mengangkat beban, katup berbunyi"
+            }
+          ]
+        },
+        {
+          "tipe": "teks",
+          "variasi": "A",
+          "subjudul": "Variasi A: indikator selang-U berkawat",
+          "isi": "Botol kaca kering berisi udara (tabung acuan) disumbat rapat dan disambung dengan selang ke selang-U berisi air garam. Dua kawat dimasukkan ke lengan terbuka setinggi $x$ di atas garis awal, lalu dirangkai seri dengan baterai 2 × AA, resistor 100 Ω, dan LED. Saat udara di botol memanas, **volume dan jumlah gasnya dianggap tetap sehingga tekanannya naik**. Selisih tekanan mendorong air garam: permukaan di lengan dekat botol turun $x$, permukaan di lengan terbuka naik $x$. Begitu air garam menyentuh kedua kawat, rangkaian tertutup dan LED menyala."
+        },
+        {
+          "tipe": "rumus",
+          "variasi": "A",
+          "tex": "\\Delta p = p_0\\left(\\frac{T_2}{T_1}-1\\right) = \\rho g \\Delta h, \\qquad \\Delta h = 2x",
+          "keterangan": [
+            {
+              "simbol": "\\Delta p",
+              "arti": "selisih tekanan udara di botol terhadap udara luar",
+              "satuan": "Pa"
+            },
+            {
+              "simbol": "\\rho",
+              "arti": "massa jenis air garam",
+              "satuan": "kg/m³"
+            },
+            {
+              "simbol": "x",
+              "arti": "kenaikan permukaan di lengan terbuka, sama dengan tinggi kawat di atas garis awal",
+              "satuan": "m"
+            }
+          ]
+        },
+        {
+          "tipe": "tabel",
+          "variasi": "A",
+          "judul": "Bahan prototipe variasi A",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan",
+            "Jumlah"
+          ],
+          "baris": [
+            [
+              "Botol kaca kering ± 500 mL, sumbat karet berlubang, dan pipa kaca atau sambungan selang",
+              "1 set"
+            ],
+            [
+              "Selang bening 1/4\"",
+              "± 1,5 m"
+            ],
+            [
+              "Papan ± 25 × 80 cm dan mistar",
+              "1"
+            ],
+            [
+              "Air garam (massa jenis ditimbang)",
+              "secukupnya"
+            ],
+            [
+              "Kabel tembaga, baterai 2 × AA dan tempatnya, resistor 100 Ω, LED",
+              "1 set"
+            ],
+            [
+              "Wadah rendaman, pembakar spiritus, kaki tiga, kasa, statif, termometer",
+              "1 set"
+            ]
+          ]
+        },
+        {
           "tipe": "tugas-rancangan",
-          "id": "rancangan-1",
-          "judul": "Tanda peringatan suhu untuk kontainer kaleng aerosol",
-          "masalah": "Kaleng aerosol tidak boleh terpapar suhu di atas 50 °C, sedangkan kontainer yang terjemur dapat menjadi lebih panas. Rancanglah alat yang memberi tanda peringatan kepada petugas sebelum suhu muatan mencapai batas itu, tetapi tidak memberi peringatan pada siang yang biasa. Bentuk alat dan cara memberi tandanya bebas ditentukan kelompokmu, asalkan cara kerjanya memanfaatkan perubahan keadaan gas (tekanan atau volume) ketika suhunya naik. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
+          "variasi": "A",
+          "id": "rancangan-1a",
+          "judul": "Variasi A: indikator selang-U berkawat",
+          "masalah": "Rancang, hitung, rakit, dan uji indikator selang-U berkawat yang menyalakan LED sebelum suhu muatan mencapai 45 °C, tetapi tidak menyala di bawah 40 °C. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
           "kriteria": [
-            "Tanda peringatan sudah muncul paling lambat pada suhu 45 °C",
-            "Tanda peringatan tidak muncul di bawah suhu 40 °C",
-            "Cara kerja alat dijelaskan dengan hukum gas yang sesuai dan didukung perhitungan",
+            "Prototipe memberi tanda peringatan paling lambat pada suhu 45 °C",
+            "Prototipe tidak memberi tanda di bawah suhu 40 °C",
             "Perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI",
-            "Bahan dan ukuran alat masuk akal untuk dipasang di kontainer",
-            "Cara menjaga tekanan kaleng tetap aman dijelaskan dengan persamaan gas ideal"
+            "Cara kerja alat dijelaskan dengan hukum gas yang sesuai",
+            "Cara menjaga tekanan kaleng tetap aman dijelaskan dengan persamaan gas ideal",
+            "Tinggi kawat dan panjang lengan selang-U berada dalam batasan perusahaan"
           ],
           "batasan": [
-            "Gas di dalam alat (misalnya udara kering) dianggap berperilaku sebagai gas ideal",
-            "Alat mulai bekerja pada suhu 27 °C dan tekanan udara luar 101 kPa",
-            "Besaran gas yang dijaga tetap pada alatmu (volume, tekanan, atau jumlah gas) harus disebutkan beserta alasannya",
-            "Alat tidak dipasang di dalam kaleng dan tidak membuka kaleng"
+            "Udara kering di botol dianggap gas ideal dengan volume dan jumlah mol tetap",
+            "Tekanan udara luar 101 kPa; suhu saat botol ditutup dicatat sendiri",
+            "Panjang lengan selang-U paling panjang 80 cm; permukaan awal harus lebih tinggi dari $x$",
+            "Pengaruh udara yang ikut mengisi selang diabaikan pada perhitungan dasar"
           ],
           "peranKelompok": [
             {
@@ -1503,38 +1592,38 @@
             },
             {
               "peran": "Penghitung",
-              "tugas": "Menghitung keadaan gas di dalam alat pada suhu-suhu batas untuk setiap alternatif"
+              "tugas": "Menghitung ukuran alat untuk suhu 40 °C dan 45 °C dengan tabel hitung"
             },
             {
-              "peran": "Penguji",
-              "tugas": "Menghitung alternatif terpilih dengan tabel uji rancangan dan memeriksanya terhadap kriteria"
+              "peran": "Perakit dan penguji",
+              "tugas": "Merakit prototipe, mengujinya di rendaman air hangat, dan mencatat hasilnya"
             },
             {
               "peran": "Penyaji",
-              "tugas": "Menyusun sketsa berlabel dan menyajikan rancangan kelompok"
+              "tugas": "Menyusun sketsa berlabel dan menyajikan cara kerja, perhitungan, dan hasil uji"
             }
           ],
           "langkah": [
             {
-              "id": "r1-1",
+              "id": "r1a-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompokmu. Sebutkan besaran yang berubah dan besaran yang tetap pada kaleng ketika muatan memanas. Jelaskan mengapa tekanan udara di dalam kontainer tidak dapat dipakai sebagai tanda peringatan."
+              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompokmu. Sebutkan besaran yang berubah dan besaran yang tetap pada udara di dalam botol saat muatan memanas, dan jelaskan mengapa tekanannya naik."
             },
             {
-              "id": "r1-2",
+              "id": "r1a-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Kumpulkan gagasan sebanyak mungkin, lalu pilih tiga gagasan yang berbeda sebagai alternatif rancangan. Untuk setiap alternatif, buat sketsa berlabel yang menunjukkan bagian berisi gas, besaran gas yang berubah, besaran yang dijaga tetap, dan cara tanda peringatan muncul. Isi tabel Alternatif rancangan di bawah. Tuliskan juga minimal dua cara menjaga kaleng tetap aman selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2 dan data suhu kontainer."
+              "instruksi": "Buat sketsa berlabel yang menunjukkan botol, selang, selang-U, garis awal, tinggi kawat $x$, dan rangkaian LED. Hitung tinggi kawat untuk 40 °C dan 45 °C dengan Tabel hitung variasi A, lalu tetapkan tinggi kawat yang kalian pakai. Tuliskan juga minimal dua cara menjaga kaleng tetap aman selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2 dan data suhu kontainer."
             },
             {
-              "id": "r1-3",
-              "tahap": "analisis-kelayakan",
+              "id": "r1a-3",
+              "tahap": "menguji-prototipe",
               "format": "teks-panjang",
-              "instruksi": "Pilih satu alternatif, lalu hitung keadaan gas di dalam alatmu dengan Tabel uji rancangan. Pada suhu berapa tanda peringatan mulai muncul? Apakah kedua kriteria suhu terpenuhi? Bandingkan alternatif terpilih dengan dua alternatif lainnya dan dengan sensor suhu biasa. Apa kelebihan dan kekurangan masing-masing? Putuskan mana yang paling layak dan berikan alasan."
+              "instruksi": "Rakit prototipe sesuai rancanganmu. Tutup botol pada suhu kamar dan catat suhunya. Rendam botol di air yang dipanaskan perlahan sambil diaduk, lalu catat suhu air saat tanda peringatan muncul. Ulangi tiga kali dan isi Tabel uji prototipe. Apakah LED menyala pada suhu yang kalian hitung? Jika berbeda, jelaskan penyebabnya dengan konsep gas ideal (misalnya udara di selang yang tidak ikut memanas)."
             }
           ],
-          "produk": "Rancangan tanda peringatan berisi tiga alternatif gagasan, sketsa berlabel, perhitungan keadaan gas, hasil tabel uji rancangan, perbandingan dengan alternatif lain dan sensor suhu biasa, cara menjaga kaleng tetap aman, dan alasan pemilihan",
+          "produk": "Sketsa berlabel, tabel hitung, prototipe yang sudah diuji, hasil uji, dan cara menjaga kaleng tetap aman",
           "rubrik": "rubrik-1",
           "indikatorVariabel": [
             "BK2",
@@ -1542,107 +1631,44 @@
           ]
         },
         {
-          "tipe": "rubrik",
-          "jenisPenilaian": "autentik",
-          "id": "rubrik-1",
-          "judul": "Rubrik rancangan tanda peringatan suhu",
-          "untuk": "rancangan-1",
-          "skala": [
-            4,
-            3,
-            2,
-            1
-          ],
-          "kriteria": [
-            {
-              "aspek": "Ketepatan konsep",
-              "indikatorVariabel": [
-                "BK3"
-              ],
-              "deskriptor": {
-                "4": "Cara kerja alat dijelaskan dengan hukum gas yang sesuai dengan besaran yang dijaga tetap; semua perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI; cara menjaga kaleng tetap aman dijelaskan lewat suhu karena V dan n kaleng tetap",
-                "3": "Hukum gas dan perhitungan benar, tetapi ada satu kesalahan konversi satuan",
-                "2": "Konsep benar, tetapi hukum gas yang dipakai tidak sesuai dengan besaran yang dijaga tetap, perhitungan memakai suhu Celsius atau mencampur tekanan terukur dan mutlak, atau cara menjaga kaleng tetap aman tidak dikaitkan dengan suhu",
-                "1": "Konsep dan perhitungan keliru"
-              }
-            },
-            {
-              "aspek": "Kelayakan rancangan",
-              "indikatorVariabel": [
-                "BK2"
-              ],
-              "deskriptor": {
-                "4": "Memenuhi kedua kriteria suhu, didukung hasil tabel uji, dibandingkan dengan alternatif lain dan sensor suhu biasa, serta perbaikannya mengatasi kelemahan yang ditemukan (misalnya pengaruh perubahan tekanan udara luar)",
-                "3": "Memenuhi kedua kriteria suhu dan didukung hasil tabel uji, tetapi perbandingan dengan alternatif lain atau perbaikan kelemahan belum ada",
-                "2": "Hanya satu kriteria suhu terpenuhi atau kelayakannya tidak didukung hasil perhitungan",
-                "1": "Tidak memenuhi kriteria suhu, atau bahan dan ukuran alat tidak masuk akal untuk kontainer"
-              }
-            },
-            {
-              "aspek": "Penggunaan sumber",
-              "indikatorVariabel": [
-                "LI4",
-                "LI5"
-              ],
-              "deskriptor": {
-                "4": "Memadukan data simulasi, persamaan dari buku, label kaleng, dan spesifikasi perusahaan secara tepat serta mencantumkan sumbernya lengkap",
-                "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
-                "2": "Hanya memakai satu atau dua sumber informasi",
-                "1": "Tidak menunjukkan sumber informasi yang dipakai"
-              }
-            }
-          ]
-        },
-        {
           "tipe": "tabel-isian",
-          "id": "data-1-alternatif",
-          "judul": "Alternatif rancangan",
-          "instruksi": "Tuliskan tiga gagasan kelompokmu. Untuk setiap gagasan, sebutkan besaran gas yang berubah dan yang dijaga tetap, lalu isi suhu munculnya tanda peringatan yang kamu pilih. Kolom lain dihitung otomatis untuk gas yang mulai pada 27 °C dan 101 kPa: pakai kolom tekanan jika volume gas di alatmu tetap, atau kolom perbandingan volume jika tekanannya tetap.",
+          "variasi": "A",
+          "id": "data-1a-hitung",
+          "judul": "Tabel hitung variasi A",
+          "instruksi": "Isi suhu saat botol ditutup dan suhu munculnya tanda. Kolom lain dihitung otomatis untuk tekanan udara luar 101 kPa dan air garam bermassa jenis 1.100 kg/m³ (ganti dengan hasil timbanganmu bila berbeda).",
           "kolom": [
             {
-              "kunci": "gagasan",
-              "label": "Gagasan alat",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "berubah",
-              "label": "Besaran gas yang berubah",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tetap",
-              "label": "Besaran yang dijaga tetap",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tc",
-              "label": "Suhu munculnya tanda peringatan",
+              "kunci": "t1",
+              "label": "Suhu saat botol ditutup",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "TK",
-              "label": "Suhu",
-              "satuan": "K",
-              "tipe": "hitung",
-              "hitung": "tc+273"
+              "kunci": "tc",
+              "label": "Suhu munculnya tanda",
+              "satuan": "°C",
+              "tipe": "angka"
             },
             {
-              "kunci": "p",
-              "label": "Tekanan mutlak gas jika volumenya tetap",
+              "kunci": "p2",
+              "label": "Tekanan mutlak udara di botol",
               "satuan": "kPa",
               "tipe": "hitung",
-              "hitung": "101*TK/300"
+              "hitung": "101*(tc+273)/(t1+273)"
             },
             {
-              "kunci": "rv",
-              "label": "Perbandingan volume V/V₁ jika tekanannya tetap",
-              "satuan": "",
+              "kunci": "dp",
+              "label": "Δp",
+              "satuan": "kPa",
               "tipe": "hitung",
-              "hitung": "TK/300"
+              "hitung": "p2-101"
+            },
+            {
+              "kunci": "x",
+              "label": "Tinggi kawat x",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dp*1000/(1100*9.8)/2*100"
             }
           ],
           "jumlahBaris": 3,
@@ -1652,77 +1678,535 @@
         },
         {
           "tipe": "tabel-isian",
-          "id": "data-1-uji-rancangan",
-          "judul": "Tabel uji rancangan",
-          "instruksi": "Kolom hitung menunjukkan keadaan gas yang mulai pada 27 °C dan 101 kPa. Pakai kolom yang sesuai dengan besaran yang dijaga tetap pada alternatif terpilih. Pada kolom terakhir, tuliskan apakah tanda peringatan alatmu sudah muncul pada suhu itu menurut perhitunganmu.",
+          "id": "data-1a-uji",
+          "variasi": "A",
+          "judul": "Tabel uji prototipe",
+          "instruksi": "Catat hasil setiap uji. Prototipe dianggap berhasil jika tanda muncul pada suhu 40–45 °C di setiap uji.",
           "kolom": [
             {
-              "kunci": "tc",
-              "label": "Suhu",
+              "kunci": "t1",
+              "label": "Suhu saat botol ditutup",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "TK",
-              "label": "Suhu",
-              "satuan": "K",
-              "tipe": "hitung",
-              "hitung": "tc+273"
+              "kunci": "tt",
+              "label": "Suhu air saat tanda muncul",
+              "satuan": "°C",
+              "tipe": "angka"
             },
             {
-              "kunci": "p",
-              "label": "Tekanan mutlak gas jika volumenya tetap",
-              "satuan": "kPa",
-              "tipe": "hitung",
-              "hitung": "101*TK/300"
-            },
-            {
-              "kunci": "dp",
-              "label": "Selisih dengan tekanan udara luar",
-              "satuan": "kPa",
-              "tipe": "hitung",
-              "hitung": "p-101"
-            },
-            {
-              "kunci": "rv",
-              "label": "Perbandingan volume V/V₁ jika tekanannya tetap",
+              "kunci": "ok",
+              "label": "Memenuhi kriteria? (ya/tidak)",
               "satuan": "",
-              "tipe": "hitung",
-              "hitung": "TK/300"
+              "tipe": "teks"
             },
             {
-              "kunci": "tanda",
-              "label": "Tanda peringatan muncul? (ya/tidak)",
+              "kunci": "cat",
+              "label": "Catatan",
               "satuan": "",
               "tipe": "teks"
             }
           ],
-          "jumlahBaris": 7,
-          "barisAwal": [
-            [
-              "27"
-            ],
-            [
-              "35"
-            ],
-            [
-              "40"
-            ],
-            [
-              "45"
-            ],
-            [
-              "50"
-            ],
-            [
-              "55"
-            ],
-            [
-              "60"
-            ]
-          ],
+          "jumlahBaris": 3,
+          "barisAwal": [],
           "indikatorVariabel": [
             "BK2"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "variasi": "B",
+          "subjudul": "Variasi B: indikator tetes cairan di selang mendatar",
+          "isi": "Botol kaca kecil (± 50 mL) berisi udara kering disumbat rapat dan disambung ke selang bening mendatar berdiameter dalam 4 mm. Di dalam selang ada setetes air garam sepanjang ± 1 cm yang dapat bergeser. Karena tetes bebas bergeser, **tekanan udara di botol selalu sama dengan tekanan udara luar, sehingga yang berubah adalah volumenya**. Saat udara memanas, udara memuai dan mendorong tetes menjauhi botol sejauh $x$. Dua kawat ditusukkan menembus dinding selang pada jarak $x$ dari posisi awal tetes; saat tetes air garam menyentuh keduanya, LED menyala."
+        },
+        {
+          "tipe": "rumus",
+          "variasi": "B",
+          "tex": "\\frac{V_2}{V_1} = \\frac{T_2}{T_1}, \\qquad \\Delta V = V_1\\left(\\frac{T_2}{T_1}-1\\right) = A\\,x, \\qquad A = \\pi\\left(\\frac{d}{2}\\right)^2",
+          "keterangan": [
+            {
+              "simbol": "V_1",
+              "arti": "volume udara di botol dan selang sampai tetes saat ditutup",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "d",
+              "arti": "diameter dalam selang",
+              "satuan": "m"
+            },
+            {
+              "simbol": "x",
+              "arti": "pergeseran tetes, sama dengan jarak kawat dari posisi awal tetes",
+              "satuan": "m"
+            }
+          ]
+        },
+        {
+          "tipe": "tabel",
+          "variasi": "B",
+          "judul": "Bahan prototipe variasi B",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan",
+            "Jumlah"
+          ],
+          "baris": [
+            [
+              "Botol kaca kecil kering ± 50 mL dan sumbat karet berlubang",
+              "1"
+            ],
+            [
+              "Selang bening berdiameter dalam 4 mm, kering di dalam",
+              "± 60 cm"
+            ],
+            [
+              "Mistar dan papan penyangga mendatar",
+              "1"
+            ],
+            [
+              "Air garam untuk tetes",
+              "beberapa tetes"
+            ],
+            [
+              "Dua kawat tembaga tipis atau jarum pentul, lem, baterai 2 × AA dan tempatnya, resistor 100 Ω, LED",
+              "1 set"
+            ],
+            [
+              "Wadah rendaman, pembakar spiritus, kaki tiga, kasa, statif, termometer",
+              "1 set"
+            ]
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan",
+          "variasi": "B",
+          "id": "rancangan-1b",
+          "judul": "Variasi B: indikator tetes cairan di selang mendatar",
+          "masalah": "Rancang, hitung, rakit, dan uji indikator tetes cairan yang menyalakan LED sebelum suhu muatan mencapai 45 °C, tetapi tidak menyala di bawah 40 °C. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
+          "kriteria": [
+            "Prototipe memberi tanda peringatan paling lambat pada suhu 45 °C",
+            "Prototipe tidak memberi tanda di bawah suhu 40 °C",
+            "Perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI",
+            "Cara kerja alat dijelaskan dengan hukum gas yang sesuai",
+            "Cara menjaga tekanan kaleng tetap aman dijelaskan dengan persamaan gas ideal",
+            "Jarak kawat dari tetes tidak melebihi panjang selang yang tersedia"
+          ],
+          "batasan": [
+            "Udara kering di botol dianggap gas ideal dengan tekanan dan jumlah mol tetap",
+            "Tekanan udara di dalam sama dengan tekanan udara luar karena tetes bebas bergeser",
+            "Selang penghubung antara botol dan tetes dibuat sependek mungkin; udara di dalamnya dianggap ikut memanas pada perhitungan dasar",
+            "Gesekan tetes dengan dinding selang diabaikan"
+          ],
+          "peranKelompok": [
+            {
+              "peran": "Penelusur informasi",
+              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+            },
+            {
+              "peran": "Penghitung",
+              "tugas": "Menghitung ukuran alat untuk suhu 40 °C dan 45 °C dengan tabel hitung"
+            },
+            {
+              "peran": "Perakit dan penguji",
+              "tugas": "Merakit prototipe, mengujinya di rendaman air hangat, dan mencatat hasilnya"
+            },
+            {
+              "peran": "Penyaji",
+              "tugas": "Menyusun sketsa berlabel dan menyajikan cara kerja, perhitungan, dan hasil uji"
+            }
+          ],
+          "langkah": [
+            {
+              "id": "r1b-1",
+              "tahap": "menetapkan-masalah",
+              "format": "teks-panjang",
+              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompokmu. Sebutkan besaran yang berubah dan besaran yang tetap pada udara di dalam botol saat muatan memanas, dan jelaskan mengapa tetes bergeser."
+            },
+            {
+              "id": "r1b-2",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa berlabel yang menunjukkan botol, selang mendatar, posisi awal tetes, jarak kawat $x$, dan rangkaian LED. Ukur volume botol, lalu hitung jarak kawat untuk 40 °C dan 45 °C dengan Tabel hitung variasi B dan tetapkan jarak yang kalian pakai. Tuliskan juga minimal dua cara menjaga kaleng tetap aman selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2 dan data suhu kontainer."
+            },
+            {
+              "id": "r1b-3",
+              "tahap": "menguji-prototipe",
+              "format": "teks-panjang",
+              "instruksi": "Rakit prototipe sesuai rancanganmu. Tutup botol pada suhu kamar dan catat suhunya. Rendam botol di air yang dipanaskan perlahan sambil diaduk, lalu catat suhu air saat tanda peringatan muncul. Ulangi tiga kali dan isi Tabel uji prototipe. Apakah LED menyala pada suhu yang kalian hitung? Jika berbeda, jelaskan penyebabnya dengan konsep gas ideal (misalnya udara di selang yang tidak ikut memanas atau gesekan tetes)."
+            }
+          ],
+          "produk": "Sketsa berlabel, tabel hitung, prototipe yang sudah diuji, hasil uji, dan cara menjaga kaleng tetap aman",
+          "rubrik": "rubrik-1",
+          "indikatorVariabel": [
+            "BK2",
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "variasi": "B",
+          "id": "data-1b-hitung",
+          "judul": "Tabel hitung variasi B",
+          "instruksi": "Isi suhu saat botol ditutup, suhu munculnya tanda, volume udara saat ditutup, dan diameter dalam selang. Kolom lain dihitung otomatis.",
+          "kolom": [
+            {
+              "kunci": "t1",
+              "label": "Suhu saat botol ditutup",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tc",
+              "label": "Suhu munculnya tanda",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "V1",
+              "label": "Volume udara saat ditutup",
+              "satuan": "mL",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "d",
+              "label": "Diameter dalam selang",
+              "satuan": "mm",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dV",
+              "label": "ΔV",
+              "satuan": "mL",
+              "tipe": "hitung",
+              "hitung": "V1*((tc+273)/(t1+273)-1)"
+            },
+            {
+              "kunci": "x",
+              "label": "Jarak kawat x",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dV/(3.1416*(d/20)*(d/20))"
+            }
+          ],
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-1b-uji",
+          "variasi": "B",
+          "judul": "Tabel uji prototipe",
+          "instruksi": "Catat hasil setiap uji. Prototipe dianggap berhasil jika tanda muncul pada suhu 40–45 °C di setiap uji.",
+          "kolom": [
+            {
+              "kunci": "t1",
+              "label": "Suhu saat botol ditutup",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tt",
+              "label": "Suhu air saat tanda muncul",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "ok",
+              "label": "Memenuhi kriteria? (ya/tidak)",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "cat",
+              "label": "Catatan",
+              "satuan": "",
+              "tipe": "teks"
+            }
+          ],
+          "jumlahBaris": 3,
+          "barisAwal": [],
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "variasi": "C",
+          "subjudul": "Variasi C: katup berpemberat",
+          "isi": "Tutup botol kaca berisi udara kering dilubangi berdiameter 3 mm, lalu lubangnya ditutup kelereng atau beban kecil. Selama gaya dorong udara dari dalam ($\\Delta p\\,A$) lebih kecil daripada berat beban, katup tetap tertutup sehingga **volume dan jumlah gas tetap dan tekanannya naik ketika suhu naik**. Saat gaya dorong menyamai berat beban, beban terangkat sedikit, udara berdesis keluar, dan beban bergetar berbunyi \"tik-tik\". Bunyi itulah tanda peringatannya, seperti katup pemberat pada panci presto. Setelah katup terbuka, udara di botol menjadi sistem terbuka, jadi botol perlu ditutup ulang pada suhu kamar sebelum dipakai lagi."
+        },
+        {
+          "tipe": "rumus",
+          "variasi": "C",
+          "tex": "\\Delta p = p_0\\left(\\frac{T_2}{T_1}-1\\right), \\qquad \\Delta p\\,A = m g, \\qquad A = \\pi\\left(\\frac{d}{2}\\right)^2",
+          "keterangan": [
+            {
+              "simbol": "A",
+              "arti": "luas lubang katup",
+              "satuan": "m²"
+            },
+            {
+              "simbol": "m",
+              "arti": "massa beban penutup lubang",
+              "satuan": "kg"
+            },
+            {
+              "simbol": "d",
+              "arti": "diameter lubang",
+              "satuan": "m"
+            }
+          ]
+        },
+        {
+          "tipe": "tabel",
+          "variasi": "C",
+          "judul": "Bahan prototipe variasi C",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan",
+            "Jumlah"
+          ],
+          "baris": [
+            [
+              "Botol kaca kering ± 500 mL dengan tutup ulir",
+              "1"
+            ],
+            [
+              "Bor atau paku panas untuk melubangi tutup 3 mm, amplas halus",
+              "1"
+            ],
+            [
+              "Kelereng kaca dan plastisin untuk menyesuaikan massa beban",
+              "beberapa"
+            ],
+            [
+              "Neraca (ketelitian 0,1 g) dan jangka sorong",
+              "1"
+            ],
+            [
+              "Wadah rendaman, pembakar spiritus, kaki tiga, kasa, statif, termometer",
+              "1 set"
+            ]
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan",
+          "variasi": "C",
+          "id": "rancangan-1c",
+          "judul": "Variasi C: katup berpemberat",
+          "masalah": "Rancang, hitung, rakit, dan uji katup berpemberat yang berbunyi sebelum suhu muatan mencapai 45 °C, tetapi tidak berbunyi di bawah 40 °C. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
+          "kriteria": [
+            "Prototipe memberi tanda peringatan paling lambat pada suhu 45 °C",
+            "Prototipe tidak memberi tanda di bawah suhu 40 °C",
+            "Perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI",
+            "Cara kerja alat dijelaskan dengan hukum gas yang sesuai",
+            "Cara menjaga tekanan kaleng tetap aman dijelaskan dengan persamaan gas ideal",
+            "Massa beban ditentukan dari perhitungan dan diperiksa dengan neraca"
+          ],
+          "batasan": [
+            "Udara kering di botol dianggap gas ideal dengan volume dan jumlah mol tetap selama katup tertutup",
+            "Tekanan udara luar 101 kPa; suhu saat botol ditutup dicatat sendiri",
+            "Gaya dorong udara bekerja pada luas lubang; kebocoran di dudukan beban diabaikan pada perhitungan dasar"
+          ],
+          "peranKelompok": [
+            {
+              "peran": "Penelusur informasi",
+              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+            },
+            {
+              "peran": "Penghitung",
+              "tugas": "Menghitung ukuran alat untuk suhu 40 °C dan 45 °C dengan tabel hitung"
+            },
+            {
+              "peran": "Perakit dan penguji",
+              "tugas": "Merakit prototipe, mengujinya di rendaman air hangat, dan mencatat hasilnya"
+            },
+            {
+              "peran": "Penyaji",
+              "tugas": "Menyusun sketsa berlabel dan menyajikan cara kerja, perhitungan, dan hasil uji"
+            }
+          ],
+          "langkah": [
+            {
+              "id": "r1c-1",
+              "tahap": "menetapkan-masalah",
+              "format": "teks-panjang",
+              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompokmu. Sebutkan besaran yang berubah dan besaran yang tetap pada udara di dalam botol sebelum katup terbuka, dan jelaskan apa yang berubah setelah katup terbuka."
+            },
+            {
+              "id": "r1c-2",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa berlabel yang menunjukkan botol, lubang, beban, dan arah gaya pada beban. Ukur diameter lubang, lalu hitung massa beban untuk 40 °C dan 45 °C dengan Tabel hitung variasi C dan tetapkan massa yang kalian pakai. Tuliskan juga minimal dua cara menjaga kaleng tetap aman selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2 dan data suhu kontainer."
+            },
+            {
+              "id": "r1c-3",
+              "tahap": "menguji-prototipe",
+              "format": "teks-panjang",
+              "instruksi": "Rakit prototipe sesuai rancanganmu. Tutup botol pada suhu kamar dan catat suhunya. Rendam botol di air yang dipanaskan perlahan sambil diaduk, lalu catat suhu air saat tanda peringatan muncul. Ulangi tiga kali dan isi Tabel uji prototipe. Tutup ulang botol pada suhu kamar sebelum setiap uji. Apakah katup berbunyi pada suhu yang kalian hitung? Jika berbeda, jelaskan penyebabnya dengan konsep gas ideal dan gaya tekanan (misalnya kebocoran di dudukan beban)."
+            }
+          ],
+          "produk": "Sketsa berlabel, tabel hitung, prototipe yang sudah diuji, hasil uji, dan cara menjaga kaleng tetap aman",
+          "rubrik": "rubrik-1",
+          "indikatorVariabel": [
+            "BK2",
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "variasi": "C",
+          "id": "data-1c-hitung",
+          "judul": "Tabel hitung variasi C",
+          "instruksi": "Isi suhu saat botol ditutup, suhu munculnya tanda, dan diameter lubang. Kolom lain dihitung otomatis untuk tekanan udara luar 101 kPa.",
+          "kolom": [
+            {
+              "kunci": "t1",
+              "label": "Suhu saat botol ditutup",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tc",
+              "label": "Suhu munculnya tanda",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "d",
+              "label": "Diameter lubang",
+              "satuan": "mm",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dp",
+              "label": "Δp",
+              "satuan": "kPa",
+              "tipe": "hitung",
+              "hitung": "101*((tc+273)/(t1+273)-1)"
+            },
+            {
+              "kunci": "A",
+              "label": "Luas lubang",
+              "satuan": "mm²",
+              "tipe": "hitung",
+              "hitung": "3.1416*(d/2)*(d/2)"
+            },
+            {
+              "kunci": "m",
+              "label": "Massa beban",
+              "satuan": "g",
+              "tipe": "hitung",
+              "hitung": "dp*A/9.8"
+            }
+          ],
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-1c-uji",
+          "variasi": "C",
+          "judul": "Tabel uji prototipe",
+          "instruksi": "Catat hasil setiap uji. Prototipe dianggap berhasil jika tanda muncul pada suhu 40–45 °C di setiap uji.",
+          "kolom": [
+            {
+              "kunci": "t1",
+              "label": "Suhu saat botol ditutup",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tt",
+              "label": "Suhu air saat tanda muncul",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "ok",
+              "label": "Memenuhi kriteria? (ya/tidak)",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "cat",
+              "label": "Catatan",
+              "satuan": "",
+              "tipe": "teks"
+            }
+          ],
+          "jumlahBaris": 3,
+          "barisAwal": [],
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "rubrik",
+          "jenisPenilaian": "autentik",
+          "id": "rubrik-1",
+          "judul": "Rubrik rancangan dan prototipe tanda peringatan suhu",
+          "untuk": "rancangan-1a",
+          "skala": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "kriteria": [
+            {
+              "aspek": "Rancangan bekerja",
+              "indikatorVariabel": [
+                "BK2"
+              ],
+              "deskriptor": {
+                "4": "Prototipe memberi tanda pada 40–45 °C di semua uji dan tidak memberi tanda di bawah 40 °C",
+                "3": "Prototipe memberi tanda pada 40–45 °C di sebagian besar uji",
+                "2": "Prototipe memberi tanda, tetapi di luar rentang 40–45 °C",
+                "1": "Prototipe tidak memberi tanda"
+              }
+            },
+            {
+              "aspek": "Penjelasan konsep dan perhitungan",
+              "indikatorVariabel": [
+                "BK3"
+              ],
+              "deskriptor": {
+                "4": "Kelompok menjelaskan besaran yang berubah dan yang tetap, hukum gas yang bekerja, dan penyebab selisih antara hitungan dan hasil uji dengan tepat; perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI",
+                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil (misalnya konversi satuan) atau penyebab selisih belum dijelaskan",
+                "2": "Hukum gas yang dipakai tidak sesuai dengan cara kerja alat, atau perhitungan memakai suhu Celsius atau mencampur tekanan terukur dan mutlak",
+                "1": "Konsep dan perhitungan keliru"
+              }
+            },
+            {
+              "aspek": "Penggunaan sumber",
+              "indikatorVariabel": [
+                "LI4",
+                "LI5"
+              ],
+              "deskriptor": {
+                "4": "Memadukan hasil uji, persamaan dari buku, label kaleng, dan spesifikasi perusahaan secara tepat serta mencantumkan sumbernya lengkap",
+                "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
+                "2": "Hanya memakai satu atau dua sumber informasi",
+                "1": "Tidak menunjukkan sumber informasi yang dipakai"
+              }
+            }
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-20",
+          "format": "teks-panjang",
+          "pertanyaan": "Khusus kelompok penganalisis: tuliskan hasil hitunganmu untuk variasi yang kamu analisis (pada 40 °C dan 45 °C), lalu siapkan dua pertanyaan untuk kelompok penyaji tentang cara kerja alat dan konsep gas ideal yang dipakainya.",
+          "petunjuk": "Kelompok penyaji tidak perlu mengisi bagian ini.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK3"
           ]
         }
       ]
@@ -1752,7 +2236,7 @@
           "Meminta murid menuliskan pola umum dari keempat percobaan ({lkpd-1-10}).",
           "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas tekanan kaleng aerosol yang propelannya berupa gas cair dan membandingkannya dengan ramalan model gas ideal.",
           "Mengerjakan contoh pemeriksaan kriteria suhu langkah demi langkah sebagai model. Tegaskan bahwa contoh itu hanya cara menghitung, bukan bentuk alat yang harus ditiru.",
-          "Meminta murid menjelaskan bagaimana data simulasi, buku, dan spesifikasi perusahaan dipadukan ({lkpd-1-14}), lalu menyajikan rancangan terpilih ({r1-4})."
+          "Meminta murid menjelaskan bagaimana data simulasi, buku, dan spesifikasi perusahaan dipadukan ({lkpd-1-14}), lalu menyajikan rancangan terpilih ({r1a-4}, {r1b-4}, {r1c-4})."
         ],
         "pertanyaanPemantik": [
           "Ke mana garis V terhadap T mengarah jika diperpanjang?",
@@ -1998,13 +2482,46 @@
         },
         {
           "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-1",
+          "variasi": "A",
+          "tugas": "rancangan-1a",
           "langkah": [
             {
-              "id": "r1-4",
+              "id": "r1a-4",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Sajikan rancangan terpilih kelompokmu. Muat sketsa berlabel, satu perhitungan lengkap dari keadaan awal gas sampai suhu munculnya tanda peringatan (seperti contoh di atas), hasil tabel uji rancangan, perbandingan dengan alternatif lain dan sensor suhu biasa, cara menjaga kaleng tetap aman, dan pola grafik yang mendasarinya."
+              "instruksi": "Khusus kelompok penyaji: sajikan rancangan kelompokmu. Muat sketsa berlabel, satu perhitungan lengkap dari keadaan awal gas sampai suhu munculnya tanda (seperti contoh di atas), hasil tabel uji prototipe, penjelasan konsep yang bekerja pada alatmu, dan cara menjaga kaleng tetap aman."
+            }
+          ],
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "variasi": "B",
+          "tugas": "rancangan-1b",
+          "langkah": [
+            {
+              "id": "r1b-4",
+              "tahap": "menyajikan",
+              "format": "unggah-atau-teks",
+              "instruksi": "Khusus kelompok penyaji: sajikan rancangan kelompokmu. Muat sketsa berlabel, satu perhitungan lengkap dari keadaan awal gas sampai suhu munculnya tanda (seperti contoh di atas), hasil tabel uji prototipe, penjelasan konsep yang bekerja pada alatmu, dan cara menjaga kaleng tetap aman."
+            }
+          ],
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "variasi": "C",
+          "tugas": "rancangan-1c",
+          "langkah": [
+            {
+              "id": "r1c-4",
+              "tahap": "menyajikan",
+              "format": "unggah-atau-teks",
+              "instruksi": "Khusus kelompok penyaji: sajikan rancangan kelompokmu. Muat sketsa berlabel, satu perhitungan lengkap dari keadaan awal gas sampai suhu munculnya tanda (seperti contoh di atas), hasil tabel uji prototipe, penjelasan konsep yang bekerja pada alatmu, dan cara menjaga kaleng tetap aman."
             }
           ],
           "indikatorVariabel": [
@@ -2034,11 +2551,12 @@
       "peranGuru": "Memberi pertanyaan refleksi dan umpan balik, serta memfasilitasi presentasi rancangan.",
       "panduanGuru": {
         "kegiatan": [
-          "Memfasilitasi presentasi singkat setiap kelompok dan meminta kelompok lain memberi satu tanggapan berdasarkan kriteria.",
-          "Memberi umpan balik kepada semua kelompok tentang kelemahan yang dapat muncul pada alat peringatan, misalnya pengaruh perubahan tekanan udara luar ({lkpd-1-15}).",
-          "Meminta kelompok memperbaiki rancangan berdasarkan umpan balik ({r1-5}).",
+          "Memfasilitasi presentasi tiga kelompok penyaji (A, B, C). Setiap penyaji memperagakan prototipenya, menjelaskan konsep yang bekerja, dan menunjukkan hasil uji.",
+          "Meminta dua kelompok penganalisis untuk setiap variasi mengisi lembar analisis ({lkpd-1-21}) dan mengajukan pertanyaannya.",
+          "Memberi umpan balik tentang kelemahan yang dapat muncul pada alat peringatan, misalnya pengaruh perubahan tekanan udara luar ({lkpd-1-15}).",
+          "Meminta kelompok penyaji memperbaiki rancangan berdasarkan hasil analisis dan umpan balik ({r1a-5}, {r1b-5}, {r1c-5}).",
           "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan bersumber ({lkpd-1-11}).",
-          "Meminta beberapa murid memaparkan kesimpulannya di depan kelas, lalu meluruskan miskonsepsi yang muncul."
+          "Menilai setiap kelompok penyaji dengan rubrik-1: apakah prototipe bekerja dan apakah kelompok menjelaskan konsepnya dengan tepat."
         ],
         "pertanyaanPemantik": [
           "Alat kelompokmu bekerja dengan perubahan tekanan atau volume gas. Apa yang terjadi pada alatmu jika tekanan udara luar berubah?"
@@ -2050,7 +2568,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Presentasikan rancangan kelompokmu dan dengarkan tanggapan kelompok lain berdasarkan kriteria rancangan. Pakai tanggapan itu untuk meninjau dugaan awal dan memperbaiki rancangan, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Kelompok penyaji mempresentasikan prototipe, hasil uji, dan konsep yang bekerja pada alatnya. Kelompok penganalisis menganalisis presentasi itu dengan lembar analisis. Pakai hasil analisis dan tanggapan untuk memperbaiki rancangan, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -2081,14 +2599,61 @@
           ]
         },
         {
+          "tipe": "isian",
+          "id": "lkpd-1-21",
+          "format": "teks-panjang",
+          "pertanyaan": "Khusus kelompok penganalisis: analisis presentasi kelompok penyaji untuk variasi yang kamu analisis. (1) Apakah prototipe memberi tanda pada 40–45 °C menurut hasil ujinya? (2) Bandingkan perhitungan mereka dengan perhitunganmu; bagian mana yang sama atau berbeda? (3) Apakah penjelasan konsepnya tepat: besaran apa yang tetap, besaran apa yang berubah, dan hukum gas apa yang bekerja? (4) Tuliskan satu saran perbaikan.",
+          "petunjuk": "Tuliskan jawaban untuk keempat butir. Kelompok penyaji tidak perlu mengisi bagian ini.",
+          "baris": 8,
+          "indikatorVariabel": [
+            "BK2",
+            "BK3"
+          ]
+        },
+        {
           "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-1",
+          "variasi": "A",
+          "tugas": "rancangan-1a",
           "langkah": [
             {
-              "id": "r1-5",
+              "id": "r1a-5",
               "tahap": "memperbaiki",
               "format": "teks-panjang",
-              "instruksi": "Periksa kembali rancangan kelompokmu dengan tanggapan saat presentasi dan kasus di atas. Apakah tanda peringatanmu dapat muncul terlalu cepat atau terlambat jika keadaan berubah, misalnya tekanan udara luar turun? Perbaiki rancangan kelompokmu agar masalah itu teratasi, atau jelaskan mengapa sensor suhu biasa lebih layak. Tuliskan apa yang diubah, alasannya, dan perhitungan pendukungnya."
+              "instruksi": "Khusus kelompok penyaji: perbaiki rancangan berdasarkan hasil analisis kelompok penganalisis, tanggapan saat presentasi, dan kasus di atas. Tuliskan apa yang diubah, alasannya menurut konsep gas ideal, dan perhitungan pendukungnya."
+            }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "variasi": "B",
+          "tugas": "rancangan-1b",
+          "langkah": [
+            {
+              "id": "r1b-5",
+              "tahap": "memperbaiki",
+              "format": "teks-panjang",
+              "instruksi": "Khusus kelompok penyaji: perbaiki rancangan berdasarkan hasil analisis kelompok penganalisis, tanggapan saat presentasi, dan kasus di atas. Tuliskan apa yang diubah, alasannya menurut konsep gas ideal, dan perhitungan pendukungnya."
+            }
+          ],
+          "indikatorVariabel": [
+            "BK5",
+            "LI5"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "variasi": "C",
+          "tugas": "rancangan-1c",
+          "langkah": [
+            {
+              "id": "r1c-5",
+              "tahap": "memperbaiki",
+              "format": "teks-panjang",
+              "instruksi": "Khusus kelompok penyaji: perbaiki rancangan berdasarkan hasil analisis kelompok penganalisis, tanggapan saat presentasi, dan kasus di atas. Tuliskan apa yang diubah, alasannya menurut konsep gas ideal, dan perhitungan pendukungnya."
             }
           ],
           "indikatorVariabel": [
@@ -2133,7 +2698,7 @@
       "panduanGuru": {
         "kegiatan": [
           "Meminta murid mengerjakan kuis formatif dan membaca pembahasannya.",
-          "Menilai student e-worksheet dan rancangan tanda peringatan kelompok dengan rubrik di tampilan guru.",
+          "Menilai student e-worksheet dan rancangan dan prototipe kelompok penyaji dengan rubrik di tampilan guru.",
           "Memberi umpan balik tertulis singkat pada setiap aspek rubrik."
         ],
         "pertanyaanPemantik": [],

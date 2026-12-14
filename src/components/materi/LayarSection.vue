@@ -8,6 +8,7 @@ import { nomorWorksheetKey } from "@/lib/worksheet";
 import { idDiPanel } from "@/lib/panelSimulasi";
 import type { Blok, Layar } from "@/types/kegiatan";
 import { warnaTahap } from "@/lib/tahap.ts";
+import { useVariasiTerpilih } from "@/lib/variasi";
 
 const props = defineProps<{
   layar: Layar;
@@ -15,6 +16,8 @@ const props = defineProps<{
 }>();
 
 const kegiatan = inject(kegiatanKey, null);
+// Blok bertanda variasi hanya tampil jika variasinya sedang dipilih (lihat PilihVariasiBlok).
+const variasi = useVariasiTerpilih(props.kegiatanId);
 const nomorWorksheet = inject(nomorWorksheetKey, null);
 
 // Panduan guru boleh merujuk blok dengan {id}, mis. "{lkpd-1-12}" atau "{r1-4}".
@@ -60,6 +63,7 @@ const kelompok = computed<Kelompok[]>(() => {
   const diPanel = idDiPanel(props.layar);
   for (const b of props.layar.blok) {
     if ("id" in b && typeof b.id === "string" && diPanel.has(b.id)) continue;
+    if (b.variasi && b.variasi !== variasi.value) continue;
     const pembahasan = TIPE_PEMBAHASAN.has(b.tipe);
     const akhir = hasil[hasil.length - 1];
     const kotakBaru = b.tipe === "teks" && b.kotakBaru === true;
@@ -134,7 +138,7 @@ const modeGuru = computed(() => route.query.guru !== undefined);
       </template>
     </details>
 
-    <template v-for="(k, i) in kelompok" :key="`${layar.id}-${i}`">
+    <template v-for="(k, i) in kelompok" :key="`${layar.id}-${i}-${variasi}`">
       <div v-if="k.pembahasan" class="kotak-pembahasan flex flex-col gap-6">
         <template v-for="(r, j) in susunBaris(k.blok)" :key="j">
           <div v-if="'pasangan' in r" class="grid items-center gap-5 lg:grid-cols-2 lg:gap-8">

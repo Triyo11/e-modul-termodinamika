@@ -24,6 +24,7 @@ import RubrikBlok from "./RubrikBlok.vue";
 import DiagramPVBlok from "./DiagramPVBlok.vue";
 import WidgetCarnotBlok from "./WidgetCarnotBlok.vue";
 import KotakSimulasi from "./KotakSimulasi.vue";
+import PilihVariasiBlok from "./PilihVariasiBlok.vue";
 import type { Blok } from "@/types/kegiatan";
 
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
@@ -72,6 +73,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPena
     <KotakSimulasi v-else-if="blok.tipe === 'diagram-pv'" judul="Diagram p–V">
       <DiagramPVBlok :blok="blok" :kegiatan-id="kegiatanId" />
     </KotakSimulasi>
+    <PilihVariasiBlok v-else-if="blok.tipe === 'pilih-variasi'" :blok="blok" :kegiatan-id="kegiatanId" />
     <KotakSimulasi v-else-if="blok.tipe === 'widget-carnot'" judul="Siklus Carnot">
       <WidgetCarnotBlok :blok="blok" />
     </KotakSimulasi>
