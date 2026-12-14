@@ -517,40 +517,32 @@
         {
           "tipe": "teks",
           "subjudul": "Variabel keadaan",
-          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Sebelum dipijahkan, induk ikan jantan dan betina dipisahkan (Perangin Angin, 2013). Bayangkan kolamnya hanya satu, lalu kolam itu diberi sekat di tengah. Air di setiap bagian tinggal separuhnya, tetapi air di kedua bagian tetap sama hangatnya. Kolam ini hanya perumpamaan. Hal serupa dapat kita uji pada gas: jika wadah gas disekat menjadi dua, variabel keadaan mana yang ikut terbagi dua dan mana yang tetap?"
+          "isi": "Tekanan, volume, suhu, dan jumlah zat disebut **variabel keadaan** karena menggambarkan keadaan sistem saat setimbang. Apakah semua variabel ini ikut berubah ketika ukuran sistem berubah? Perhatikan contoh kolam ikan berikut."
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh kasus \"membagi sistem menjadi dua\"",
+          "soal": "Sebelum dipijahkan, induk ikan jantan dan betina dipisahkan (Perangin Angin, 2013). Misalkan seorang peternak hanya memiliki satu kolam berukuran 2 m × 2 m dengan kedalaman air 0,5 m. Kolam itu berisi 2.000 L air bersuhu 28 °C. Untuk memisahkan induk, kolam diberi sekat papan tepat di tengah. Apakah semua variabel keadaan air pada setiap bagian ikut terbagi dua?",
+          "langkah": [
+            "Perhatikan gambar di bawah. Sekat dipasang tegak dan tidak memindahkan air, sehingga setiap bagian berisi separuh air dengan kedalaman yang tetap 0,5 m.",
+            "Volume dan jumlah air ikut terbagi dua, yaitu setiap bagian berisi 1.000 L air bermassa 1.000 kg.",
+            "Air di kedua bagian tidak dipanaskan atau didinginkan, sehingga suhunya tetap 28 °C. Tekanan air di dasar kolam hanya bergantung pada kedalaman ($p = \\rho g h$), bukan pada luas kolam, sehingga tetap sekitar 4,9 kPa.",
+            "Kesimpulannya variabel keadaan terbagi menjadi dua kelompok, yaitu **volume dan jumlah zat** yang ikut **berubah** ketika ukuran sistem berubah, serta **tekanan dan suhu** yang **tidak berubah**."
+          ],
+          "catatan": "Sistem yang diamati adalah air kolam; ikan hanya bagian dari cerita. Ukuran kolam dan suhunya adalah angka rekaan. Tekanan di dasar kolam: $p = \\rho g h = (1000)(9{,}8)(0{,}5) \\approx 4{,}9$ kPa (tekanan hidrostatis, tanpa tekanan udara luar)."
         },
         {
           "tipe": "gambar",
           "src": "/media/kb1-kolam-bersekat.svg",
           "alt": "Penampang samping kolam berisi air dan ikan. Sekat papan dipasang tegak di tengah sehingga kolam terbagi menjadi dua bagian yang sama besar.",
           "rasio": "480/250",
-          "caption": "Perumpamaan: kolam ikan yang diberi sekat di tengah.",
-          "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh kasus \"membagi sistem menjadi dua\"",
-          "soal": "Sebuah wadah berisi 2,0 L gas ideal (0,080 mol) bertekanan 100 kPa dan bersuhu 300 K. Wadah diberi sekat tepat di tengah, membagi wadah menjadi dua bagian yang sama besar. Apakah semua variabel keadaan pada setiap bagian ikut terbagi dua?",
-          "langkah": [
-            "Perhatikan gambar di bawah. Sekat tidak memindahkan partikel, sehingga setiap bagian berisi jumlah partikel yang sama banyak.",
-            "Volume dan jumlah zat ikut terbagi dua, yaitu setiap bagian bervolume 1,0 L dan berisi 0,040 mol.",
-            "Partikel di setiap bagian tetap sama rapat dan sama cepat geraknya, sehingga tekanan tetap 100 kPa dan suhu tetap 300 K.",
-            "Kesimpulannya variabel keadaan terbagi menjadi dua kelompok, yaitu **V dan n** yang ikut **berubah** ketika ukuran sistem berubah dan **p dan T** yang **tidak berubah**."
-          ],
-          "catatan": "Jumlah mol mula-mula diperoleh dari persamaan gas ideal: $n = \\dfrac{pV}{RT} = \\dfrac{(1{,}0 \\times 10^{5})(2{,}0 \\times 10^{-3})}{(8{,}314)(300)} \\approx 0{,}080$ mol."
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb1-bagi-sistem.svg",
-          "rasio": "480/226",
-          "alt": "Kiri: wadah berisi 16 partikel gas. Kanan: wadah yang sama disekat di tengah sehingga setiap bagian berisi 8 partikel yang tetap sama rapat.",
-          "caption": "Wadah gas sebelum dan sesudah disekat menjadi dua bagian yang sama.",
+          "caption": "Kolam ikan yang diberi sekat papan tepat di tengah.",
           "sumber": "ilustrasi penulis",
           "lebarMaks": 583
         },
         {
           "tipe": "tabel",
-          "judul": "Perbandingan variabel keadaan sebelum dan sesudah disekat",
+          "judul": "Perbandingan variabel keadaan air kolam sebelum dan sesudah disekat",
           "kolom": [
             "Variabel",
             "Sebelum disekat",
@@ -559,34 +551,34 @@
           ],
           "baris": [
             [
-              "Volume (V)",
-              "2,0 L",
-              "1,0 L",
+              "Volume air (V)",
+              "2.000 L",
+              "1.000 L",
               "Ya"
             ],
             [
-              "Jumlah zat (n)",
-              "0,080 mol",
-              "0,040 mol",
+              "Jumlah zat (massa air)",
+              "2.000 kg",
+              "1.000 kg",
               "Ya"
             ],
             [
-              "Tekanan (p)",
-              "100 kPa",
-              "100 kPa",
+              "Tekanan di dasar kolam (p)",
+              "4,9 kPa",
+              "4,9 kPa",
               "Tidak"
             ],
             [
-              "Suhu (T)",
-              "300 K",
-              "300 K",
+              "Suhu air (T)",
+              "28 °C",
+              "28 °C",
               "Tidak"
             ]
           ]
         },
         {
           "tipe": "teks",
-          "isi": "Tekan tombol **'Buka simulasi'** untuk menguji pola tabel di atas dengan arah sebaliknya, yaitu perbesar sistem menjadi dua kali, lalu amati variabel apa saja yang ikut berubah."
+          "isi": "Apakah pola yang sama berlaku pada gas? Tekan tombol **'Buka simulasi'** untuk menguji pola tabel di atas dengan arah sebaliknya, yaitu perbesar sistem gas menjadi dua kali, lalu amati variabel apa saja yang ikut berubah."
         },
         {
           "tipe": "simulasi",
