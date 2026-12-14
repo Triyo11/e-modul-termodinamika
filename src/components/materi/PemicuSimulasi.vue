@@ -7,7 +7,8 @@ import { nomorWorksheetKey } from "@/lib/worksheet";
 import { bukaPanelSimulasi, kunciPercobaan } from "@/lib/panelSimulasi";
 
 // Kartu penunjuk di alur materi: simulasi dan student e-worksheet-nya ada di panel simulasi.
-const props = defineProps<{ blok: BlokSimulasi }>();
+// sematkan: hanya tombol (dengan keterangan kecil), dipasang di dalam kotak paragraf.
+const props = defineProps<{ blok: BlokSimulasi; sematkan?: boolean }>();
 const kegiatan = inject(kegiatanKey, null);
 const nomorWorksheet = inject(nomorWorksheetKey, null);
 
@@ -26,7 +27,23 @@ const rentang = computed(() => {
 </script>
 
 <template>
-  <div class="flex flex-col gap-3 sm:flex-row sm:items-center" :data-percobaan="layar ? kunciPercobaan(layar.id) : undefined">
+  <div
+    v-if="sematkan"
+    class="-mt-2 flex flex-wrap items-center gap-x-4 gap-y-2"
+    :data-percobaan="layar ? kunciPercobaan(layar.id) : undefined"
+  >
+    <button
+      type="button"
+      class="tombol-retro inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-pastel-biru px-4 py-2.5 font-semibold"
+      @click="layar && bukaPanelSimulasi(kunciPercobaan(layar.id))"
+    >
+      <PhArrowSquareOut :size="18" weight="bold" aria-hidden="true" /> Buka simulasi
+    </button>
+    <p class="text-sm leading-snug text-ink-600">
+      Langkah kerja<template v-if="rentang"> dan Student e-Worksheet {{ rentang }}</template> ada di panel simulasi.
+    </p>
+  </div>
+  <div v-else class="flex flex-col gap-3 sm:flex-row sm:items-center" :data-percobaan="layar ? kunciPercobaan(layar.id) : undefined">
     <p class="flex-1 text-base leading-relaxed text-ink-700">
       Langkah kerja, simulasi<template v-if="rentang">, dan Student e-Worksheet {{ rentang }}</template>
       ada di panel simulasi.

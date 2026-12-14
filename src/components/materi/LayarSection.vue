@@ -46,7 +46,7 @@ function teksPanduan(teks: string) {
 // Blok materi pembahasan yang berurutan (teks, foto, video, animasi, tabel, rumus, contoh, callout)
 // dikumpulkan dalam satu kotak pembahasan. Blok lain (worksheet, simulasi, kuis, dsb.) berdiri sendiri.
 const TIPE_PEMBAHASAN = new Set<Blok["tipe"]>(["teks", "gambar", "video", "animasi", "tabel", "rumus", "contoh", "callout", "kutipan"]);
-type Kelompok = { pembahasan: boolean; blok: Blok[]; rangkumanSetelah: boolean };
+type Kelompok = { pembahasan: boolean; blok: Blok[]; rangkumanSetelah: boolean; tutup?: boolean };
 
 // Nomor soal kuis di tahap Evaluasi Pemahaman (penilaian autentik), urut sesuai kemunculan di layar.
 const nomorSoal = computed(() => {
@@ -64,10 +64,16 @@ const kelompok = computed<Kelompok[]>(() => {
   for (const b of props.layar.blok) {
     if ("id" in b && typeof b.id === "string" && diPanel.has(b.id)) continue;
     if (b.variasi && b.variasi !== variasi.value) continue;
-    const pembahasan = TIPE_PEMBAHASAN.has(b.tipe);
     const akhir = hasil[hasil.length - 1];
+    // Simulasi yang disematkan masuk ke kotak paragraf sebelumnya, lalu kotak itu ditutup.
+    if (b.tipe === "simulasi" && b.sematkan && akhir?.pembahasan && !akhir.rangkumanSetelah && !akhir.tutup) {
+      akhir.blok.push(b);
+      akhir.tutup = true;
+      continue;
+    }
+    const pembahasan = TIPE_PEMBAHASAN.has(b.tipe);
     const kotakBaru = b.tipe === "teks" && b.kotakBaru === true;
-    if (pembahasan && akhir?.pembahasan && !akhir.rangkumanSetelah && !kotakBaru) akhir.blok.push(b);
+    if (pembahasan && akhir?.pembahasan && !akhir.rangkumanSetelah && !akhir.tutup && !kotakBaru) akhir.blok.push(b);
     else hasil.push({ pembahasan, blok: [b], rangkumanSetelah: false });
     // Rangkuman tampil setelah blok tertentu: kelompok ditutup di blok itu.
     if ("id" in b && b.id === kegiatan?.value.rangkuman?.tampilSetelah) hasil[hasil.length - 1]!.rangkumanSetelah = true;
