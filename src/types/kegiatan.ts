@@ -42,6 +42,22 @@ export interface BlokTeks {
   isi: string;
   /** true = mulai kotak materi baru (topik berbeda dari paragraf sebelumnya). */
   kotakBaru?: boolean;
+  /** Blok ini dan semua blok setelahnya di layar yang sama terkunci sampai syaratnya terpenuhi. */
+  kunci?: SyaratKunci;
+}
+
+/**
+ * Syarat membuka bagian terkunci: tabel isian (di panel simulasi) sudah terisi.
+ * minBaris = jumlah baris yang semua kolom angkanya terisi.
+ * samaKolom = dua kolom yang nilainya harus sama (selisih <= toleransi) pada salah satu baris,
+ * mis. suhu besi dan suhu bata saat setimbang.
+ */
+export interface SyaratKunci {
+  tabel: string;
+  minBaris?: number;
+  samaKolom?: [string, string];
+  toleransi?: number;
+  pesan?: string;
 }
 
 /** Kutipan: bunyi hukum, definisi resmi, atau pernyataan penting yang ditonjolkan. */

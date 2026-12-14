@@ -362,6 +362,13 @@
           "tipe": "teks",
           "subjudul": "Hukum Ke-Nol Termodinamika",
           "kotakBaru": true,
+          "kunci": {
+            "tabel": "data-1-setimbang",
+            "minBaris": 2,
+            "samaKolom": ["Tbesi", "Tbata"],
+            "toleransi": 1,
+            "pesan": "Bagian ini terbuka setelah kamu menjalankan simulasi suhu dan kesetimbangan termal, lalu mencatat di tabel pengamatan sampai suhu besi dan suhu bata sama."
+          },
           "isi": "**Kesetimbangan termal** adalah kondisi dimana **tidak ada pertukaran energi** kalor yang terjadi. Hal itu terjadi ketika **temperatur dua benda atau lebih yang berinteraksi sudah sama**. Kesetimbangan termal menjadi dasar untuk membandingkan suhu pada dua benda atau lebih. Aturannya dirumuskan dalam **Hukum Ke-Nol Termodinamika**."
         },
         {
