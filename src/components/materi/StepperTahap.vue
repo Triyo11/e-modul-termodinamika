@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import { PhArrowLeft, PhCheck, PhHouse } from "@phosphor-icons/vue";
-import { computed } from "vue";
+import { PhArrowLeft, PhCaretDown, PhCheck, PhHouse, PhListBullets, PhX } from "@phosphor-icons/vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { useRoute } from "vue-router";
 import { labelStem, namaSintaks, warnaTahap, type Tahap } from "@/lib/tahap";
 
 /**
- * Penunjuk tahap yang menempel di atas layar: tombol pengantar KB, lalu satu lingkaran bernomor
- * per tahap STEM-CTL. Tahap aktif ditonjolkan, tahap yang pernah dibuka diberi centang.
+ * Penunjuk tahap yang menempel di atas layar (satu baris agar tinggi layar konten tidak berkurang).
+ * Tombol nama tahap membuka daftar tahap: menu tarik-turun (dropdown) di layar lebar (>= 768 px)
+ * dan menu samping (sidebar) di HP. Daftar berisi pengantar KB dan tujuh tahap STEM-CTL;
+ * tahap aktif ditonjolkan, tahap yang pernah dibuka diberi centang.
  */
 const props = defineProps<{
   kb: number;
@@ -29,12 +31,58 @@ const stemAktif = computed(() => [...new Set(tahapAktif.value?.layar.flatMap((l)
 const warnaAktif = computed(() =>
   tahapAktif.value ? (warnaTahap[tahapAktif.value.id] ?? "var(--color-peran-tahap)") : "var(--color-peran-tahap)",
 );
+
+// ---------- Menu daftar tahap ----------
+const terbuka = ref(false);
+const tombolMenu = ref<HTMLButtonElement | null>(null);
+const panel = ref<HTMLElement | null>(null);
+const mqLebar = typeof window !== "undefined" ? window.matchMedia("(min-width: 768px)") : null;
+const layarLebar = ref(mqLebar?.matches ?? true);
+const ubahLebar = (e: MediaQueryListEvent) => (layarLebar.value = e.matches);
+
+function buka() {
+  terbuka.value = true;
+  nextTick(() => panel.value?.querySelector<HTMLElement>("[aria-current]")?.focus() ??
+    panel.value?.querySelector<HTMLElement>("button")?.focus());
+}
+function tutup(kembalikanFokus = true) {
+  if (!terbuka.value) return;
+  terbuka.value = false;
+  if (kembalikanFokus) nextTick(() => tombolMenu.value?.focus());
+}
+function pilih(id: string | null) {
+  tutup(false);
+  emit("pilih", id);
+}
+function tekanTombol(e: KeyboardEvent) {
+  if (e.key === "Escape") tutup();
+}
+function klikLuar(e: PointerEvent) {
+  if (!terbuka.value || !layarLebar.value) return;
+  const t = e.target as Node;
+  if (!panel.value?.contains(t) && !tombolMenu.value?.contains(t)) tutup(false);
+}
+onMounted(() => {
+  mqLebar?.addEventListener("change", ubahLebar);
+  document.addEventListener("keydown", tekanTombol);
+  document.addEventListener("pointerdown", klikLuar);
+});
+onBeforeUnmount(() => {
+  mqLebar?.removeEventListener("change", ubahLebar);
+  document.removeEventListener("keydown", tekanTombol);
+  document.removeEventListener("pointerdown", klikLuar);
+  document.body.style.overflow = "";
+});
+// Menu samping di HP mengunci gulir halaman di belakangnya.
+watch([terbuka, layarLebar], ([t, l]) => (document.body.style.overflow = t && !l ? "hidden" : ""));
+// Tutup menu ketika tahap berganti lewat tombol lain (misalnya Lanjut/Kembali di bawah halaman).
+watch(() => props.aktif, () => tutup(false));
 </script>
 
 <template>
   <nav
     aria-label="Tahap pembelajaran"
-    class="kepala-tahap sticky top-0 z-20 bg-ink-50 px-3 pt-2 pb-2.5 sm:px-6"
+    class="kepala-tahap sticky top-0 z-20 bg-ink-50 px-3 py-2 sm:px-6"
   >
     <!-- Baris 1: tombol kembali dan judul KB di kiri; nama tahap aktif dan huruf STEM berderet di kanan. -->
     <div class="flex items-center gap-2.5 px-1">
@@ -52,82 +100,140 @@ const warnaAktif = computed(() =>
         <span class="shrink-0 whitespace-nowrap font-semibold text-accent-4-teks">KB {{ kb }}</span>
         <span class="hidden truncate sm:inline">· {{ judulKb }}</span>
       </p>
-      <div class="flex shrink-0 items-center gap-2 sm:gap-3">
-        <span class="flex flex-col items-end text-right">
-          <span
-            class="max-w-[9.5rem] text-xs font-bold uppercase leading-tight tracking-wide sm:max-w-none sm:tracking-widest"
-            :style="{ color: warnaAktif }"
-          >
-            {{ tahapAktif?.label ?? "Pengantar" }}
-          </span>
-          <span v-if="modeGuru && tahapAktif && namaSintaks[tahapAktif.id]" class="text-[11px] text-ink-500">
-            Sintaks: {{ namaSintaks[tahapAktif.id] }}
-          </span>
+      <span v-if="stemAktif.length" class="hidden items-center gap-1 sm:flex">
+        <span
+          v-for="st in stemAktif"
+          :key="st"
+          :title="labelStem[st]"
+          class="flex size-6 items-center justify-center rounded-full border border-accent-4/60 bg-surface text-[11px] font-semibold text-accent-4-teks"
+        >
+          {{ st }}
         </span>
-        <span v-if="stemAktif.length" class="flex items-center gap-1">
+      </span>
+
+      <!-- Tombol pembuka daftar tahap: nomor dan nama tahap aktif -->
+      <div class="relative shrink-0">
+        <button
+          ref="tombolMenu"
+          type="button"
+          class="tombol-pilih-tahap flex items-center gap-2 rounded-full py-1.5 pr-3 pl-1.5"
+          :aria-expanded="terbuka"
+          aria-controls="daftar-tahap-menu"
+          aria-haspopup="true"
+          @click="terbuka ? tutup() : buka()"
+        >
           <span
-            v-for="s in stemAktif"
-            :key="s"
-            :title="labelStem[s]"
-            class="flex size-6 items-center justify-center rounded-full border border-accent-4/60 bg-surface text-[11px] font-semibold text-accent-4-teks"
+            class="flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-extrabold text-teks-gelap"
+            :style="{ background: warnaAktif }"
+            aria-hidden="true"
           >
-            {{ s }}
+            <PhHouse v-if="!tahapAktif" :size="14" weight="bold" />
+            <template v-else>{{ aktif + 1 }}</template>
           </span>
-        </span>
+          <span class="flex flex-col items-start text-left">
+            <span
+              class="max-w-[8.5rem] truncate text-xs font-bold uppercase leading-tight tracking-wide sm:max-w-none"
+              :style="{ color: warnaAktif }"
+            >
+              {{ tahapAktif?.label ?? "Pengantar" }}
+            </span>
+            <span v-if="modeGuru && tahapAktif && namaSintaks[tahapAktif.id]" class="text-[11px] text-ink-500">
+              Sintaks: {{ namaSintaks[tahapAktif.id] }}
+            </span>
+          </span>
+          <span class="sr-only">, buka daftar tahap</span>
+          <PhCaretDown v-if="layarLebar" :size="14" weight="bold" class="transition-transform" :class="{ 'rotate-180': terbuka }" aria-hidden="true" />
+          <PhListBullets v-else :size="18" weight="bold" aria-hidden="true" />
+        </button>
+
+        <!-- Layar lebar: menu tarik-turun di bawah tombol -->
+        <Transition name="turun">
+          <div
+            v-if="terbuka && layarLebar"
+            id="daftar-tahap-menu"
+            ref="panel"
+            class="panel-tahap absolute right-0 top-full z-30 mt-2 w-80 p-2"
+          >
+            <ol class="flex flex-col gap-0.5">
+              <li>
+                <button type="button" class="butir-tahap" :aria-current="aktif === -1 ? 'page' : undefined" @click="pilih(null)">
+                  <span class="nomor-tahap" :class="{ 'nomor-aktif': aktif === -1 }"><PhHouse :size="14" weight="bold" /></span>
+                  <span class="flex-1">Pengantar KB {{ kb }}</span>
+                </button>
+              </li>
+              <li v-for="(t, i) in tahap" :key="t.id">
+                <button
+                  type="button"
+                  class="butir-tahap"
+                  :aria-current="aktif === i ? 'step' : undefined"
+                  :aria-label="`Tahap ${i + 1}: ${t.label}${dibuka.includes(t.id) ? ', sudah dibuka' : ''}`"
+                  @click="pilih(t.id)"
+                >
+                  <span class="nomor-tahap" :class="{ 'nomor-aktif': aktif === i, 'nomor-dibuka': dibuka.includes(t.id) && aktif !== i }">{{ i + 1 }}</span>
+                  <span class="flex flex-1 flex-col">
+                    <span>{{ t.label }}</span>
+                    <span v-if="modeGuru && namaSintaks[t.id]" class="text-[11px] font-normal text-ink-500">Sintaks: {{ namaSintaks[t.id] }}</span>
+                  </span>
+                  <PhCheck v-if="dibuka.includes(t.id)" :size="14" weight="bold" class="text-accent-4-teks" aria-hidden="true" />
+                </button>
+              </li>
+            </ol>
+          </div>
+        </Transition>
       </div>
     </div>
 
-    <ol class="relative mt-1.5 flex items-center">
-      <!-- Garis penghubung di belakang lingkaran -->
-      <span aria-hidden="true" class="absolute inset-x-5 top-1/2 h-0.5 -translate-y-1/2 bg-ink-200"></span>
-
-      <li class="relative flex flex-1 justify-center">
-        <button
-          type="button"
-          class="flex size-11 items-center justify-center"
-          :aria-current="aktif === -1 ? 'page' : undefined"
-          aria-label="Pengantar kegiatan belajar"
-          @click="emit('pilih', null)"
+    <!-- HP: menu samping dari kanan -->
+    <Teleport to="body">
+      <Transition name="pudar">
+        <div v-if="terbuka && !layarLebar" class="fixed inset-0 z-40 bg-black/60" aria-hidden="true" @click="tutup()"></div>
+      </Transition>
+      <Transition name="geser">
+        <div
+          v-if="terbuka && !layarLebar"
+          id="daftar-tahap-menu"
+          ref="panel"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="judul-menu-tahap"
+          class="menu-samping fixed inset-y-0 right-0 z-50 flex w-[min(20rem,86vw)] flex-col p-4"
         >
-          <span
-            class="tombol-retro tombol-retro-kecil tombol-retro-bulat flex size-8 items-center justify-center"
-            :class="aktif === -1 ? 'bg-brand text-teks-gelap' : 'tombol-retro-netral'"
-          >
-            <PhHouse :size="16" weight="bold" />
-          </span>
-        </button>
-      </li>
-
-      <li v-for="(t, i) in tahap" :key="t.id" class="relative flex flex-1 justify-center">
-        <button
-          type="button"
-          class="flex size-11 items-center justify-center"
-          :aria-current="aktif === i ? 'step' : undefined"
-          :aria-label="`Tahap ${i + 1}: ${t.label}${dibuka.includes(t.id) ? ', sudah dibuka' : ''}`"
-          @click="emit('pilih', t.id)"
-        >
-          <span
-            class="tombol-retro tombol-retro-kecil tombol-retro-bulat flex size-8 items-center justify-center text-sm font-bold"
-            :class="
-              aktif === i
-                ? 'bg-brand text-teks-gelap'
-                : dibuka.includes(t.id)
-                  ? 'tombol-retro-netral text-accent-4-teks'
-                  : 'tombol-retro-netral'
-            "
-          >
-            {{ i + 1 }}
-            <span
-              v-if="dibuka.includes(t.id) && aktif !== i"
-              aria-hidden="true"
-              class="absolute -right-1 -top-1 flex size-3.5 items-center justify-center rounded-full bg-accent-4 text-ink-50"
-            >
-              <PhCheck :size="9" weight="bold" />
-            </span>
-          </span>
-        </button>
-      </li>
-    </ol>
+          <div class="mb-3 flex items-center gap-2">
+            <p id="judul-menu-tahap" class="flex-1 font-judul text-lg font-bold">
+              <span class="text-accent-4-teks">KB {{ kb }}</span>
+              <span class="block text-sm font-normal text-ink-500">{{ judulKb }}</span>
+            </p>
+            <button type="button" class="tombol-ikon size-9 shrink-0" aria-label="Tutup daftar tahap" @click="tutup()">
+              <PhX :size="18" weight="bold" />
+            </button>
+          </div>
+          <ol class="flex flex-col gap-1 overflow-y-auto">
+            <li>
+              <button type="button" class="butir-tahap" :aria-current="aktif === -1 ? 'page' : undefined" @click="pilih(null)">
+                <span class="nomor-tahap" :class="{ 'nomor-aktif': aktif === -1 }"><PhHouse :size="14" weight="bold" /></span>
+                <span class="flex-1">Pengantar</span>
+              </button>
+            </li>
+            <li v-for="(t, i) in tahap" :key="t.id">
+              <button
+                type="button"
+                class="butir-tahap"
+                :aria-current="aktif === i ? 'step' : undefined"
+                :aria-label="`Tahap ${i + 1}: ${t.label}${dibuka.includes(t.id) ? ', sudah dibuka' : ''}`"
+                @click="pilih(t.id)"
+              >
+                <span class="nomor-tahap" :class="{ 'nomor-aktif': aktif === i, 'nomor-dibuka': dibuka.includes(t.id) && aktif !== i }">{{ i + 1 }}</span>
+                <span class="flex flex-1 flex-col">
+                  <span>{{ t.label }}</span>
+                  <span v-if="modeGuru && namaSintaks[t.id]" class="text-[11px] font-normal text-ink-500">Sintaks: {{ namaSintaks[t.id] }}</span>
+                </span>
+                <PhCheck v-if="dibuka.includes(t.id)" :size="14" weight="bold" class="text-accent-4-teks" aria-hidden="true" />
+              </button>
+            </li>
+          </ol>
+        </div>
+      </Transition>
+    </Teleport>
 
     <p class="sr-only" aria-live="polite">
       <template v-if="tahapAktif">Tahap {{ aktif + 1 }} dari {{ tahap.length }}: {{ tahapAktif.label }}</template>
@@ -137,12 +243,111 @@ const warnaAktif = computed(() =>
 </template>
 
 <style scoped>
-/* Latar dan garis bawah penunjuk tahap dilebarkan selebar layar (lewat bayangan yang dipotong
-   clip-path) agar tidak tampak sebagai kotak terpisah di layar lebar. */
-.kepala-tahap {
+/* Latar dan garis bawah penunjuk tahap dilebarkan selebar layar lewat bayangan yang dipotong
+   clip-path. Efek ini dipasang di ::before (bukan di nav) supaya menu tarik-turun di bawah
+   kepala tidak ikut terpotong. */
+.kepala-tahap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-ink-50);
   box-shadow:
     0 0 0 100vmax var(--color-ink-50),
     0 1px 0 100vmax var(--color-ink-200);
   clip-path: inset(0 -100vmax -1px -100vmax);
+}
+.tombol-pilih-tahap {
+  background: var(--color-surface);
+  border: 2px solid var(--color-ink-200);
+}
+.tombol-pilih-tahap:hover {
+  border-color: var(--color-ink-400);
+}
+.tombol-pilih-tahap:focus-visible {
+  outline: 3px solid var(--color-brand-dark);
+  outline-offset: 2px;
+}
+.panel-tahap,
+.menu-samping {
+  background: var(--color-surface);
+  border: 2px solid var(--color-ink-200);
+}
+.panel-tahap {
+  border-radius: 1rem;
+  box-shadow: 0 16px 40px -10px rgb(0 0 0 / 0.6);
+}
+.menu-samping {
+  border-width: 0 0 0 2px;
+  box-shadow: -16px 0 40px -10px rgb(0 0 0 / 0.6);
+}
+.butir-tahap {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 0.75rem;
+  padding: 0.55rem 0.6rem;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-ink-900);
+}
+.butir-tahap:hover,
+.butir-tahap:focus-visible {
+  background: var(--color-ink-100);
+  outline: none;
+}
+.butir-tahap[aria-current] {
+  background: var(--color-ink-100);
+  box-shadow: inset 3px 0 0 var(--color-brand);
+}
+.nomor-tahap {
+  display: flex;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  border: 2px solid var(--color-ink-300);
+  color: var(--color-ink-700);
+}
+.nomor-dibuka {
+  border-color: var(--color-accent-4);
+  color: var(--color-accent-4-teks);
+}
+.nomor-aktif {
+  border-color: var(--color-brand);
+  background: var(--color-brand);
+  color: var(--color-teks-gelap);
+}
+
+.turun-enter-active,
+.turun-leave-active,
+.pudar-enter-active,
+.pudar-leave-active,
+.geser-enter-active,
+.geser-leave-active {
+  transition: opacity 0.15s ease, transform 0.2s ease;
+}
+.turun-enter-from,
+.turun-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+.pudar-enter-from,
+.pudar-leave-to {
+  opacity: 0;
+}
+.geser-enter-from,
+.geser-leave-to {
+  transform: translateX(100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .turun-enter-active, .turun-leave-active, .pudar-enter-active, .pudar-leave-active,
+  .geser-enter-active, .geser-leave-active { transition: none; }
 }
 </style>
