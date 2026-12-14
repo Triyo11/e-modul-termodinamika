@@ -312,6 +312,7 @@
           "tipe": "simulasi",
           "widget": "energi-termal",
           "judul": "Suhu dan kesetimbangan termal",
+          "sematkan": true,
           "instruksi": [
             "Pindahkan balok besi ke atas salah satu pemanas, lalu panaskan.",
             "Ketuk Matikan pada pemanas itu.",

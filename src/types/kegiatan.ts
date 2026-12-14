@@ -104,6 +104,8 @@ export interface BlokSimulasi {
    * Blok-blok ini dipindah ke panel simulasi dan tidak tampil di alur materi.
    */
   lembarKerja?: string[];
+  /** true = tombol "Buka simulasi" tampil di dalam kotak paragraf sebelumnya, bukan sebagai kartu sendiri. */
+  sematkan?: boolean;
 }
 
 export interface BlokRumus {

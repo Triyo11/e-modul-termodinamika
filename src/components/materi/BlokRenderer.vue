@@ -50,6 +50,7 @@ defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPena
     <TabelBlok v-else-if="blok.tipe === 'tabel'" :blok="blok" :kegiatan-id="kegiatanId" />
     <CalloutBlok v-else-if="blok.tipe === 'callout'" :blok="blok" />
     <KutipanBlok v-else-if="blok.tipe === 'kutipan'" :blok="blok" />
+    <PemicuSimulasi v-else-if="blok.tipe === 'simulasi' && blok.sematkan" :blok="blok" sematkan />
     <KotakSimulasi v-else-if="blok.tipe === 'simulasi'" :judul="blok.judul">
       <PemicuSimulasi :blok="blok" />
     </KotakSimulasi>
