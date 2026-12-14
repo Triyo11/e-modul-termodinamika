@@ -868,7 +868,7 @@
     },
     {
       "id": "l3",
-      "judul": "Menyelidiki hubungan p, V, T, dan n",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -902,21 +902,14 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Dugaanmu sebelumnya perlu diuji dengan simulasi **menyelidiki hubungan p, V, T, dan n** di bawah. Pada setiap percobaan, kamu mengubah satu besaran, menjaga besaran lain tetap, dan mengamati besaran yang ikut berubah.",
-          "subjudul": "Mengubah satu besaran dan menahan besaran yang lain"
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb1-variabel-kontrol.svg",
-          "alt": "Tiga kartu: volume sebagai variabel bebas diubah, tekanan sebagai variabel terikat diamati, suhu dan jumlah partikel sebagai variabel kontrol dijaga tetap",
-          "rasio": "480/236",
-          "caption": "Pada Percobaan A, volume adalah variabel bebas, tekanan adalah variabel terikat, serta suhu dan jumlah partikel adalah variabel kontrol.",
-          "sumber": "ilustrasi penulis"
+          "isi": "Dugaanmu sebelumnya perlu diuji dengan simulasi. Tekan **'Buka simulasi'** di bawah untuk menyelidiki hubungan p, V, T, dan n. Pada setiap percobaan, kamu mengubah satu besaran, menjaga besaran lain tetap, dan mengamati besaran yang ikut berubah.",
+          "subjudul": "Menyelidiki hubungan p, V, T, dan n"
         },
         {
           "tipe": "simulasi",
           "widget": "partikel-gas",
           "judul": "Menyelidiki hubungan p, V, T, dan n",
+          "sematkan": true,
           "instruksi": [
             "Atur jumlah partikel dalam wadah dengan slider \"Jumlah partikel\".",
             "Baca nilai \"Lebar wadah (mewakili volume)\".",
