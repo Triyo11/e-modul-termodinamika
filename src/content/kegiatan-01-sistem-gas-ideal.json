@@ -109,7 +109,8 @@
     "14 Des 2026 (keputusan pengguna): rangkaian lampu (dua kawat, baterai, resistor, LED) dikeluarkan dari peragaan tahap pengenalan masalah agar tahap itu hanya memuat unsur S dan tidak memberikan solusi sebelum tahap perancangan. Gambar kb1-peragaan-alarm-suhu.svg diganti kb1-peragaan-botol-selang-u.svg (keadaan awal, tanpa lampu dan tanpa label naik/turun). Teks pengantar, lkpd-1-16, teks tantangan, dan panduan guru l1 disesuaikan; rangkaian lampu tetap ada di tahap masyarakat belajar (l5). Panduan guru l1 juga dikoreksi: video yang ditayangkan adalah berita kaleng pengharum ruangan di Bogor, bukan kaleng hairspray di mobil. Lanjutan 14 Des 2026 (pengguna): alat peragaan hanya untuk memperagakan hubungan tekanan, volume, dan suhu, bukan petunjuk rancangan; penyebutan lampu dihapus dari panduan guru l1, dan saran memperagakan prototipe berlampu di panduan guru l5 dihapus.",
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 1 dibuat terbuka agar murid bebas merancang. Tugas rancangan menjadi 'tanda peringatan suhu' yang bentuknya ditentukan kelompok, dengan syarat cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Dihapus: ilustrasi kb1-indikator-selang-u.svg, teks cara kerja indikator selang-U, Persamaan 1.5 (Δp = ρgΔh) dan 1.6 (Δh = 2x), baris air garam dan lengan selang-U di lembar spesifikasi, serta glosarium 'Indikator tekanan selang-U' dan 'Tabung acuan'. Persamaan 1.7–1.11 dinomori ulang menjadi 1.5–1.9. Tabel data-1-katup dan data-1-uji-katup diganti data-1-alternatif dan data-1-uji-rancangan (kolom tekanan untuk V tetap dan perbandingan volume untuk p tetap). Kriteria, batasan, langkah r1-1 s.d. r1-5, rubrik-1, contoh di l6, lkpd-1-14, lkpd-1-15, refleksi-1, lkpd-1-11, kuis-1-7, panduan guru l5–l7, dan rangkuman TP 1.6 disesuaikan. Teks TP 1.6 diubah menjadi 'merancang tanda peringatan suhu untuk muatan kaleng aerosol' (disetujui pengguna); dokumen tesis perlu disesuaikan.",
     "14 Des 2026 (keputusan pengguna): tujuan perancangan solusi adalah pemahaman konsep, bukan kreativitas. Setiap KB memakai 3 variasi rancangan yang sudah ditentukan (cara kerja berbeda) untuk 3 kelompok penyaji, masing-masing dianalisis 2 kelompok penganalisis (9 kelompok per kelas). Luaran: rancangan, perhitungan, dan prototipe yang diuji. KB 1: A selang-U berkawat (isokhorik, Δp = ρgΔh, Δh = 2x; kawat 20,3–28,1 cm), B tetes cairan di selang mendatar (isobarik, ΔV = V₁(T₂/T₁ − 1) = A x; botol 50 mL, selang 4 mm: 17,2–23,9 cm), C katup berpemberat (isokhorik sampai ambang, Δp A = m g; lubang 3 mm: 3,2–4,4 g). Blok bertanda 'variasi' ditampilkan lewat blok pilih-variasi (variasi-1). Rubrik-1: rancangan bekerja (BK2), penjelasan konsep dan perhitungan (BK3), penggunaan sumber (LI4, LI5). Lembar penganalisis: lkpd-1-20 (hitung mandiri) dan lkpd-1-21 (analisis presentasi). Tugas menjaga kaleng tetap aman tetap ada.",
-    "14 Des 2026 (permintaan pengguna): tugas LI2 di layar l3 dirombak karena tidak ada kebutuhan nyata untuk menelusuri. Kebutuhan kini lahir dari celah simulasi: wadah simulasi hanya berisi gas, sedangkan isi kaleng aerosol tidak tertulis di label. lkpd-1-12 = rencana penelusuran isi kaleng (dokumen LDK/SDS, kata kunci, Bagian 3 dan 2); tautan diganti dua LDK WD-40 berbahasa Indonesia (Aerosol: CO2 2–3%; Specialist Degreaser: LPG 20–30%; keduanya P410+P412 batas 50 °C); lkpd-1-23 (BK3, LI4) membandingkan komposisi dan menjembatani ke teks propelan dan tabel isobutana di l6. lkpd-1-6 dikode ulang BK3 saja. Tautan buku Fisika XI dan Wikipedia Hukum-hukum gas dipindah ke l6 setelah teks Hukum-hukum gas."
+    "14 Des 2026 (permintaan pengguna): tugas LI2 di layar l3 dirombak karena tidak ada kebutuhan nyata untuk menelusuri. Kebutuhan kini lahir dari celah simulasi: wadah simulasi hanya berisi gas, sedangkan isi kaleng aerosol tidak tertulis di label. lkpd-1-12 = rencana penelusuran isi kaleng (dokumen LDK/SDS, kata kunci, Bagian 3 dan 2); tautan diganti dua LDK WD-40 berbahasa Indonesia (Aerosol: CO2 2–3%; Specialist Degreaser: LPG 20–30%; keduanya P410+P412 batas 50 °C); lkpd-1-23 (BK3, LI4) membandingkan komposisi dan menjembatani ke teks propelan dan tabel isobutana di l6. lkpd-1-6 dikode ulang BK3 saja. Tautan buku Fisika XI dan Wikipedia Hukum-hukum gas dipindah ke l6 setelah teks Hukum-hukum gas.",
+    "15 Des 2026 (keputusan pengguna): Student e-Worksheet yang melatih BK dan LI sekaligus dipisah agar setiap worksheet melatih satu keterampilan dan berlabel satu pita. lkpd-1-23/24 (LI4) + lkpd-1-25/26 (BK3); lkpd-1-8 dikode BK2 saja, lkpd-1-9 (LI3) + lkpd-1-27 (BK2); lkpd-1-13 (LI3) + lkpd-1-28 (BK2); lkpd-1-10 (LI4) + lkpd-1-29 (BK4); lkpd-1-14 (LI4) + lkpd-1-30 (BK4); lkpd-1-11 (BK5) + lkpd-1-31 (LI5, wajib sumber). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!; indikatornya tetap di rubrik. Porsi BK/LI di dokumen tesis perlu dihitung ulang."
   ],
   "layar": [
     {
@@ -891,8 +892,8 @@
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
           "Menunjukkan celah simulasi: wadah di simulasi hanya berisi gas, sedangkan isi kaleng aerosol belum diketahui. Tunjukkan label kaleng asli yang hanya menulis isi bertekanan.",
           "Meminta murid merencanakan penelusuran isi kaleng (dokumen, kata kunci, bagian yang dibaca) sebelum membuka tautan ({lkpd-1-12}). Jawaban yang diharapkan: lembar data keselamatan (LDK/SDS) dari produsen, kata kunci nama produk ditambah lembar data keselamatan, Bagian 3 Komposisi dan Bagian 2 Identifikasi bahaya.",
-          "Meminta murid membandingkan komposisi dua kaleng ({lkpd-1-23}). WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C. Jawaban nomor (3) belum perlu dinilai benar atau salah; dibahas di tahap Pengolahan Data.",
-          "Versi 2 (?versi=2): tugas lkpd-1-12, tautan lembar data keselamatan, dan lkpd-1-23 diganti penelusuran mandiri ({telusur-1-1}) dan analisis sumber ({lkpd-1-24}). Murid menulis pertanyaan dan kata kunci; e-modul membuka hasil Google di tab baru. Untuk setiap sumber, murid menulis jenis dokumen dan alasan memilihnya. Periksa apakah murid sampai pada lembar data keselamatan produsen, dan minta murid yang hanya menemukan blog atau forum untuk mengubah strateginya."
+          "Meminta murid membandingkan komposisi dua kaleng ({lkpd-1-23}). WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C. Lalu meminta murid menilai apakah pola Percobaan C boleh dipakai ({lkpd-1-25}); jawaban ini belum perlu dinilai benar atau salah, dan dibahas di tahap Pengolahan Data.",
+          "Versi 2 (?versi=2): tugas lkpd-1-12, tautan lembar data keselamatan, dan lkpd-1-23 diganti penelusuran mandiri ({telusur-1-1}) dan analisis sumber ({lkpd-1-24}, {lkpd-1-26}). Murid menulis pertanyaan dan kata kunci; e-modul membuka hasil Google di tab baru. Untuk setiap sumber, murid menulis jenis dokumen dan alasan memilihnya. Periksa apakah murid sampai pada lembar data keselamatan produsen, dan minta murid yang hanya menemukan blog atau forum untuk mengubah strateginya."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
@@ -1117,12 +1118,23 @@
           "tipe": "isian",
           "id": "lkpd-1-23",
           "format": "teks-panjang",
-          "pertanyaan": "Bandingkan Bagian 3 (komposisi) kedua lembar data keselamatan. (1) Kaleng mana yang isinya mirip wadah di simulasi, yaitu berisi gas, dan kaleng mana yang berisi gas cair? (2) Batas suhu berapa yang tertulis di Bagian 2 kedua dokumen? (3) Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kedua kaleng? Berikan alasanmu.",
-          "petunjuk": "Gas cair ditulis sebagai liquefied petroleum gas atau LPG (propana, butana, isobutana). Jawaban nomor (3) akan kamu periksa lagi di tahap Pengolahan Data.",
-          "baris": 6,
+          "pertanyaan": "Bandingkan Bagian 3 (komposisi) kedua lembar data keselamatan. (1) Kaleng mana yang isinya mirip wadah di simulasi, yaitu berisi gas, dan kaleng mana yang berisi gas cair? (2) Batas suhu berapa yang tertulis di Bagian 2 kedua dokumen?",
+          "petunjuk": "Gas cair ditulis sebagai liquefied petroleum gas atau LPG (propana, butana, isobutana).",
+          "baris": 5,
           "indikatorVariabel": [
-            "BK3",
             "LI4"
+          ],
+          "versi": "1"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-25",
+          "format": "teks-panjang",
+          "pertanyaan": "Kamu sudah tahu isi kedua kaleng. Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kedua kaleng ketika suhunya naik? Berikan alasanmu.",
+          "petunjuk": "Jawabanmu akan kamu periksa lagi di tahap Pengolahan Data.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
           ],
           "versi": "1"
         },
@@ -1143,12 +1155,23 @@
           "versi": "2",
           "id": "lkpd-1-24",
           "format": "teks-panjang",
-          "pertanyaan": "Berdasarkan sumber yang kamu temukan: (1) Apa saja isi kaleng aerosol itu? Apakah isinya hanya gas seperti wadah di simulasi, atau ada gas cair? (2) Batas suhu berapa yang tertulis di sumbermu? (3) Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kaleng itu? Berikan alasanmu.",
-          "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban. Jawaban nomor (3) akan kamu periksa lagi di tahap Pengolahan Data.",
-          "baris": 6,
+          "pertanyaan": "Berdasarkan sumber yang kamu temukan: (1) Apa saja isi kaleng aerosol itu? Apakah isinya hanya gas seperti wadah di simulasi, atau ada gas cair? (2) Batas suhu berapa yang tertulis di sumbermu?",
+          "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
+          "baris": 5,
           "indikatorVariabel": [
-            "BK3",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "versi": "2",
+          "id": "lkpd-1-26",
+          "format": "teks-panjang",
+          "pertanyaan": "Kamu sudah tahu isi kaleng aerosol dari sumbermu. Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kaleng itu ketika suhunya naik? Berikan alasanmu.",
+          "petunjuk": "Jawabanmu akan kamu periksa lagi di tahap Pengolahan Data.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
           ]
         }
       ]
@@ -1286,7 +1309,7 @@
           "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
           "Membacakan klaim ban nitrogen, lalu meminta murid menilai dua sumber dengan daftar periksa (penulis, tujuan, bukti, kebaruan).",
           "Membimbing konversi psi ke kPa ({lkpd-1-8}) dan meminta murid memisahkan bagian klaim yang didukung data dari yang tidak.",
-          "Meminta beberapa murid membacakan argumennya ({lkpd-1-9}), lalu menanggapi dengan pertanyaan, bukan jawaban."
+          "Meminta murid menilai kredibilitas kedua sumber ({lkpd-1-9}), lalu meminta beberapa murid membacakan argumennya ({lkpd-1-27}) dan menanggapinya dengan pertanyaan, bukan jawaban."
         ],
         "pertanyaanPemantik": [
           "Apakah persamaan gas ideal membedakan jenis gas?",
@@ -1381,19 +1404,27 @@
           "petunjuk": "Bedakan dua hal: tekanan yang hilang karena bocor perlahan, dan tekanan yang naik karena ban memanas.",
           "baris": 6,
           "indikatorVariabel": [
-            "BK2",
-            "LI3"
+            "BK2"
           ]
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-9",
           "format": "teks-panjang",
-          "pertanyaan": "Sumber mana yang lebih dapat dipercaya untuk menilai klaim ini? Berikan alasan berdasarkan daftar periksa sumber dan Persamaan 1.2.",
+          "pertanyaan": "Sumber mana yang lebih dapat dipercaya untuk menilai klaim ini? Berikan alasan berdasarkan daftar periksa sumber.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-27",
+          "format": "teks-panjang",
+          "pertanyaan": "Jadi, dapatkah klaim \"ban yang diisi gas nitrogen tekanannya lebih stabil\" diterima? Susun argumenmu: tuliskan pendapatmu, bukti dari data dan sumber yang kamu nilai, serta alasan berdasarkan Persamaan 1.2.",
           "baris": 5,
           "indikatorVariabel": [
-            "BK2",
-            "LI3"
+            "BK2"
           ]
         }
       ]
@@ -1419,7 +1450,7 @@
         "kegiatan": [
           "Membagi peran kelompok. Dengan 9 kelompok di kelas, setiap KB memiliki 3 kelompok penyaji (satu untuk setiap variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji di KB 1, KB 2, dan KB 3 agar setiap kelompok menyaji satu kali.",
           "Mengulas contoh soal ban untuk menegaskan beda tekanan terukur dan tekanan mutlak.",
-          "Meminta penelusur informasi menilai keterangan mana yang dapat dipakai untuk menentukan batas suhu ({lkpd-1-13}).",
+          "Meminta penelusur informasi menilai keterangan mana yang dapat dipakai untuk menentukan batas suhu ({lkpd-1-13}), lalu menilai klaim unggahan media sosial dengan konsep gas ideal ({lkpd-1-28}).",
           "Menyiapkan bahan setiap variasi sebelum pelajaran. Variasi A dan B memakai rangkaian LED; variasi C memakai kelereng dan plastisin. Air rendaman cukup dipanaskan sampai ± 50 °C.",
           "Memeriksa tabel hitung setiap kelompok penyaji sebelum perakitan, lalu mendampingi uji prototipe. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-1-20})."
         ],
@@ -1525,12 +1556,21 @@
           "tipe": "isian",
           "id": "lkpd-1-13",
           "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Label pada kaleng aerosol: \"Lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C.\" Peringatan ini diwajibkan aturan kaleng aerosol Uni Eropa (Council Directive 75/324/EEC). (2) Sebuah unggahan media sosial: \"Kaleng aerosol tidak akan meledak di bawah 100 °C karena dindingnya terbuat dari baja.\" Keterangan mana yang dapat dipakai untuk menentukan kapan tanda peringatan harus muncul? Apakah klaim dalam unggahan itu didukung bukti? Berikan alasanmu.",
+          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Label pada kaleng aerosol: \"Lindungi dari sinar matahari dan jangan terpapar suhu di atas 50 °C.\" Peringatan ini diwajibkan aturan kaleng aerosol Uni Eropa (Council Directive 75/324/EEC). (2) Sebuah unggahan media sosial: \"Kaleng aerosol tidak akan meledak di bawah 100 °C karena dindingnya terbuat dari baja.\" Keterangan mana yang dapat dipakai untuk menentukan kapan tanda peringatan harus muncul? Berikan alasanmu.",
           "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
-          "baris": 5,
+          "baris": 4,
           "indikatorVariabel": [
-            "BK2",
             "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-28",
+          "format": "teks-panjang",
+          "pertanyaan": "Apakah klaim dalam unggahan media sosial itu didukung bukti? Gunakan konsep gas ideal untuk menjelaskan apa yang terjadi pada tekanan gas di dalam kaleng tertutup ketika suhunya naik, walaupun dindingnya terbuat dari baja.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK2"
           ]
         },
         {
@@ -2288,10 +2328,10 @@
       "panduanGuru": {
         "kegiatan": [
           "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data murid, lalu memodelkan cara membaca garis yang melalui titik nol.",
-          "Meminta murid menuliskan pola umum dari keempat percobaan ({lkpd-1-10}).",
+          "Meminta murid mengumpulkan bukti dari keempat percobaan ({lkpd-1-10}), lalu menuliskan pola umumnya ({lkpd-1-29}).",
           "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas tekanan kaleng aerosol yang propelannya berupa gas cair dan membandingkannya dengan ramalan model gas ideal.",
           "Mengerjakan contoh pemeriksaan kriteria suhu langkah demi langkah sebagai model. Tegaskan bahwa contoh itu hanya cara menghitung, bukan bentuk alat yang harus ditiru.",
-          "Meminta murid menjelaskan bagaimana data simulasi, buku, dan spesifikasi perusahaan dipadukan ({lkpd-1-14}), lalu menyajikan rancangan terpilih ({r1a-4}, {r1b-4}, {r1c-4})."
+          "Meminta murid menjelaskan bagaimana data simulasi, buku, dan spesifikasi perusahaan dipadukan ({lkpd-1-14}) dan bagian data simulasi mana yang tetap dapat dipakai ({lkpd-1-30}), lalu menyajikan rancangan terpilih ({r1a-4}, {r1b-4}, {r1c-4})."
         ],
         "pertanyaanPemantik": [
           "Ke mana garis V terhadap T mengarah jika diperpanjang?",
@@ -2350,11 +2390,20 @@
           "tipe": "isian",
           "id": "lkpd-1-10",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan pola umum yang kamu temukan dari keempat percobaan. Untuk setiap pola, sebutkan besaran yang dijaga tetap dan bukti dari tabel atau grafikmu.",
+          "pertanyaan": "Kumpulkan bukti dari keempat percobaan. Untuk setiap percobaan, sebutkan besaran yang dijaga tetap dan data dari tabel atau grafikmu yang menunjukkan hubungan dua besaran lainnya.",
           "baris": 6,
           "indikatorVariabel": [
-            "BK4",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-29",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari bukti yang kamu kumpulkan, tuliskan pola umum hubungan antarbesaran gas untuk setiap percobaan. Gunakan kalimat seperti \"jika ... dijaga tetap, maka semakin besar ..., semakin ... \".",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {
@@ -2555,11 +2604,20 @@
           "tipe": "isian",
           "id": "lkpd-1-14",
           "format": "teks-panjang",
-          "pertanyaan": "Rancangan tanda peringatanmu memadukan beberapa sumber informasi, yaitu data simulasi percobaan, persamaan dari buku, label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu. Tekanan di simulasi bersifat ilustratif, jadi bagian mana dari data simulasi yang tetap dapat dipakai?",
-          "baris": 6,
+          "pertanyaan": "Rancangan tanda peringatanmu memadukan beberapa sumber informasi, yaitu data simulasi percobaan, persamaan dari buku, label kaleng, dan lembar spesifikasi perusahaan. Jelaskan peran setiap sumber dalam rancanganmu.",
+          "baris": 5,
           "indikatorVariabel": [
-            "BK4",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-30",
+          "format": "teks-panjang",
+          "pertanyaan": "Tekanan di simulasi bersifat ilustratif. Bagian mana dari data simulasi yang tetap dapat dipakai untuk rancanganmu? Jelaskan pola yang tetap berlaku walaupun angkanya ilustratif.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {
@@ -2637,7 +2695,7 @@
           "Meminta dua kelompok penganalisis untuk setiap variasi mengisi lembar analisis ({lkpd-1-21}) dan mengajukan pertanyaannya.",
           "Memberi umpan balik tentang kelemahan yang dapat muncul pada alat peringatan, misalnya pengaruh perubahan tekanan udara luar ({lkpd-1-15}).",
           "Meminta kelompok penyaji memperbaiki rancangan berdasarkan hasil analisis dan umpan balik ({r1a-5}, {r1b-5}, {r1c-5}).",
-          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan bersumber ({lkpd-1-11}).",
+          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
           "Menilai setiap kelompok penyaji dengan rubrik-1: apakah prototipe bekerja dan apakah kelompok menjelaskan konsepnya dengan tepat."
         ],
         "pertanyaanPemantik": [
@@ -2747,12 +2805,21 @@
           "tipe": "isian",
           "id": "lkpd-1-11",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulanmu tentang penyebab naiknya tekanan gas di dalam wadah tertutup seperti kaleng aerosol. Jelaskan juga cara kerja tanda peringatan rancangan kelompokmu, cara menjaga tekanan kaleng tetap aman, dan batas berlakunya model gas ideal. Cantumkan sumber yang kamu pakai.",
-          "baris": 6,
+          "pertanyaan": "Tuliskan kesimpulanmu tentang penyebab naiknya tekanan gas di dalam wadah tertutup seperti kaleng aerosol, serta batas berlakunya model gas ideal.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-31",
+          "format": "teks-panjang",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan cara kerja tanda peringatan rancangan kelompokmu dan cara menjaga tekanan kaleng tetap aman. Cantumkan sumber yang kamu pakai.",
+          "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
           "indikatorVariabel": [
-            "BK5",
             "LI5"
           ]
         }
@@ -3146,7 +3213,7 @@
   ],
   "rangkuman": {
     "judul": "Rangkuman KB 1: Sistem Termodinamika dan Gas Ideal",
-    "tampilSetelah": "lkpd-1-11",
+    "tampilSetelah": "lkpd-1-31",
     "poin": [
       {
         "tp": "1.1",

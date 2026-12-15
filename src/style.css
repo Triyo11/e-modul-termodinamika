@@ -662,7 +662,8 @@ code {
 }
 /* Label pita: menggantikan label Student e-Worksheet menurut indikator yang dilatih (BlokRenderer.vue).
    Pita miring bersudut halus dengan bayangan tebal; huruf sama dengan subjudul materi.
-   Berpikir kritis = mint ("Ayo bernalar!"), literasi informasi = kuning ("Ayo berliterasi!"). */
+   Berpikir kritis = mint ("Ayo bernalar!"), literasi informasi = kuning ("Ayo berliterasi!"),
+   tugas rancangan = pink ("Ayo merancang!"). */
 .kotak-worksheet-pita {
   padding-top: 2.25rem;
 }
@@ -680,6 +681,10 @@ code {
   background: transparent;
   border: 0;
 }
+.kotak-worksheet-rancang {
+  --worksheet-garis: var(--color-pastel-pink);
+  --worksheet-isi: #1a1016;
+}
 .pita {
   --warna-pita: var(--color-pastel-kuning);
   display: inline-block;
@@ -695,6 +700,9 @@ code {
 }
 .pita-li {
   --warna-pita: var(--color-pastel-kuning);
+}
+.pita-rancang {
+  --warna-pita: var(--color-pastel-pink);
 }
 .pita > span {
   display: inline-block;

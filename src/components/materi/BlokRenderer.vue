@@ -35,14 +35,18 @@ import type { Blok } from "@/types/kegiatan";
 const props = defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
 // Label pita menggantikan label "Student e-Worksheet x.y" menurut indikator yang dilatih:
 // berpikir kritis → "Ayo bernalar!" (mint), literasi informasi → "Ayo berliterasi!" (kuning).
-// Worksheet yang melatih keduanya mendapat dua pita berdampingan, sesuai urutan kodenya.
+// Tugas rancangan dan lanjutannya melatih beberapa indikator dalam satu alur, jadi diberi satu pita
+// netral "Ayo merancang!" (pink); rincian indikatornya ada di rubrik dan penanda mode guru.
+// Worksheet lain yang masih melatih keduanya mendapat dua pita berdampingan, sesuai urutan kodenya.
 // Nomor worksheet hanya tampil kecil di mode guru. Worksheet tanpa kode indikator dan tahap
 // penilaian (tanpaPenanda) tetap memakai label biasa.
 const route = useRoute();
 const modeGuru = computed(() => route.query.guru !== undefined);
-type Pita = { jenis: "bk" | "li"; teks: string };
+type Pita = { jenis: "bk" | "li" | "rancang"; teks: string };
 const pita = computed<Pita[]>(() => {
   if (props.tanpaPenanda) return [];
+  if (props.blok.tipe === "tugas-rancangan" || props.blok.tipe === "tugas-rancangan-lanjutan")
+    return [{ jenis: "rancang", teks: "Ayo merancang!" }];
   const hasil: Pita[] = [];
   for (const k of kodeIndikatorBlok(props.blok)) {
     const jenis = k.startsWith("BK") ? "bk" : k.startsWith("LI") ? "li" : null;
@@ -50,14 +54,16 @@ const pita = computed<Pita[]>(() => {
     hasil.push({ jenis, teks: jenis === "bk" ? "Ayo bernalar!" : "Ayo berliterasi!" });
   }
   // Urutan pita mengikuti urutan kode di konten (indikatorVariabel), bukan urutan abjad.
-  const urutan = ((props.blok as { indikatorVariabel?: string[] }).indikatorVariabel ?? []).map((k) =>
+  const urutan: string[] = ((props.blok as { indikatorVariabel?: string[] }).indikatorVariabel ?? []).map((k) =>
     k.startsWith("BK") ? "bk" : "li",
   );
   return hasil.sort((a, b) => urutan.indexOf(a.jenis) - urutan.indexOf(b.jenis));
 });
-const warnaKotak = computed(() =>
-  pita.value.length === 1 && pita.value[0]!.jenis === "bk" ? "kotak-worksheet-bk" : undefined,
-);
+const warnaKotak = computed(() => {
+  if (pita.value.length !== 1) return undefined;
+  const jenis = pita.value[0]!.jenis;
+  return jenis === "bk" ? "kotak-worksheet-bk" : jenis === "rancang" ? "kotak-worksheet-rancang" : undefined;
+});
 </script>
 
 <template>

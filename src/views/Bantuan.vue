@@ -60,7 +60,8 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
         <ul class="flex list-disc flex-col gap-2 pl-5 leading-relaxed text-ink-700">
           <li>
             Kotak isian, tabel data, dan langkah rancangan disebut Student e-Worksheet. Tugas yang melatih penalaran diberi
-            label "Ayo bernalar!", sedangkan tugas yang melatih mencari dan memakai informasi diberi label "Ayo berliterasi!".
+            label "Ayo bernalar!", tugas yang melatih mencari dan memakai informasi diberi label "Ayo berliterasi!", dan
+            tugas merancang solusi bersama kelompok diberi label "Ayo merancang!".
           </li>
           <li>
             Jawabanmu tersimpan otomatis di peramban pada perangkat yang kamu pakai. Gunakan perangkat dan peramban yang
