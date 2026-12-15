@@ -660,6 +660,36 @@ code {
   background-color: var(--worksheet-garis);
   border: 2.5px solid var(--color-teks-gelap);
 }
+/* Label pita (aktivitas penelusuran, mis. "Ayo berliterasi!"): pita miring bersudut halus dengan
+   bayangan tebal, menggantikan label Student e-Worksheet. Warnanya sama dengan garis kotak worksheet,
+   hurufnya sama dengan subjudul materi. */
+.kotak-worksheet-pita {
+  padding-top: 2.25rem;
+}
+.kotak-worksheet > .label-worksheet.label-pita {
+  top: -1.15rem;
+  left: 1rem;
+  display: inline-flex;
+  padding: 0.25rem 1rem 0.3rem 0.8rem;
+  background: var(--worksheet-garis);
+  border: 2px solid #fff8ec;
+  border-radius: 0.5rem;
+  box-shadow: 4px 4px 0 #0a0a0a, 4px 4px 0 2px #fff8ec;
+  transform: rotate(-2deg) skewX(-12deg);
+}
+.label-pita > * {
+  display: inline-block;
+  transform: skewX(12deg);
+  color: #0a0a0a;
+}
+.label-pita > span {
+  font-family: var(--font-judul);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.1;
+  border-bottom: 2px solid #0a0a0a;
+  padding-bottom: 0.05rem;
+}
 /* Blok di dalam kotak worksheet tidak perlu bingkai sendiri lagi. */
 .kotak-worksheet > :not(.label-worksheet) {
   border-width: 0;

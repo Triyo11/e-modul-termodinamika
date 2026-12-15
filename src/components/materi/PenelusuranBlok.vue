@@ -71,8 +71,7 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
 
 <template>
   <div class="flex flex-col gap-4 rounded-xl border border-ink-200 p-4">
-    <div v-if="blok.judul || blok.pengantar" class="flex flex-col gap-1">
-      <p v-if="blok.judul" class="font-judul font-semibold text-ink-900">{{ blok.judul }}</p>
+    <div v-if="blok.pengantar" class="flex flex-col gap-1">
       <p v-if="blok.pengantar" class="text-ink-800" v-html="pengantarHtml"></p>
     </div>
 
@@ -205,3 +204,4 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
     </details>
   </div>
 </template>
+

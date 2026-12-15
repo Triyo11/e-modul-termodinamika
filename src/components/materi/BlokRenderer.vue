@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import GambarBlok from "./GambarBlok.vue";
 import VideoBlok from "./VideoBlok.vue";
 import TeksBlok from "./TeksBlok.vue";
@@ -29,18 +30,23 @@ import PenelusuranBlok from "./PenelusuranBlok.vue";
 import type { Blok } from "@/types/kegiatan";
 
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
-defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
+const props = defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
+const labelPita = computed(() => (props.blok.tipe === "penelusuran" ? props.blok.judul : undefined));
 </script>
 
 <template>
   <!-- Blok worksheet dibungkus kotak-worksheet (style.css). Tanpa nomor worksheet, pembungkus memakai
        display: contents agar tata letak blok tidak berubah. -->
   <div
-    :class="nomorWorksheet ? 'kotak-worksheet flex flex-col gap-2' : 'contents'"
+    :class="nomorWorksheet ? ['kotak-worksheet flex flex-col gap-2', { 'kotak-worksheet-pita': labelPita }] : 'contents'"
     :role="nomorWorksheet ? 'group' : undefined"
     :aria-label="nomorWorksheet ? `Student e-Worksheet ${nomorWorksheet}` : undefined"
   >
-    <p v-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
+    <!-- Aktivitas penelusuran memakai label pita bertuliskan judulnya, menggantikan label Student e-Worksheet. -->
+    <p v-if="nomorWorksheet && labelPita" aria-hidden="true" class="label-worksheet label-pita">
+      <span>{{ labelPita }}</span>
+    </p>
+    <p v-else-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
       Student e-Worksheet {{ nomorWorksheet }}
     </p>
     <PenandaIndikator v-if="!tanpaPenanda" :blok="blok" />
