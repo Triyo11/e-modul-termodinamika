@@ -150,17 +150,17 @@ function susunBaris(daftar: Blok[]): Baris[] {
   return hasil;
 }
 
-// Judul layar sedang dinonaktifkan pengguna (lihat template). Bila diaktifkan lagi, pulihkan:
 const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?? ""] ?? "var(--color-peran-tahap)");
 
 
 </script>
 
 <template>
-  <section :data-tahap="layar.tahap" class="flex scroll-mt-24 flex-col gap-6">
-    <header class="flex flex-col gap-1">
-      <!-- Label tahap dan huruf STEM tampil di penunjuk tahap (StepperTahap) di atas. -->
-      <h2 class="text-2xl font-bold leading-snug" :style="{ color: warna }">{{ layar.judul }}</h2>
+  <section :data-tahap="layar.tahap" class="isolate flex scroll-mt-24 flex-col gap-6">
+    <!-- Judul di dalam label berbentuk jendela. Label tahap dan huruf STEM tampil di penunjuk tahap (StepperTahap) di atas. -->
+    <header v-if="layar.judul" class="label-jendela">
+      <div class="label-jendela-bilah" :style="{ backgroundColor: warna }" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h2 class="label-jendela-isi text-2xl font-bold leading-snug">{{ layar.judul }}</h2>
     </header>
 
     <details
