@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { PhCompassTool } from "@phosphor-icons/vue";
 import LangkahRancangan from "./LangkahRancangan.vue";
+import { renderTeksCampuran } from "@/lib/mathText";
 import type { BlokTugasRancangan } from "@/types/kegiatan";
 
 defineProps<{ blok: BlokTugasRancangan; kegiatanId: string }>();
@@ -16,19 +17,19 @@ defineProps<{ blok: BlokTugasRancangan; kegiatanId: string }>();
       </div>
     </div>
 
-    <p class="text-body leading-relaxed text-ink-800">{{ blok.masalah }}</p>
+    <p class="text-body leading-relaxed text-ink-800" v-html="renderTeksCampuran(blok.masalah)"></p>
 
     <div class="grid gap-3 sm:grid-cols-2">
       <div>
         <p class="text-sm font-semibold text-ink-800">Kriteria</p>
         <ul class="mt-1 flex list-disc flex-col gap-1 pl-5 text-base text-ink-700">
-          <li v-for="k in blok.kriteria" :key="k">{{ k }}</li>
+          <li v-for="k in blok.kriteria" :key="k" v-html="renderTeksCampuran(k)"></li>
         </ul>
       </div>
       <div>
         <p class="text-sm font-semibold text-ink-800">Batasan</p>
         <ul class="mt-1 flex list-disc flex-col gap-1 pl-5 text-base text-ink-700">
-          <li v-for="b in blok.batasan" :key="b">{{ b }}</li>
+          <li v-for="b in blok.batasan" :key="b" v-html="renderTeksCampuran(b)"></li>
         </ul>
       </div>
     </div>
