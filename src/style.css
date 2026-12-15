@@ -660,33 +660,59 @@ code {
   background-color: var(--worksheet-garis);
   border: 2.5px solid var(--color-teks-gelap);
 }
-/* Label pita (aktivitas penelusuran, mis. "Ayo berliterasi!"): pita miring bersudut halus dengan
-   bayangan tebal, menggantikan label Student e-Worksheet. Warnanya sama dengan garis kotak worksheet,
-   hurufnya sama dengan subjudul materi. */
+/* Label pita: menggantikan label Student e-Worksheet menurut indikator yang dilatih (BlokRenderer.vue).
+   Pita miring bersudut halus dengan bayangan tebal; huruf sama dengan subjudul materi.
+   Berpikir kritis = mint ("Ayo bernalar!"), literasi informasi = kuning ("Ayo berliterasi!"). */
 .kotak-worksheet-pita {
   padding-top: 2.25rem;
 }
-.kotak-worksheet > .label-worksheet.label-pita {
+.kotak-worksheet-bk {
+  --worksheet-garis: var(--color-pastel-mint);
+  --worksheet-isi: #0e1611;
+}
+.kotak-worksheet > .label-worksheet.label-pita-grup {
   top: -1.15rem;
   left: 1rem;
-  display: inline-flex;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.pita {
+  --warna-pita: var(--color-pastel-kuning);
+  display: inline-block;
   padding: 0.25rem 1rem 0.3rem 0.8rem;
-  background: var(--worksheet-garis);
+  background: var(--warna-pita);
   border: 2px solid #fff8ec;
   border-radius: 0.5rem;
   box-shadow: 4px 4px 0 #0a0a0a, 4px 4px 0 2px #fff8ec;
   transform: rotate(-2deg) skewX(-12deg);
 }
-.label-pita > * {
+.pita-bk {
+  --warna-pita: var(--color-pastel-mint);
+}
+.pita-li {
+  --warna-pita: var(--color-pastel-kuning);
+}
+.pita > span {
   display: inline-block;
   transform: skewX(12deg);
   color: #0a0a0a;
-}
-.label-pita > span {
   font-family: var(--font-judul);
   font-weight: 700;
   font-size: 1rem;
   line-height: 1.1;
+  white-space: nowrap;
+}
+.nomor-pita {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #0a0a0a;
+  background: #fff8ec;
+  border-radius: 999px;
+  padding: 0.05rem 0.45rem;
 }
 /* Blok di dalam kotak worksheet tidak perlu bingkai sendiri lagi. */
 .kotak-worksheet > :not(.label-worksheet) {

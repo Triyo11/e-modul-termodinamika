@@ -42,7 +42,7 @@ const rentang = computed(() => {
   </div>
   <div v-else class="flex flex-col gap-3 sm:flex-row sm:items-center" :data-percobaan="layar ? kunciPercobaan(layar.id) : undefined">
     <p class="flex-1 text-base leading-relaxed text-ink-700">
-      Langkah kerja, simulasi<template v-if="rentang">, dan Student e-Worksheet {{ rentang }}</template>
+      Langkah kerja, simulasi<template v-if="rentang">, dan Student e-Worksheet</template>
       ada di panel simulasi.
     </p>
     <button

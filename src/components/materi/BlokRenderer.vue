@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { useRoute } from "vue-router";
+import { kodeIndikatorBlok } from "@/lib/indikator";
 import GambarBlok from "./GambarBlok.vue";
 import VideoBlok from "./VideoBlok.vue";
 import TeksBlok from "./TeksBlok.vue";
@@ -31,21 +33,45 @@ import type { Blok } from "@/types/kegiatan";
 
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
 const props = defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
-const labelPita = computed(() => (props.blok.tipe === "penelusuran" ? props.blok.judul : undefined));
+// Label pita menggantikan label "Student e-Worksheet x.y" menurut indikator yang dilatih:
+// berpikir kritis → "Ayo bernalar!" (mint), literasi informasi → "Ayo berliterasi!" (kuning).
+// Worksheet yang melatih keduanya mendapat dua pita berdampingan, sesuai urutan kodenya.
+// Nomor worksheet hanya tampil kecil di mode guru. Worksheet tanpa kode indikator dan tahap
+// penilaian (tanpaPenanda) tetap memakai label biasa.
+const route = useRoute();
+const modeGuru = computed(() => route.query.guru !== undefined);
+type Pita = { jenis: "bk" | "li"; teks: string };
+const pita = computed<Pita[]>(() => {
+  if (props.tanpaPenanda) return [];
+  const hasil: Pita[] = [];
+  for (const k of kodeIndikatorBlok(props.blok)) {
+    const jenis = k.startsWith("BK") ? "bk" : k.startsWith("LI") ? "li" : null;
+    if (!jenis || hasil.some((p) => p.jenis === jenis)) continue;
+    hasil.push({ jenis, teks: jenis === "bk" ? "Ayo bernalar!" : "Ayo berliterasi!" });
+  }
+  // Urutan pita mengikuti urutan kode di konten (indikatorVariabel), bukan urutan abjad.
+  const urutan = ((props.blok as { indikatorVariabel?: string[] }).indikatorVariabel ?? []).map((k) =>
+    k.startsWith("BK") ? "bk" : "li",
+  );
+  return hasil.sort((a, b) => urutan.indexOf(a.jenis) - urutan.indexOf(b.jenis));
+});
+const warnaKotak = computed(() =>
+  pita.value.length === 1 && pita.value[0]!.jenis === "bk" ? "kotak-worksheet-bk" : undefined,
+);
 </script>
 
 <template>
   <!-- Blok worksheet dibungkus kotak-worksheet (style.css). Tanpa nomor worksheet, pembungkus memakai
        display: contents agar tata letak blok tidak berubah. -->
   <div
-    :class="nomorWorksheet ? ['kotak-worksheet flex flex-col gap-2', { 'kotak-worksheet-pita': labelPita }] : 'contents'"
+    :class="nomorWorksheet ? ['kotak-worksheet flex flex-col gap-2', { 'kotak-worksheet-pita': pita.length }, warnaKotak] : 'contents'"
     :role="nomorWorksheet ? 'group' : undefined"
     :aria-label="nomorWorksheet ? `Student e-Worksheet ${nomorWorksheet}` : undefined"
   >
-    <!-- Aktivitas penelusuran memakai label pita bertuliskan judulnya, menggantikan label Student e-Worksheet. -->
-    <p v-if="nomorWorksheet && labelPita" aria-hidden="true" class="label-worksheet label-pita">
-      <span>{{ labelPita }}</span>
-    </p>
+    <div v-if="nomorWorksheet && pita.length" aria-hidden="true" class="label-worksheet label-pita-grup">
+      <span v-for="p in pita" :key="p.jenis" class="pita" :class="`pita-${p.jenis}`"><span>{{ p.teks }}</span></span>
+      <small v-if="modeGuru" class="nomor-pita">{{ nomorWorksheet }}</small>
+    </div>
     <p v-else-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
       Student e-Worksheet {{ nomorWorksheet }}
     </p>
