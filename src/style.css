@@ -778,7 +778,7 @@ code {
 
 /* ---------- Kotak soal kuis ----------
    Neobrutalism peach (senada tombol Kuis): garis dan bayangan keras peach, latar gelap.
-   Dipakai KuisBlok.vue (di tahap penilaian autentik dan di panel kuis). */
+   Dipakai KuisBlok.vue (di tahap penilaian autentik). */
 .kotak-kuis {
   background-color: var(--bacaan-isi);
   border: 3px solid var(--color-pastel-peach);

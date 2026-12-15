@@ -24,16 +24,16 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
         <h2 class="mb-2 text-lg font-semibold">1. Membuka e-modul</h2>
         <p class="leading-relaxed text-ink-700">
           E-modul ini dibuka lewat peramban (misalnya Chrome) di telepon genggam, tablet, atau komputer. Kamu tidak
-          perlu memasang aplikasi. Di halaman awal ada tiga menu. Pilih <strong>Start learning!</strong> untuk mulai
-          belajar, <strong>Help</strong> untuk membaca petunjuk ini, dan <strong>About</strong> untuk melihat informasi
-          umum e-modul.
+          perlu memasang aplikasi. Di halaman awal ada empat menu. Pilih <strong>Mulai belajar!</strong> untuk mulai
+          belajar, <strong>Petunjuk</strong> untuk membaca petunjuk ini, <strong>Tentang</strong> untuk melihat informasi
+          umum e-modul, dan <strong>Kuis</strong> untuk mengerjakan pretest dan posttest.
         </p>
       </section>
 
       <section class="rounded-xl bg-surface p-5">
         <h2 class="mb-2 text-lg font-semibold">2. Memilih kegiatan belajar</h2>
         <p class="leading-relaxed text-ink-700">
-          Menu Start learning! menampilkan peta konsep dan tiga kegiatan belajar (KB). Kerjakan KB secara berurutan dari
+          Menu Mulai belajar! menampilkan peta konsep dan tiga kegiatan belajar (KB). Kerjakan KB secara berurutan dari
           KB 1 sampai KB 3. Halaman pengantar setiap KB memuat tujuan pembelajaran dan daftar tahap. Tekan tombol
           <strong>Mulai dari Tahap 1</strong>. Jika kamu sudah pernah membuka KB tersebut, tombolnya berubah menjadi
           <strong>Lanjutkan</strong>.

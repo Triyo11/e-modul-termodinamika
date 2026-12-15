@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import JudulEmodul from "@/components/JudulEmodul.vue";
-import { PhRocketLaunch, PhQuestion, PhInfo } from "@phosphor-icons/vue";
+import { PhRocketLaunch, PhQuestion, PhInfo, PhListChecks } from "@phosphor-icons/vue";
 
-// Tiga menu utama di bawah judul e-modul: "Start learning!" lingkaran besar di kanan atas,
-// "Help" dan "About" kotak kecil bertangga di kiri bawah (sketsa pengguna 8 Des 2026).
-// Posisi dalam persen terhadap wadah berukuran tetap (rasio 620 : 600), jadi susunannya sama di HP dan laptop.
+// Empat menu utama di bawah judul e-modul: "Mulai belajar!" lingkaran besar di tengah atas, lalu "Petunjuk",
+// "Tentang", dan "Kuis" berupa kotak kecil sejajar di bawahnya (keputusan pengguna 15 Des 2026).
+// Posisi dalam persen terhadap wadah berukuran tetap (rasio 100 : 85), jadi susunannya sama di HP dan laptop.
 const menuUtama = [
   {
     judul: "Mulai belajar!",
@@ -27,13 +27,20 @@ const menuUtama = [
     warna: "warna-mint",
     bentuk: "menu-kotak menu-about",
   },
+  {
+    judul: "Kuis",
+    tujuan: "kuis",
+    ikon: PhListChecks,
+    warna: "warna-pink",
+    bentuk: "menu-kotak menu-kuis",
+  },
 ];
 </script>
 
 <template>
   <div class="flex-1 text-ink-900">
     <main class="px-5 pt-5 pb-4 sm:px-8 sm:py-8 lg:px-12">
-      <!-- Kotak judul berisi ilustrasi dan tiga menu utama -->
+      <!-- Kotak judul berisi ilustrasi dan empat menu utama -->
       <JudulEmodul>
         <nav aria-label="Menu utama" class="susunan-menu mx-auto">
           <RouterLink
@@ -60,13 +67,13 @@ const menuUtama = [
   position: relative;
   width: min(100%, 30rem);
   margin-bottom: 0.5rem; /* ruang untuk bayangan tombol */
-  aspect-ratio: 620 / 600;
+  aspect-ratio: 100 / 85;
   container-type: inline-size;
 }
 /* Di layar lebar, menu diperkecil bila tinggi layar pendek, supaya beranda muat tanpa digulir. */
 @media (min-width: 1024px) {
   .susunan-menu {
-    width: min(100%, 30rem, max(18rem, calc((100dvh - var(--tinggi-kepala-beranda, 23rem)) * 620 / 600)));
+    width: min(100%, 30rem, max(18rem, calc((100dvh - var(--tinggi-kepala-beranda, 23rem)) * 100 / 85)));
   }
 }
 
@@ -149,6 +156,7 @@ const menuUtama = [
 }
 .menu-help { animation-delay: -0.8s; }
 .menu-about { animation-delay: -1.6s; }
+.menu-kuis { animation-delay: -0.4s; }
 .tombol-arkade:hover,
 .tombol-arkade:active {
   animation-play-state: paused;
@@ -167,12 +175,12 @@ const menuUtama = [
 
 /* Lingkaran besar: tombol utama ala tombol arkade */
 .menu-lingkaran {
-  left: 32%;
+  left: 25%;
   top: 0;
-  width: 59%;
+  width: 50%;
   aspect-ratio: 1;
   border-radius: 9999px;
-  font-size: 6.4cqw;
+  font-size: 5.5cqw;
 }
 .menu-lingkaran {
   --geser: 0.26em;
@@ -183,6 +191,7 @@ const menuUtama = [
 }
 /* Kotak kecil: tombol ala tombol pilih (keycap) */
 .menu-kotak {
+  top: 68%;
   width: 24%;
   aspect-ratio: 1;
   border-radius: 22%;
@@ -212,12 +221,7 @@ const menuUtama = [
   width: 9%;
   height: 9%;
 }
-.menu-help {
-  left: 1%;
-  top: 43%;
-}
-.menu-about {
-  left: 26.5%;
-  top: 70%;
-}
+.menu-help { left: 7%; }
+.menu-about { left: 38%; }
+.menu-kuis { left: 69%; }
 </style>

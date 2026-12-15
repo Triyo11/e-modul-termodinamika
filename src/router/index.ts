@@ -55,7 +55,7 @@ const routes = [
   {
     path: "/kuis",
     name: "kuis",
-    component: () => import("../views/Home.vue"),
+    component: () => import("../views/Kuis.vue"),
   },
   {
     path: "/profil",

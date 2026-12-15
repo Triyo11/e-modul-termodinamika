@@ -5,7 +5,6 @@ import { PhArrowLeft, PhArrowRight, PhArrowUUpLeft, PhFlagCheckered } from "@pho
 import LayarSection from "@/components/materi/LayarSection.vue";
 import StepperTahap from "@/components/materi/StepperTahap.vue";
 import JalurTahap from "@/components/materi/JalurTahap.vue";
-import PanelKuis from "@/components/materi/PanelKuis.vue";
 import PanelSimulasi from "@/components/materi/PanelSimulasi.vue";
 import { jangkarPersamaan, renderTeksCampuran } from "@/lib/mathText";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
@@ -396,8 +395,6 @@ const tujuan = computed(() =>
     <!-- Panel simulasi per tahap: simulasi + student e-worksheet yang dikerjakan bersamanya -->
     <PanelSimulasi v-if="tahapAktif" :kegiatan="data" :layar="tahapAktif.layar" />
 
-    <!-- Panel kuis per KB: tombol mengambang + panel samping -->
-    <PanelKuis :kegiatan="data" />
     <div v-if="asalTautan" class="fixed bottom-5 left-1/2 z-40 -translate-x-1/2">
       <button
         type="button"
