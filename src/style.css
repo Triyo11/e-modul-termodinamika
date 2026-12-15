@@ -859,15 +859,12 @@ h1, h2, h3, h4, h5, h6 {
 /* Label judul layar berbentuk jendela: bilah tipis berwarna tahap dengan tiga titik, kotak isi krem berisi
    judul, dan satu panel lavender yang bergeser di belakang keduanya (z-index -1 di dalam section isolate). */
 .label-jendela {
-  --geser: 8px; /* jarak geser panel belakang */
+  --geser: 6px; /* jarak geser panel belakang; sama dengan bayangan .kotak-pembahasan agar tepinya sejajar */
   --garis: 2.5px solid var(--color-teks-gelap);
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 6px; /* celah bilah dan kotak isi */
-  width: fit-content;
-  min-width: min(20rem, calc(100% - var(--geser)));
-  max-width: calc(100% - var(--geser));
   margin-bottom: var(--geser);
 }
 .label-jendela::before {
@@ -901,6 +898,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 .label-jendela-isi {
   padding: 0.6rem 1.25rem 0.7rem;
+  text-align: center;
+  text-wrap: balance;
   background-color: var(--color-brand-dark);
   color: var(--color-teks-gelap);
 }
