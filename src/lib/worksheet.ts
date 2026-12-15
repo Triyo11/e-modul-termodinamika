@@ -7,7 +7,6 @@ const TIPE_WORKSHEET = new Set<Blok["tipe"]>([
   "isian",
   "kebutuhan-informasi",
   "tabel-isian",
-  "klaim-uji",
   "refleksi",
   "tugas-rancangan",
   "tugas-rancangan-lanjutan",

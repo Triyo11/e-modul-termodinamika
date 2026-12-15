@@ -18,7 +18,6 @@ import Animasi from "./Animasi.vue";
 import KebutuhanInformasiBlok from "./KebutuhanInformasiBlok.vue";
 import TabelIsianBlok from "./TabelIsianBlok.vue";
 import TautanSumberBlok from "./TautanSumberBlok.vue";
-import KlaimUjiBlok from "./KlaimUjiBlok.vue";
 import TugasRancanganBlok from "./TugasRancanganBlok.vue";
 import TugasRancanganLanjutanBlok from "./TugasRancanganLanjutanBlok.vue";
 import GrafikDataBlok from "./GrafikDataBlok.vue";
@@ -100,7 +99,6 @@ const warnaKotak = computed(() => {
     <KebutuhanInformasiBlok v-else-if="blok.tipe === 'kebutuhan-informasi'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TabelIsianBlok v-else-if="blok.tipe === 'tabel-isian'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TautanSumberBlok v-else-if="blok.tipe === 'tautan-sumber'" :blok="blok" />
-    <KlaimUjiBlok v-else-if="blok.tipe === 'klaim-uji'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TugasRancanganBlok v-else-if="blok.tipe === 'tugas-rancangan'" :blok="blok" :kegiatan-id="kegiatanId" />
     <TugasRancanganLanjutanBlok
       v-else-if="blok.tipe === 'tugas-rancangan-lanjutan'"

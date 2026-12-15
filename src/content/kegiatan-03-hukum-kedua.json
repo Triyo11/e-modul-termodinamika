@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-03-hukum-kedua",
-  "versi": "5.0",
+  "versi": "6.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-14",
+  "revisiTerakhir": "2026-12-15",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 3,
   "judul": "Hukum Kedua dan Penerapannya",
@@ -88,7 +88,7 @@
         "teks": "Penggerak kipas bertenaga panas adalah mesin kalor: alat itu menyerap kalor dari sumber panas, membuang sebagian ke udara, dan hanya sebagian kecil menjadi usaha. Kalor minimum dari sumber panas sama dengan usaha yang dibutuhkan dibagi efisiensi Carnot. Udara yang makin panas akibat perubahan iklim menurunkan efisiensi Carnot, sehingga kebutuhan bahan bakar bertambah."
       }
     ],
-    "literasiInformasi": "Data suhu udara diambil dari BMKG, yang menegaskan bahwa Indonesia mengalami cuaca panas terik, bukan gelombang panas; unggahan tentang \"gelombang panas 50 °C\" tidak didukung bukti. Angka \"hemat hingga 60%\" untuk AC inverter tidak menyebut kondisi uji, sedangkan eksperimen dengan kondisi yang dijelaskan menghasilkan penghematan sekitar 24%. Angka hanya bermakna jika sumber dan kondisi pengukurannya diketahui.",
+    "literasiInformasi": "Suhu udara untuk rancangan diambil dari data pengamatan BMKG yang menyebut tempat dan tanggal pengukuran. BMKG juga menegaskan bahwa Indonesia mengalami cuaca panas terik, bukan gelombang panas. Angka suhu hanya bermakna jika sumber dan keadaan pengukurannya diketahui.",
     "rumusKunci": [
       "3.1",
       "3.2",
@@ -169,12 +169,10 @@
     "Kementerian Energi dan Sumber Daya Mineral. (2025, 2 September). Peningkatan akses listrik desa jadi prioritas pemerintah, menjangkau 1,2 juta rumah tangga. https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
     "Kementerian Kesehatan Republik Indonesia. (2023, 25 April). Berikut tips menghadapi cuaca panas tak biasa. https://www.kemkes.go.id/id/berikut-tips-menghadapi-cuaca-panas-tak-biasa",
     "Mesin stirling. (2026, 8 November). Dalam Wikipedia bahasa Indonesia. https://id.wikipedia.org/wiki/Mesin_stirling",
-    "Prayoga, R. (2026, 12 Januari). AC Daikin tipe ini klaim hemat listrik 60 persen. VIVA. https://techno.viva.co.id/elektronik/23790-ac-daikin-tipe-ini-klaim-hemat-listrik-60-persen",
     "Pristiandaru, D. L. (2024, 7 Mei). BMKG ungkap penyebab cuaca panas di RI, bukan \"heatwave\". Kompas.com. https://lestari.kompas.com/read/2024/05/07/090000086/bmkg-ungkap-penyebab-cuaca-panas-di-ri-bukan-heatwave-",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
-    "Wellid, I., Hikmat, Y. P., & Sumeru, K. (2019). Kaji eksperimental perbandingan kinerja pengkondisi udara antara menggunakan inverter dan non-inverter. EDUSAINTEK, 3. https://prosiding.unimus.ac.id/index.php/edusaintek/article/view/314",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
@@ -184,7 +182,8 @@
     "10 Des 2026 (permintaan pengguna: semua sumber berbahasa Indonesia): WHO prequalification glossary diganti Kementerian Kesehatan (2017, Permenkes 12/2017: 2–8 °C untuk vaksin sensitif beku); Kizuna (2025) diganti Kementerian Kesehatan (2023, tantangan geografis sampai puskesmas terujung) dan Wikipedia bahasa Indonesia 'Mesin stirling' (dapat bekerja sebagai pompa kalor). Klaim 'lemari vaksin 25 L dengan pendingin Stirling' dan 'vaksin dibawa tangan tanpa pendingin' dihapus karena tidak ada sumber berbahasa Indonesia yang memuatnya.",
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 3 dibuat terbuka. Bentuk dan cara kerja pendingin ditentukan kelompok, asalkan energinya dari panas; batas e_C·K_C berlaku untuk pendingin bertenaga panas apa pun di antara tiga suhu reservoir. Dihapus: teks 'Cara kerja pendingin vaksin' dan gambar kb3-pendingin-vaksin.svg di l4. Tantangan l1, panduan guru l1 dan l4, contoh soal (ditandai model perhitungan), rancangan-3 (masalah, kriteria, batasan, r3-1 s.d. r3-3), rubrik-3, data-3-vaksin (kolom gagasan), data-3-uji-vaksin (judul Tabel uji rancangan), r3-4, refleksi-3, dan rangkuman disesuaikan. Peragaan mesin Stirling kaleng dipertahankan sebagai peragaan konsep.",
     "14 Des 2026 (keputusan pengguna): konteks KB 3 diganti dari pendingin vaksin menjadi kipas bertenaga panas untuk posyandu di dusun tanpa listrik, karena pendingin vaksin bertenaga panas tidak dapat dibuat prototipenya. Sumber: BMKG (2025) 2024 tahun terpanas, 27,52 °C, tren naik sejak 1981; Kompas.com (2024) BMKG: cuaca panas terik, bukan gelombang panas (istilah 'gelombang panas' sengaja tidak dipakai); ESDM (2025) 5.758 desa belum berlistrik PLN; Kemenkes (2023) tips cuaca panas; Collections WA: Lake Breeze motor cooling fan 1915–1921 (mekanisme tidak disebut ke murid agar tidak memberi petunjuk). Peragaan Stirling diganti burung minum (kb3-burung-minum.svg; mesin kalor dengan kepala basah sebagai reservoir dingin; berisi diklorometana). TP 3.5 diganti: merancang penggerak kipas bertenaga panas. Tiga variasi: A kipas mesin Stirling kaleng (siklus tertutup), B turbin uap kaleng (mesin kalor terbuka, Q = mL), C kincir udara panas (konveksi, entropi). Contoh: sumber 100 °C, udara 34 °C, 5 W, 3 jam: e_C 17,7%, 28,3 W, 305 kJ; udara 37 °C: 16,9%, 29,6 W, 320 kJ. Lembar penganalisis lkpd-3-16 dan lkpd-3-17. Klaim AC inverter (l4-klaim) dipertahankan. Materi mesin pendingin dan K tetap di l3 dan l5.",
-    "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-3-15 (LI3) + lkpd-3-18 (BK2); lkpd-3-11 (LI3) + lkpd-3-19 (BK2); lkpd-3-9 (LI4) + lkpd-3-20 (BK4); lkpd-3-12 (LI4) + lkpd-3-21 (BK4); lkpd-3-13 (BK5) + lkpd-3-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang."
+    "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-3-15 (LI3) + lkpd-3-18 (BK2); lkpd-3-11 (LI3) + lkpd-3-19 (BK2); lkpd-3-9 (LI4) + lkpd-3-20 (BK4); lkpd-3-12 (LI4) + lkpd-3-21 (BK4); lkpd-3-13 (BK5) + lkpd-3-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
+    "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-3-8 diganti penelusuran mandiri suhu udara maksimum di daerah murid (telusur-3-1) dan lkpd-3-23 (LI3). Tabel hitung ketiga variasi mendapat baris keempat untuk suhu itu. kuis-3-9 ditulis ulang."
   ],
   "layar": [
     {
@@ -454,14 +453,16 @@
           "Menjelaskan aliran energi mesin kalor dan Persamaan 3.1, lalu mengaitkannya dengan burung minum: perut sebagai reservoir panas dan kepala sebagai reservoir dingin.",
           "Meminta murid menurunkan batas efisiensi dari rumusan Kelvin-Planck ({lkpd-3-7}).",
           "Mencontohkan widget siklus Carnot, lalu meminta murid mencatat data efisiensi untuk beberapa pasangan suhu.",
-          "Meminta murid menulis strategi penelusuran sebelum membuka tautan ({lkpd-3-8})."
+          "Meminta murid menelusuri sendiri suhu udara maksimum di daerahnya ({telusur-3-1}) dan menilai setiap sumber dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
+          "Meminta murid memadukan suhu itu dengan data widget ({lkpd-3-23}). Suhu yang ditemukan dipakai lagi di tabel hitung rancangan."
         ],
         "pertanyaanPemantik": [
           "Mengapa Q_C tidak mungkin nol?",
           "Sumber mana yang paling tepat untuk data suhu udara di Indonesia?"
         ],
         "antisipasi": [
-          "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot. Ingatkan bahwa suhu harus dalam kelvin."
+          "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot. Ingatkan bahwa suhu harus dalam kelvin.",
+          "Murid mencatat suhu prakiraan cuaca atau suhu yang terasa. Minta suhu udara maksimum hasil pengamatan BMKG beserta nama stasiun dan tanggalnya."
         ]
       },
       "blok": [
@@ -574,45 +575,14 @@
           "jumlahBaris": 5
         },
         {
-          "tipe": "isian",
-          "id": "lkpd-3-8",
-          "format": "teks-panjang",
-          "pertanyaan": "Kelompokmu akan memerlukan informasi tentang suhu udara di Indonesia yang makin panas dan tentang desa yang belum berlistrik. Sebelum membuka tautan di bawah, tentukan strategi penelusuranmu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang paling dapat dipercaya untuk data suhu udara di Indonesia, dan mengapa? (3) Bagian sumber mana yang perlu dibaca?",
-          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategimu akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
-          "indikatorVariabel": [
-            "LI2"
-          ]
-        },
-        {
           "tipe": "tautan-sumber",
-          "judul": "Sumber tertulis untuk penyelidikan ini",
+          "judul": "Bacaan pendukung",
           "daftar": [
             {
               "judul": "Fisika untuk SMA/MA Kelas XI",
               "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (2022)",
               "url": "https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
               "kegunaan": "Buku teks resmi. Bab 7, subbab Hukum-Hukum Termodinamika (Hukum ke Nol, Hukum I, Hukum II), hlm. 188–197",
-              "bahasa": "Indonesia"
-            },
-            {
-              "judul": "BMKG: 2024 Jadi Tahun Terpanas Sepanjang Sejarah, Perubahan Iklim Kian Membahayakan Kesehatan Publik",
-              "penerbit": "Badan Meteorologi, Klimatologi, dan Geofisika (6 Mei 2025)",
-              "url": "https://www.bmkg.go.id/siaran-pers/bmkg-2024-jadi-tahun-terpanas-sepanjang-sejarah-perubahan-iklim-kian-membahayakan-kesehatan-publik",
-              "kegunaan": "Suhu rata-rata nasional 2024 sebesar 27,52 °C dan tren kenaikan suhu sejak 1981",
-              "bahasa": "Indonesia"
-            },
-            {
-              "judul": "BMKG Ungkap Penyebab Cuaca Panas di RI, Bukan \"Heatwave\"",
-              "penerbit": "Kompas.com (7 Mei 2024)",
-              "url": "https://lestari.kompas.com/read/2024/05/07/090000086/bmkg-ungkap-penyebab-cuaca-panas-di-ri-bukan-heatwave-",
-              "kegunaan": "Penjelasan BMKG bahwa Indonesia mengalami cuaca panas terik, bukan gelombang panas",
-              "bahasa": "Indonesia"
-            },
-            {
-              "judul": "Negara Tetangga 'Terpanggang' Gelombang Panas, Indonesia Aman? Ini Kata BMKG",
-              "penerbit": "detikHealth (4 Mei 2024)",
-              "url": "https://health.detik.com/berita-detikhealth/d-7324061/negara-tetangga-terpanggang-gelombang-panas-indonesia-aman-ini-kata-bmkg",
-              "kegunaan": "Suhu maksimum harian 34–35,6 °C pada 2–3 Mei 2024 menurut BMKG",
               "bahasa": "Indonesia"
             },
             {
@@ -636,6 +606,56 @@
               "kegunaan": "Cara kerja mesin Stirling dan kemampuannya bekerja sebagai pompa kalor jika digerakkan energi mekanik",
               "bahasa": "Indonesia"
             }
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Suhu udara di daerahmu",
+          "isi": "Penggerak kipas membuang kalor ke udara di sekitarnya, jadi udara berperan sebagai reservoir dingin. Widget memakai suhu yang kamu atur sendiri, sedangkan rancanganmu memerlukan suhu udara yang sebenarnya."
+        },
+        {
+          "tipe": "penelusuran",
+          "id": "telusur-3-1",
+          "judul": "Ayo berliterasi!",
+          "pengantar": "Cari sendiri di internet suhu udara maksimum di daerahmu. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "petunjuk": "Pikirkan lembaga mana yang mengukur suhu udara setiap hari. Catat juga tempat dan tanggal pengukurannya. Jika daerahmu tidak ditemukan, pakai stasiun pengamatan yang terdekat.",
+          "contohKataKunci": "\"suhu maksimum\" Sleman",
+          "minSumber": 1,
+          "daftarPeriksa": [
+            {
+              "id": "penulis",
+              "aspek": "Penulis",
+              "pertanyaan": "Apakah nama penulis atau lembaganya jelas dan sesuai dengan topik ini?"
+            },
+            {
+              "id": "tujuan",
+              "aspek": "Tujuan",
+              "pertanyaan": "Apakah sumber ini dibuat untuk memberi informasi, bukan untuk menjual atau membujuk?"
+            },
+            {
+              "id": "bukti",
+              "aspek": "Bukti",
+              "pertanyaan": "Apakah isinya didukung data, hasil uji, atau rujukan?"
+            },
+            {
+              "id": "kebaruan",
+              "aspek": "Kebaruan",
+              "pertanyaan": "Apakah tanggalnya tertulis dan informasinya masih berlaku?"
+            }
+          ],
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-23",
+          "format": "teks-panjang",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. (1) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? (2) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? (3) Apa artinya bagi kipas bertenaga panas yang dipakai di daerahmu pada siang hari?",
+          "petunjuk": "Sebutkan sumber yang kamu pakai. Suhu ini akan kamu masukkan ke tabel hitung rancangan.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "LI3"
           ]
         }
       ]
@@ -747,147 +767,6 @@
       ]
     },
     {
-      "id": "l4-klaim",
-      "judul": "Seberapa hemat AC inverter?",
-      "tahap": "masyarakat-belajar",
-      "stem": [
-        "S",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK2"
-        ],
-        "li": [
-          "LI3"
-        ]
-      },
-      "peranGuru": "Menanyakan \"Apa tujuan sumber ini, dan apakah datanya dapat diperiksa?\"",
-      "panduanGuru": {
-        "kegiatan": [
-          "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
-          "Membacakan klaim AC inverter, lalu meminta murid menilai kedua sumber dengan daftar periksa.",
-          "Meminta murid menghitung persentase penghematan dari data s2 ({lkpd-3-14}) membandingkan kredibilitasnya dengan s1 ({lkpd-3-15}), lalu menyusun argumen tentang klaim itu ({lkpd-3-18})."
-        ],
-        "pertanyaanPemantik": [
-          "Apa tujuan sumber ini, dan apakah datanya dapat diperiksa?",
-          "Kondisi uji apa yang perlu diketahui sebelum mempercayai angka penghematan?"
-        ],
-        "antisipasi": [
-          "Murid menghitung penghematan terhadap AC inverter, bukan terhadap AC non-inverter. Tegaskan pembaginya."
-        ]
-      },
-      "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Sebelum merancang, nilai klaim berikut bersama kelompokmu dengan daftar periksa sumber dan konsep yang sudah dipelajari. Seberapa jauh klaim itu dapat dipercaya?",
-          "subjudul": "Menilai klaim sebelum merancang"
-        },
-        {
-          "tipe": "klaim-uji",
-          "id": "klaim-3",
-          "klaim": "AC inverter jauh lebih hemat listrik, hingga 60 persen dibanding AC konvensional.",
-          "konteks": "Klaim penghematan seperti ini sering muncul di berita dan iklan AC. Bandingkan dua sumber berikut.",
-          "sumber": [
-            {
-              "id": "s1",
-              "judul": "AC Daikin Tipe Ini Klaim Hemat Listrik 60 Persen",
-              "penerbit": "VIVA",
-              "penulis": "Rivaldi Prayoga",
-              "tanggal": "2026-01-12",
-              "url": "https://techno.viva.co.id/elektronik/23790-ac-daikin-tipe-ini-klaim-hemat-listrik-60-persen",
-              "jenis": "Berita teknologi",
-              "bahasa": "Indonesia"
-            },
-            {
-              "id": "s2",
-              "judul": "Kaji Eksperimental Perbandingan Kinerja Pengkondisi Udara antara Menggunakan Inverter dan Non-Inverter",
-              "penerbit": "EDUSAINTEK, Vol. 3, Universitas Muhammadiyah Semarang",
-              "penulis": "Ismail Wellid, Yudi Prana Hikmat, Kasni Sumeru",
-              "tanggal": "2019",
-              "url": "https://prosiding.unimus.ac.id/index.php/edusaintek/article/view/314",
-              "jenis": "Artikel prosiding hasil eksperimen",
-              "bahasa": "Indonesia"
-            }
-          ],
-          "daftarPeriksa": [
-            {
-              "id": "penulis",
-              "aspek": "Penulis",
-              "isian": "Siapa penulisnya, dan dari mana angka penghematan berasal?",
-              "pertanyaan": "Apakah asal angka penghematan itu jelas?"
-            },
-            {
-              "id": "tujuan",
-              "aspek": "Tujuan",
-              "isian": "Apakah sumber ini memberi informasi, mempromosikan produk, atau melaporkan penelitian? Apa tandanya?",
-              "pertanyaan": "Apakah sumber ini bebas dari kepentingan menjual?"
-            },
-            {
-              "id": "bukti",
-              "aspek": "Bukti",
-              "isian": "Kondisi pengujian apa saja yang disebutkan (kapasitas AC, suhu, lama uji, pembanding)?",
-              "pertanyaan": "Apakah kondisi pengujiannya cukup lengkap untuk diperiksa ulang?"
-            },
-            {
-              "id": "kebaruan",
-              "aspek": "Kebaruan",
-              "isian": "Kapan sumber ini terbit?",
-              "pertanyaan": "Apakah teknologinya masih sebanding dengan AC sekarang?"
-            }
-          ],
-          "pilihanPenilaian": [
-            "Ya",
-            "Tidak",
-            "Tidak jelas"
-          ],
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "callout",
-          "gaya": "tahukah",
-          "judul": "Data dari s2",
-          "isi": "Dua AC berkapasitas 1 PK diuji selama 3 jam pada suhu dalam ruang 24 °C dan suhu luar ruang 32 °C. AC inverter memakai 1,45 kWh, sedangkan AC non-inverter memakai 1,91 kWh."
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-14",
-          "format": "angka",
-          "inputmode": "decimal",
-          "pertanyaan": "Hitung persentase penghematan AC inverter terhadap AC non-inverter dari data s2.",
-          "satuan": "%",
-          "toleransi": 0.5,
-          "jawabanRujukan": 24.1,
-          "petunjuk": "Penghematan = (energi non-inverter − energi inverter) / energi non-inverter × 100%.",
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-15",
-          "format": "teks-panjang",
-          "pertanyaan": "Hasil hitunganmu berbeda dengan angka 60 persen di s1. Sumber mana yang lebih dapat dipercaya untuk memperkirakan penghematan di rumahmu? Berikan alasan berdasarkan daftar periksa sumber.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-18",
-          "format": "teks-panjang",
-          "pertanyaan": "Jadi, dapatkah klaim penghematan hingga 60 persen dipakai untuk AC di rumahmu? Susun argumenmu: tuliskan pendapatmu, bukti dari hitunganmu dan sumber yang kamu nilai, serta alasan berdasarkan konsep koefisien performansi.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "l4",
       "judul": "Merancang dan menguji penggerak kipas bertenaga panas",
       "tahap": "masyarakat-belajar",
@@ -900,7 +779,7 @@
           "BK2"
         ],
         "li": [
-          "LI3"
+          "LI4"
         ]
       },
       "peranGuru": "Membagi kelompok penyaji dan penganalisis, memeriksa perhitungan efisiensi Carnot, dan mendampingi perakitan serta pengujian prototipe.",
@@ -909,7 +788,7 @@
           "Membagi peran kelompok: 3 kelompok penyaji (variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji antar-KB.",
           "Membacakan permintaan kader posyandu rekaan dan lembar spesifikasinya.",
           "Mengerjakan contoh kalor minimum dan menegaskan bahwa hasilnya batas terbaik; udara yang makin panas menurunkan efisiensi Carnot.",
-          "Meminta penelusur informasi menilai keterangan tentang suhu udara ({lkpd-3-11}), lalu menilai klaim unggahan media sosial ({lkpd-3-19}).",
+          "Meminta penelusur informasi memasukkan suhu udara hasil penelusurannya ({telusur-3-1}) ke baris keempat tabel hitung.",
           "Menyiapkan bahan setiap variasi dan mendampingi pengujian karena semua variasi memakai api. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-3-16})."
         ],
         "pertanyaanPemantik": [
@@ -973,27 +852,6 @@
             "Untuk udara 37 °C ($T_C = 310$ K): $e_C \\approx 0{,}169$, laju kalor $\\approx 29{,}6$ W, dan selama 3 jam $\\approx 320$ kJ."
           ],
           "catatan": "Udara yang makin panas menurunkan efisiensi Carnot, jadi tungku harus memberi kalor lebih banyak. Alat nyata jauh di bawah batas Carnot, sehingga kebutuhan sebenarnya jauh lebih besar daripada hasil ini."
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-11",
-          "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Kepala BMKG menyatakan bahwa cuaca panas di Indonesia bukan gelombang panas, melainkan suhu panas seperti pada umumnya (Kompas.com, 2024), dan BMKG mencatat suhu maksimum harian 34–35,6 °C pada 2–3 Mei 2024 (detikHealth, 2024). (2) Sebuah unggahan media sosial: \"Indonesia dilanda gelombang panas 50 °C, kipas apa pun tidak berguna.\" Keterangan mana yang dapat dipakai untuk menentukan suhu udara dalam rancanganmu? Berikan alasanmu.",
-          "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-19",
-          "format": "teks-panjang",
-          "pertanyaan": "Apakah klaim dalam unggahan media sosial itu didukung bukti? Berikan alasanmu.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK2"
-          ]
         },
         {
           "tipe": "pilih-variasi",
@@ -1101,7 +959,7 @@
           "peranKelompok": [
             {
               "peran": "Penelusur informasi",
-              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
             },
             {
               "peran": "Penghitung",
@@ -1127,7 +985,7 @@
               "id": "r3a-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi A untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor."
+              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi A untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor. Masukkan suhu udara hasil penelusuranmu ke baris keempat tabel hitung, lalu cantumkan sumbernya."
             },
             {
               "id": "r3a-3",
@@ -1140,7 +998,7 @@
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",
-            "LI3"
+            "LI4"
           ]
         },
         {
@@ -1148,7 +1006,7 @@
           "variasi": "A",
           "id": "data-3a-hitung",
           "judul": "Tabel hitung variasi A",
-          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
+          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Baris keempat memakai suhu udara yang kamu temukan di tahap Penyelidikan. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
           "kolom": [
             {
               "kunci": "ket",
@@ -1202,7 +1060,7 @@
               "hitung": "Qd*jam*3600/1000"
             }
           ],
-          "jumlahBaris": 3,
+          "jumlahBaris": 4,
           "barisAwal": [
             [
               "Prototipe (suhu terukur)"
@@ -1212,10 +1070,13 @@
             ],
             [
               "Skala penuh, udara 37 °C"
+            ],
+            [
+              "Skala penuh, suhu udara di daerahmu"
             ]
           ],
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -1360,7 +1221,7 @@
           "peranKelompok": [
             {
               "peran": "Penelusur informasi",
-              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
             },
             {
               "peran": "Penghitung",
@@ -1386,7 +1247,7 @@
               "id": "r3b-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi B untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor."
+              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi B untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor. Masukkan suhu udara hasil penelusuranmu ke baris keempat tabel hitung, lalu cantumkan sumbernya."
             },
             {
               "id": "r3b-3",
@@ -1399,7 +1260,7 @@
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",
-            "LI3"
+            "LI4"
           ]
         },
         {
@@ -1407,7 +1268,7 @@
           "variasi": "B",
           "id": "data-3b-hitung",
           "judul": "Tabel hitung variasi B",
-          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
+          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Baris keempat memakai suhu udara yang kamu temukan di tahap Penyelidikan. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
           "kolom": [
             {
               "kunci": "ket",
@@ -1461,7 +1322,7 @@
               "hitung": "Qd*jam*3600/1000"
             }
           ],
-          "jumlahBaris": 3,
+          "jumlahBaris": 4,
           "barisAwal": [
             [
               "Prototipe (suhu terukur)"
@@ -1471,10 +1332,13 @@
             ],
             [
               "Skala penuh, udara 37 °C"
+            ],
+            [
+              "Skala penuh, suhu udara di daerahmu"
             ]
           ],
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -1624,7 +1488,7 @@
           "peranKelompok": [
             {
               "peran": "Penelusur informasi",
-              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
             },
             {
               "peran": "Penghitung",
@@ -1650,7 +1514,7 @@
               "id": "r3c-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi C untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor."
+              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi C untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor. Masukkan suhu udara hasil penelusuranmu ke baris keempat tabel hitung, lalu cantumkan sumbernya."
             },
             {
               "id": "r3c-3",
@@ -1663,7 +1527,7 @@
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",
-            "LI3"
+            "LI4"
           ]
         },
         {
@@ -1671,7 +1535,7 @@
           "variasi": "C",
           "id": "data-3c-hitung",
           "judul": "Tabel hitung variasi C",
-          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
+          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Baris keempat memakai suhu udara yang kamu temukan di tahap Penyelidikan. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
           "kolom": [
             {
               "kunci": "ket",
@@ -1725,7 +1589,7 @@
               "hitung": "Qd*jam*3600/1000"
             }
           ],
-          "jumlahBaris": 3,
+          "jumlahBaris": 4,
           "barisAwal": [
             [
               "Prototipe (suhu terukur)"
@@ -1735,10 +1599,13 @@
             ],
             [
               "Skala penuh, udara 37 °C"
+            ],
+            [
+              "Skala penuh, suhu udara di daerahmu"
             ]
           ],
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -1830,11 +1697,11 @@
             {
               "aspek": "Penggunaan sumber",
               "indikatorVariabel": [
-                "LI4",
-                "LI5"
+                "LI3",
+                "LI4"
               ],
               "deskriptor": {
-                "4": "Memadukan hasil uji, persamaan dari buku, data suhu BMKG, dan spesifikasi posyandu secara tepat serta mencantumkan sumbernya lengkap",
+                "4": "Memadukan hasil uji, persamaan dari buku, suhu udara hasil penelusuran, dan spesifikasi posyandu secara tepat serta mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"
@@ -1870,7 +1737,7 @@
           "BK4"
         ],
         "li": [
-          "LI4"
+          "LI3"
         ]
       },
       "peranGuru": "Membimbing murid menghitung batas Carnot, menemukan pola koefisien performansi, dan mengaitkan arah proses dengan entropi serta neraca energi Bumi.",
@@ -1954,7 +1821,7 @@
           "pertanyaan": "Gunakan widget dan contoh soal. Hitung juga $K_C$ untuk suhu luar 40 °C. Catat nilai $K_C$ yang kamu peroleh untuk setiap suhu luar, beserta asalnya (widget, contoh soal, atau hitunganmu sendiri).",
           "baris": 5,
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -1993,7 +1860,7 @@
           "pertanyaan": "Pandang Bumi sebagai sistem. Saat konsentrasi gas rumah kaca dinaikkan, bagaimana perbandingan energi yang masuk dan energi yang keluar sesaat setelahnya? Apa akibatnya bagi energi dalam dan suhu permukaan Bumi? Gunakan gagasan Hukum Pertama.",
           "baris": 5,
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2078,7 +1945,7 @@
           "pertanyaan": "Kumpulkan hasil dari contoh soal dan tabelmu. Untuk setiap baris, tuliskan arah aliran kalornya dan apakah entropi total bertambah, tetap, atau berkurang.",
           "baris": 5,
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2104,7 +1971,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2120,7 +1987,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2136,7 +2003,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         }
       ]
@@ -2153,10 +2020,11 @@
       ],
       "indikatorTahap": {
         "bk": [
-          "BK5"
+          "BK3",
+          "BK4"
         ],
         "li": [
-          "LI5"
+          "LI4"
         ]
       },
       "peranGuru": "Memfasilitasi presentasi dan memberi umpan balik.",
@@ -2192,7 +2060,7 @@
             "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot dan kebutuhan kayu bakar penggerak kipas?"
           ],
           "indikatorVariabel": [
-            "BK5"
+            "BK3"
           ]
         },
         {
@@ -2220,8 +2088,8 @@
             }
           ],
           "indikatorVariabel": [
-            "BK5",
-            "LI5"
+            "BK3",
+            "LI4"
           ]
         },
         {
@@ -2237,8 +2105,8 @@
             }
           ],
           "indikatorVariabel": [
-            "BK5",
-            "LI5"
+            "BK3",
+            "LI4"
           ]
         },
         {
@@ -2254,8 +2122,8 @@
             }
           ],
           "indikatorVariabel": [
-            "BK5",
-            "LI5"
+            "BK3",
+            "LI4"
           ]
         },
         {
@@ -2265,7 +2133,7 @@
           "pertanyaan": "Tuliskan kesimpulanmu tentang Hukum Kedua, batas efisiensi mesin kalor, koefisien performansi mesin pendingin, dan entropi.",
           "baris": 5,
           "indikatorVariabel": [
-            "BK5"
+            "BK4"
           ]
         },
         {
@@ -2277,7 +2145,7 @@
           "wajibSumber": true,
           "minSumber": 2,
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         }
       ]
@@ -2294,10 +2162,11 @@
       ],
       "indikatorTahap": {
         "bk": [
-          "BK5"
+          "BK3",
+          "BK4"
         ],
         "li": [
-          "LI5"
+          "LI4"
         ]
       },
       "peranGuru": "Menilai laporan dengan rubrik rancangan dan rubrik penggunaan sumber.",
@@ -2517,7 +2386,7 @@
           "kunci": "d",
           "pembahasan": "$e_C = 1 - 300/600 = 50\\%$. Tidak ada mesin yang dapat melampaui efisiensi Carnot pada pasangan suhu reservoir yang sama.",
           "indikatorVariabel": [
-            "BK5"
+            "BK3"
           ]
         },
         {
@@ -2546,36 +2415,36 @@
           "kunci": "b",
           "pembahasan": "Menurut rumusan Clausius, kalor tidak mengalir dari dingin ke panas dengan sendirinya. Kalor dapat dipindahkan ke arah itu jika ada usaha dari luar, dalam hal ini putaran tangan. Inilah prinsip mesin pendingin.",
           "indikatorVariabel": [
-            "BK5"
+            "BK3"
           ]
         },
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-9",
-          "pertanyaan": "Untuk memperkirakan penghematan listrik AC inverter, data manakah yang paling layak dipakai?",
+          "pertanyaan": "Kamu memerlukan suhu udara siang hari di daerahmu untuk menghitung efisiensi Carnot penggerak kipas. Sumber yang paling layak dipilih adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Hasil uji yang menyebut kapasitas AC, suhu dalam dan luar ruang, lama uji, dan energi yang terukur"
+              "teks": "Data suhu maksimum dari stasiun pengamatan BMKG yang mencantumkan tempat dan tanggal"
             },
             {
               "id": "b",
-              "teks": "Angka \"hingga 60%\" di judul berita tanpa keterangan cara uji"
+              "teks": "Judul berita yang menyebut \"panas luar biasa\" tanpa angka"
             },
             {
               "id": "c",
-              "teks": "Testimoni satu pembeli di media sosial"
+              "teks": "Unggahan teman yang menulis suhu terasa 45 °C"
             },
             {
               "id": "d",
-              "teks": "Perkiraan penjual di toko elektronik"
+              "teks": "Iklan kipas yang menyebut suhu ruangan rata-rata"
             }
           ],
           "kunci": "a",
-          "pembahasan": "Data dengan kondisi uji yang jelas dapat dibandingkan dan diperiksa ulang. Angka tanpa kondisi uji tidak dapat diterapkan ke situasi lain.",
+          "pembahasan": "Data BMKG berasal dari pengukuran dan menyebut tempat serta tanggalnya, sehingga dapat dipakai dalam hitungan. Sumber lain tidak memuat hasil pengukuran yang dapat diperiksa.",
           "indikatorVariabel": [
-            "LI3"
+            "LI2"
           ]
         },
         {
@@ -2604,7 +2473,7 @@
           "kunci": "c",
           "pembahasan": "Energi total = 0,8 × 8 × 30 = 192 kWh. Emisi = 192 × 0,8 = 153,6 kg CO₂. Pilihan d adalah energi totalnya (kWh), belum dikalikan faktor emisi.",
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -2662,7 +2531,7 @@
           "kunci": "d",
           "pembahasan": "Rumus $K_C$ dan data suhu menunjukkan bahwa unit luar di tempat lebih sejuk membutuhkan usaha listrik lebih kecil. CSPF pada label diukur pada kondisi uji standar, bukan pada lokasi kelompokmu, sehingga hanya cocok untuk membandingkan AC, bukan untuk menghitung penghematan di lokasi tertentu.",
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         }
       ]

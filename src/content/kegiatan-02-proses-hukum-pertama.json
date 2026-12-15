@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-02-proses-hukum-pertama",
-  "versi": "5.0",
+  "versi": "6.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-07",
+  "revisiTerakhir": "2026-12-15",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 2,
   "judul": "Proses Termodinamika dan Hukum Pertama",
@@ -89,7 +89,7 @@
         "teks": "Isobarik berlangsung pada tekanan tetap. Isokhorik berlangsung pada volume tetap sehingga W = 0 dan Q = ΔU. Isotermal berlangsung pada suhu tetap sehingga ΔU = 0 dan Q = W. Adiabatik berlangsung tanpa pertukaran kalor sehingga W = −ΔU dan memenuhi pV^γ = konstan (Persamaan 2.6)."
       }
     ],
-    "literasiInformasi": "Klaim generator tanpa bahan bakar dapat diuji dengan Hukum Pertama: alat yang bekerja dalam siklus tidak dapat menghasilkan usaha tanpa menerima energi. Peragaan di depan pejabat bukan pengukuran energi; yang menentukan adalah bukti uji yang dapat diperiksa, bukan siapa yang mendukung klaim. Catatan museum tentang mesin udara panas dapat dipakai sebagai bukti sejarah, sedangkan klaim bahwa hampir semua panas menjadi tenaga pompa bertentangan dengan perhitungan Hukum Pertama.",
+    "literasiInformasi": "Cara kerja mesin udara panas dapat ditelusuri dari catatan museum dan laporan penelitian perguruan tinggi. Sumber seperti itu dipilih karena penulis, cara uji, dan datanya dapat diperiksa. Informasi tentang bagian yang dipanaskan, bagian yang didinginkan, dan suhunya menjadi bahan rancangan pompa.",
     "rumusKunci": [
       "2.1",
       "2.2",
@@ -159,10 +159,8 @@
   ],
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
-    "HaInfo. (2014, 17 Oktober). Atasi limbah pabrik & elektrikfikasi, melalui dua alat ini. HaInfo: Portal Berita Komunitas. https://infohikmatuliman.wordpress.com/2014/10/17/atasi-limbah-pabrik-elektrikfikasi-melalui-dua-alat-ini/",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
     "Ingenium. (t.t.). Engine, hot air (Artifact no. 1977.0612.001). Ingenium – Canada's Museums of Science and Innovation. https://collections.ingeniumcanada.org/en/id/1977.0612.001",
-    "Kasim, M. F. (2014, 13 September). Mengulas generator tanpa bahan bakar Kang Dicky. Kompasiana. https://www.kompasiana.com/mfkasim/54f5d849a33311a2518b4708/mengulas-generator-tanpa-bahan-bakar-kang-dicky",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
@@ -175,7 +173,8 @@
     "10 Des 2026 (keputusan pengguna: semua sumber berbahasa Indonesia): klaim-2 Orbo/Steorn diganti Generator Tanpa Bahan Bakar (Balaruna) Dicky Zainal Arifin, 2014. s1 HaInfo (portal komunitas Hikmatul Iman, 17 Okt 2014, menyalin berita Pemprov Jabar; memuat klaim overunity dan 600 W). s2 Kompasiana M. F. Kasim (13 Sep 2014). Callout 'Putusan juri' diganti 'Mana uji independennya?'. Kedua tautan dicek dapat dibuka 10 Des 2026.",
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 2 dibuat terbuka. Bentuk dan cara kerja pompa ditentukan kelompok, asalkan tenaganya dari udara yang dipanaskan lalu didinginkan. Dihapus: gambar kb2-pompa-udara-panas.svg di l1 (skema solusi) dan teks 'Cara kerja pompa' di l4. Tantangan l1, panduan guru l1 dan l4, lembar spesifikasi, contoh soal (ditandai sebagai contoh perhitungan), rancangan-2 (masalah, kriteria, batasan, r2-1 s.d. r2-3), rubrik-2, data-2-pompa (kolom gagasan dan tekanan diisi murid), data-2-uji-pompa (judul Tabel uji rancangan), r2-4, l6, dan rangkuman disesuaikan. Peragaan mesin spuit dipertahankan sebagai peragaan konsep.",
     "14 Des 2026 (keputusan pengguna): (1) Koreksi fisika: udara di pompa memulai setiap pemanasan pada tekanan udara luar, jadi air baru terdorong setelah tekanannya mencapai p0 + ρgh. Dengan tandon 2 m dan suhu maks 80 °C, air tidak pernah terdorong (perlu ± 89 °C). Tandon diturunkan menjadi 1,0 m: air mulai terdorong ± 59 °C; contoh soal 10 L: ΔV ≈ 0,62 L, W ≈ 69 J, Q ≈ 485 J (245 J tahap volume tetap + 240 J tahap tekanan tetap), angkat air ≈ 6,1 J (1,3%). (2) Peragaan mesin spuit diganti balon di mulut labu (kb2-peragaan-balon.svg) karena sama dengan variasi B. (3) Tiga variasi rancangan untuk 3 kelompok penyaji (2 penganalisis per variasi): A pendorong air langsung (dua tahap), B pompa piston berbeban (isobarik; beban setara kolom air 1 m ≈ 0,57 kg untuk spuit 50 mL), C pompa bersiklus dua katup (siklus; usaha bersih = ρghΔV). Tabel hitung per variasi memuat baris prototipe dan skala penuh. Rubrik-2: rancangan bekerja, penjelasan konsep dan perhitungan, penggunaan sumber. Lembar penganalisis: lkpd-2-17 dan lkpd-2-18.",
-    "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-2-15 (LI3) + lkpd-2-19 (BK2); lkpd-2-11 (LI3) + lkpd-2-20 (BK2); lkpd-2-16 (LI4) + lkpd-2-21 (BK4); lkpd-2-13 (BK5) + lkpd-2-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang."
+    "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-2-15 (LI3) + lkpd-2-19 (BK2); lkpd-2-11 (LI3) + lkpd-2-20 (BK2); lkpd-2-16 (LI4) + lkpd-2-21 (BK4); lkpd-2-13 (BK5) + lkpd-2-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
+    "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-2-9 diganti penelusuran mandiri cara kerja mesin udara panas (telusur-2-1) dan lkpd-2-23 (LI3). kuis-2-9 ditulis ulang."
   ],
   "layar": [
     {
@@ -301,21 +300,23 @@
           "LI2"
         ]
       },
-      "peranGuru": "Membimbing pembacaan diagram p-V, arah lintasan, dan strategi penelusuran sumber.",
+      "peranGuru": "Membimbing pembacaan diagram p-V, arah lintasan, dan penelusuran sumber secara mandiri.",
       "panduanGuru": {
         "kegiatan": [
           "Menjelaskan bahwa setiap titik pada diagram p-V mewakili satu keadaan setimbang.",
           "Menayangkan video fire syringe dan meminta murid membandingkannya dengan pemampatan cepat di simulasi.",
           "Meminta murid mengamati suhu gas saat wadah dimampatkan dan dimuaikan cepat di simulasi ({lkpd-2-7}).",
           "Mencontohkan pemakaian widget diagram p-V mode jelajah, lalu meminta murid menalar usaha pada volume tetap ({lkpd-2-8}).",
-          "Meminta murid menentukan strategi penelusuran sebelum membuka tautan ({lkpd-2-9})."
+          "Meminta murid menelusuri sendiri cara kerja mesin udara panas untuk memompa air ({telusur-2-1}) dan menilai setiap sumber dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
+          "Meminta murid memadukan isi sumbernya dengan hasil penyelidikan ({lkpd-2-23}). Informasi ini dipakai lagi saat merancang pompa."
         ],
         "pertanyaanPemantik": [
           "Apa arti luas di bawah lintasan?",
           "Mengapa lintasan isokhorik tidak punya luas?"
         ],
         "antisipasi": [
-          "Murid membaca sumbu terbalik (V terhadap p). Tunjukkan label sumbu sebelum murid menggambar."
+          "Murid membaca sumbu terbalik (V terhadap p). Tunjukkan label sumbu sebelum murid menggambar.",
+          "Murid hanya menemukan halaman toko atau video tanpa penjelasan. Sarankan kata kunci mesin Stirling pompa air, lalu arahkan ke laporan penelitian perguruan tinggi."
         ]
       },
       "blok": [
@@ -393,19 +394,8 @@
           ]
         },
         {
-          "tipe": "isian",
-          "id": "lkpd-2-9",
-          "format": "teks-panjang",
-          "pertanyaan": "Kamu perlu mencocokkan temuan di layar ini dengan sumber tertulis tentang diagram p-V dan usaha oleh gas. Sebelum membuka tautan di bawah, tentukan strategi penelusuranmu. (1) Kata kunci apa yang akan kamu pakai? (2) Jenis sumber apa yang kamu cari, dan mengapa? (3) Bagian sumber mana yang perlu dibaca untuk memastikan bahwa usaha sama dengan luas di bawah lintasan?",
-          "petunjuk": "Setelah membuka tautan, tambahkan satu kalimat: apakah strategimu akan menemukan sumber tersebut? Jika tidak, apa yang perlu diubah?",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI2"
-          ]
-        },
-        {
           "tipe": "tautan-sumber",
-          "judul": "Sumber terpercaya untuk penyelidikan ini",
+          "judul": "Bacaan tentang diagram p-V",
           "daftar": [
             {
               "judul": "Fisika untuk SMA/MA Kelas XI, Bab 7 Termodinamika, subbab Proses-Proses Termodinamika (hlm. 184–187)",
@@ -414,6 +404,56 @@
               "kegunaan": "Penjelasan diagram p-V, usaha pada gas ideal, dan empat proses termodinamika",
               "bahasa": "Indonesia"
             }
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Dari simulasi ke mesin yang sebenarnya",
+          "isi": "Wadah di simulasi dan widget belum menunjukkan bagaimana mesin udara panas yang sebenarnya bekerja. Kelompokmu akan merancang pompa seperti itu, jadi kamu perlu tahu bagian mana yang dipanaskan, bagian mana yang didinginkan, dan berapa suhunya."
+        },
+        {
+          "tipe": "penelusuran",
+          "id": "telusur-2-1",
+          "judul": "Ayo berliterasi!",
+          "pengantar": "Cari sendiri di internet cara kerja mesin udara panas yang dipakai untuk memompa air. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "petunjuk": "Mesin seperti ini punya beberapa nama, misalnya mesin Stirling. Laporan penelitian dari perguruan tinggi biasanya memuat suhu dan hasil ujinya. Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
+          "contohKataKunci": "\"mesin udara panas\" pompa air",
+          "minSumber": 1,
+          "daftarPeriksa": [
+            {
+              "id": "penulis",
+              "aspek": "Penulis",
+              "pertanyaan": "Apakah nama penulis atau lembaganya jelas dan sesuai dengan topik ini?"
+            },
+            {
+              "id": "tujuan",
+              "aspek": "Tujuan",
+              "pertanyaan": "Apakah sumber ini dibuat untuk memberi informasi, bukan untuk menjual atau membujuk?"
+            },
+            {
+              "id": "bukti",
+              "aspek": "Bukti",
+              "pertanyaan": "Apakah isinya didukung data, hasil uji, atau rujukan?"
+            },
+            {
+              "id": "kebaruan",
+              "aspek": "Kebaruan",
+              "pertanyaan": "Apakah tanggalnya tertulis dan informasinya masih berlaku?"
+            }
+          ],
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-23",
+          "format": "teks-panjang",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan hasil penyelidikanmu. (1) Bagian mana dari mesin itu yang dipanaskan dan bagian mana yang didinginkan? Tuliskan suhunya jika ada. (2) Kapan udara di dalamnya memuai dan kapan menyusut? (3) Lintasan mana pada diagram p-V yang mirip dengan proses itu?",
+          "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "LI3"
           ]
         }
       ]
@@ -454,7 +494,7 @@
         {
           "tipe": "teks",
           "subjudul": "Energi dalam, kalor, dan usaha",
-          "isi": "Udara di dalam labu menerima energi dari air panas dan memakai sebagiannya untuk mendorong piston. Ada tiga besaran yang perlu dibedakan di sini. **Energi dalam** ($U$) adalah jumlah energi kinetik dan potensial acak seluruh molekul; **kalor** ($Q$) adalah energi yang berpindah karena beda suhu; **usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong."
+          "isi": "Udara di dalam labu menerima energi dari air panas dan memakai sebagiannya untuk mengembangkan balon. Ada tiga besaran yang perlu dibedakan di sini. **Energi dalam** ($U$) adalah jumlah energi kinetik dan potensial acak seluruh molekul; **kalor** ($Q$) adalah energi yang berpindah karena beda suhu; **usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong."
         },
         {
           "tipe": "teks",
@@ -637,147 +677,6 @@
       ]
     },
     {
-      "id": "l4-klaim",
-      "judul": "Benarkah ada mesin energi gratis?",
-      "tahap": "masyarakat-belajar",
-      "stem": [
-        "S",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK2"
-        ],
-        "li": [
-          "LI3"
-        ]
-      },
-      "peranGuru": "Menanyakan \"Hukum mana yang dilanggar jika klaim itu benar?\"",
-      "panduanGuru": {
-        "kegiatan": [
-          "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
-          "Membacakan klaim Generator Tanpa Bahan Bakar. Tekankan bahwa yang dinilai adalah klaim dan buktinya, bukan pribadi penemunya.",
-          "Meminta murid menilai kedua sumber dengan daftar periksa dan membaca catatan tentang uji independen.",
-          "Meminta murid menunjukkan pelanggaran Hukum Pertama ({lkpd-2-14}) membandingkan dukungan pejabat dengan bukti ({lkpd-2-15}), lalu menyusun argumen tentang klaim itu ({lkpd-2-19})."
-        ],
-        "pertanyaanPemantik": [
-          "Hukum mana yang dilanggar jika klaim itu benar?",
-          "Apakah dukungan pejabat lebih penting daripada bukti pengukuran?"
-        ],
-        "antisipasi": [
-          "Murid menganggap klaim benar karena alatnya diperagakan di depan pejabat. Arahkan ke pertanyaan: apakah ada pengukuran energi yang masuk dan keluar oleh pihak yang tidak terlibat?",
-          "Murid menolak s2 karena penulisnya masih mahasiswa. Arahkan ke alasan fisika yang dipakainya."
-        ]
-      },
-      "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Sebelum merancang, nilai klaim berikut bersama kelompokmu dengan daftar periksa sumber dan konsep yang sudah dipelajari. Seberapa jauh klaim itu dapat dipercaya?",
-          "subjudul": "Menilai klaim sebelum merancang"
-        },
-        {
-          "tipe": "klaim-uji",
-          "id": "klaim-2",
-          "klaim": "Generator Tanpa Bahan Bakar (Balaruna) dapat menghasilkan listrik terus-menerus tanpa bahan bakar.",
-          "konteks": "Pada 2014, Dicky Zainal Arifin memperagakan generator ini di hadapan Wakil Gubernur Jawa Barat. Ia menyebut prinsipnya overunity: listrik yang dihasilkan kembali mengisi alat itu sendiri tanpa pernah habis. Bandingkan dua sumber berikut.",
-          "sumber": [
-            {
-              "id": "s1",
-              "judul": "Atasi Limbah Pabrik & Elektrikfikasi, Melalui Dua Alat Ini",
-              "penerbit": "HaInfo: Portal Berita Komunitas Hikmatul Iman",
-              "penulis": "akun kontributor \"keportase\"",
-              "tanggal": "2014-10-17",
-              "url": "https://infohikmatuliman.wordpress.com/2014/10/17/atasi-limbah-pabrik-elektrikfikasi-melalui-dua-alat-ini/",
-              "jenis": "Portal berita komunitas yang dipimpin penemu alat, menyalin berita Pemprov Jawa Barat",
-              "bahasa": "Indonesia"
-            },
-            {
-              "id": "s2",
-              "judul": "Mengulas Generator Tanpa Bahan Bakar Kang Dicky",
-              "penerbit": "Kompasiana",
-              "penulis": "Muhammad Firmansyah Kasim (mahasiswa fisika, University of Oxford)",
-              "tanggal": "2014-09-13",
-              "tanggalPembaruan": "2017-07-12",
-              "url": "https://www.kompasiana.com/mfkasim/54f5d849a33311a2518b4708/mengulas-generator-tanpa-bahan-bakar-kang-dicky",
-              "jenis": "Tulisan blog warga yang mengulas klaim dari sisi fisika",
-              "bahasa": "Indonesia"
-            }
-          ],
-          "daftarPeriksa": [
-            {
-              "id": "penulis",
-              "aspek": "Penulis",
-              "isian": "Siapa penulis atau penerbitnya?",
-              "pertanyaan": "Apakah keahliannya sesuai dengan topik energi?"
-            },
-            {
-              "id": "tujuan",
-              "aspek": "Tujuan",
-              "isian": "Apakah sumber ini melaporkan, menilai, atau mempromosikan klaim? Apa tandanya?",
-              "pertanyaan": "Apakah sumber ini bersikap netral terhadap klaim?"
-            },
-            {
-              "id": "bukti",
-              "aspek": "Bukti",
-              "isian": "Bukti apa yang dimuat sumber ini (peragaan, pernyataan, pengukuran, atau alasan ilmiah)?",
-              "pertanyaan": "Apakah ada hasil uji independen yang dapat diperiksa?"
-            },
-            {
-              "id": "kebaruan",
-              "aspek": "Kebaruan",
-              "isian": "Kapan sumber ini terbit atau diperbarui?",
-              "pertanyaan": "Apakah informasinya masih berlaku sekarang?"
-            }
-          ],
-          "pilihanPenilaian": [
-            "Ya",
-            "Tidak",
-            "Tidak jelas"
-          ],
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "callout",
-          "gaya": "tahukah",
-          "judul": "Mana uji independennya?",
-          "isi": "Perhatikan bukti dalam kedua sumber. s1 memuat peragaan alat, dukungan pejabat, dan pernyataan penemu bahwa alat itu menghasilkan hingga 600 watt, tetapi tidak memuat pengukuran oleh pihak yang tidak terlibat. s2 menilai klaim dengan hukum termodinamika, tetapi juga tidak mengukur alatnya. Bukti apa yang diperlukan agar klaim seperti ini dapat diterima?"
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-14",
-          "format": "teks-panjang",
-          "pertanyaan": "Misalkan alat itu bekerja dalam siklus dan menghasilkan usaha tanpa menerima energi dari luar. Gunakan Persamaan 2.2 untuk menunjukkan hukum mana yang dilanggar. Tuliskan argumenmu langkah demi langkah.",
-          "petunjuk": "Pada satu siklus penuh, sistem kembali ke keadaan awal, sehingga ΔU = 0.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-15",
-          "format": "teks-panjang",
-          "pertanyaan": "s1 memuat dukungan Wakil Gubernur Jawa Barat, sedangkan penulis s2 adalah mahasiswa fisika. Bukti apa yang dimuat setiap sumber? Apakah dukungan pejabat membuat sebuah sumber lebih dapat dipercaya? Berikan alasan berdasarkan daftar periksa sumber.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-19",
-          "format": "teks-panjang",
-          "pertanyaan": "Jadi, dapatkah klaim bahwa Generator Tanpa Bahan Bakar menghasilkan listrik terus-menerus tanpa bahan bakar diterima? Susun argumenmu: tuliskan pendapatmu, bukti dari sumber yang kamu nilai, serta alasan berdasarkan Hukum Pertama.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "l4",
       "judul": "Merancang dan menguji pompa air bertenaga udara panas",
       "tahap": "masyarakat-belajar",
@@ -790,7 +689,7 @@
           "BK2"
         ],
         "li": [
-          "LI3"
+          "LI4"
         ]
       },
       "peranGuru": "Membagi kelompok penyaji dan penganalisis, memeriksa perhitungan dua tahap, dan mendampingi perakitan serta pengujian prototipe.",
@@ -799,7 +698,7 @@
           "Membagi peran kelompok: 3 kelompok penyaji (variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji antar-KB.",
           "Membacakan permintaan kelompok tani rekaan dan lembar spesifikasinya.",
           "Mengerjakan contoh soal dua tahap: tegaskan bahwa udara mulai pada tekanan udara luar, sehingga air baru terdorong setelah tekanannya mencapai $p_0 + \\rho g h$.",
-          "Meminta penelusur informasi menilai keterangan tentang mesin udara panas ({lkpd-2-11}), lalu menilai klaim unggahan media sosial dengan Hukum Pertama ({lkpd-2-20}).",
+          "Meminta penelusur informasi membawa hasil penelusurannya ({telusur-2-1}) sebagai bahan rancangan, misalnya suhu pemanasan dan bagian yang didinginkan.",
           "Memeriksa tabel hitung setiap kelompok penyaji sebelum perakitan, lalu mendampingi uji prototipe. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-2-17})."
         ],
         "pertanyaanPemantik": [
@@ -873,27 +772,6 @@
             "Usaha untuk mengangkat air hanya $\\rho g h\\,\\Delta V = 9{,}8 \\times 0{,}62 \\approx 6{,}1$ J, sekitar 1,3% dari kalor yang diserap."
           ],
           "catatan": "Separuh kalor habis di tahap 1 hanya untuk menaikkan tekanan, sebelum ada air yang bergerak. Kalor lainnya menaikkan energi dalam udara, yang dilepas lagi saat udara didinginkan."
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-11",
-          "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Catatan museum Ingenium tentang mesin udara panas Rider-Ericsson: mesin dipakai untuk memompa air, dan usaha dihasilkan oleh pemuaian gas yang dipanaskan melalui dinding mesin. (2) Sebuah unggahan media sosial: \"Pompa udara panas bisa mengubah hampir semua panas tungku menjadi tenaga pompa.\" Keterangan mana yang dapat dipakai dalam rancanganmu? Berikan alasanmu.",
-          "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-20",
-          "format": "teks-panjang",
-          "pertanyaan": "Apakah klaim dalam unggahan media sosial itu sesuai dengan contoh soal di atas? Berikan alasanmu dengan Hukum Pertama.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK2"
-          ]
         },
         {
           "tipe": "pilih-variasi",
@@ -999,7 +877,7 @@
           "peranKelompok": [
             {
               "peran": "Penelusur informasi",
-              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
             },
             {
               "peran": "Penghitung",
@@ -1025,7 +903,7 @@
               "id": "r2a-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel prototipe dan gambarkan satu pemanasan sebagai lintasan pada diagram p-V. Isi Tabel hitung variasi A untuk prototipe dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa."
+              "instruksi": "Buat sketsa berlabel prototipe dan gambarkan satu pemanasan sebagai lintasan pada diagram p-V. Isi Tabel hitung variasi A untuk prototipe dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa. Tuliskan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini, lalu cantumkan sumbernya."
             },
             {
               "id": "r2a-3",
@@ -1038,7 +916,7 @@
           "rubrik": "rubrik-2",
           "indikatorVariabel": [
             "BK2",
-            "LI3"
+            "LI4"
           ]
         },
         {
@@ -1145,7 +1023,7 @@
             ]
           ],
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -1291,7 +1169,7 @@
           "peranKelompok": [
             {
               "peran": "Penelusur informasi",
-              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
             },
             {
               "peran": "Penghitung",
@@ -1317,7 +1195,7 @@
               "id": "r2b-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel prototipe dan gambarkan pemanasan sebagai lintasan pada diagram p-V. Hitung beban setara kolom air 1 m, lalu isi Tabel hitung variasi B untuk prototipe dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa."
+              "instruksi": "Buat sketsa berlabel prototipe dan gambarkan pemanasan sebagai lintasan pada diagram p-V. Hitung beban setara kolom air 1 m, lalu isi Tabel hitung variasi B untuk prototipe dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa. Tuliskan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini, lalu cantumkan sumbernya."
             },
             {
               "id": "r2b-3",
@@ -1330,7 +1208,7 @@
           "rubrik": "rubrik-2",
           "indikatorVariabel": [
             "BK2",
-            "LI3"
+            "LI4"
           ]
         },
         {
@@ -1443,7 +1321,7 @@
             ]
           ],
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -1578,7 +1456,7 @@
           "peranKelompok": [
             {
               "peran": "Penelusur informasi",
-              "tugas": "Memilah keterangan yang relevan untuk rancangan dan mencatat sumbernya"
+              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
             },
             {
               "peran": "Penghitung",
@@ -1604,7 +1482,7 @@
               "id": "r2c-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel prototipe dengan kedua katup, lalu gambarkan satu siklus pada diagram p-V dan arsir usaha bersihnya. Isi Tabel hitung variasi C untuk prototipe dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa."
+              "instruksi": "Buat sketsa berlabel prototipe dengan kedua katup, lalu gambarkan satu siklus pada diagram p-V dan arsir usaha bersihnya. Isi Tabel hitung variasi C untuk prototipe dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa. Tuliskan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini, lalu cantumkan sumbernya."
             },
             {
               "id": "r2c-3",
@@ -1617,7 +1495,7 @@
           "rubrik": "rubrik-2",
           "indikatorVariabel": [
             "BK2",
-            "LI3"
+            "LI4"
           ]
         },
         {
@@ -1724,7 +1602,7 @@
             ]
           ],
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -1828,11 +1706,11 @@
             {
               "aspek": "Penggunaan sumber",
               "indikatorVariabel": [
-                "LI4",
-                "LI5"
+                "LI3",
+                "LI4"
               ],
               "deskriptor": {
-                "4": "Memadukan hasil uji, persamaan dari buku, spesifikasi kelompok tani, dan sumber tentang mesin udara panas secara tepat serta mencantumkan sumbernya lengkap",
+                "4": "Memadukan hasil uji, persamaan dari buku, spesifikasi kelompok tani, dan sumber hasil penelusuran tentang mesin udara panas secara tepat serta mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"
@@ -1868,7 +1746,7 @@
           "BK4"
         ],
         "li": [
-          "LI4"
+          "LI3"
         ]
       },
       "peranGuru": "Mencontohkan perhitungan W = pΔV dan W = nRT ln(V2/V1), lalu meminta murid memeriksa hasilnya dengan widget diagram p-V.",
@@ -2134,7 +2012,7 @@
           ],
           "jumlahBaris": 4,
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2193,7 +2071,7 @@
           "pertanyaan": "Kumpulkan informasi dari contoh soal, hasil pemeriksaan dengan widget, dan tabel. Untuk setiap proses (isobarik, isokhorik, isotermal, dan adiabatik), tuliskan apa yang terjadi pada usaha, perubahan energi dalam, dan kalor, serta dari mana kamu memperoleh informasi itu.",
           "baris": 6,
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2219,7 +2097,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2235,7 +2113,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         },
         {
@@ -2251,7 +2129,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         }
       ]
@@ -2268,10 +2146,11 @@
       ],
       "indikatorTahap": {
         "bk": [
-          "BK5"
+          "BK3",
+          "BK4"
         ],
         "li": [
-          "LI5"
+          "LI4"
         ]
       },
       "peranGuru": "Memfasilitasi presentasi dan umpan balik antarkelompok.",
@@ -2306,7 +2185,7 @@
             "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari pembakar pergi pada peragaan balon. Mengapa hanya sebagian kecil yang menjadi usaha untuk mengembangkan balon?"
           ],
           "indikatorVariabel": [
-            "BK5"
+            "BK3"
           ]
         },
         {
@@ -2334,8 +2213,8 @@
             }
           ],
           "indikatorVariabel": [
-            "BK5",
-            "LI5"
+            "BK3",
+            "LI4"
           ]
         },
         {
@@ -2351,8 +2230,8 @@
             }
           ],
           "indikatorVariabel": [
-            "BK5",
-            "LI5"
+            "BK3",
+            "LI4"
           ]
         },
         {
@@ -2368,8 +2247,8 @@
             }
           ],
           "indikatorVariabel": [
-            "BK5",
-            "LI5"
+            "BK3",
+            "LI4"
           ]
         },
         {
@@ -2379,7 +2258,7 @@
           "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V, Hukum Pertama, dan ciri keempat proses termodinamika.",
           "baris": 5,
           "indikatorVariabel": [
-            "BK5"
+            "BK4"
           ]
         },
         {
@@ -2391,7 +2270,7 @@
           "wajibSumber": true,
           "minSumber": 2,
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         }
       ]
@@ -2408,10 +2287,11 @@
       ],
       "indikatorTahap": {
         "bk": [
-          "BK5"
+          "BK3",
+          "BK4"
         ],
         "li": [
-          "LI5"
+          "LI4"
         ]
       },
       "peranGuru": "Menilai rancangan dan student e-worksheet dengan rubrik.",
@@ -2602,7 +2482,7 @@
           "kunci": "a",
           "pembahasan": "Energi dalam adalah fungsi keadaan, jadi perubahannya hanya ditentukan keadaan A dan B. Kalor dan usaha adalah besaran proses yang bergantung pada lintasan.",
           "indikatorVariabel": [
-            "BK5"
+            "BK3"
           ]
         },
         {
@@ -2631,7 +2511,7 @@
           "kunci": "b",
           "pembahasan": "Pemampatan cepat mendekati proses adiabatik. Lingkungan melakukan usaha pada gas, dan tanpa kalor yang keluar, energi itu menaikkan energi dalam dan suhu gas.",
           "indikatorVariabel": [
-            "BK5"
+            "BK3"
           ]
         },
         {
@@ -2667,29 +2547,29 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-2-9",
-          "pertanyaan": "Untuk menilai klaim sebuah alat energi gratis, sumber manakah yang paling dapat dipercaya?",
+          "pertanyaan": "Kelompokmu mencari sumber tentang suhu kerja mesin Stirling untuk memompa air. Sumber yang paling layak dipilih adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Video demonstrasi dari perusahaan pembuat alat"
+              "teks": "Halaman penjualan yang menyebut mesinnya paling hemat"
             },
             {
               "id": "b",
-              "teks": "Komentar pembeli di toko daring"
+              "teks": "Video peragaan mesin tanpa keterangan pembuat dan ukuran"
             },
             {
               "id": "c",
-              "teks": "Laporan uji oleh tim ahli independen yang menjelaskan cara ujinya"
+              "teks": "Laporan penelitian perguruan tinggi yang memuat cara uji, suhu, dan volume air yang terpompa"
             },
             {
               "id": "d",
-              "teks": "Berita berjudul sensasional tanpa nama narasumber"
+              "teks": "Unggahan media sosial yang paling banyak dibagikan"
             }
           ],
           "kunci": "c",
-          "pembahasan": "Uji independen dengan cara uji yang dijelaskan dapat diperiksa ulang dan tidak memiliki kepentingan menjual.",
+          "pembahasan": "Laporan penelitian menyebut penulis, cara uji, dan datanya, sehingga dapat diperiksa dan dipakai untuk merancang. Sumber lain tidak memuat data suhu atau dibuat untuk menjual.",
           "indikatorVariabel": [
-            "LI3"
+            "LI2"
           ]
         },
         {
@@ -2718,7 +2598,7 @@
           "kunci": "c",
           "pembahasan": "Wadah kaku berarti volume tetap (isokhorik). Menurut tabel rujukan, pada proses isokhorik W = 0 dan Q = ΔU, sehingga ΔU = 300 J.",
           "indikatorVariabel": [
-            "LI5"
+            "LI4"
           ]
         },
         {
@@ -2776,7 +2656,7 @@
           "kunci": "d",
           "pembahasan": "Diagram p-V menjelaskan mengapa pengisian cepat membuat udara panas, laporan petugas menjadi bukti pengamatannya, dan turunnya tekanan saat dingin sesuai dengan proses isokhorik. Ketiganya membentuk satu penjelasan yang utuh tanpa perlu anggapan tambahan seperti kebocoran.",
           "indikatorVariabel": [
-            "LI4"
+            "LI3"
           ]
         }
       ]

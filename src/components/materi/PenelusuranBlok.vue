@@ -7,13 +7,16 @@ import type { BlokPenelusuran } from "@/types/kegiatan";
 
 const props = defineProps<{ blok: BlokPenelusuran; kegiatanId: string }>();
 
-type Sumber = { judul: string; url: string; pembuat: string; jenis: string; isi: string };
+type KunciTeks = "judul" | "url" | "pembuat" | "jenis" | "isi";
+/** periksa: jawaban daftar periksa per aspek, mis. { penulis: "Ya" }. */
+type Sumber = Record<KunciTeks, string> & { periksa: Record<string, string> };
+const PILIHAN = ["Ya", "Tidak", "Tidak jelas"];
 type Isian = {
   masalah: string;
   kataKunci: string;
   sumber: Sumber[];
 };
-const sumberKosong = (): Sumber => ({ judul: "", url: "", pembuat: "", jenis: "", isi: "" });
+const sumberKosong = (): Sumber => ({ judul: "", url: "", pembuat: "", jenis: "", isi: "", periksa: {} });
 
 const isian = useJawabanTersimpan<Isian>(`${props.kegiatanId}:${props.blok.id}`, {
   masalah: "",
@@ -32,7 +35,12 @@ const d = computed<Isian>(() => {
 function ubah(perubahan: Partial<Isian>) {
   isian.value = { ...d.value, ...perubahan };
 }
-function ubahSumber(i: number, kunci: keyof Sumber, nilai: string) {
+function periksaSumber(i: number, aspek: string, nilai: string) {
+  const sumber = d.value.sumber.map((s) => ({ ...s }));
+  sumber[i]!.periksa = { ...sumber[i]!.periksa, [aspek]: nilai };
+  ubah({ sumber });
+}
+function ubahSumber(i: number, kunci: KunciTeks, nilai: string) {
   const sumber = d.value.sumber.map((s) => ({ ...s }));
   sumber[i]![kunci] = nilai;
   ubah({ sumber });
@@ -64,6 +72,10 @@ function urlAman(u: string) {
   }
 }
 
+const contohKunci = computed(() => props.blok.contohKataKunci ?? '"kaleng aerosol" komposisi');
+/** Frasa di antara tanda kutip pada contoh, untuk penjelasan arti tanda kutip. */
+const contohFrasa = computed(() => contohKunci.value.match(/"[^"]+"/)?.[0]);
+
 const pengantarHtml = computed(() => renderTeksCampuran(props.blok.pengantar ?? ""));
 const petunjukHtml = computed(() => renderTeksCampuran(props.blok.petunjuk ?? ""));
 const id = (bagian: string) => `${props.blok.id}-${bagian}`;
@@ -93,11 +105,13 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
         :id="id('kunci')"
         :value="d.kataKunci"
         type="text"
-        placeholder='Misalnya: "kaleng aerosol" komposisi'
+        :placeholder="`Misalnya: ${contohKunci}`"
         class="w-full rounded-lg border border-ink-200 p-2.5 text-md text-ink-800 outline-none focus:border-accent"
         @input="ubah({ kataKunci: ($event.target as HTMLInputElement).value })"
       />
-      <p class="text-xs text-ink-500">Tanda kutip membuat Google mencari frasa itu persis, misalnya "kaleng aerosol".</p>
+      <p v-if="contohFrasa" class="text-xs text-ink-500">
+        Tanda kutip membuat Google mencari frasa itu persis, misalnya {{ contohFrasa }}.
+      </p>
     </div>
 
 
@@ -161,12 +175,38 @@ const id = (bagian: string) => `${props.blok.id}-${bagian}`;
           rel="noopener noreferrer"
           class="tautan-dalam self-start text-xs"
         >Buka sumber ini</a>
+        <fieldset v-if="blok.daftarPeriksa?.length" class="flex flex-col gap-2 border-t border-ink-100 pt-2">
+          <legend class="sr-only">Daftar periksa sumber {{ i + 1 }}</legend>
+          <p class="text-xs font-semibold text-ink-800" aria-hidden="true">Periksa sumber ini</p>
+          <div
+            v-for="p in blok.daftarPeriksa"
+            :key="p.id"
+            class="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
+          >
+            <p :id="id(`${i}-${p.id}`)" class="text-sm text-ink-800">
+              <span class="font-semibold">{{ p.aspek }}.</span> {{ p.pertanyaan }}
+            </p>
+            <div class="flex shrink-0 gap-2" role="group" :aria-labelledby="id(`${i}-${p.id}`)">
+              <button
+                v-for="opsi in PILIHAN"
+                :key="opsi"
+                type="button"
+                :aria-pressed="s.periksa[p.id] === opsi"
+                class="rounded-lg tombol-retro tombol-retro-kecil px-2.5 py-1 text-xs"
+                :class="s.periksa[p.id] === opsi ? 'bg-accent-1 text-teks-gelap' : 'tombol-retro-netral'"
+                @click="periksaSumber(i, p.id, opsi)"
+              >
+                {{ opsi }}
+              </button>
+            </div>
+          </div>
+        </fieldset>
         <label class="flex flex-col gap-1 text-xs text-ink-600">
           Jenis dokumen ini dan alasan kamu memilihnya
           <textarea
             :value="s.jenis"
             rows="2"
-            placeholder="Misalnya: dokumen resmi dari produsen, karena..."
+            placeholder="Misalnya: laporan resmi dari sebuah lembaga, karena..."
             class="resize-y rounded-lg border border-ink-200 p-2 text-sm text-ink-800 outline-none focus:border-accent"
             @input="ubahSumber(i, 'jenis', ($event.target as HTMLTextAreaElement).value)"
           ></textarea>

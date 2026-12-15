@@ -88,8 +88,9 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
           <li>Baca instruksi di atas setiap simulasi atau widget sebelum mencobanya, lalu catat hasilnya di tabel.</li>
           <li>Ketuk gambar untuk membukanya lebih besar. Gunakan tombol perbesar dan perkecil untuk melihat bagian kecil.</li>
           <li>
-            Sebelum membuka tautan sumber, tuliskan dulu strategi penelusuranmu. Nilailah setiap sumber dengan daftar
-            periksa (penulis, tujuan, bukti, kebaruan).
+            Di tahap Penyelidikan, kamu mencari sumber sendiri. Tulis pertanyaan dan kata kuncinya, ketuk
+            <strong>Cari di Google</strong>, lalu nilai sumber pilihanmu dengan daftar periksa (penulis, tujuan, bukti,
+            kebaruan).
           </li>
         </ul>
       </section>

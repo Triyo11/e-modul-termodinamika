@@ -1,16 +1,14 @@
 // Nama indikator mengikuti hasil sintesis Bab II proposal:
-// berpikir kritis (Tabel 2.5) dan literasi informasi (Tabel 2.7, revisi 20 Nov 2026).
+// berpikir kritis (Tabel 2.5) dan literasi informasi (Tabel 2.7), masing-masing empat indikator sejak 15 Des 2026.
 export const namaIndikator: Record<string, string> = {
   BK1: "Merumuskan masalah",
   BK2: "Memberikan argumen",
   BK3: "Melakukan deduksi",
   BK4: "Melakukan induksi",
-  BK5: "Menarik kesimpulan",
   LI1: "Menganalisis kebutuhan informasi",
-  LI2: "Menentukan strategi penelusuran informasi",
-  LI3: "Mengevaluasi informasi dan sumbernya",
-  LI4: "Mengintegrasikan informasi dari berbagai sumber",
-  LI5: "Menggunakan informasi untuk memecahkan masalah",
+  LI2: "Menelusuri dan memilih sumber informasi",
+  LI3: "Mengintegrasikan informasi dari berbagai sumber",
+  LI4: "Menggunakan informasi untuk memecahkan masalah",
 };
 
 /** Kode indikator sebuah blok. Rubrik memakai gabungan kode dari setiap aspeknya. */

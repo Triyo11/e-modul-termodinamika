@@ -34,7 +34,7 @@ export const penjelasTahap: Record<string, string> = {
   konstruktivisme: "Amati kejadiannya, tulis dugaanmu, lalu rumuskan pertanyaan dan informasi yang kamu butuhkan.",
   inkuiri: "Coba simulasi, kumpulkan data, dan cari sumber terpercaya untuk menguji dugaanmu.",
   bertanya: "Ajukan pertanyaan tentang hasil penyelidikanmu, lalu jawab pertanyaan temanmu dengan konsep atau data.",
-  "masyarakat-belajar": "Bersama kelompokmu, nilai sebuah klaim, tetapkan masalah, rancang solusi, dan periksa kelayakannya.",
+  "masyarakat-belajar": "Bersama kelompokmu, tetapkan masalah, rancang solusi, dan periksa kelayakannya.",
   pemodelan: "Ikuti contoh analisis, olah datamu menjadi grafik, lalu sajikan rancangan kelompokmu.",
   refleksi: "Presentasikan rancanganmu, tinjau lagi dugaan awalmu, perbaiki rancangan, lalu tulis dan paparkan kesimpulanmu.",
   "penilaian-autentik": "Kerjakan kuis dan kumpulkan hasil kerjamu untuk dinilai guru.",

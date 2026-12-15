@@ -217,30 +217,6 @@ export interface BlokTautanSumber {
   daftar: TautanSumber[];
 }
 
-export interface SumberKlaim {
-  id: string;
-  judul: string;
-  penerbit: string;
-  penulis?: string | null;
-  tanggal?: string;
-  tanggalPembaruan?: string;
-  url: string;
-  jenis?: string;
-  bahasa?: string;
-}
-
-export interface BlokKlaimUji {
-  tipe: "klaim-uji";
-  id: string;
-  klaim: string;
-  konteks?: string;
-  sumber: SumberKlaim[];
-  /** isian: pertanyaan terbuka yang dijawab dengan teks; pertanyaan: penilaian yang dijawab dengan pilihanPenilaian. */
-  daftarPeriksa: { id: string; aspek: string; isian?: string; pertanyaan: string }[];
-  pilihanPenilaian: string[];
-  indikatorVariabel?: string[];
-}
-
 export interface LangkahRancangan {
   id: string;
   tahap: string;
@@ -359,8 +335,8 @@ export type Blok = BlokDasar & { variasi?: string; versi?: string };
 
 /**
  * Penelusuran mandiri: murid menulis pertanyaan penelusuran dan kata kunci. E-modul membuka hasil Google
- * di tab baru dan mencatat riwayat kueri, lalu murid mencatat sumber yang dipilihnya beserta jenis
- * dokumen dan alasan memilihnya.
+ * di tab baru, lalu murid mencatat sumber yang dipilihnya, menilainya dengan daftar periksa, dan
+ * menuliskan alasan memilihnya.
  */
 export interface BlokPenelusuran {
   tipe: "penelusuran";
@@ -369,6 +345,10 @@ export interface BlokPenelusuran {
   pengantar?: string;
   petunjuk?: string;
   minSumber?: number;
+  /** Contoh kata kunci di kotak isian, mis. '"kaleng aerosol" komposisi'. */
+  contohKataKunci?: string;
+  /** Daftar periksa yang dijawab murid untuk setiap sumber (penulis, tujuan, bukti, kebaruan). */
+  daftarPeriksa?: { id: string; aspek: string; pertanyaan: string }[];
   indikatorVariabel?: string[];
 }
 
@@ -380,7 +360,6 @@ export type BlokDasar =
   | BlokKebutuhanInformasi
   | BlokTabelIsian
   | BlokTautanSumber
-  | BlokKlaimUji
   | BlokTugasRancangan
   | BlokTugasRancanganLanjutan
   | BlokGrafikData
