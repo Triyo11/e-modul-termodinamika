@@ -65,7 +65,7 @@
   ],
   "rangkuman": {
     "judul": "Rangkuman KB 3: Hukum Kedua dan Penerapannya",
-    "tampilSetelah": "lkpd-3-13",
+    "tampilSetelah": "lkpd-3-22",
     "poin": [
       {
         "tp": "3.1",
@@ -183,7 +183,8 @@
     "Sumber dicek 7 Des 2026: WHO prequalification glossary (rentang +2 °C sampai +8 °C); Kizuna Des 2025 (lemari vaksin 25 L dengan FPSC; vaksin sering diangkut tanpa pendingin). Rancangan sensor kabin mobil, sensor dan peneduh unit luar AC, serta tabel emisi tidak dipakai lagi. Klaim AC inverter dipertahankan. Kuis 12 soal: kuis-3-1, 3-4, 3-8 baru; sisanya dari kuis-5-2, 5-3, 5-4, 4-4, 5-5, 5-6, 5-7, 5-9, 5-10.",
     "10 Des 2026 (permintaan pengguna: semua sumber berbahasa Indonesia): WHO prequalification glossary diganti Kementerian Kesehatan (2017, Permenkes 12/2017: 2–8 °C untuk vaksin sensitif beku); Kizuna (2025) diganti Kementerian Kesehatan (2023, tantangan geografis sampai puskesmas terujung) dan Wikipedia bahasa Indonesia 'Mesin stirling' (dapat bekerja sebagai pompa kalor). Klaim 'lemari vaksin 25 L dengan pendingin Stirling' dan 'vaksin dibawa tangan tanpa pendingin' dihapus karena tidak ada sumber berbahasa Indonesia yang memuatnya.",
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 3 dibuat terbuka. Bentuk dan cara kerja pendingin ditentukan kelompok, asalkan energinya dari panas; batas e_C·K_C berlaku untuk pendingin bertenaga panas apa pun di antara tiga suhu reservoir. Dihapus: teks 'Cara kerja pendingin vaksin' dan gambar kb3-pendingin-vaksin.svg di l4. Tantangan l1, panduan guru l1 dan l4, contoh soal (ditandai model perhitungan), rancangan-3 (masalah, kriteria, batasan, r3-1 s.d. r3-3), rubrik-3, data-3-vaksin (kolom gagasan), data-3-uji-vaksin (judul Tabel uji rancangan), r3-4, refleksi-3, dan rangkuman disesuaikan. Peragaan mesin Stirling kaleng dipertahankan sebagai peragaan konsep.",
-    "14 Des 2026 (keputusan pengguna): konteks KB 3 diganti dari pendingin vaksin menjadi kipas bertenaga panas untuk posyandu di dusun tanpa listrik, karena pendingin vaksin bertenaga panas tidak dapat dibuat prototipenya. Sumber: BMKG (2025) 2024 tahun terpanas, 27,52 °C, tren naik sejak 1981; Kompas.com (2024) BMKG: cuaca panas terik, bukan gelombang panas (istilah 'gelombang panas' sengaja tidak dipakai); ESDM (2025) 5.758 desa belum berlistrik PLN; Kemenkes (2023) tips cuaca panas; Collections WA: Lake Breeze motor cooling fan 1915–1921 (mekanisme tidak disebut ke murid agar tidak memberi petunjuk). Peragaan Stirling diganti burung minum (kb3-burung-minum.svg; mesin kalor dengan kepala basah sebagai reservoir dingin; berisi diklorometana). TP 3.5 diganti: merancang penggerak kipas bertenaga panas. Tiga variasi: A kipas mesin Stirling kaleng (siklus tertutup), B turbin uap kaleng (mesin kalor terbuka, Q = mL), C kincir udara panas (konveksi, entropi). Contoh: sumber 100 °C, udara 34 °C, 5 W, 3 jam: e_C 17,7%, 28,3 W, 305 kJ; udara 37 °C: 16,9%, 29,6 W, 320 kJ. Lembar penganalisis lkpd-3-16 dan lkpd-3-17. Klaim AC inverter (l4-klaim) dipertahankan. Materi mesin pendingin dan K tetap di l3 dan l5."
+    "14 Des 2026 (keputusan pengguna): konteks KB 3 diganti dari pendingin vaksin menjadi kipas bertenaga panas untuk posyandu di dusun tanpa listrik, karena pendingin vaksin bertenaga panas tidak dapat dibuat prototipenya. Sumber: BMKG (2025) 2024 tahun terpanas, 27,52 °C, tren naik sejak 1981; Kompas.com (2024) BMKG: cuaca panas terik, bukan gelombang panas (istilah 'gelombang panas' sengaja tidak dipakai); ESDM (2025) 5.758 desa belum berlistrik PLN; Kemenkes (2023) tips cuaca panas; Collections WA: Lake Breeze motor cooling fan 1915–1921 (mekanisme tidak disebut ke murid agar tidak memberi petunjuk). Peragaan Stirling diganti burung minum (kb3-burung-minum.svg; mesin kalor dengan kepala basah sebagai reservoir dingin; berisi diklorometana). TP 3.5 diganti: merancang penggerak kipas bertenaga panas. Tiga variasi: A kipas mesin Stirling kaleng (siklus tertutup), B turbin uap kaleng (mesin kalor terbuka, Q = mL), C kincir udara panas (konveksi, entropi). Contoh: sumber 100 °C, udara 34 °C, 5 W, 3 jam: e_C 17,7%, 28,3 W, 305 kJ; udara 37 °C: 16,9%, 29,6 W, 320 kJ. Lembar penganalisis lkpd-3-16 dan lkpd-3-17. Klaim AC inverter (l4-klaim) dipertahankan. Materi mesin pendingin dan K tetap di l3 dan l5.",
+    "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-3-15 (LI3) + lkpd-3-18 (BK2); lkpd-3-11 (LI3) + lkpd-3-19 (BK2); lkpd-3-9 (LI4) + lkpd-3-20 (BK4); lkpd-3-12 (LI4) + lkpd-3-21 (BK4); lkpd-3-13 (BK5) + lkpd-3-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang."
   ],
   "layar": [
     {
@@ -766,7 +767,7 @@
         "kegiatan": [
           "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
           "Membacakan klaim AC inverter, lalu meminta murid menilai kedua sumber dengan daftar periksa.",
-          "Meminta murid menghitung persentase penghematan dari data s2 ({lkpd-3-14}) dan membandingkannya dengan klaim s1 ({lkpd-3-15})."
+          "Meminta murid menghitung persentase penghematan dari data s2 ({lkpd-3-14}) membandingkan kredibilitasnya dengan s1 ({lkpd-3-15}), lalu menyusun argumen tentang klaim itu ({lkpd-3-18})."
         ],
         "pertanyaanPemantik": [
           "Apa tujuan sumber ini, dan apakah datanya dapat diperiksa?",
@@ -868,11 +869,20 @@
           "tipe": "isian",
           "id": "lkpd-3-15",
           "format": "teks-panjang",
-          "pertanyaan": "Hasil hitunganmu berbeda dengan angka 60 persen di s1. Sumber mana yang lebih dapat dipercaya untuk memperkirakan penghematan di rumahmu? Susun argumen dengan daftar periksa sumber dan konsep koefisien performansi.",
-          "baris": 6,
+          "pertanyaan": "Hasil hitunganmu berbeda dengan angka 60 persen di s1. Sumber mana yang lebih dapat dipercaya untuk memperkirakan penghematan di rumahmu? Berikan alasan berdasarkan daftar periksa sumber.",
+          "baris": 4,
           "indikatorVariabel": [
-            "BK2",
             "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-18",
+          "format": "teks-panjang",
+          "pertanyaan": "Jadi, dapatkah klaim penghematan hingga 60 persen dipakai untuk AC di rumahmu? Susun argumenmu: tuliskan pendapatmu, bukti dari hitunganmu dan sumber yang kamu nilai, serta alasan berdasarkan konsep koefisien performansi.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
           ]
         }
       ]
@@ -899,7 +909,7 @@
           "Membagi peran kelompok: 3 kelompok penyaji (variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji antar-KB.",
           "Membacakan permintaan kader posyandu rekaan dan lembar spesifikasinya.",
           "Mengerjakan contoh kalor minimum dan menegaskan bahwa hasilnya batas terbaik; udara yang makin panas menurunkan efisiensi Carnot.",
-          "Meminta penelusur informasi menilai keterangan tentang suhu udara ({lkpd-3-11}).",
+          "Meminta penelusur informasi menilai keterangan tentang suhu udara ({lkpd-3-11}), lalu menilai klaim unggahan media sosial ({lkpd-3-19}).",
           "Menyiapkan bahan setiap variasi dan mendampingi pengujian karena semua variasi memakai api. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-3-16})."
         ],
         "pertanyaanPemantik": [
@@ -968,12 +978,21 @@
           "tipe": "isian",
           "id": "lkpd-3-11",
           "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Kepala BMKG menyatakan bahwa cuaca panas di Indonesia bukan gelombang panas, melainkan suhu panas seperti pada umumnya (Kompas.com, 2024), dan BMKG mencatat suhu maksimum harian 34–35,6 °C pada 2–3 Mei 2024 (detikHealth, 2024). (2) Sebuah unggahan media sosial: \"Indonesia dilanda gelombang panas 50 °C, kipas apa pun tidak berguna.\" Keterangan mana yang dapat dipakai untuk menentukan suhu udara dalam rancanganmu? Apakah unggahan itu didukung bukti? Berikan alasanmu.",
+          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Kepala BMKG menyatakan bahwa cuaca panas di Indonesia bukan gelombang panas, melainkan suhu panas seperti pada umumnya (Kompas.com, 2024), dan BMKG mencatat suhu maksimum harian 34–35,6 °C pada 2–3 Mei 2024 (detikHealth, 2024). (2) Sebuah unggahan media sosial: \"Indonesia dilanda gelombang panas 50 °C, kipas apa pun tidak berguna.\" Keterangan mana yang dapat dipakai untuk menentukan suhu udara dalam rancanganmu? Berikan alasanmu.",
           "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
-          "baris": 5,
+          "baris": 4,
           "indikatorVariabel": [
-            "BK2",
             "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-19",
+          "format": "teks-panjang",
+          "pertanyaan": "Apakah klaim dalam unggahan media sosial itu didukung bukti? Berikan alasanmu.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK2"
           ]
         },
         {
@@ -1858,9 +1877,9 @@
       "panduanGuru": {
         "kegiatan": [
           "Mengerjakan contoh mesin kalor dan contoh batas teoretis AC sebagai model.",
-          "Meminta murid menghitung K_C untuk suhu luar 40 °C dan merumuskan pola umumnya ({lkpd-3-9}).",
+          "Meminta murid menghitung K_C untuk suhu luar 40 °C dan mencatat nilai K_C yang diperoleh ({lkpd-3-9}), lalu merumuskan pola umumnya ({lkpd-3-20}).",
           "Meminta murid mengamati simulasi efek rumah kaca dan menganalisis neraca energi Bumi ({lkpd-3-10}), lalu mengaitkan pemanasan global dengan kinerja mesin pendingin.",
-          "Mengerjakan contoh entropi aliran kalor, lalu meminta murid mengisi tabel entropi dan merumuskan pola umumnya ({lkpd-3-12}).",
+          "Mengerjakan contoh entropi aliran kalor, lalu meminta murid mengisi tabel entropi dan mengumpulkan hasilnya ({lkpd-3-12}), lalu merumuskan pola umumnya ({lkpd-3-21}).",
           "Meminta kelompok penyaji menyajikan rancangan ({r3a-4}, {r3b-4}, {r3c-4})."
         ],
         "pertanyaanPemantik": [
@@ -1932,11 +1951,20 @@
           "tipe": "isian",
           "id": "lkpd-3-9",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan widget dan contoh soal. Hitung juga $K_C$ untuk suhu luar 40 °C. Rumuskan pola umum hubungan koefisien performansi dengan selisih suhu kedua reservoir. Apa artinya bagi AC ketika udara makin panas? Bandingkan dengan pengaruh udara yang makin panas terhadap efisiensi Carnot sebuah mesin kalor.",
-          "baris": 6,
+          "pertanyaan": "Gunakan widget dan contoh soal. Hitung juga $K_C$ untuk suhu luar 40 °C. Catat nilai $K_C$ yang kamu peroleh untuk setiap suhu luar, beserta asalnya (widget, contoh soal, atau hitunganmu sendiri).",
+          "baris": 5,
           "indikatorVariabel": [
-            "BK4",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-20",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari data itu, rumuskan pola umum hubungan koefisien performansi dengan selisih suhu kedua reservoir. Apa artinya bagi AC ketika udara makin panas? Bandingkan dengan pengaruh udara yang makin panas terhadap efisiensi Carnot sebuah mesin kalor.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {
@@ -2047,11 +2075,20 @@
           "tipe": "isian",
           "id": "lkpd-3-12",
           "format": "teks-panjang",
-          "pertanyaan": "Dari contoh soal dan tabelmu, rumuskan pola umum: kapan entropi total bertambah, kapan tetap, dan kapan berkurang? Hubungkan dengan arah aliran kalor yang terjadi di alam.",
+          "pertanyaan": "Kumpulkan hasil dari contoh soal dan tabelmu. Untuk setiap baris, tuliskan arah aliran kalornya dan apakah entropi total bertambah, tetap, atau berkurang.",
           "baris": 5,
           "indikatorVariabel": [
-            "BK4",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-21",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari hasil itu, rumuskan pola umum: kapan entropi total bertambah, kapan tetap, dan kapan berkurang? Hubungkan dengan arah aliran kalor yang terjadi di alam.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {
@@ -2128,7 +2165,7 @@
           "Memfasilitasi presentasi tiga kelompok penyaji (A, B, C). Setiap penyaji memperagakan prototipenya, menjelaskan reservoir dan aliran energinya, dan menunjukkan hasil uji.",
           "Meminta dua kelompok penganalisis untuk setiap variasi mengisi lembar analisis ({lkpd-3-17}) dan mengajukan pertanyaannya.",
           "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
-          "Meminta kelompok penyaji memperbaiki rancangan ({r3a-5}, {r3b-5}, {r3c-5}) dan murid menulis kesimpulan bersumber ({lkpd-3-13}).",
+          "Meminta kelompok penyaji memperbaiki rancangan ({r3a-5}, {r3b-5}, {r3c-5}) dan murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
           "Menilai setiap kelompok penyaji dengan rubrik-3: apakah prototipe bekerja dan apakah kelompok menjelaskan konsepnya dengan tepat."
         ],
         "pertanyaanPemantik": [
@@ -2225,12 +2262,21 @@
           "tipe": "isian",
           "id": "lkpd-3-13",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulanmu tentang Hukum Kedua, batas efisiensi mesin kalor, koefisien performansi mesin pendingin, entropi, serta pengaruh suhu udara yang makin panas terhadap penggerak kipas bertenaga panas dan AC. Cantumkan sumber yang kamu pakai.",
-          "baris": 6,
+          "pertanyaan": "Tuliskan kesimpulanmu tentang Hukum Kedua, batas efisiensi mesin kalor, koefisien performansi mesin pendingin, dan entropi.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-22",
+          "format": "teks-panjang",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan pengaruh suhu udara yang makin panas terhadap penggerak kipas bertenaga panas rancangan kelompokmu dan terhadap AC. Cantumkan sumber yang kamu pakai.",
+          "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
           "indikatorVariabel": [
-            "BK5",
             "LI5"
           ]
         }

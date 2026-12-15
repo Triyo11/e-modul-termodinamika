@@ -66,7 +66,7 @@
   ],
   "rangkuman": {
     "judul": "Rangkuman KB 2: Proses Termodinamika dan Hukum Pertama",
-    "tampilSetelah": "lkpd-2-13",
+    "tampilSetelah": "lkpd-2-22",
     "poin": [
       {
         "tp": "2.1",
@@ -174,7 +174,8 @@
     "Fakta mesin udara panas untuk memompa air: Ingenium artifact 1977.0612.001 (dicek 7 Des 2026). Klaim kabut botol soda (KB 3 lama), orientasi tabung udara pemadam, dan rancangan indikator pengisian panas tidak dipakai lagi. Kuis 12 soal: kuis-2-1 baru (BK1), sisanya dari kuis-4-2, 3-3, 4-3, 3-4, 2-5, 3-5, 3-6, 4-6, 3-7, 3-9, 3-10.",
     "10 Des 2026 (keputusan pengguna: semua sumber berbahasa Indonesia): klaim-2 Orbo/Steorn diganti Generator Tanpa Bahan Bakar (Balaruna) Dicky Zainal Arifin, 2014. s1 HaInfo (portal komunitas Hikmatul Iman, 17 Okt 2014, menyalin berita Pemprov Jabar; memuat klaim overunity dan 600 W). s2 Kompasiana M. F. Kasim (13 Sep 2014). Callout 'Putusan juri' diganti 'Mana uji independennya?'. Kedua tautan dicek dapat dibuka 10 Des 2026.",
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 2 dibuat terbuka. Bentuk dan cara kerja pompa ditentukan kelompok, asalkan tenaganya dari udara yang dipanaskan lalu didinginkan. Dihapus: gambar kb2-pompa-udara-panas.svg di l1 (skema solusi) dan teks 'Cara kerja pompa' di l4. Tantangan l1, panduan guru l1 dan l4, lembar spesifikasi, contoh soal (ditandai sebagai contoh perhitungan), rancangan-2 (masalah, kriteria, batasan, r2-1 s.d. r2-3), rubrik-2, data-2-pompa (kolom gagasan dan tekanan diisi murid), data-2-uji-pompa (judul Tabel uji rancangan), r2-4, l6, dan rangkuman disesuaikan. Peragaan mesin spuit dipertahankan sebagai peragaan konsep.",
-    "14 Des 2026 (keputusan pengguna): (1) Koreksi fisika: udara di pompa memulai setiap pemanasan pada tekanan udara luar, jadi air baru terdorong setelah tekanannya mencapai p0 + ρgh. Dengan tandon 2 m dan suhu maks 80 °C, air tidak pernah terdorong (perlu ± 89 °C). Tandon diturunkan menjadi 1,0 m: air mulai terdorong ± 59 °C; contoh soal 10 L: ΔV ≈ 0,62 L, W ≈ 69 J, Q ≈ 485 J (245 J tahap volume tetap + 240 J tahap tekanan tetap), angkat air ≈ 6,1 J (1,3%). (2) Peragaan mesin spuit diganti balon di mulut labu (kb2-peragaan-balon.svg) karena sama dengan variasi B. (3) Tiga variasi rancangan untuk 3 kelompok penyaji (2 penganalisis per variasi): A pendorong air langsung (dua tahap), B pompa piston berbeban (isobarik; beban setara kolom air 1 m ≈ 0,57 kg untuk spuit 50 mL), C pompa bersiklus dua katup (siklus; usaha bersih = ρghΔV). Tabel hitung per variasi memuat baris prototipe dan skala penuh. Rubrik-2: rancangan bekerja, penjelasan konsep dan perhitungan, penggunaan sumber. Lembar penganalisis: lkpd-2-17 dan lkpd-2-18."
+    "14 Des 2026 (keputusan pengguna): (1) Koreksi fisika: udara di pompa memulai setiap pemanasan pada tekanan udara luar, jadi air baru terdorong setelah tekanannya mencapai p0 + ρgh. Dengan tandon 2 m dan suhu maks 80 °C, air tidak pernah terdorong (perlu ± 89 °C). Tandon diturunkan menjadi 1,0 m: air mulai terdorong ± 59 °C; contoh soal 10 L: ΔV ≈ 0,62 L, W ≈ 69 J, Q ≈ 485 J (245 J tahap volume tetap + 240 J tahap tekanan tetap), angkat air ≈ 6,1 J (1,3%). (2) Peragaan mesin spuit diganti balon di mulut labu (kb2-peragaan-balon.svg) karena sama dengan variasi B. (3) Tiga variasi rancangan untuk 3 kelompok penyaji (2 penganalisis per variasi): A pendorong air langsung (dua tahap), B pompa piston berbeban (isobarik; beban setara kolom air 1 m ≈ 0,57 kg untuk spuit 50 mL), C pompa bersiklus dua katup (siklus; usaha bersih = ρghΔV). Tabel hitung per variasi memuat baris prototipe dan skala penuh. Rubrik-2: rancangan bekerja, penjelasan konsep dan perhitungan, penggunaan sumber. Lembar penganalisis: lkpd-2-17 dan lkpd-2-18.",
+    "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-2-15 (LI3) + lkpd-2-19 (BK2); lkpd-2-11 (LI3) + lkpd-2-20 (BK2); lkpd-2-16 (LI4) + lkpd-2-21 (BK4); lkpd-2-13 (BK5) + lkpd-2-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang."
   ],
   "layar": [
     {
@@ -657,7 +658,7 @@
           "Membagi murid ke dalam kelompok. Sebelum merancang solusi, setiap kelompok menilai satu klaim bersama dengan daftar periksa sumber.",
           "Membacakan klaim Generator Tanpa Bahan Bakar. Tekankan bahwa yang dinilai adalah klaim dan buktinya, bukan pribadi penemunya.",
           "Meminta murid menilai kedua sumber dengan daftar periksa dan membaca catatan tentang uji independen.",
-          "Meminta murid menunjukkan pelanggaran Hukum Pertama ({lkpd-2-14}) dan membandingkan dukungan pejabat dengan bukti ({lkpd-2-15})."
+          "Meminta murid menunjukkan pelanggaran Hukum Pertama ({lkpd-2-14}) membandingkan dukungan pejabat dengan bukti ({lkpd-2-15}), lalu menyusun argumen tentang klaim itu ({lkpd-2-19})."
         ],
         "pertanyaanPemantik": [
           "Hukum mana yang dilanggar jika klaim itu benar?",
@@ -758,11 +759,20 @@
           "tipe": "isian",
           "id": "lkpd-2-15",
           "format": "teks-panjang",
-          "pertanyaan": "s1 memuat dukungan Wakil Gubernur Jawa Barat, sedangkan penulis s2 adalah mahasiswa fisika. Apakah dukungan pejabat membuat klaim lebih dapat dipercaya? Nilailah dengan memperhatikan bukti yang dimuat setiap sumber.",
+          "pertanyaan": "s1 memuat dukungan Wakil Gubernur Jawa Barat, sedangkan penulis s2 adalah mahasiswa fisika. Bukti apa yang dimuat setiap sumber? Apakah dukungan pejabat membuat sebuah sumber lebih dapat dipercaya? Berikan alasan berdasarkan daftar periksa sumber.",
           "baris": 4,
           "indikatorVariabel": [
-            "BK2",
             "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-19",
+          "format": "teks-panjang",
+          "pertanyaan": "Jadi, dapatkah klaim bahwa Generator Tanpa Bahan Bakar menghasilkan listrik terus-menerus tanpa bahan bakar diterima? Susun argumenmu: tuliskan pendapatmu, bukti dari sumber yang kamu nilai, serta alasan berdasarkan Hukum Pertama.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
           ]
         }
       ]
@@ -789,7 +799,7 @@
           "Membagi peran kelompok: 3 kelompok penyaji (variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji antar-KB.",
           "Membacakan permintaan kelompok tani rekaan dan lembar spesifikasinya.",
           "Mengerjakan contoh soal dua tahap: tegaskan bahwa udara mulai pada tekanan udara luar, sehingga air baru terdorong setelah tekanannya mencapai $p_0 + \\rho g h$.",
-          "Meminta penelusur informasi menilai keterangan tentang mesin udara panas ({lkpd-2-11}).",
+          "Meminta penelusur informasi menilai keterangan tentang mesin udara panas ({lkpd-2-11}), lalu menilai klaim unggahan media sosial dengan Hukum Pertama ({lkpd-2-20}).",
           "Memeriksa tabel hitung setiap kelompok penyaji sebelum perakitan, lalu mendampingi uji prototipe. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-2-17})."
         ],
         "pertanyaanPemantik": [
@@ -868,12 +878,21 @@
           "tipe": "isian",
           "id": "lkpd-2-11",
           "format": "teks-panjang",
-          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Catatan museum Ingenium tentang mesin udara panas Rider-Ericsson: mesin dipakai untuk memompa air, dan usaha dihasilkan oleh pemuaian gas yang dipanaskan melalui dinding mesin. (2) Sebuah unggahan media sosial: \"Pompa udara panas bisa mengubah hampir semua panas tungku menjadi tenaga pompa.\" Keterangan mana yang dapat dipakai dalam rancanganmu? Apakah klaim unggahan itu sesuai dengan contoh soal di atas? Berikan alasanmu.",
+          "pertanyaan": "Penelusur informasi menemukan dua keterangan. (1) Catatan museum Ingenium tentang mesin udara panas Rider-Ericsson: mesin dipakai untuk memompa air, dan usaha dihasilkan oleh pemuaian gas yang dipanaskan melalui dinding mesin. (2) Sebuah unggahan media sosial: \"Pompa udara panas bisa mengubah hampir semua panas tungku menjadi tenaga pompa.\" Keterangan mana yang dapat dipakai dalam rancanganmu? Berikan alasanmu.",
           "petunjuk": "Periksa siapa yang membuat setiap keterangan dan apa dasarnya. Keterangan (2) adalah contoh ilustratif.",
-          "baris": 5,
+          "baris": 4,
           "indikatorVariabel": [
-            "BK2",
             "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-20",
+          "format": "teks-panjang",
+          "pertanyaan": "Apakah klaim dalam unggahan media sosial itu sesuai dengan contoh soal di atas? Berikan alasanmu dengan Hukum Pertama.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK2"
           ]
         },
         {
@@ -1859,7 +1878,7 @@
           "Meminta murid menghitung usaha isotermal sendiri ({lkpd-2-10}) dan memeriksanya dengan widget.",
           "Membahas Hukum Pertama pada empat proses dan contoh isobarik, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
           "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan.",
-          "Mengerjakan contoh pemampatan cepat dan lambat, lalu meminta murid merumuskan pola umum dari contoh, widget, dan tabel ({lkpd-2-16}) serta menyajikan rancangan ({r2a-4}, {r2b-4}, {r2c-4})."
+          "Mengerjakan contoh pemampatan cepat dan lambat, lalu meminta murid mengumpulkan informasi dari contoh, widget, dan tabel ({lkpd-2-16}), merumuskan pola umumnya ({lkpd-2-21}), serta menyajikan rancangan ({r2a-4}, {r2b-4}, {r2c-4})."
         ],
         "pertanyaanPemantik": [
           "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?"
@@ -2171,11 +2190,20 @@
           "tipe": "isian",
           "id": "lkpd-2-16",
           "format": "teks-panjang",
-          "pertanyaan": "Dari contoh soal, hasil pemeriksaan dengan widget, dan tabel, rumuskan pola umum: pada proses mana usaha bernilai nol, pada proses mana energi dalam tidak berubah, dan pada proses mana kalor bernilai nol? Mengapa usaha pada dua lintasan berbeda antara dua keadaan yang sama bisa berbeda?",
+          "pertanyaan": "Kumpulkan informasi dari contoh soal, hasil pemeriksaan dengan widget, dan tabel. Untuk setiap proses (isobarik, isokhorik, isotermal, dan adiabatik), tuliskan apa yang terjadi pada usaha, perubahan energi dalam, dan kalor, serta dari mana kamu memperoleh informasi itu.",
           "baris": 6,
           "indikatorVariabel": [
-            "BK4",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-21",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari informasi yang kamu kumpulkan, rumuskan pola umum: pada proses mana usaha bernilai nol, pada proses mana energi dalam tidak berubah, dan pada proses mana kalor bernilai nol? Mengapa usaha pada dua lintasan berbeda antara dua keadaan yang sama bisa berbeda?",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {
@@ -2252,7 +2280,7 @@
           "Memfasilitasi presentasi tiga kelompok penyaji (A, B, C). Setiap penyaji memperagakan prototipenya, menjelaskan proses yang dialami udara, dan menunjukkan hasil uji.",
           "Meminta dua kelompok penganalisis untuk setiap variasi mengisi lembar analisis ({lkpd-2-18}) dan mengajukan pertanyaannya.",
           "Membimbing murid meninjau dugaan awal dan menjelaskan aliran energi pada peragaan balon dengan Hukum Pertama ({refleksi-2}).",
-          "Meminta kelompok penyaji memperbaiki rancangan ({r2a-5}, {r2b-5}, {r2c-5}) dan murid menulis kesimpulan bersumber ({lkpd-2-13}).",
+          "Meminta kelompok penyaji memperbaiki rancangan ({r2a-5}, {r2b-5}, {r2c-5}) dan murid menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
           "Menilai setiap kelompok penyaji dengan rubrik-2: apakah prototipe bekerja dan apakah kelompok menjelaskan konsepnya dengan tepat."
         ],
         "pertanyaanPemantik": [
@@ -2348,12 +2376,21 @@
           "tipe": "isian",
           "id": "lkpd-2-13",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V, Hukum Pertama, dan ciri keempat proses termodinamika. Jelaskan proses yang dialami udara di dalam pompa rancanganmu selama satu kali pemanasan dan pendinginan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
-          "baris": 6,
+          "pertanyaan": "Tuliskan kesimpulanmu tentang cara membaca usaha dari diagram p-V, Hukum Pertama, dan ciri keempat proses termodinamika.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK5"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-22",
+          "format": "teks-panjang",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan proses yang dialami udara di dalam pompa rancanganmu selama satu kali pemanasan dan pendinginan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
+          "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
           "indikatorVariabel": [
-            "BK5",
             "LI5"
           ]
         }
