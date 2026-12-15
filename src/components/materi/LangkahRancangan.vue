@@ -2,6 +2,7 @@
 import type { Ref } from "vue";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import type { LangkahRancangan } from "@/types/kegiatan";
+import { renderTeksCampuran } from "@/lib/mathText";
 
 const props = defineProps<{ langkah: LangkahRancangan; kegiatanId: string; tugasId: string }>();
 
@@ -35,7 +36,7 @@ function ubah(i: number, j: number, nilai: string) {
     <span class="text-xs font-semibold uppercase tracking-wide text-accent">
       {{ labelTahap[langkah.tahap] ?? langkah.tahap }}
     </span>
-    <p class="text-sm text-ink-800">{{ langkah.instruksi }}</p>
+    <p class="text-sm text-ink-800" v-html="renderTeksCampuran(langkah.instruksi)"></p>
 
     <div v-if="modeTabel" class="overflow-x-auto">
       <table class="w-full border-collapse text-left text-sm">
