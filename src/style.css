@@ -687,8 +687,6 @@ code {
   font-weight: 700;
   font-size: 1rem;
   line-height: 1.1;
-  border-bottom: 2px solid #0a0a0a;
-  padding-bottom: 0.05rem;
 }
 /* Blok di dalam kotak worksheet tidak perlu bingkai sendiri lagi. */
 .kotak-worksheet > :not(.label-worksheet) {
