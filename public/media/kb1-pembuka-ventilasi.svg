@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif">
+  <title id="t">Prototipe pembuka ventilasi otomatis mini</title>
+  <desc id="d">Botol kaca kering berisi udara direndam di penangas air dalam gelas kimia di atas kaki tiga dan kasa kawat, dipanaskan pembakar spiritus; termometer dicelupkan di penangas. Selang dari sumbat botol udara menuju bagian atas botol air yang hampir penuh dan ditutup sumbat berlubang dua. Selang kedua dari dasar botol air naik lalu turun ke dasar gelas plastik yang tergantung di ujung kiri tuas. Tuas berporos di atas tiang. Ujung kanan tuas diberi koin penyeimbang dan diikat tali ke jendela pada atap rumah kaca mini dari kardus.</desc>
+  <rect width="800" height="600" fill="#EDF6F9"/>
+
+  <!-- meja -->
+  <line x1="10" y1="540" x2="790" y2="540" stroke="#1E2019" stroke-width="3"/>
+
+  <!-- kaki tiga dan kasa -->
+  <line x1="78" y1="432" x2="66" y2="540" stroke="#5A6668" stroke-width="4"/>
+  <line x1="222" y1="432" x2="234" y2="540" stroke="#5A6668" stroke-width="4"/>
+  <rect x="66" y="428" width="168" height="6" fill="#9DB4BA" stroke="#1E2019" stroke-width="1.5"/>
+  <!-- pembakar spiritus -->
+  <rect x="124" y="500" width="52" height="40" rx="6" fill="#D9F0FA" stroke="#1E2019" stroke-width="2"/>
+  <rect x="145" y="490" width="10" height="10" fill="#5A6668"/>
+  <path d="M150 488 Q138 470 150 446 Q162 470 150 488 Z" fill="#F5C443" stroke="#E07A1F" stroke-width="2"/>
+
+  <!-- penangas (gelas kimia) -->
+  <rect x="82" y="318" width="136" height="108" fill="#F7B49B" opacity="0.75"/>
+  <path d="M80 290 V428 H220 V290" fill="none" stroke="#1E2019" stroke-width="3"/>
+
+  <!-- botol udara -->
+  <path d="M140 262 V300 H118 Q112 300 112 308 V412 Q112 420 120 420 H180 Q188 420 188 412 V308 Q188 300 182 300 H160 V262" fill="#FFFFFF" fill-opacity="0.6" stroke="#1E2019" stroke-width="2.5"/>
+  <rect x="134" y="250" width="32" height="13" rx="2" fill="#5A6668"/>
+  <text x="128" y="368" font-size="15" fill="#1E2019">udara</text>
+
+  <!-- termometer penangas -->
+  <rect x="198" y="236" width="10" height="176" rx="5" fill="#FFFFFF" stroke="#1E2019" stroke-width="1.5"/>
+  <rect x="201" y="300" width="4" height="108" fill="#B3261E"/>
+  <circle cx="203" cy="414" r="7" fill="#B3261E" stroke="#1E2019" stroke-width="1.5"/>
+
+  <!-- selang udara: botol udara -> botol air -->
+  <path d="M150 250 V214 H300 V318" fill="none" stroke="#1E2019" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- botol air -->
+  <path d="M290 300 V330 H274 Q266 330 266 340 V530 Q266 538 274 538 H346 Q354 538 354 530 V340 Q354 330 346 330 H330 V300" fill="#FFFFFF" fill-opacity="0.6" stroke="#1E2019" stroke-width="2.5"/>
+  <rect x="268" y="356" width="84" height="180" fill="#9CD3EE" opacity="0.85"/>
+  <rect x="284" y="290" width="52" height="13" rx="2" fill="#5A6668"/>
+
+  <!-- selang air: dasar botol air -> gelas gantung -->
+  <path d="M320 528 V110 H440 V226" fill="none" stroke="#2C7DA0" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- tiang dan tuas -->
+  <rect x="566" y="526" width="60" height="14" rx="3" fill="#9DB4BA" stroke="#1E2019" stroke-width="2"/>
+  <rect x="591" y="156" width="10" height="370" fill="#9DB4BA" stroke="#1E2019" stroke-width="2"/>
+  <line x1="452" y1="150" x2="722" y2="150" stroke="#BA7517" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="596" cy="150" r="6" fill="#1E2019"/>
+
+  <!-- gelas gantung -->
+  <line x1="456" y1="150" x2="456" y2="182" stroke="#1E2019" stroke-width="1.5"/>
+  <line x1="432" y1="182" x2="480" y2="182" stroke="#1E2019" stroke-width="1.5"/>
+  <rect x="436" y="214" width="40" height="20" fill="#9CD3EE" opacity="0.85"/>
+  <path d="M432 186 L436 236 H476 L480 186" fill="none" stroke="#1E2019" stroke-width="2.5"/>
+
+  <!-- koin penyeimbang -->
+  <ellipse cx="690" cy="142" rx="12" ry="4" fill="#C9A13B" stroke="#1E2019" stroke-width="1.2"/>
+  <ellipse cx="690" cy="137" rx="12" ry="4" fill="#C9A13B" stroke="#1E2019" stroke-width="1.2"/>
+
+  <!-- tali ke jendela -->
+  <line x1="716" y1="150" x2="716" y2="330" stroke="#1E2019" stroke-width="1.5"/>
+
+  <!-- rumah kaca mini -->
+  <path d="M640 334 H622 V540 M770 540 V334 H720" fill="none" stroke="#1E2019" stroke-width="2.5"/>
+  <rect x="624" y="336" width="144" height="202" fill="#D9F0FA" opacity="0.5"/>
+  <line x1="640" y1="334" x2="718" y2="334" stroke="#1D9E75" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="640" cy="334" r="4" fill="#1E2019"/>
+
+  <!-- label -->
+  <text x="20" y="470" font-size="15" fill="#1E2019">penangas</text>
+  <text x="20" y="488" font-size="15" fill="#1E2019">air</text>
+  <line x1="48" y1="456" x2="90" y2="400" stroke="#1E2019" stroke-width="1"/>
+  <text x="20" y="200" font-size="15" fill="#1E2019">botol udara</text>
+  <line x1="74" y1="205" x2="128" y2="312" stroke="#1E2019" stroke-width="1"/>
+  <text x="214" y="232" font-size="15" fill="#1E2019">termometer</text>
+  <text x="160" y="580" font-size="15" fill="#1E2019" text-anchor="middle">pembakar spiritus</text>
+  <text x="362" y="452" font-size="15" fill="#1E2019">botol air</text>
+  <text x="362" y="470" font-size="15" fill="#1E2019">(sumbat 2 lubang)</text>
+  <text x="350" y="100" font-size="15" fill="#2C7DA0">selang air</text>
+  <text x="180" y="206" font-size="15" fill="#1E2019">selang udara</text>
+  <text x="404" y="262" font-size="15" fill="#1E2019">gelas gantung</text>
+  <text x="490" y="140" font-size="15" fill="#1E2019">tuas</text>
+  <text x="610" y="186" font-size="15" fill="#1E2019">poros</text>
+  <text x="632" y="118" font-size="15" fill="#1E2019">koin penyeimbang</text>
+  <text x="652" y="318" font-size="15" fill="#1E2019">jendela</text>
+  <text x="696" y="440" font-size="15" fill="#1E2019" text-anchor="middle">rumah kaca</text>
+  <text x="696" y="458" font-size="15" fill="#1E2019" text-anchor="middle">mini</text>
+</svg>
