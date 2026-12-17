@@ -21,7 +21,7 @@
   "tujuanPembelajaran": [
     {
       "kode": "1.1",
-      "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu",
+      "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu udara dalam botol yang dicelupkan ke penangas air",
       "kajianTeori": [
         "4.a"
       ]
@@ -57,7 +57,7 @@
     },
     {
       "kode": "1.6",
-      "teks": "Menerapkan persamaan pV = nRT untuk menganalisis perubahan keadaan gas dalam wadah tertutup dan merancang tanda peringatan suhu untuk muatan kaleng aerosol",
+      "teks": "Menerapkan persamaan pV = nRT untuk menganalisis hubungan suhu dan volume udara dalam botol tertutup melalui perakitan dan pengujian pembuka ventilasi otomatis mini",
       "kajianTeori": [
         "1.a",
         "1.b"

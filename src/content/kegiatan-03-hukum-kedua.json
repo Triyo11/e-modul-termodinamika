@@ -48,7 +48,7 @@
     },
     {
       "kode": "3.5",
-      "teks": "Merancang penggerak kipas bertenaga panas berdasarkan efisiensi mesin kalor dan batas Carnot, serta menganalisis pengaruh suhu udara yang makin panas akibat perubahan iklim",
+      "teks": "Menyelidiki siklus mesin pengangkat beban berbasis spuit untuk menghitung usaha dan efisiensinya terhadap batas Carnot, serta menganalisis pengaruh suhu reservoir dingin yang makin tinggi akibat perubahan iklim",
       "kajianTeori": [
         "5.a"
       ]
