@@ -1,12 +1,12 @@
 {
   "id": "kegiatan-03-hukum-kedua",
-  "versi": "6.0",
+  "versi": "7.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-15",
+  "revisiTerakhir": "2026-12-19",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 3,
   "judul": "Hukum Kedua dan Penerapannya",
-  "subJudul": "Bagaimana panas tungku dapat memutar kipas di posyandu tanpa listrik?",
+  "subJudul": "Mengapa sebagian besar energi bensin terbuang sebagai panas?",
   "bab": "Termodinamika",
   "model": "STEM-CTL",
   "fase": "F",
@@ -55,8 +55,8 @@
     }
   ],
   "fenomena": [
-    "Kipas bertenaga panas untuk ruang tunggu posyandu di dusun tanpa listrik (skenario setengah rekaan)",
-    "Peragaan burung minum (drinking bird)"
+    "Energi bahan bakar kendaraan bermesin bensin yang sebagian besar terbuang sebagai panas (data FuelEconomy.gov)",
+    "Animasi empat langkah mesin bensin dan mesin dua langkah"
   ],
   "simulasiUtama": [
     "Widget siklus Carnot (buatan sendiri)",
@@ -85,7 +85,7 @@
       },
       {
         "tp": "3.5",
-        "teks": "Penggerak kipas bertenaga panas adalah mesin kalor: alat itu menyerap kalor dari sumber panas, membuang sebagian ke udara, dan hanya sebagian kecil menjadi usaha. Kalor minimum dari sumber panas sama dengan usaha yang dibutuhkan dibagi efisiensi Carnot. Udara yang makin panas akibat perubahan iklim menurunkan efisiensi Carnot, sehingga kebutuhan bahan bakar bertambah."
+        "teks": "Mesin bensin dan mesin pengangkat beban spuit adalah mesin kalor: keduanya menyerap kalor dari sumber panas, membuang sebagian ke reservoir dingin, dan hanya sebagian kecil menjadi usaha. Itulah sebabnya hanya sekitar 12–30% energi bensin yang menggerakkan kendaraan. Pada mesin spuit, beban yang lebih berat menghasilkan usaha lebih besar dari kalor yang hampir sama, tetapi efisiensinya tetap jauh di bawah batas Carnot. Udara yang makin panas akibat perubahan iklim menurunkan efisiensi Carnot mesin yang membuang kalor ke udara."
       }
     ],
     "literasiInformasi": "Suhu udara untuk rancangan diambil dari data pengamatan BMKG yang menyebut tempat dan tanggal pengukuran. BMKG juga menegaskan bahwa Indonesia mengalami cuaca panas terik, bukan gelombang panas. Angka suhu hanya bermakna jika sumber dan keadaan pengukurannya diketahui.",
@@ -144,35 +144,38 @@
       "arti": "Besaran yang menunjukkan arah proses alami; entropi sistem tertutup tidak pernah berkurang"
     },
     {
-      "istilah": "Mesin Stirling",
-      "arti": "Mesin kalor yang memakai gas tertutup yang dipanaskan dan didinginkan bergantian dari luar; jika digerakkan, mesin ini dapat bekerja sebagai pendingin"
-    },
-    {
       "istilah": "Faktor emisi",
       "arti": "Banyaknya gas rumah kaca yang dilepaskan untuk setiap satuan energi listrik yang dihasilkan"
     },
     {
-      "istilah": "Kalor uap",
-      "arti": "Kalor yang diperlukan untuk mengubah 1 kg zat cair menjadi uap pada suhu tetap; untuk air sekitar 2,26 × 10⁶ J/kg"
+      "istilah": "Mesin empat langkah",
+      "arti": "Mesin yang menyelesaikan satu siklus dalam empat gerakan piston (isap, kompresi, usaha, buang) atau dua putaran poros engkol"
     },
     {
-      "istilah": "Burung minum",
-      "arti": "Mainan mesin kalor yang bergerak karena beda suhu antara kepala yang basah (lebih dingin) dan perutnya"
+      "istilah": "Mesin dua langkah",
+      "arti": "Mesin yang menyelesaikan satu siklus dalam dua gerakan piston atau satu putaran poros engkol; lubang di dinding silinder dibuka-tutup oleh piston"
+    },
+    {
+      "istilah": "Poros nok",
+      "arti": "Poros bertonjolan (nok) yang menekan katup hingga terbuka; berputar setengah kali putaran poros engkol pada mesin empat langkah"
+    },
+    {
+      "istilah": "TMA dan TMB",
+      "arti": "Titik mati atas dan titik mati bawah: posisi tertinggi dan terendah piston di dalam silinder"
     }
   ],
   "referensi": [
     "Azizah, K. N. (2024, 4 Mei). Negara tetangga 'terpanggang' gelombang panas, Indonesia aman? Ini kata BMKG. detikHealth. https://health.detik.com/berita-detikhealth/d-7324061/negara-tetangga-terpanggang-gelombang-panas-indonesia-aman-ini-kata-bmkg",
     "Badan Meteorologi, Klimatologi, dan Geofisika. (2025, 6 Mei). BMKG: 2024 jadi tahun terpanas sepanjang sejarah, perubahan iklim kian membahayakan kesehatan publik. https://www.bmkg.go.id/siaran-pers/bmkg-2024-jadi-tahun-terpanas-sepanjang-sejarah-perubahan-iklim-kian-membahayakan-kesehatan-publik",
-    "Collections WA. (t.t.). Lake Breeze motor cooling fan. https://collectionswa.net.au/items/fd329f8e-1fac-43aa-b4aa-a9400875cb0c",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
-    "Kementerian Energi dan Sumber Daya Mineral. (2025, 2 September). Peningkatan akses listrik desa jadi prioritas pemerintah, menjangkau 1,2 juta rumah tangga. https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
     "Kementerian Kesehatan Republik Indonesia. (2023, 25 April). Berikut tips menghadapi cuaca panas tak biasa. https://www.kemkes.go.id/id/berikut-tips-menghadapi-cuaca-panas-tak-biasa",
-    "Mesin stirling. (2026, 8 November). Dalam Wikipedia bahasa Indonesia. https://id.wikipedia.org/wiki/Mesin_stirling",
     "Pristiandaru, D. L. (2024, 7 Mei). BMKG ungkap penyebab cuaca panas di RI, bukan \"heatwave\". Kompas.com. https://lestari.kompas.com/read/2024/05/07/090000086/bmkg-ungkap-penyebab-cuaca-panas-di-ri-bukan-heatwave-",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
+    "U.S. Department of Energy & U.S. Environmental Protection Agency. (t.t.). Where the energy goes: Gasoline vehicles. FuelEconomy.gov. https://www.fueleconomy.gov/feg/atv.shtml",
+    "U.S. Department of Energy. (2012, 9 Januari). Fact #709: Engine energy use: Where does the energy go? https://www.energy.gov/eere/vehicles/fact-709-january-9-2012-engine-energy-use-where-does-energy-go",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
@@ -183,12 +186,13 @@
     "14 Des 2026 (keputusan pengguna): perancangan solusi KB 3 dibuat terbuka. Bentuk dan cara kerja pendingin ditentukan kelompok, asalkan energinya dari panas; batas e_C·K_C berlaku untuk pendingin bertenaga panas apa pun di antara tiga suhu reservoir. Dihapus: teks 'Cara kerja pendingin vaksin' dan gambar kb3-pendingin-vaksin.svg di l4. Tantangan l1, panduan guru l1 dan l4, contoh soal (ditandai model perhitungan), rancangan-3 (masalah, kriteria, batasan, r3-1 s.d. r3-3), rubrik-3, data-3-vaksin (kolom gagasan), data-3-uji-vaksin (judul Tabel uji rancangan), r3-4, refleksi-3, dan rangkuman disesuaikan. Peragaan mesin Stirling kaleng dipertahankan sebagai peragaan konsep.",
     "14 Des 2026 (keputusan pengguna): konteks KB 3 diganti dari pendingin vaksin menjadi kipas bertenaga panas untuk posyandu di dusun tanpa listrik, karena pendingin vaksin bertenaga panas tidak dapat dibuat prototipenya. Sumber: BMKG (2025) 2024 tahun terpanas, 27,52 °C, tren naik sejak 1981; Kompas.com (2024) BMKG: cuaca panas terik, bukan gelombang panas (istilah 'gelombang panas' sengaja tidak dipakai); ESDM (2025) 5.758 desa belum berlistrik PLN; Kemenkes (2023) tips cuaca panas; Collections WA: Lake Breeze motor cooling fan 1915–1921 (mekanisme tidak disebut ke murid agar tidak memberi petunjuk). Peragaan Stirling diganti burung minum (kb3-burung-minum.svg; mesin kalor dengan kepala basah sebagai reservoir dingin; berisi diklorometana). TP 3.5 diganti: merancang penggerak kipas bertenaga panas. Tiga variasi: A kipas mesin Stirling kaleng (siklus tertutup), B turbin uap kaleng (mesin kalor terbuka, Q = mL), C kincir udara panas (konveksi, entropi). Contoh: sumber 100 °C, udara 34 °C, 5 W, 3 jam: e_C 17,7%, 28,3 W, 305 kJ; udara 37 °C: 16,9%, 29,6 W, 320 kJ. Lembar penganalisis lkpd-3-16 dan lkpd-3-17. Klaim AC inverter (l4-klaim) dipertahankan. Materi mesin pendingin dan K tetap di l3 dan l5.",
     "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-3-15 (LI3) + lkpd-3-18 (BK2); lkpd-3-11 (LI3) + lkpd-3-19 (BK2); lkpd-3-9 (LI4) + lkpd-3-20 (BK4); lkpd-3-12 (LI4) + lkpd-3-21 (BK4); lkpd-3-13 (BK5) + lkpd-3-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
-    "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-3-8 diganti penelusuran mandiri suhu udara maksimum di daerah murid (telusur-3-1) dan lkpd-3-23 (LI3). Tabel hitung ketiga variasi mendapat baris keempat untuk suhu itu. kuis-3-9 ditulis ulang."
+    "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-3-8 diganti penelusuran mandiri suhu udara maksimum di daerah murid (telusur-3-1) dan lkpd-3-23 (LI3). Tabel hitung ketiga variasi mendapat baris keempat untuk suhu itu. kuis-3-9 ditulis ulang.",
+    "19 Des 2026 (keputusan pengguna), versi 7.0: konteks posyandu dan peragaan burung minum diganti kendaraan bermesin bensin (FuelEconomy.gov: 12–30% energi bahan bakar menggerakkan kendaraan; energy.gov Fact #709: kerugian termal 60–62%; data mobil) dan animasi SVG empat langkah (kb3-langkah-1..4, dengan poros nok, pegas katup, rantai) serta mesin dua langkah (kb3-2tak-1/2). Video tidak dipakai. Variasi A/B/C dan penyaji/penganalisis dihapus; keenam kelompok merakit mesin pengangkat beban spuit (botol ± 200 mL, spuit 60 mL tegak mulai skala 25 mL, penangas 65 °C, air keran) dengan beban 100–600 g. Gambar baru kb3-siklus-mesin-spuit.svg. Blok baru: rancangan-3 (r3-1..r3-5), data-3-hitung, lkpd-3-16 (ramalan, BK3), data-3-uji, data-3-kelas + grafik-3-kelas + grafik-3-efisiensi + lkpd-3-24 (BK4). lkpd-3-17 menjadi analisis presentasi kelompok lain. kuis-3-1, 3-8, 3-9 ditulis ulang. Hitungan ilustratif (V0 230 mL, A 5,7 cm², 28 → 65 °C, gesekan diabaikan): Δh 4,9 → 4,5 cm, Q ≈ 10 J untuk semua beban, efisiensi 0,48% (100 g) → 2,65% (600 g), Carnot 10,9%. Prototipe BELUM diuji."
   ],
   "layar": [
     {
       "id": "l1",
-      "judul": "Kipas tanpa listrik untuk posyandu",
+      "judul": "Ke mana perginya energi bensin?",
       "tahap": "konstruktivisme",
       "stem": [
         "S"
@@ -201,58 +205,94 @@
           "LI1"
         ]
       },
-      "peranGuru": "Menyajikan masalah kontekstual dan peragaan burung minum, lalu memancing dugaan awal murid.",
+      "peranGuru": "Menyajikan masalah kontekstual dan animasi cara kerja mesin bensin, lalu memancing dugaan awal murid.",
       "panduanGuru": {
         "kegiatan": [
-          "Menegaskan bahwa dusun, posyandu, dan permintaan kader adalah skenario rekaan, sedangkan data suhu (BMKG), jumlah desa belum berlistrik (Kementerian ESDM), dan kipas meja bertenaga panas pada 1915–1921 (Lake Breeze Motor Co., koleksi Collections WA) adalah fakta bersumber.",
-          "Menegaskan istilah: BMKG menyebut kondisi di Indonesia sebagai cuaca panas terik, bukan gelombang panas.",
-          "Memperagakan burung minum: basahi kepalanya dan biarkan mengangguk beberapa kali; lalu biarkan kepalanya kering sampai berhenti; terakhir sinari perutnya dengan lampu meja. Jangan menjelaskan penyebabnya dulu. Burung minum berisi diklorometana, jadi tabung kacanya tidak boleh pecah atau dibuka.",
+          "Menegaskan bahwa data energi kendaraan berasal dari situs resmi Departemen Energi AS (FuelEconomy.gov) dan diukur pada mobil bensin; prinsip mesinnya sama dengan mesin bensin sepeda motor.",
+          "Menayangkan keempat animasi mesin empat langkah satu per satu. Pada setiap langkah, minta murid menyebut posisi katup, arah gerak piston, dan apa yang terjadi pada gas. Tunjukkan bahwa katup dibuka oleh nok pada poros nok dan ditutup oleh pegas katup.",
+          "Menayangkan kedua animasi mesin dua langkah dan meminta murid membandingkannya dengan mesin empat langkah: mesin dua langkah tidak memakai katup dan poros nok; lubang di dinding silinder dibuka-tutup oleh piston.",
           "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal ({lkpd-3-2}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan rancangan. Burung minum hanya menunjukkan bahwa mesin kalor perlu dua suhu, bukan contoh penggerak kipas. Variasi rancangan dibagikan di tahap Perancangan Solusi.",
+          "Menyampaikan tantangan: setiap kelompok merakit mesin pengangkat beban spuit dengan massa beban berbeda. Animasi mesin bensin hanya menunjukkan bahwa mesin kalor bekerja dalam siklus dan membuang gas panas, bukan contoh produk.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-3-3}) dan daftar informasi yang dibutuhkan ({lkpd-3-4})."
         ],
         "pertanyaanPemantik": [
-          "Mengapa burung berhenti ketika kepalanya kering?",
-          "Dari mana energi gerak burung berasal jika tidak ada baterai atau pegas?"
+          "Pada langkah mana gas melakukan usaha pada piston?",
+          "Mengapa gas yang masih panas harus dibuang lewat knalpot, bukan dipakai lagi?"
         ],
         "antisipasi": [
-          "Murid menyebut burung minum sebagai mesin abadi. Tunjukkan bahwa burung berhenti ketika kepalanya kering: geraknya memerlukan beda suhu yang dijaga terus-menerus.",
-          "Murid menduga air yang diminum menjadi sumber energinya. Arahkan ke penguapan air di kepala yang membuat kepala lebih dingin daripada perut."
+          "Murid mengira katup membuka sendiri karena tekanan gas. Tunjukkan pada animasi bahwa nok menekan katup dan pegas menutupnya, dan poros nok diputar rantai dari poros engkol.",
+          "Murid mengira energi bensin hilang. Tegaskan bahwa energi tidak hilang, tetapi berpindah sebagai kalor ke udara lewat radiator dan gas buang."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Cuaca yang makin panas",
-          "isi": "BMKG mencatat **2024 sebagai tahun terpanas** dalam data pengamatannya, dengan suhu rata-rata nasional 27,52 °C, dan suhu di Indonesia terus naik sejak 1981 (BMKG, 2025). Pada 2–3 Mei 2024, suhu maksimum harian di Indonesia tercatat 34 sampai 35,6 °C (detikHealth, 2024). Meski begitu, BMKG menegaskan bahwa yang terjadi di Indonesia adalah **cuaca panas terik**, bukan gelombang panas (Kompas.com, 2024)."
+          "subjudul": "Energi bensin di kendaraan",
+          "isi": "Hanya sekitar **12–30% energi bahan bakar** kendaraan bensin konvensional yang dipakai untuk menggerakkan kendaraan, bergantung pada cara berkendara. Sebagian besar sisanya hilang di mesin, **terutama sebagai panas**. Bagian yang lebih kecil hilang karena gesekan mesin, kerja memompa udara masuk dan keluar mesin, serta pembakaran yang tidak sempurna (U.S. Department of Energy & U.S. Environmental Protection Agency, t.t.). Data lain untuk mobil bensin mencatat bahwa kerugian panas lewat radiator dan gas buang mencapai sekitar 60–62% energi bahan bakar (U.S. Department of Energy, 2012)."
         },
         {
           "tipe": "teks",
-          "subjudul": "Posyandu di dusun tanpa listrik",
-          "isi": "Masih ada 5.758 desa di Indonesia yang belum berlistrik PLN (Kementerian ESDM, 2025). Misalkan di salah satu dusun seperti itu, ruang tunggu posyandu terasa pengap pada siang hari, padahal ibu dan balita menunggu di sana sekitar tiga jam. Yang tersedia hanya tungku kayu untuk merebus air dan lampu minyak. Kader posyandu bertanya: **bisakah panas tungku dipakai untuk memutar kipas?**"
-        },
-        {
-          "tipe": "teks",
-          "isi": "Lebih dari seratus tahun lalu, sekitar 1915–1921, pernah dijual kipas meja yang berputar dengan panas dari nyala api, tanpa listrik (Collections WA, t.t.). Bagaimana panas dapat diubah menjadi gerak?"
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Peragaan dari gurumu",
-          "isi": "Gurumu memperagakan mainan **burung minum**. Kepala burung dibasahi air, lalu burung dibiarkan berdiri di depan gelas air. Amati gerak burung. Setelah itu, gurumu membiarkan kepala burung kering, lalu menyinari bagian perutnya dengan lampu meja. Bandingkan apa yang terjadi."
+          "subjudul": "Cara kerja mesin bensin empat langkah",
+          "isi": "Kendaraan bensin, termasuk kebanyakan sepeda motor, memakai **mesin empat langkah**. Amati keempat animasi berikut. Perhatikan gerak piston, posisi katup, dan keadaan gas di dalam silinder. Katup tidak membuka sendiri: **nok** pada **poros nok** menekan katup hingga terbuka, lalu **pegas katup** menutupnya kembali. Poros nok diputar rantai dari poros engkol."
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb3-burung-minum.svg",
-          "alt": "Mainan burung minum dari kaca berdiri pada penyangganya. Bola bawah berisi cairan berwarna, tabung kaca menghubungkannya ke kepala yang berlapis kain. Di depan paruh ada gelas air, dan di samping ada lampu meja.",
-          "rasio": "480/340",
-          "caption": "Peragaan burung minum.",
+          "src": "/media/kb3-langkah-1-isap.svg",
+          "alt": "Animasi langkah isap: nok menekan katup isap hingga terbuka, piston turun dari TMA ke TMB, dan campuran bensin-udara mengalir masuk ke silinder.",
+          "rasio": "300/590",
+          "caption": "Langkah 1: isap.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-langkah-2-kompresi.svg",
+          "alt": "Animasi langkah kompresi: pegas katup menahan kedua katup tertutup, piston naik dari TMB ke TMA, dan campuran dimampatkan.",
+          "rasio": "300/590",
+          "caption": "Langkah 2: kompresi.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-langkah-3-usaha.svg",
+          "alt": "Animasi langkah usaha: busi memercikkan api, gas panas mengembang dan mendorong piston turun; kedua katup tertutup.",
+          "rasio": "300/590",
+          "caption": "Langkah 3: usaha.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-langkah-4-buang.svg",
+          "alt": "Animasi langkah buang: nok menekan katup buang hingga terbuka, piston naik, dan gas sisa pembakaran didorong ke knalpot.",
+          "rasio": "300/590",
+          "caption": "Langkah 4: buang.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Pembanding: mesin dua langkah",
+          "isi": "**Mesin dua langkah** (2 tak) tidak memakai katup jamur dan poros nok. Lubang di dinding silinder, yaitu **port bilas** dan **port buang**, dibuka dan ditutup oleh piston itu sendiri. Campuran bensin, udara, dan oli masuk dulu ke ruang engkol lewat katup lidah. Keempat proses tetap terjadi, tetapi dirangkap menjadi dua gerakan piston, sehingga ada satu langkah usaha setiap satu putaran poros engkol."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-2tak-1-naik.svg",
+          "alt": "Animasi mesin dua langkah saat piston naik: campuran di atas piston dimampatkan, sementara campuran baru terisap ke ruang engkol lewat katup lidah.",
+          "rasio": "300/560",
+          "caption": "Mesin dua langkah: piston naik.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-2tak-2-turun.svg",
+          "alt": "Animasi mesin dua langkah saat piston turun: gas panas mendorong piston, port buang terbuka sehingga gas sisa keluar, lalu port bilas terbuka dan campuran dari ruang engkol masuk ke atas piston.",
+          "rasio": "300/560",
+          "caption": "Mesin dua langkah: piston turun.",
           "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "isian",
           "id": "lkpd-3-1",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu dari peragaan. Apa yang terjadi pada burung setelah kepalanya dibasahi? Apa yang terjadi ketika kepalanya dibiarkan kering? Apa yang terjadi ketika perutnya disinari lampu?",
+          "pertanyaan": "Catat pengamatanmu dari animasi. (1) Pada langkah mana gas mendorong piston? (2) Apa yang terjadi pada gas yang masih panas setelah langkah usaha? (3) Apa perbedaan cara mesin dua langkah memasukkan dan membuang gas?",
           "petunjuk": "Tuliskan yang kamu lihat dulu, belum penjelasannya.",
           "indikatorVariabel": [
             "BK1"
@@ -262,7 +302,7 @@
           "tipe": "isian",
           "id": "lkpd-3-2",
           "format": "teks-panjang",
-          "pertanyaan": "Apa dugaan awalmu: dari mana energi gerak burung minum berasal? Mengapa burung perlu bagian yang lebih dingin (kepala yang basah) atau bagian yang lebih panas (perut yang disinari) agar terus bergerak?",
+          "pertanyaan": "Apa dugaan awalmu: mengapa sebagian besar energi bensin terbuang sebagai panas? Mungkinkah ada mesin yang mengubah seluruh kalor dari pembakaran menjadi usaha?",
           "petunjuk": "Tidak ada jawaban salah di tahap ini.",
           "indikatorVariabel": [
             "BK1"
@@ -270,14 +310,19 @@
         },
         {
           "tipe": "teks",
+          "subjudul": "Cuaca yang makin panas",
+          "isi": "BMKG mencatat **2024 sebagai tahun terpanas** dalam data pengamatannya, dengan suhu rata-rata nasional 27,52 °C, dan suhu di Indonesia terus naik sejak 1981 (BMKG, 2025). Pada 2–3 Mei 2024, suhu maksimum harian di Indonesia tercatat 34 sampai 35,6 °C (detikHealth, 2024). Meski begitu, BMKG menegaskan bahwa yang terjadi di Indonesia adalah **cuaca panas terik**, bukan gelombang panas (Kompas.com, 2024)."
+        },
+        {
+          "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Misalkan kader posyandu meminta kelompokmu merancang **penggerak kipas bertenaga panas** untuk ruang tunggu posyandu. Di tahap Perancangan Solusi, kelompok penyaji akan mendapat satu variasi penggerak. Perkirakan kalor paling sedikit yang dibutuhkan dari tungku agar kipas dapat berputar selama posyandu berlangsung."
+          "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi prinsipnya dapat diselidiki dengan mesin kalor sederhana. Setiap kelompok merakit **mesin pengangkat beban spuit**: udara dalam botol dipanaskan dan didinginkan bergantian sehingga pendorong spuit mengangkat beban dalam satu siklus. Kelompok 1 sampai 6 memakai **massa beban berbeda, 100 sampai 600 gram**, seperti kendaraan yang membawa muatan berbeda. Dari data seluruh kelas, kalian akan menemukan bagaimana massa beban memengaruhi usaha dan efisiensi mesin, lalu membandingkannya dengan batas efisiensi Carnot."
         },
         {
           "tipe": "isian",
           "id": "lkpd-3-3",
           "format": "teks-panjang",
-          "pertanyaan": "Rumuskan satu pertanyaan masalah tentang hubungan suhu sumber panas atau suhu udara dengan kalor yang dibutuhkan untuk memutar kipas.",
+          "pertanyaan": "Rumuskan satu pertanyaan masalah tentang hubungan massa beban dengan usaha atau efisiensi mesin pengangkat beban spuit.",
           "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
           "indikatorVariabel": [
             "BK1"
@@ -320,7 +365,7 @@
         "kegiatan": [
           "Meminta murid mengamati simulasi difusi dan mengaitkannya dengan aroma parfum ({lkpd-3-5}).",
           "Menjelaskan rumusan Clausius dan rumusan Kelvin-Planck sebagai dua cara menyatakan Hukum Kedua.",
-          "Meminta murid menerapkan rumusan Kelvin-Planck pada burung minum ({lkpd-3-6}).",
+          "Meminta murid menerapkan rumusan Kelvin-Planck pada mesin bensin ({lkpd-3-6}).",
           "Membahas tabel proses reversibel dan ireversibel dengan contoh sehari-hari."
         ],
         "pertanyaanPemantik": [
@@ -375,7 +420,7 @@
           "tipe": "isian",
           "id": "lkpd-3-6",
           "format": "teks-panjang",
-          "pertanyaan": "Terapkan rumusan Kelvin-Planck pada peragaan. Mengapa burung minum berhenti bergerak ketika kepalanya kering sehingga suhunya sama dengan suhu perutnya?",
+          "pertanyaan": "Terapkan rumusan Kelvin-Planck pada mesin bensin. Mengapa mesin harus membuang gas yang masih panas lewat knalpot dan membuang kalor lewat radiator? Bisakah mesin bekerja terus jika semua kalor dipakai menjadi usaha?",
           "petunjuk": "Pikirkan ke mana sebagian kalor harus dibuang agar mesin dapat terus bekerja dalam siklus.",
           "indikatorVariabel": [
             "BK3"
@@ -450,7 +495,7 @@
       "peranGuru": "Membimbing murid menurunkan batas efisiensi mesin kalor dan menyelidiki efisiensi Carnot dengan widget.",
       "panduanGuru": {
         "kegiatan": [
-          "Menjelaskan aliran energi mesin kalor dan Persamaan 3.1, lalu mengaitkannya dengan burung minum: perut sebagai reservoir panas dan kepala sebagai reservoir dingin.",
+          "Menjelaskan aliran energi mesin kalor dan Persamaan 3.1, lalu mengaitkannya dengan mesin bensin: gas hasil pembakaran sebagai sumber kalor, udara luar (lewat radiator dan gas buang) sebagai reservoir dingin.",
           "Meminta murid menurunkan batas efisiensi dari rumusan Kelvin-Planck ({lkpd-3-7}).",
           "Mencontohkan widget siklus Carnot, lalu meminta murid mencatat data efisiensi untuk beberapa pasangan suhu.",
           "Meminta murid menelusuri sendiri suhu udara maksimum di daerahnya ({telusur-3-1}) dan menilai setiap sumber dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
@@ -586,13 +631,6 @@
               "bahasa": "Indonesia"
             },
             {
-              "judul": "Peningkatan Akses Listrik Desa Jadi Prioritas Pemerintah, Menjangkau 1,2 Juta Rumah Tangga",
-              "penerbit": "Kementerian ESDM (2 September 2025)",
-              "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
-              "kegunaan": "Jumlah desa yang belum berlistrik PLN (5.758 desa)",
-              "bahasa": "Indonesia"
-            },
-            {
               "judul": "Berikut Tips Menghadapi Cuaca Panas Tak Biasa",
               "penerbit": "Kementerian Kesehatan RI (25 April 2023)",
               "url": "https://www.kemkes.go.id/id/berikut-tips-menghadapi-cuaca-panas-tak-biasa",
@@ -600,18 +638,18 @@
               "bahasa": "Indonesia"
             },
             {
-              "judul": "Mesin stirling",
-              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 8 November 2026)",
-              "url": "https://id.wikipedia.org/wiki/Mesin_stirling",
-              "kegunaan": "Cara kerja mesin Stirling dan kemampuannya bekerja sebagai pompa kalor jika digerakkan energi mekanik",
-              "bahasa": "Indonesia"
+              "judul": "Where the Energy Goes: Gasoline Vehicles",
+              "penerbit": "U.S. Department of Energy & U.S. Environmental Protection Agency (FuelEconomy.gov)",
+              "url": "https://www.fueleconomy.gov/feg/atv.shtml",
+              "kegunaan": "Bagian energi bahan bakar kendaraan bensin yang dipakai untuk bergerak dan yang hilang di mesin",
+              "bahasa": "Inggris"
             }
           ]
         },
         {
           "tipe": "teks",
           "subjudul": "Suhu udara di daerahmu",
-          "isi": "Penggerak kipas membuang kalor ke udara di sekitarnya, jadi udara berperan sebagai reservoir dingin. Widget memakai suhu yang kamu atur sendiri, sedangkan rancanganmu memerlukan suhu udara yang sebenarnya."
+          "isi": "Mesin kendaraan membuang kalor ke udara, dan mesin spuit kelompokmu membuang kalor ke air keran yang suhunya mengikuti suhu udara di daerahmu. Jadi udara berperan sebagai **reservoir dingin**. Widget memakai suhu yang kamu atur sendiri, sedangkan perhitunganmu memerlukan suhu udara yang sebenarnya."
         },
         {
           "tipe": "penelusuran",
@@ -651,8 +689,8 @@
           "tipe": "isian",
           "id": "lkpd-3-23",
           "format": "teks-panjang",
-          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. (1) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? (2) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? (3) Apa artinya bagi kipas bertenaga panas yang dipakai di daerahmu pada siang hari?",
-          "petunjuk": "Sebutkan sumber yang kamu pakai. Suhu ini akan kamu masukkan ke tabel hitung rancangan.",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. (1) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? (2) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? (3) Apa artinya bagi mesin yang membuang kalor ke udara, misalnya mesin kendaraan atau mesin spuit kelompokmu, pada siang yang terik?",
+          "petunjuk": "Sebutkan sumber yang kamu pakai. Suhu ini akan kamu masukkan ke baris kedua tabel hitung rancangan.",
           "baris": 6,
           "indikatorVariabel": [
             "LI3"
@@ -680,13 +718,13 @@
       "panduanGuru": {
         "kegiatan": [
           "Menjelaskan prinsip mesin pendingin dan koefisien performansi.",
-          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang kipas bertenaga panas ({tanya-3-1}).",
+          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan, mesin bensin, atau mesin pengangkat beban spuit ({tanya-3-1}).",
           "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-3-2}).",
           "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
         ],
         "pertanyaanPemantik": [
           "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
-          "Apa yang ingin kamu ketahui lebih lanjut tentang kipas bertenaga panas?"
+          "Apa yang ingin kamu ketahui lebih lanjut tentang mesin bensin atau mesin spuit?"
         ],
         "antisipasi": [
           "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
@@ -747,7 +785,7 @@
           "tipe": "isian",
           "id": "tanya-3-1",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang kipas bertenaga panas yang belum dapat kamu jawab.",
+          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu, tentang mesin bensin, atau tentang mesin pengangkat beban spuit yang belum dapat kamu jawab.",
           "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
           "baris": 4,
           "indikatorVariabel": [
@@ -768,7 +806,7 @@
     },
     {
       "id": "l4",
-      "judul": "Merancang dan menguji penggerak kipas bertenaga panas",
+      "judul": "Merakit dan menguji mesin pengangkat beban spuit",
       "tahap": "masyarakat-belajar",
       "stem": [
         "E",
@@ -782,481 +820,259 @@
           "LI4"
         ]
       },
-      "peranGuru": "Membagi kelompok penyaji dan penganalisis, memeriksa perhitungan efisiensi Carnot, dan mendampingi perakitan serta pengujian prototipe.",
+      "peranGuru": "Membagikan massa beban setiap kelompok, memeriksa perhitungan, dan mendampingi perakitan serta pengujian mesin.",
       "panduanGuru": {
         "kegiatan": [
-          "Membagi peran kelompok: 3 kelompok penyaji (variasi A, B, dan C) dan 6 kelompok penganalisis (dua untuk setiap variasi). Gilir kelompok penyaji antar-KB.",
-          "Membacakan permintaan kader posyandu rekaan dan lembar spesifikasinya.",
-          "Mengerjakan contoh kalor minimum dan menegaskan bahwa hasilnya batas terbaik; udara yang makin panas menurunkan efisiensi Carnot.",
-          "Meminta penelusur informasi memasukkan suhu udara hasil penelusurannya ({telusur-3-1}) ke baris keempat tabel hitung.",
-          "Menyiapkan bahan setiap variasi dan mendampingi pengujian karena semua variasi memakai api. Kelompok penganalisis menghitung variasi yang sama secara mandiri ({lkpd-3-16})."
+          "Membentuk 6 kelompok (6 murid per kelompok) dan membagikan massa beban: kelompok 1 sampai 6 berturut-turut 100, 200, 300, 400, 500, dan 600 g. Semua kelompok memakai botol kaca ± 200 mL, spuit 60 mL yang berdiri tegak, penangas 65 °C, dan baskom air keran.",
+          "Menjelaskan empat tahap siklus dengan gambar, lalu contoh soal. Tegaskan bahwa usaha yang berguna adalah usaha mengangkat beban ($mg\\Delta h$) dan bahwa suhu harus dalam kelvin.",
+          "Meminta penelusur informasi memasukkan suhu udara hasil penelusurannya ({telusur-3-1}) ke baris kedua tabel hitung.",
+          "Menyiapkan bahan sebelum pelajaran: botol kering, spuit dipasang tegak pada penyangga, sambungan dirapatkan plastisin, dan pendorong spuit diatur pada skala 25 mL saat botol di air keran tanpa beban.",
+          "Memeriksa tabel hitung ({data-3-hitung}) dan ramalan kelompok ({lkpd-3-16}) sebelum pengujian, lalu mendampingi tiga siklus pengujian ({data-3-uji}).",
+          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan botol panas, selang dijauhkan dari api, beban tidak dipasang di atas kepala, dan pembakar tidak ditinggalkan menyala."
         ],
         "pertanyaanPemantik": [
-          "Pada alatmu, apa reservoir panasnya, apa reservoir dinginnya, dan apa zat kerjanya?",
-          "Mengapa putaran berubah ketika beda suhu berubah?",
-          "Mengapa efisiensi alatmu jauh di bawah efisiensi Carnot?"
+          "Pada mesin spuit, apa reservoir panasnya, apa reservoir dinginnya, dan apa zat kerjanya?",
+          "Mengapa botol harus didinginkan lagi sebelum beban berikutnya dapat diangkat?",
+          "Mengapa efisiensi mesin spuit jauh di bawah efisiensi Carnot?"
         ],
         "antisipasi": [
           "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot. Ingatkan bahwa suhu harus dalam kelvin.",
-          "Variasi A: mesin Stirling kaleng tidak mau berputar. Periksa kerapatan diafragma dan beda fase engkol 90°, lalu dorong roda gila sekali di awal.",
-          "Variasi B: kaleng tidak berputar karena lubang terlalu kecil atau tidak miring. Pastikan kedua lubang searah putaran.",
-          "Variasi C: baling-baling tidak berputar karena gesekan poros. Pakai ujung jarum pada lekukan kecil agar gesekannya kecil."
+          "Pendorong tidak naik atau naik tersendat. Gesekan spuit plastik menahan pendorong; ketuk pelan penyangga dan catat selisihnya sebagai sumber galat.",
+          "Pendorong turun terus walaupun suhu tetap. Ada kebocoran; rapatkan sambungan dan ulangi siklus.",
+          "Murid mengira beban yang lebih berat selalu lebih boros. Arahkan ke data kelas: kalor yang diserap hampir sama, sedangkan usahanya bertambah."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
           "subjudul": "Pembagian kelompok",
-          "isi": "Di tahap ini ada dua peran kelompok. **Kelompok penyaji** (tiga kelompok) masing-masing mendapat satu variasi penggerak kipas, lalu merancang, menghitung, merakit, dan menguji prototipenya. **Kelompok penganalisis** (dua kelompok untuk setiap variasi) menghitung sendiri variasi yang dianalisisnya dengan tabel hitung yang sama, lalu menyiapkan pertanyaan untuk kelompok penyaji. Ketiga variasi adalah mesin kalor: semuanya perlu reservoir panas dan reservoir dingin, dan efisiensinya dibatasi efisiensi Carnot."
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Lembar spesifikasi dari kader posyandu (rekaan)",
-          "mobile": "kartu",
-          "kolom": [
-            "Butir",
-            "Nilai"
-          ],
-          "baris": [
-            [
-              "Suhu udara di ruang tunggu pada siang terik",
-              "34 °C (dapat naik sampai 37 °C)"
-            ],
-            [
-              "Lama kegiatan posyandu",
-              "3 jam"
-            ],
-            [
-              "Daya untuk memutar kipas kecil",
-              "5 W"
-            ],
-            [
-              "Sumber panas yang tersedia",
-              "tungku kayu untuk merebus air (air mendidih 100 °C) dan lampu minyak"
-            ],
-            [
-              "Keamanan",
-              "sumber panas harus terlindung dan jauh dari jangkauan anak"
-            ]
-          ],
-          "sumber": "data rekaan untuk keperluan pembelajaran; suhu udara mengacu pada suhu maksimum harian 34–35,6 °C yang dicatat BMKG pada 2–3 Mei 2024"
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: kalor minimum untuk memutar kipas",
-          "soal": "Sebuah penggerak kipas memakai sumber panas 100 °C dan membuang kalor ke udara ruangan 34 °C. Kipas memerlukan daya 5 W selama 3 jam. Berapa kalor paling sedikit yang harus diberikan sumber panas? Bagaimana jika udara ruangan menjadi 37 °C?",
-          "langkah": [
-            "Ubah ke kelvin: $T_H = 373$ K dan $T_C = 307$ K.",
-            "Efisiensi Carnot: $e_C = 1 - \\dfrac{307}{373} \\approx 0{,}177$.",
-            "Laju kalor paling sedikit: $\\dfrac{P}{e_C} = \\dfrac{5}{0{,}177} \\approx 28{,}3$ W. Selama 3 jam: $28{,}3 \\times 10\\,800 \\approx 305$ kJ.",
-            "Untuk udara 37 °C ($T_C = 310$ K): $e_C \\approx 0{,}169$, laju kalor $\\approx 29{,}6$ W, dan selama 3 jam $\\approx 320$ kJ."
-          ],
-          "catatan": "Udara yang makin panas menurunkan efisiensi Carnot, jadi tungku harus memberi kalor lebih banyak. Alat nyata jauh di bawah batas Carnot, sehingga kebutuhan sebenarnya jauh lebih besar daripada hasil ini."
-        },
-        {
-          "tipe": "pilih-variasi",
-          "id": "variasi-3",
-          "judul": "Pilih variasi kelompokmu",
-          "petunjuk": "Kelompok penyaji memilih variasi yang ditugaskan guru. Kelompok penganalisis memilih variasi yang akan dianalisisnya. Kartu tugas, tabel hitung, dan tabel uji di bawah mengikuti pilihan ini.",
-          "pilihan": [
-            {
-              "kode": "A",
-              "nama": "Kipas mesin Stirling kaleng",
-              "ringkas": "Siklus tertutup: dipanaskan di bawah, didinginkan air di atas"
-            },
-            {
-              "kode": "B",
-              "nama": "Turbin uap kaleng",
-              "ringkas": "Uap menyembur dari dua lubang dan memutar kaleng"
-            },
-            {
-              "kode": "C",
-              "nama": "Kincir udara panas",
-              "ringkas": "Udara panas yang naik memutar baling-baling"
-            }
-          ]
+          "isi": "Kelas dibagi menjadi **6 kelompok**. Semua kelompok merakit mesin pengangkat beban spuit yang sama: botol kaca ± 200 mL, spuit 60 mL yang berdiri tegak, penangas **65 °C**, dan baskom **air keran** sebagai pendingin. Yang berbeda hanya **massa beban**: kelompok 1 sampai 6 berturut-turut **100, 200, 300, 400, 500, dan 600 g**. Data keenam kelompok digabung di tahap Pengolahan Data."
         },
         {
           "tipe": "teks",
-          "variasi": "A",
-          "subjudul": "Variasi A: kipas mesin Stirling kaleng",
-          "isi": "Mesin Stirling bekerja dalam **siklus tertutup**: udara yang sama dipanaskan di bagian bawah silinder, lalu didinginkan di bagian atas yang diberi air. Pemanasan dan pendinginan bergantian ini menggerakkan diafragma, engkol, dan roda gila. Kipas kertas dipasang pada poros roda gila. Bagian bawah yang dipanaskan adalah **reservoir panas**, dan air di bagian atas adalah **reservoir dingin**."
+          "subjudul": "Cara kerja mesin pengangkat beban spuit",
+          "isi": "Botol kaca kering berisi udara disambung dengan selang ke ujung spuit yang berdiri tegak. Beban diletakkan di atas pendorong spuit. Udara di botol adalah **zat kerja**, penangas adalah **reservoir panas**, dan air keran adalah **reservoir dingin**. Satu siklus terdiri atas empat tahap pada gambar dan tabel berikut. Setelah empat tahap, udara kembali ke keadaan awalnya, sedangkan beban sudah berpindah ke tempat yang lebih tinggi."
         },
         {
-          "tipe": "rumus",
-          "variasi": "A",
-          "tex": "e = \\frac{W}{Q_H} = 1 - \\frac{Q_C}{Q_H}, \\qquad e_C = 1 - \\frac{T_C}{T_H}",
-          "keterangan": [
-            {
-              "simbol": "T_H",
-              "arti": "suhu bagian bawah silinder yang dipanaskan",
-              "satuan": "K"
-            },
-            {
-              "simbol": "T_C",
-              "arti": "suhu air pendingin di bagian atas",
-              "satuan": "K"
-            }
-          ]
+          "tipe": "gambar",
+          "src": "/media/kb3-siklus-mesin-spuit.svg",
+          "alt": "Empat gambar siklus mesin pengangkat beban spuit: beban dipasang saat botol di air keran; botol dipindah ke penangas dan beban terangkat setinggi delta h; beban diambil dan dipindah ke rak; botol dipindah ke air keran dan pendorong kembali turun.",
+          "rasio": "920/330",
+          "caption": "Siklus empat tahap mesin pengangkat beban spuit.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "tabel",
-          "variasi": "A",
-          "judul": "Bahan prototipe variasi A",
+          "judul": "Empat tahap satu siklus mesin spuit",
           "mobile": "kartu",
           "kolom": [
-            "Bahan",
-            "Jumlah"
+            "Tahap",
+            "Yang terjadi pada udara"
           ],
           "baris": [
             [
-              "Kaleng minuman kosong (bukan kaleng aerosol)",
-              "3"
+              "1. Beban dipasang (di air keran)",
+              "Udara dimampatkan sedikit pada suhu tetap sampai tekanannya p₀ + mg/A."
             ],
             [
-              "Wol baja untuk pemindah udara (displacer), balon untuk diafragma",
-              "secukupnya"
+              "2. Botol dipanaskan",
+              "Udara menyerap kalor dan memuai pada tekanan tetap; beban terangkat setinggi Δh (usaha berguna)."
             ],
             [
-              "Kawat atau klip kertas untuk engkol, kardus untuk roda gila dan kipas",
-              "secukupnya"
+              "3. Beban diambil (di penangas)",
+              "Tekanan turun ke p₀ dan udara memuai sedikit lagi pada suhu tetap."
             ],
             [
-              "Lilin atau pembakar spiritus, air pendingin, termometer",
-              "1 set"
-            ],
-            [
-              "Lem tahan panas, gunting, tang",
-              "1 set"
+              "4. Botol didinginkan",
+              "Udara membuang kalor ke air keran dan menyusut pada tekanan tetap kembali ke keadaan awal."
             ]
           ]
-        },
-        {
-          "tipe": "callout",
-          "variasi": "A",
-          "gaya": "hati-hati",
-          "judul": "Keselamatan variasi A",
-          "isi": "Tepi kaleng yang dipotong tajam: kikir atau lapisi selotip. Bagian bawah kaleng sangat panas selama dan setelah dipanaskan."
-        },
-        {
-          "tipe": "tugas-rancangan",
-          "variasi": "A",
-          "id": "rancangan-3a",
-          "judul": "Variasi A: kipas mesin Stirling kaleng",
-          "masalah": "Rancang, hitung, rakit, dan uji kipas yang digerakkan mesin Stirling kaleng. Ukur putaran per menit saat air pendingin dingin dan saat air pendingin sudah hangat. Lalu gunakan perhitungan yang sama untuk skala penuh di posyandu.",
-          "kriteria": [
-            "Prototipe berputar terus-menerus paling sedikit 2 menit hanya dengan panas",
-            "Putaran per menit diukur pada dua keadaan yang berbeda dan perbedaannya dijelaskan",
-            "Reservoir panas, reservoir dingin, kalor yang diserap, kalor yang dibuang, dan usaha ditunjukkan pada diagram aliran energi",
-            "Efisiensi Carnot dan kalor minimum dari tungku dihitung dengan suhu kelvin untuk skala penuh",
-            "Dijelaskan mengapa efisiensi alat nyata jauh di bawah batas Carnot dan bagaimana udara yang makin panas memengaruhinya"
-          ],
-          "batasan": [
-            "Batas terbaik dihitung dengan efisiensi Carnot di antara suhu sumber panas dan suhu udara atau air pendingin",
-            "Suhu sumber panas dan suhu udara dianggap tetap selama perhitungan",
-            "Sumber panas harus terlindung dan jauh dari jangkauan anak"
-          ],
-          "peranKelompok": [
-            {
-              "peran": "Penelusur informasi",
-              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
-            },
-            {
-              "peran": "Penghitung",
-              "tugas": "Menghitung efisiensi Carnot dan kalor minimum untuk prototipe dan skala penuh"
-            },
-            {
-              "peran": "Perakit dan penguji",
-              "tugas": "Merakit prototipe, mengujinya dengan aman, mengukur suhu dan putaran per menit"
-            },
-            {
-              "peran": "Penyaji",
-              "tugas": "Menyusun sketsa dan diagram aliran energi, lalu menyajikan cara kerja, perhitungan, dan hasil uji"
-            }
-          ],
-          "langkah": [
-            {
-              "id": "r3a-1",
-              "tahap": "menetapkan-masalah",
-              "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah kader posyandu dengan kata-kata kelompokmu. Tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada mesin Stirling, lalu jelaskan dengan rumusan Kelvin-Planck mengapa air pendingin diperlukan."
-            },
-            {
-              "id": "r3a-2",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi A untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor. Masukkan suhu udara hasil penelusuranmu ke baris keempat tabel hitung, lalu cantumkan sumbernya."
-            },
-            {
-              "id": "r3a-3",
-              "tahap": "menguji-prototipe",
-              "format": "teks-panjang",
-              "instruksi": "Rakit dan jalankan prototipe. Ukur suhu bagian bawah silinder dan suhu air pendingin, lalu hitung putaran per menit dari rekaman video. Ulangi setelah air pendingin hangat. Isi Tabel uji prototipe dan jelaskan perbedaan putarannya dengan efisiensi Carnot."
-            }
-          ],
-          "produk": "Sketsa, diagram aliran energi, tabel hitung, prototipe yang sudah diuji, dan hasil uji",
-          "rubrik": "rubrik-3",
-          "indikatorVariabel": [
-            "BK2",
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tabel-isian",
-          "variasi": "A",
-          "id": "data-3a-hitung",
-          "judul": "Tabel hitung variasi A",
-          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Baris keempat memakai suhu udara yang kamu temukan di tahap Penyelidikan. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
-          "kolom": [
-            {
-              "kunci": "ket",
-              "label": "Keterangan",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tH",
-              "label": "Suhu sumber panas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tC",
-              "label": "Suhu reservoir dingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "P",
-              "label": "Daya untuk memutar kipas",
-              "satuan": "W",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "jam",
-              "label": "Lama kipas berputar",
-              "satuan": "jam",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "eC",
-              "label": "Efisiensi Carnot",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "(1-(tC+273)/(tH+273))*100"
-            },
-            {
-              "kunci": "Qd",
-              "label": "Laju kalor minimum dari sumber panas",
-              "satuan": "W",
-              "tipe": "hitung",
-              "hitung": "P/(eC/100)"
-            },
-            {
-              "kunci": "Qt",
-              "label": "Kalor minimum selama kipas berputar",
-              "satuan": "kJ",
-              "tipe": "hitung",
-              "hitung": "Qd*jam*3600/1000"
-            }
-          ],
-          "jumlahBaris": 4,
-          "barisAwal": [
-            [
-              "Prototipe (suhu terukur)"
-            ],
-            [
-              "Skala penuh, udara 34 °C"
-            ],
-            [
-              "Skala penuh, udara 37 °C"
-            ],
-            [
-              "Skala penuh, suhu udara di daerahmu"
-            ]
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tabel-isian",
-          "variasi": "A",
-          "id": "data-3a-uji",
-          "judul": "Tabel uji prototipe",
-          "instruksi": "Catat hasil setiap uji. Prototipe dianggap bekerja jika berputar terus-menerus paling sedikit 2 menit hanya dengan panas. Uji pertama dengan air pendingin dingin, uji kedua setelah air pendingin hangat.",
-          "kolom": [
-            {
-              "kunci": "uji",
-              "label": "Keadaan uji",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tH",
-              "label": "Suhu sumber panas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tC",
-              "label": "Suhu reservoir dingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "lama",
-              "label": "Lama berputar",
-              "satuan": "s",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "rpm",
-              "label": "Putaran per menit",
-              "satuan": "",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "ok",
-              "label": "Berputar ≥ 2 menit? (ya/tidak)",
-              "satuan": "",
-              "tipe": "teks"
-            }
-          ],
-          "jumlahBaris": 2,
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "variasi": "B",
-          "subjudul": "Variasi B: turbin uap kaleng",
-          "isi": "Kaleng minuman yang belum dibuka diberi dua lubang kecil miring di sisi yang berlawanan, dikosongkan lewat lubang itu, dibilas, lalu diisi sedikit air (± 10–20 mL). Kaleng digantung dengan benang di atas nyala pembakar. Air mendidih menjadi uap; uap menyembur keluar dari kedua lubang dan mendorong kaleng berputar, seperti kincir dorong. Kipas kertas dipasang pada benang penggantung. Ini **mesin kalor terbuka**: zat kerjanya (uap) dibuang ke udara, dan udara itulah **reservoir dinginnya**."
         },
         {
           "tipe": "rumus",
-          "variasi": "B",
-          "tex": "e_C = 1 - \\frac{T_C}{T_H}, \\qquad Q_{\\text{uap}} = m\\,L, \\qquad L \\approx 2{,}26 \\times 10^6\\ \\text{J/kg}",
+          "tex": "\\begin{gathered} p = p_0 + \\frac{mg}{A}, \\qquad \\Delta V = V_1\\left(\\frac{T_H}{T_C} - 1\\right), \\qquad \\Delta h = \\frac{\\Delta V}{A} \\\\ W = mg\\,\\Delta h, \\qquad Q_H \\approx \\tfrac{7}{2}\\,p\\,\\Delta V, \\qquad e = \\frac{W}{Q_H} \\end{gathered}",
           "keterangan": [
-            {
-              "simbol": "T_H",
-              "arti": "suhu uap air mendidih (± 100 °C)",
-              "satuan": "K"
-            },
-            {
-              "simbol": "T_C",
-              "arti": "suhu udara sekitar",
-              "satuan": "K"
-            },
             {
               "simbol": "m",
-              "arti": "massa air yang menguap",
+              "arti": "massa beban",
               "satuan": "kg"
             },
             {
-              "simbol": "L",
-              "arti": "kalor uap air",
-              "satuan": "J/kg"
+              "simbol": "A",
+              "arti": "luas penampang pendorong spuit",
+              "satuan": "m²"
+            },
+            {
+              "simbol": "V_1",
+              "arti": "volume udara setelah beban dipasang, pada suhu air keran",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "T_H, T_C",
+              "arti": "suhu penangas dan suhu air keran",
+              "satuan": "K"
+            },
+            {
+              "simbol": "\\Delta h",
+              "arti": "tinggi angkat beban",
+              "satuan": "m"
+            },
+            {
+              "simbol": "W",
+              "arti": "usaha mengangkat beban dalam satu siklus",
+              "satuan": "J"
+            },
+            {
+              "simbol": "Q_H",
+              "arti": "kalor yang diserap dari penangas pada tahap 2",
+              "satuan": "J"
             }
           ]
         },
         {
+          "tipe": "contoh",
+          "judul": "Contoh soal: satu siklus mesin spuit (data ilustratif)",
+          "soal": "Udara di dalam botol, selang, dan spuit mula-mula 230 mL pada suhu air keran 28 °C dan tekanan 101 kPa. Luas penampang pendorong spuit 5,7 cm². Beban 300 g dipasang, lalu botol dipindah ke penangas 65 °C. Hitung tinggi angkat beban, usaha mengangkat beban, kalor yang diserap, efisiensi, dan efisiensi Carnot.",
+          "langkah": [
+            "Tekanan tambahan dari beban: $\\Delta p = \\dfrac{mg}{A} = \\dfrac{(0{,}3)(9{,}8)}{5{,}7 \\times 10^{-4}} \\approx 5{,}16$ kPa, jadi $p = 106{,}16$ kPa.",
+            "Saat beban dipasang (suhu tetap), volume udara menjadi $V_1 = 230 \\times \\dfrac{101}{106{,}16} \\approx 218{,}8$ mL.",
+            "Dipanaskan pada tekanan tetap: $\\Delta V = V_1\\left(\\dfrac{338}{301} - 1\\right) \\approx 26{,}9$ mL, sehingga $\\Delta h = \\dfrac{26{,}9}{5{,}7} \\approx 4{,}72$ cm.",
+            "Usaha mengangkat beban: $W = mg\\Delta h = (0{,}3)(9{,}8)(0{,}0472) \\approx 0{,}139$ J.",
+            "Kalor yang diserap saat memuai pada tekanan tetap: $Q_H \\approx \\tfrac{7}{2}p\\,\\Delta V = \\tfrac{7}{2}(106{,}16)(0{,}0269) \\approx 10{,}0$ J.",
+            "Efisiensi: $e = \\dfrac{0{,}139}{10{,}0} \\approx 1{,}4\\%$. Efisiensi Carnot: $e_C = 1 - \\dfrac{301}{338} \\approx 10{,}9\\%$."
+          ],
+          "catatan": "Kalor untuk tahap 3 (udara terus memuai setelah beban diambil) diabaikan, dan gesekan spuit tidak dihitung, jadi efisiensi nyata lebih kecil lagi. Hitung juga untuk massa bebanmu: kalor yang diserap hampir sama untuk semua beban, tetapi usahanya berbeda."
+        },
+        {
           "tipe": "tabel",
-          "variasi": "B",
-          "judul": "Bahan prototipe variasi B",
+          "judul": "Bahan dan alat setiap kelompok",
           "mobile": "kartu",
           "kolom": [
-            "Bahan",
-            "Jumlah"
+            "Bahan atau alat",
+            "Jumlah",
+            "Kegunaan"
           ],
           "baris": [
             [
-              "Kaleng minuman yang belum dibuka, cincin pembukanya masih ada",
-              "1"
+              "Pembakar spiritus dan spiritus",
+              "1",
+              "memanaskan air penangas"
             ],
             [
-              "Paku payung untuk membuat dua lubang miring",
-              "1"
+              "Kaki tiga dan kasa kawat",
+              "1",
+              "dudukan wadah penangas"
             ],
             [
-              "Benang, kili-kili pancing, dan statif",
-              "1 set"
+              "Gelas kimia besar atau panci bekas",
+              "1",
+              "penangas air"
             ],
             [
-              "Pembakar spiritus (lilin mungkin kurang panas)",
-              "1–2"
+              "Baskom berisi air keran",
+              "1",
+              "reservoir dingin"
             ],
             [
-              "Neraca, stopwatch, termometer, penjepit",
-              "1 set"
+              "Termometer",
+              "2",
+              "mengukur suhu penangas dan air keran"
+            ],
+            [
+              "Botol kaca kering ± 200 mL dengan sumbat atau tutup berlubang",
+              "1",
+              "wadah udara (zat kerja)"
+            ],
+            [
+              "Spuit plastik 60 mL dan penyangga tegak (kayu atau kardus tebal)",
+              "1",
+              "silinder dan pendorong"
+            ],
+            [
+              "Selang akuarium ± 50 cm dan plastisin",
+              "secukupnya",
+              "penghubung dan perapat sambungan"
+            ],
+            [
+              "Beban (koin, mur, atau anak timbangan) sesuai massa kelompok, wadah kecil di atas pendorong",
+              "1 set",
+              "beban yang diangkat"
+            ],
+            [
+              "Mistar",
+              "1",
+              "mengukur panjang skala spuit (untuk luas penampang) dan tinggi angkat"
+            ],
+            [
+              "Gelas ukur",
+              "1",
+              "mengukur volume botol"
+            ],
+            [
+              "Penjepit, sarung tangan, kacamata pelindung",
+              "1 set",
+              "keselamatan"
             ]
-          ]
-        },
-        {
-          "tipe": "callout",
-          "variasi": "B",
-          "gaya": "hati-hati",
-          "judul": "Keselamatan variasi B",
-          "isi": "Uap dan kaleng sangat panas. Pastikan kedua lubang tidak tersumbat sebelum dipanaskan, jangan biarkan air habis, jangan mengarahkan semburan uap ke orang, dan pegang kaleng dengan penjepit."
+          ],
+          "sumber": "rancangan penulis"
         },
         {
           "tipe": "tugas-rancangan",
-          "variasi": "B",
-          "id": "rancangan-3b",
-          "judul": "Variasi B: turbin uap kaleng",
-          "masalah": "Rancang, hitung, rakit, dan uji kipas yang digerakkan turbin uap kaleng. Ukur putaran per menit dan massa air yang menguap. Lalu gunakan perhitungan yang sama untuk skala penuh di posyandu.",
+          "id": "rancangan-3",
+          "judul": "Mesin pengangkat beban spuit",
+          "masalah": "Rakit mesin pengangkat beban spuit dengan massa beban pilihan gurumu. Jalankan tiga siklus, ukur tinggi angkat beban, lalu hitung usaha, kalor yang diserap, efisiensi, dan efisiensi Carnot. Bandingkan hasilmu dengan data kelompok lain untuk menemukan pengaruh massa beban.",
           "kriteria": [
-            "Prototipe berputar terus-menerus paling sedikit 2 menit hanya dengan panas",
-            "Putaran per menit diukur pada dua keadaan yang berbeda dan perbedaannya dijelaskan",
-            "Reservoir panas, reservoir dingin, kalor yang diserap, kalor yang dibuang, dan usaha ditunjukkan pada diagram aliran energi",
-            "Efisiensi Carnot dan kalor minimum dari tungku dihitung dengan suhu kelvin untuk skala penuh",
-            "Dijelaskan mengapa efisiensi alat nyata jauh di bawah batas Carnot dan bagaimana udara yang makin panas memengaruhinya"
+            "Tinggi angkat, usaha, kalor, efisiensi, dan efisiensi Carnot dihitung dengan suhu kelvin dan tekanan mutlak sebelum pengujian",
+            "Suhu penangas dijaga dalam rentang ± 2 °C dari 65 °C dan botol didinginkan sampai kembali ke suhu air keran",
+            "Tinggi angkat beban diukur pada setiap siklus",
+            "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C ditunjukkan pada diagram aliran energi",
+            "Selisih hasil uji dan hitungan serta selisih efisiensi dengan batas Carnot dijelaskan"
           ],
           "batasan": [
-            "Batas terbaik dihitung dengan efisiensi Carnot di antara suhu sumber panas dan suhu udara atau air pendingin",
-            "Suhu sumber panas dan suhu udara dianggap tetap selama perhitungan",
-            "Sumber panas harus terlindung dan jauh dari jangkauan anak"
+            "Udara di dalam botol berperilaku sebagai gas ideal diatomik",
+            "Tekanan udara luar 101 kPa; suhu air keran dan penangas dianggap tetap selama satu tahap",
+            "Gesekan spuit dan kalor pada tahap 3 diabaikan pada perhitungan dasar",
+            "Pendorong spuit tidak boleh melewati skala 60 mL"
           ],
           "peranKelompok": [
             {
-              "peran": "Penelusur informasi",
-              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
+              "peran": "Penjaga suhu",
+              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca kedua termometer, dan memindahkan botol"
             },
             {
-              "peran": "Penghitung",
-              "tugas": "Menghitung efisiensi Carnot dan kalor minimum untuk prototipe dan skala penuh"
+              "peran": "Perakit",
+              "tugas": "Merakit botol, selang, dan spuit tegak dengan sambungan yang kedap, lalu memasang dan mengambil beban"
             },
             {
-              "peran": "Perakit dan penguji",
-              "tugas": "Merakit prototipe, mengujinya dengan aman, mengukur suhu dan putaran per menit"
+              "peran": "Penghitung dan pencatat",
+              "tugas": "Mengisi tabel hitung, membaca skala spuit pada setiap tahap, dan mengisi tabel uji"
             },
             {
-              "peran": "Penyaji",
-              "tugas": "Menyusun sketsa dan diagram aliran energi, lalu menyajikan cara kerja, perhitungan, dan hasil uji"
+              "peran": "Penelusur dan penyaji",
+              "tugas": "Memilih informasi dari hasil penelusuran, menyusun sketsa dan diagram aliran energi, dan menyajikan hasil kelompok"
             }
           ],
           "langkah": [
             {
-              "id": "r3b-1",
+              "id": "r3-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah kader posyandu dengan kata-kata kelompokmu. Tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada turbin uap, lalu jelaskan ke mana sebagian besar kalor dari nyala api pergi."
+              "instruksi": "Tuliskan masalah dengan kata-kata kelompokmu. Tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada mesin spuit, lalu jelaskan dengan rumusan Kelvin-Planck mengapa botol harus didinginkan sebelum beban berikutnya dapat diangkat."
             },
             {
-              "id": "r3b-2",
+              "id": "r3-2",
               "tahap": "merancang",
               "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi B untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor. Masukkan suhu udara hasil penelusuranmu ke baris keempat tabel hitung, lalu cantumkan sumbernya."
+              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (Q_H, W, dan Q_C). Ukur luas penampang spuit: bagi 60 mL dengan panjang skala 0–60 mL yang kamu ukur dengan mistar. Ukur volume botol dengan gelas ukur, lalu isi Tabel hitung. Baris pertama memakai suhu air keran yang kamu ukur; baris kedua memakai suhu udara maksimum di daerahmu hasil penelusuran. Cantumkan sumbernya."
             },
             {
-              "id": "r3b-3",
+              "id": "r3-3",
               "tahap": "menguji-prototipe",
               "format": "teks-panjang",
-              "instruksi": "Timbang kaleng berisi air, lalu panaskan dan ukur putaran per menit. Timbang lagi setelah pengujian untuk mengetahui massa air yang menguap. Ulangi dengan dua nyala api. Isi Tabel uji prototipe, lalu bandingkan laju kalor yang terbawa uap dengan daya gerak kaleng."
+              "instruksi": "Atur pendorong pada skala 25 mL saat botol di air keran tanpa beban. Jalankan empat tahap siklus: pasang beban dan catat skala, pindahkan botol ke penangas sampai pendorong berhenti naik dan catat skala, ambil beban, lalu kembalikan botol ke air keran. Ulangi sampai tiga siklus dan isi Tabel uji. Apakah tinggi angkat sesuai hitungan? Jika berbeda, jelaskan penyebabnya."
             }
           ],
-          "produk": "Sketsa, diagram aliran energi, tabel hitung, prototipe yang sudah diuji, dan hasil uji",
+          "produk": "Sketsa berlabel, diagram aliran energi, tabel hitung, mesin yang sudah diuji, dan hasil uji",
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",
@@ -1265,10 +1081,9 @@
         },
         {
           "tipe": "tabel-isian",
-          "variasi": "B",
-          "id": "data-3b-hitung",
-          "judul": "Tabel hitung variasi B",
-          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Baris keempat memakai suhu udara yang kamu temukan di tahap Penyelidikan. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
+          "id": "data-3-hitung",
+          "judul": "Tabel hitung",
+          "instruksi": "Isi massa beban, luas penampang spuit, volume udara mula-mula (volume botol + 25 mL di spuit + ± 5 mL di selang), serta suhu air keran dan penangas. Kolom lain dihitung otomatis (tekanan udara luar 101 kPa). Baris kedua memakai suhu udara maksimum di daerahmu sebagai suhu air keran.",
           "kolom": [
             {
               "kunci": "ket",
@@ -1277,28 +1092,76 @@
               "tipe": "teks"
             },
             {
-              "kunci": "tH",
-              "label": "Suhu sumber panas",
-              "satuan": "°C",
+              "kunci": "m",
+              "label": "Massa beban",
+              "satuan": "g",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "A",
+              "label": "Luas penampang spuit",
+              "satuan": "cm²",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "V0",
+              "label": "Volume udara mula-mula",
+              "satuan": "mL",
               "tipe": "angka"
             },
             {
               "kunci": "tC",
-              "label": "Suhu reservoir dingin",
+              "label": "Suhu air keran",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "P",
-              "label": "Daya untuk memutar kipas",
-              "satuan": "W",
+              "kunci": "tH",
+              "label": "Suhu penangas",
+              "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "jam",
-              "label": "Lama kipas berputar",
-              "satuan": "jam",
-              "tipe": "angka"
+              "kunci": "p",
+              "label": "Tekanan udara saat beban terpasang",
+              "satuan": "kPa",
+              "tipe": "hitung",
+              "hitung": "101+0.098*m/A"
+            },
+            {
+              "kunci": "dV",
+              "label": "Pemuaian udara ΔV",
+              "satuan": "mL",
+              "tipe": "hitung",
+              "hitung": "V0*101/p*((tH+273)/(tC+273)-1)"
+            },
+            {
+              "kunci": "dh",
+              "label": "Tinggi angkat Δh",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dV/A"
+            },
+            {
+              "kunci": "W",
+              "label": "Usaha mengangkat beban",
+              "satuan": "mJ",
+              "tipe": "hitung",
+              "hitung": "m*9.8*dh/100"
+            },
+            {
+              "kunci": "Q",
+              "label": "Kalor yang diserap",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "3.5*p*dV/1000"
+            },
+            {
+              "kunci": "e",
+              "label": "Efisiensi",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "W/Q/10"
             },
             {
               "kunci": "eC",
@@ -1306,35 +1169,15 @@
               "satuan": "%",
               "tipe": "hitung",
               "hitung": "(1-(tC+273)/(tH+273))*100"
-            },
-            {
-              "kunci": "Qd",
-              "label": "Laju kalor minimum dari sumber panas",
-              "satuan": "W",
-              "tipe": "hitung",
-              "hitung": "P/(eC/100)"
-            },
-            {
-              "kunci": "Qt",
-              "label": "Kalor minimum selama kipas berputar",
-              "satuan": "kJ",
-              "tipe": "hitung",
-              "hitung": "Qd*jam*3600/1000"
             }
           ],
-          "jumlahBaris": 4,
+          "jumlahBaris": 2,
           "barisAwal": [
             [
-              "Prototipe (suhu terukur)"
+              "Suhu air keran terukur"
             ],
             [
-              "Skala penuh, udara 34 °C"
-            ],
-            [
-              "Skala penuh, udara 37 °C"
-            ],
-            [
-              "Skala penuh, suhu udara di daerahmu"
+              "Suhu udara maksimum di daerahmu"
             ]
           ],
           "indikatorVariabel": [
@@ -1342,317 +1185,79 @@
           ]
         },
         {
-          "tipe": "tabel-isian",
-          "variasi": "B",
-          "id": "data-3b-uji",
-          "judul": "Tabel uji prototipe",
-          "instruksi": "Catat hasil setiap uji. Prototipe dianggap bekerja jika berputar terus-menerus paling sedikit 2 menit hanya dengan panas. Uji pertama dengan satu nyala api, uji kedua dengan dua nyala api.",
-          "kolom": [
-            {
-              "kunci": "uji",
-              "label": "Keadaan uji",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tH",
-              "label": "Suhu sumber panas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tC",
-              "label": "Suhu reservoir dingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "lama",
-              "label": "Lama berputar",
-              "satuan": "s",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "rpm",
-              "label": "Putaran per menit",
-              "satuan": "",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "m1",
-              "label": "Massa kaleng dan air sebelum",
-              "satuan": "g",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "m2",
-              "label": "Massa kaleng dan air sesudah",
-              "satuan": "g",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "Qu",
-              "label": "Laju kalor yang terbawa uap",
-              "satuan": "W",
-              "tipe": "hitung",
-              "hitung": "(m1-m2)*2260/lama"
-            },
-            {
-              "kunci": "ok",
-              "label": "Berputar ≥ 2 menit? (ya/tidak)",
-              "satuan": "",
-              "tipe": "teks"
-            }
-          ],
-          "jumlahBaris": 2,
+          "tipe": "isian",
+          "id": "lkpd-3-16",
+          "format": "teks-panjang",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Jika beban lebih berat, apakah tinggi angkat bertambah, berkurang, atau tetap? (2) Bagaimana dengan usaha dan efisiensinya? Berikan alasan untuk setiap ramalan.",
+          "petunjuk": "Pikirkan tekanan udara saat beban terpasang dan kalor yang diserap. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
+          "baris": 5,
           "indikatorVariabel": [
-            "BK2"
+            "BK3"
           ]
         },
         {
-          "tipe": "teks",
-          "variasi": "C",
-          "subjudul": "Variasi C: kincir udara panas",
-          "isi": "Baling-baling ringan dari lembar aluminium kaleng atau karton tipis dipasang pada poros jarum di atas nyala api. Udara di dekat nyala memanas, memuai, lalu naik karena massa jenisnya lebih kecil. Aliran udara panas ke atas mendorong bilah yang miring sehingga baling-baling berputar. Kipas kertas dipasang pada poros yang sama. Udara adalah **zat kerjanya**, nyala api adalah **reservoir panasnya**, dan udara ruangan adalah **reservoir dinginnya**."
-        },
-        {
-          "tipe": "rumus",
-          "variasi": "C",
-          "tex": "e_C = 1 - \\frac{T_C}{T_H}, \\qquad \\Delta S_{\\text{total}} = -\\frac{Q}{T_H} + \\frac{Q}{T_C} > 0",
-          "keterangan": [
+          "tipe": "tabel-isian",
+          "id": "data-3-uji",
+          "judul": "Tabel uji",
+          "instruksi": "Baca skala spuit setelah beban dipasang (tahap 1) dan setelah pendorong berhenti naik di penangas (tahap 2). Tinggi angkat dihitung dari selisih skala dibagi luas penampang. Tinggi angkat menurut hitungan diambil dari baris pertama Tabel hitung.",
+          "kolom": [
             {
-              "simbol": "T_H",
-              "arti": "suhu udara panas tepat di bawah baling-baling",
-              "satuan": "K"
+              "kunci": "sik",
+              "label": "Siklus",
+              "satuan": "",
+              "tipe": "teks"
             },
             {
-              "simbol": "T_C",
-              "arti": "suhu udara ruangan",
-              "satuan": "K"
+              "kunci": "A",
+              "label": "Luas penampang spuit",
+              "satuan": "cm²",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "s1",
+              "label": "Skala setelah beban dipasang",
+              "satuan": "mL",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "s2",
+              "label": "Skala setelah dipanaskan",
+              "satuan": "mL",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dh",
+              "label": "Tinggi angkat terukur",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "(s2-s1)/A"
+            },
+            {
+              "kunci": "dhh",
+              "label": "Tinggi angkat menurut hitungan",
+              "satuan": "cm",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "s",
+              "label": "Selisih",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "(dh-dhh)/dhh*100"
             }
-          ]
-        },
-        {
-          "tipe": "tabel",
-          "variasi": "C",
-          "judul": "Bahan prototipe variasi C",
-          "mobile": "kartu",
-          "kolom": [
-            "Bahan",
-            "Jumlah"
           ],
-          "baris": [
+          "jumlahBaris": 3,
+          "barisAwal": [
             [
-              "Lembar aluminium dari kaleng bekas atau karton tipis",
               "1"
             ],
             [
-              "Jarum dan tutup pulpen (bantalan poros), kawat penyangga",
-              "1 set"
+              "2"
             ],
             [
-              "Lilin",
-              "1–3"
-            ],
-            [
-              "Termometer, stopwatch, alas tahan panas",
-              "1 set"
-            ]
-          ]
-        },
-        {
-          "tipe": "callout",
-          "variasi": "C",
-          "gaya": "hati-hati",
-          "judul": "Keselamatan variasi C",
-          "isi": "Jaga jarak baling-baling dari nyala api agar tidak terbakar, dan pakai alas tahan panas. Jangan memakai kertas tipis tepat di atas api."
-        },
-        {
-          "tipe": "tugas-rancangan",
-          "variasi": "C",
-          "id": "rancangan-3c",
-          "judul": "Variasi C: kincir udara panas",
-          "masalah": "Rancang, hitung, rakit, dan uji kipas yang digerakkan kincir udara panas. Ukur putaran per menit dengan satu lilin lalu dua lilin. Lalu gunakan perhitungan yang sama untuk skala penuh di posyandu.",
-          "kriteria": [
-            "Prototipe berputar terus-menerus paling sedikit 2 menit hanya dengan panas",
-            "Putaran per menit diukur pada dua keadaan yang berbeda dan perbedaannya dijelaskan",
-            "Reservoir panas, reservoir dingin, kalor yang diserap, kalor yang dibuang, dan usaha ditunjukkan pada diagram aliran energi",
-            "Efisiensi Carnot dan kalor minimum dari tungku dihitung dengan suhu kelvin untuk skala penuh",
-            "Dijelaskan mengapa efisiensi alat nyata jauh di bawah batas Carnot dan bagaimana udara yang makin panas memengaruhinya"
-          ],
-          "batasan": [
-            "Batas terbaik dihitung dengan efisiensi Carnot di antara suhu sumber panas dan suhu udara atau air pendingin",
-            "Suhu sumber panas dan suhu udara dianggap tetap selama perhitungan",
-            "Sumber panas harus terlindung dan jauh dari jangkauan anak"
-          ],
-          "peranKelompok": [
-            {
-              "peran": "Penelusur informasi",
-              "tugas": "Memilih informasi dari hasil penelusuran kelompok yang dipakai dalam rancangan dan mencatat sumbernya"
-            },
-            {
-              "peran": "Penghitung",
-              "tugas": "Menghitung efisiensi Carnot dan kalor minimum untuk prototipe dan skala penuh"
-            },
-            {
-              "peran": "Perakit dan penguji",
-              "tugas": "Merakit prototipe, mengujinya dengan aman, mengukur suhu dan putaran per menit"
-            },
-            {
-              "peran": "Penyaji",
-              "tugas": "Menyusun sketsa dan diagram aliran energi, lalu menyajikan cara kerja, perhitungan, dan hasil uji"
-            }
-          ],
-          "langkah": [
-            {
-              "id": "r3c-1",
-              "tahap": "menetapkan-masalah",
-              "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah kader posyandu dengan kata-kata kelompokmu. Tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada kincir udara panas, lalu jelaskan dengan entropi mengapa aliran kalor dari nyala ke udara ruangan terjadi dengan sendirinya."
-            },
-            {
-              "id": "r3c-2",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (kalor yang diserap, usaha, dan kalor yang dibuang). Isi Tabel hitung variasi C untuk prototipe dan skala penuh. Tuliskan juga dua cara lain mengurangi panas di ruang tunggu posyandu tanpa listrik (misalnya peneduh atau ventilasi silang), beserta alasannya dengan konsep aliran kalor. Masukkan suhu udara hasil penelusuranmu ke baris keempat tabel hitung, lalu cantumkan sumbernya."
-            },
-            {
-              "id": "r3c-3",
-              "tahap": "menguji-prototipe",
-              "format": "teks-panjang",
-              "instruksi": "Rakit prototipe, ukur suhu udara tepat di bawah baling-baling dan suhu udara ruangan, lalu ukur putaran per menit dengan satu lilin dan dengan dua lilin. Isi Tabel uji prototipe dan jelaskan perbedaan putarannya."
-            }
-          ],
-          "produk": "Sketsa, diagram aliran energi, tabel hitung, prototipe yang sudah diuji, dan hasil uji",
-          "rubrik": "rubrik-3",
-          "indikatorVariabel": [
-            "BK2",
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tabel-isian",
-          "variasi": "C",
-          "id": "data-3c-hitung",
-          "judul": "Tabel hitung variasi C",
-          "instruksi": "Baris pertama untuk prototipe dengan suhu yang kamu ukur. Baris kedua dan ketiga untuk skala penuh di posyandu: daya 5 W selama 3 jam, dengan suhu udara 34 °C lalu 37 °C. Baris keempat memakai suhu udara yang kamu temukan di tahap Penyelidikan. Kolom hitung memberi batas terbaik (Carnot); alat nyata memerlukan kalor jauh lebih banyak.",
-          "kolom": [
-            {
-              "kunci": "ket",
-              "label": "Keterangan",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tH",
-              "label": "Suhu sumber panas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tC",
-              "label": "Suhu reservoir dingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "P",
-              "label": "Daya untuk memutar kipas",
-              "satuan": "W",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "jam",
-              "label": "Lama kipas berputar",
-              "satuan": "jam",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "eC",
-              "label": "Efisiensi Carnot",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "(1-(tC+273)/(tH+273))*100"
-            },
-            {
-              "kunci": "Qd",
-              "label": "Laju kalor minimum dari sumber panas",
-              "satuan": "W",
-              "tipe": "hitung",
-              "hitung": "P/(eC/100)"
-            },
-            {
-              "kunci": "Qt",
-              "label": "Kalor minimum selama kipas berputar",
-              "satuan": "kJ",
-              "tipe": "hitung",
-              "hitung": "Qd*jam*3600/1000"
-            }
-          ],
-          "jumlahBaris": 4,
-          "barisAwal": [
-            [
-              "Prototipe (suhu terukur)"
-            ],
-            [
-              "Skala penuh, udara 34 °C"
-            ],
-            [
-              "Skala penuh, udara 37 °C"
-            ],
-            [
-              "Skala penuh, suhu udara di daerahmu"
+              "3"
             ]
           ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tabel-isian",
-          "variasi": "C",
-          "id": "data-3c-uji",
-          "judul": "Tabel uji prototipe",
-          "instruksi": "Catat hasil setiap uji. Prototipe dianggap bekerja jika berputar terus-menerus paling sedikit 2 menit hanya dengan panas. Uji pertama dengan satu lilin, uji kedua dengan dua lilin.",
-          "kolom": [
-            {
-              "kunci": "uji",
-              "label": "Keadaan uji",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "tH",
-              "label": "Suhu sumber panas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tC",
-              "label": "Suhu reservoir dingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "lama",
-              "label": "Lama berputar",
-              "satuan": "s",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "rpm",
-              "label": "Putaran per menit",
-              "satuan": "",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "ok",
-              "label": "Berputar ≥ 2 menit? (ya/tidak)",
-              "satuan": "",
-              "tipe": "teks"
-            }
-          ],
-          "jumlahBaris": 2,
           "indikatorVariabel": [
             "BK2"
           ]
@@ -1661,8 +1266,8 @@
           "tipe": "rubrik",
           "jenisPenilaian": "autentik",
           "id": "rubrik-3",
-          "judul": "Rubrik rancangan dan prototipe penggerak kipas bertenaga panas",
-          "untuk": "rancangan-3a",
+          "judul": "Rubrik pengujian dan penjelasan mesin pengangkat beban spuit",
+          "untuk": "rancangan-3",
           "skala": [
             4,
             3,
@@ -1671,15 +1276,15 @@
           ],
           "kriteria": [
             {
-              "aspek": "Rancangan bekerja",
+              "aspek": "Pengukuran dan data sebagai bukti",
               "indikatorVariabel": [
                 "BK2"
               ],
               "deskriptor": {
-                "4": "Prototipe berputar terus-menerus paling sedikit 2 menit hanya dengan panas, dan putaran per menit diukur pada dua keadaan",
-                "3": "Prototipe berputar paling sedikit 2 menit, tetapi putaran hanya diukur pada satu keadaan",
-                "2": "Prototipe berputar, tetapi kurang dari 2 menit atau perlu didorong",
-                "1": "Prototipe tidak berputar"
+                "4": "Suhu penangas dijaga dalam ± 2 °C, tiga siklus diukur lengkap, dan data dipakai untuk membandingkan dengan hitungan",
+                "3": "Pengukuran tiga siklus benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
+                "2": "Hanya satu atau dua siklus yang diukur, atau skala dibaca sebelum pendorong berhenti",
+                "1": "Data tidak dicatat atau tidak dapat dipakai"
               }
             },
             {
@@ -1688,8 +1293,8 @@
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C ditunjukkan dengan benar; Kelvin-Planck dan efisiensi Carnot dipakai dengan suhu kelvin; perbedaan putaran dan pengaruh udara yang makin panas dijelaskan",
-                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau perbedaan putaran belum dijelaskan",
+                "4": "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C ditunjukkan dengan benar; Kelvin-Planck dan efisiensi Carnot dipakai dengan suhu kelvin; selisih efisiensi dengan batas Carnot dan pengaruh massa beban dijelaskan",
+                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih dengan batas Carnot belum dijelaskan",
                 "2": "Reservoir atau aliran energi keliru, atau efisiensi Carnot dihitung dengan suhu Celsius",
                 "1": "Konsep dan perhitungan keliru"
               }
@@ -1701,23 +1306,12 @@
                 "LI4"
               ],
               "deskriptor": {
-                "4": "Memadukan hasil uji, persamaan dari buku, suhu udara hasil penelusuran, dan spesifikasi posyandu secara tepat serta mencantumkan sumbernya lengkap",
+                "4": "Memadukan hasil uji, persamaan dari buku, suhu udara hasil penelusuran, dan data energi kendaraan bensin secara tepat serta mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"
               }
             }
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-16",
-          "format": "teks-panjang",
-          "pertanyaan": "Khusus kelompok penganalisis: tuliskan hasil hitunganmu untuk variasi yang kamu analisis (efisiensi Carnot dan kalor minimum untuk udara 34 °C dan 37 °C), lalu siapkan dua pertanyaan untuk kelompok penyaji tentang reservoir, aliran energi, dan Hukum Kedua pada alatnya.",
-          "petunjuk": "Kelompok penyaji tidak perlu mengisi bagian ini.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK3"
           ]
         }
       ]
@@ -1740,16 +1334,18 @@
           "LI3"
         ]
       },
-      "peranGuru": "Membimbing murid menghitung batas Carnot, menemukan pola koefisien performansi, dan mengaitkan arah proses dengan entropi serta neraca energi Bumi.",
+      "peranGuru": "Membimbing murid mengolah data kelas, menghitung batas Carnot, menemukan pola koefisien performansi, dan mengaitkan arah proses dengan entropi serta neraca energi Bumi.",
       "panduanGuru": {
         "kegiatan": [
+          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-3-kelas}), lalu membahas kedua grafik dan pola pengaruh massa beban ({lkpd-3-24}).",
           "Mengerjakan contoh mesin kalor dan contoh batas teoretis AC sebagai model.",
           "Meminta murid menghitung K_C untuk suhu luar 40 °C dan mencatat nilai K_C yang diperoleh ({lkpd-3-9}), lalu merumuskan pola umumnya ({lkpd-3-20}).",
           "Meminta murid mengamati simulasi efek rumah kaca dan menganalisis neraca energi Bumi ({lkpd-3-10}), lalu mengaitkan pemanasan global dengan kinerja mesin pendingin.",
           "Mengerjakan contoh entropi aliran kalor, lalu meminta murid mengisi tabel entropi dan mengumpulkan hasilnya ({lkpd-3-12}), lalu merumuskan pola umumnya ({lkpd-3-21}).",
-          "Meminta kelompok penyaji menyajikan rancangan ({r3a-4}, {r3b-4}, {r3c-4})."
+          "Meminta setiap kelompok menyajikan hasilnya ({r3-4})."
         ],
         "pertanyaanPemantik": [
+          "Mengapa mesin spuit lebih efisien ketika bebannya lebih berat, padahal tinggi angkatnya hampir sama?",
           "Apa yang terjadi pada koefisien performansi ketika selisih suhu makin besar?",
           "Mengapa entropi total selalu bertambah pada aliran kalor spontan?"
         ],
@@ -1758,6 +1354,169 @@
         ]
       },
       "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Data kelas",
+          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok memakai massa beban berbeda, sehingga data kelas menunjukkan **pengaruh massa beban terhadap tinggi angkat, usaha, dan efisiensi** mesin."
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-3-kelas",
+          "judul": "Tabel data kelas",
+          "instruksi": "Isi luas penampang spuit, volume udara mula-mula, suhu, dan rata-rata tinggi angkat dari tiga siklus setiap kelompok. Kolom abu-abu dihitung otomatis.",
+          "kolom": [
+            {
+              "kunci": "kel",
+              "label": "Kelompok",
+              "satuan": "",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "m",
+              "label": "Massa beban",
+              "satuan": "g",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "A",
+              "label": "Luas penampang spuit",
+              "satuan": "cm²",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "V0",
+              "label": "Volume udara mula-mula",
+              "satuan": "mL",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tC",
+              "label": "Suhu air keran",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tH",
+              "label": "Suhu penangas",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dh",
+              "label": "Rata-rata tinggi angkat",
+              "satuan": "cm",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dhh",
+              "label": "Tinggi angkat menurut hitungan",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "V0*101/(101+0.098*m/A)*((tH+273)/(tC+273)-1)/A"
+            },
+            {
+              "kunci": "W",
+              "label": "Usaha mengangkat beban",
+              "satuan": "mJ",
+              "tipe": "hitung",
+              "hitung": "m*9.8*dh/100"
+            },
+            {
+              "kunci": "Q",
+              "label": "Kalor yang diserap (hitungan)",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "3.5*(101+0.098*m/A)*dhh*A/1000"
+            },
+            {
+              "kunci": "e",
+              "label": "Efisiensi",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "W/Q/10"
+            },
+            {
+              "kunci": "eC",
+              "label": "Efisiensi Carnot",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "(1-(tC+273)/(tH+273))*100"
+            }
+          ],
+          "jumlahBaris": 6,
+          "barisAwal": [
+            [
+              "1",
+              "100"
+            ],
+            [
+              "2",
+              "200"
+            ],
+            [
+              "3",
+              "300"
+            ],
+            [
+              "4",
+              "400"
+            ],
+            [
+              "5",
+              "500"
+            ],
+            [
+              "6",
+              "600"
+            ]
+          ]
+        },
+        {
+          "tipe": "grafik-data",
+          "id": "grafik-3-kelas",
+          "sumberData": "data-3-kelas",
+          "sumbuX": "m",
+          "sumbuY": "dh",
+          "seri": [
+            {
+              "kunci": "dh",
+              "label": "hasil ukur"
+            },
+            {
+              "kunci": "dhh",
+              "label": "hitungan"
+            }
+          ],
+          "labelX": "massa beban (g)",
+          "labelY": "tinggi angkat (cm)",
+          "instruksi": "Bagaimana tinggi angkat berubah ketika beban makin berat? Apakah titik hasil ukur berada di bawah titik hitungan?",
+          "indikatorVariabel": [
+            "BK4"
+          ],
+          "yMulaiNol": true
+        },
+        {
+          "tipe": "grafik-data",
+          "id": "grafik-3-efisiensi",
+          "sumberData": "data-3-kelas",
+          "sumbuX": "m",
+          "sumbuY": "e",
+          "labelX": "massa beban (g)",
+          "labelY": "efisiensi (%)",
+          "garisTren": "linear-melalui-nol",
+          "instruksi": "Tinggi angkat hampir tidak berubah, tetapi bagaimana dengan efisiensinya? Bandingkan juga dengan kolom efisiensi Carnot."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-24",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari data kelas, tuliskan pola pengaruh massa beban terhadap tinggi angkat, usaha, dan efisiensi mesin spuit. Mengapa efisiensinya naik walaupun kalor yang diserap hampir sama? Mengapa semua efisiensi jauh di bawah efisiensi Carnot?",
+          "petunjuk": "Gunakan kalimat seperti \"makin berat beban, ... karena ...\". Kaitkan selisih dengan gesekan spuit, kebocoran, kalor yang terbuang ke dinding botol, dan proses yang tidak reversibel.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
         {
           "tipe": "teks",
           "subjudul": "Batas Carnot",
@@ -1960,46 +1719,13 @@
         },
         {
           "tipe": "tugas-rancangan-lanjutan",
-          "variasi": "A",
-          "tugas": "rancangan-3a",
+          "tugas": "rancangan-3",
           "langkah": [
             {
-              "id": "r3a-4",
+              "id": "r3-4",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Khusus kelompok penyaji: sajikan rancangan kelompokmu. Muat sketsa, diagram aliran energi, perhitungan efisiensi Carnot dan kalor minimum, hasil tabel uji prototipe, dan penjelasan mengapa alatmu memerlukan reservoir dingin."
-            }
-          ],
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "variasi": "B",
-          "tugas": "rancangan-3b",
-          "langkah": [
-            {
-              "id": "r3b-4",
-              "tahap": "menyajikan",
-              "format": "unggah-atau-teks",
-              "instruksi": "Khusus kelompok penyaji: sajikan rancangan kelompokmu. Muat sketsa, diagram aliran energi, perhitungan efisiensi Carnot dan kalor minimum, hasil tabel uji prototipe, dan penjelasan mengapa alatmu memerlukan reservoir dingin."
-            }
-          ],
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "variasi": "C",
-          "tugas": "rancangan-3c",
-          "langkah": [
-            {
-              "id": "r3c-4",
-              "tahap": "menyajikan",
-              "format": "unggah-atau-teks",
-              "instruksi": "Khusus kelompok penyaji: sajikan rancangan kelompokmu. Muat sketsa, diagram aliran energi, perhitungan efisiensi Carnot dan kalor minimum, hasil tabel uji prototipe, dan penjelasan mengapa alatmu memerlukan reservoir dingin."
+              "instruksi": "Siapkan sajian kelompokmu. Muat sketsa, diagram aliran energi, perhitungan tinggi angkat, usaha, kalor, efisiensi, dan efisiensi Carnot, hasil tabel uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan mengapa mesinmu memerlukan reservoir dingin."
             }
           ],
           "indikatorVariabel": [
@@ -2010,7 +1736,7 @@
     },
     {
       "id": "l6",
-      "judul": "Presentasi, perbaikan penggerak kipas, dan kesimpulan",
+      "judul": "Presentasi, perbaikan, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -2030,15 +1756,15 @@
       "peranGuru": "Memfasilitasi presentasi dan memberi umpan balik.",
       "panduanGuru": {
         "kegiatan": [
-          "Memfasilitasi presentasi tiga kelompok penyaji (A, B, C). Setiap penyaji memperagakan prototipenya, menjelaskan reservoir dan aliran energinya, dan menunjukkan hasil uji.",
-          "Meminta dua kelompok penganalisis untuk setiap variasi mengisi lembar analisis ({lkpd-3-17}) dan mengajukan pertanyaannya.",
-          "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
-          "Meminta kelompok penyaji memperbaiki rancangan ({r3a-5}, {r3b-5}, {r3c-5}) dan murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
-          "Menilai setiap kelompok penyaji dengan rubrik-3: apakah prototipe bekerja dan apakah kelompok menjelaskan konsepnya dengan tepat."
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan mesinnya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
+          "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-3-17}).",
+          "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
+          "Meminta kelompok memperbaiki mesin atau penjelasannya ({r3-5}) dan murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
+          "Menilai setiap kelompok dengan rubrik-3: ketepatan pengukuran dan penjelasan konsep, bukan tinggi beban yang terangkat."
         ],
         "pertanyaanPemantik": [
           "Mengapa mesin nyata tidak mencapai batas Carnot?",
-          "Bagaimana suhu udara yang makin panas memengaruhi penggerak kipas kelompokmu?"
+          "Bagaimana suhu udara yang makin panas memengaruhi mesin yang membuang kalor ke udara?"
         ],
         "antisipasi": [
           "Murid menganggap batas Carnot dapat dicapai dengan mesin yang lebih baik. Tegaskan bahwa batas itu berlaku untuk mesin apa pun di antara dua suhu yang sama."
@@ -2047,17 +1773,17 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Kelompok penyaji mempresentasikan prototipe, hasil uji, dan konsep yang bekerja pada alatnya. Kelompok penganalisis menganalisis presentasi itu dengan lembar analisis. Pakai hasil analisis dan tanggapan untuk memperbaiki rancangan, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok mempresentasikan mesin, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki mesin atau penjelasanmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
           "id": "refleksi-3",
           "tinjauUlang": "lkpd-3-2",
-          "pengantar": "Ini dugaan awalmu tentang burung minum.",
+          "pengantar": "Ini dugaan awalmu tentang energi bensin yang terbuang sebagai panas.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Jelaskan dengan rumusan Kelvin-Planck mengapa burung minum dan penggerak kipas kelompokmu memerlukan reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
-            "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot dan kebutuhan kayu bakar penggerak kipas?"
+            "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan mesin spuit kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
+            "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot mesin yang membuang kalor ke udara?"
           ],
           "indikatorVariabel": [
             "BK3"
@@ -2067,8 +1793,8 @@
           "tipe": "isian",
           "id": "lkpd-3-17",
           "format": "teks-panjang",
-          "pertanyaan": "Khusus kelompok penganalisis: analisis presentasi kelompok penyaji untuk variasi yang kamu analisis. (1) Apakah prototipe berputar terus-menerus paling sedikit 2 menit hanya dengan panas? (2) Bandingkan perhitungan mereka dengan perhitunganmu. (3) Apakah penjelasan konsepnya tepat: reservoir panas, reservoir dingin, zat kerja, dan alasan efisiensinya jauh di bawah Carnot? (4) Tuliskan satu saran perbaikan.",
-          "petunjuk": "Tuliskan jawaban untuk keempat butir. Kelompok penyaji tidak perlu mengisi bagian ini.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Berapa massa beban, tinggi angkat, dan efisiensinya, dan seberapa dekat dengan hitungan? (2) Bandingkan dengan data kelompokmu: apakah sesuai dengan pola pada grafik data kelas? (3) Apakah penjelasan konsepnya tepat: reservoir panas, reservoir dingin, zat kerja, dan alasan efisiensinya jauh di bawah Carnot? (4) Tuliskan satu saran perbaikan.",
+          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
             "BK2",
@@ -2077,48 +1803,13 @@
         },
         {
           "tipe": "tugas-rancangan-lanjutan",
-          "variasi": "A",
-          "tugas": "rancangan-3a",
+          "tugas": "rancangan-3",
           "langkah": [
             {
-              "id": "r3a-5",
+              "id": "r3-5",
               "tahap": "memperbaiki",
               "format": "teks-panjang",
-              "instruksi": "Khusus kelompok penyaji: perbaiki rancangan berdasarkan hasil analisis kelompok penganalisis dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan perhitungan pendukungnya. Jelaskan juga mengapa kebutuhan kalor nyata jauh lebih besar daripada batas Carnot."
-            }
-          ],
-          "indikatorVariabel": [
-            "BK3",
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "variasi": "B",
-          "tugas": "rancangan-3b",
-          "langkah": [
-            {
-              "id": "r3b-5",
-              "tahap": "memperbaiki",
-              "format": "teks-panjang",
-              "instruksi": "Khusus kelompok penyaji: perbaiki rancangan berdasarkan hasil analisis kelompok penganalisis dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan perhitungan pendukungnya. Jelaskan juga mengapa kebutuhan kalor nyata jauh lebih besar daripada batas Carnot."
-            }
-          ],
-          "indikatorVariabel": [
-            "BK3",
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "variasi": "C",
-          "tugas": "rancangan-3c",
-          "langkah": [
-            {
-              "id": "r3c-5",
-              "tahap": "memperbaiki",
-              "format": "teks-panjang",
-              "instruksi": "Khusus kelompok penyaji: perbaiki rancangan berdasarkan hasil analisis kelompok penganalisis dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan perhitungan pendukungnya. Jelaskan juga mengapa kebutuhan kalor nyata jauh lebih besar daripada batas Carnot."
+              "instruksi": "Perbaiki mesin atau penjelasan kelompokmu berdasarkan hasil analisis kelompok lain dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan data atau perhitungan pendukungnya. Jelaskan juga mengapa efisiensi mesin nyata jauh di bawah batas Carnot."
             }
           ],
           "indikatorVariabel": [
@@ -2140,7 +1831,7 @@
           "tipe": "isian",
           "id": "lkpd-3-22",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan pengaruh suhu udara yang makin panas terhadap penggerak kipas bertenaga panas rancangan kelompokmu dan terhadap AC. Cantumkan sumber yang kamu pakai.",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan mengapa sebagian besar energi bensin terbuang sebagai panas, kaitkan dengan hasil mesin spuit kelompokmu, dan jelaskan pengaruh suhu udara yang makin panas terhadap mesin kalor dan AC. Cantumkan sumber yang kamu pakai.",
           "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
@@ -2169,11 +1860,11 @@
           "LI4"
         ]
       },
-      "peranGuru": "Menilai laporan dengan rubrik rancangan dan rubrik penggunaan sumber.",
+      "peranGuru": "Menilai student e-worksheet serta pengujian dan penjelasan mesin spuit dengan rubrik.",
       "panduanGuru": {
         "kegiatan": [
           "Meminta murid mengerjakan kuis formatif dan membaca pembahasannya.",
-          "Menilai student e-worksheet dan rancangan dan prototipe penggerak kipas kelompok penyaji dengan rubrik.",
+          "Menilai student e-worksheet serta pengujian dan penjelasan mesin spuit setiap kelompok dengan rubrik.",
           "Memberi umpan balik tertulis singkat pada setiap aspek rubrik."
         ],
         "pertanyaanPemantik": [],
@@ -2184,33 +1875,33 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet dan rancangan dan prototipe kelompok penyaji dengan rubrik dari tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta pengujian dan penjelasan mesin spuit kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-1",
-          "pertanyaan": "Dalam skenario kipas bertenaga panas untuk posyandu, rumusan masalah yang paling dapat diselidiki adalah ...",
+          "pertanyaan": "Dalam penyelidikan mesin pengangkat beban spuit, rumusan masalah yang paling dapat diselidiki adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Apakah kipas penting bagi posyandu?"
+              "teks": "Apakah mesin spuit lebih bagus daripada mesin bensin?"
             },
             {
               "id": "b",
-              "teks": "Mengapa dusun itu belum mendapat aliran listrik?"
+              "teks": "Mengapa kendaraan bensin masih banyak dipakai?"
             },
             {
               "id": "c",
-              "teks": "Siapa penemu kipas bertenaga panas?"
+              "teks": "Siapa penemu mesin empat langkah?"
             },
             {
               "id": "d",
-              "teks": "Bagaimana pengaruh suhu udara ruangan terhadap kalor minimum dari tungku untuk memutar kipas berdaya tetap jika suhu sumber panas dijaga tetap?"
+              "teks": "Bagaimana pengaruh massa beban terhadap efisiensi mesin spuit jika suhu penangas dan suhu air keran dijaga tetap?"
             }
           ],
           "kunci": "d",
-          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (suhu udara ruangan), variabel yang diamati (kalor minimum), dan variabel yang dijaga tetap (suhu sumber panas dan daya kipas). Pilihan lain tidak dapat dijawab dengan konsep atau perhitungan fisika.",
+          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (massa beban), variabel yang diamati (efisiensi), dan variabel yang dijaga tetap (suhu penangas dan air keran). Pilihan lain tidak dapat dijawab dengan pengukuran atau perhitungan fisika.",
           "indikatorVariabel": [
             "BK1"
           ]
@@ -2393,27 +2084,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-8",
-          "pertanyaan": "Misalkan api mesin Stirling dipadamkan, lalu roda gilanya diputar dengan tangan, dan bagian bawah silinder menjadi lebih dingin daripada udara sekitar. Kesimpulan yang tepat adalah ...",
+          "pertanyaan": "Sebuah kelompok membiarkan botol mesin spuit tetap di penangas setelah beban diambil, lalu memasang beban baru. Pendorong tidak naik lagi selama botol tetap di penangas. Kesimpulan yang tepat adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Kalor mengalir secara spontan dari bagian dingin ke udara yang lebih panas"
+              "teks": "Udara sudah kehabisan energi dalam sehingga tidak dapat memuai"
             },
             {
               "id": "b",
-              "teks": "Mesin bekerja sebagai mesin pendingin: usaha dari tangan memindahkan kalor dari bagian yang lebih dingin ke bagian yang lebih panas"
+              "teks": "Mesin harus membuang kalor ke reservoir dingin agar udara kembali ke keadaan awal dan siklus dapat berulang"
             },
             {
               "id": "c",
-              "teks": "Energi muncul dari mesin tanpa masukan apa pun"
+              "teks": "Beban baru terlalu ringan untuk diangkat"
             },
             {
               "id": "d",
-              "teks": "Suhu turun karena gesekan pada engkol"
+              "teks": "Penangas berhenti memberikan kalor karena suhunya tetap"
             }
           ],
           "kunci": "b",
-          "pembahasan": "Menurut rumusan Clausius, kalor tidak mengalir dari dingin ke panas dengan sendirinya. Kalor dapat dipindahkan ke arah itu jika ada usaha dari luar, dalam hal ini putaran tangan. Inilah prinsip mesin pendingin.",
+          "pembahasan": "Menurut rumusan Kelvin-Planck, mesin siklus tidak dapat mengubah seluruh kalor dari satu reservoir menjadi usaha. Udara baru dapat mengangkat beban lagi setelah membuang kalor ke air keran dan menyusut ke keadaan awalnya. Mesin bensin membuang kalor lewat gas buang dan radiator karena alasan yang sama.",
           "indikatorVariabel": [
             "BK3"
           ]
@@ -2422,7 +2113,7 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-9",
-          "pertanyaan": "Kamu memerlukan suhu udara siang hari di daerahmu untuk menghitung efisiensi Carnot penggerak kipas. Sumber yang paling layak dipilih adalah ...",
+          "pertanyaan": "Kamu memerlukan suhu udara siang hari di daerahmu untuk menghitung efisiensi Carnot mesin yang membuang kalor ke udara. Sumber yang paling layak dipilih adalah ...",
           "opsi": [
             {
               "id": "a",
@@ -2438,7 +2129,7 @@
             },
             {
               "id": "d",
-              "teks": "Iklan kipas yang menyebut suhu ruangan rata-rata"
+              "teks": "Iklan kendaraan yang menyebut mesinnya tetap dingin di cuaca panas"
             }
           ],
           "kunci": "a",

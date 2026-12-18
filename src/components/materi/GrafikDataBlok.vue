@@ -48,7 +48,7 @@ const skala = computed(() => {
   const ys = titik.value.map((t) => t.y);
   if (props.blok.garisAcuanY) ys.push(props.blok.garisAcuanY.nilai);
   const minX = melaluiNol.value ? Math.min(0, ...xs) : Math.min(...xs);
-  const minY = melaluiNol.value || props.blok.garisAcuanY ? Math.min(0, ...ys) : Math.min(...ys);
+  const minY = melaluiNol.value || props.blok.garisAcuanY || props.blok.yMulaiNol ? Math.min(0, ...ys) : Math.min(...ys);
   const rentangX = Math.max(...xs) - minX || 1;
   const rentangY = Math.max(...ys) - minY || 1;
   return { minX, minY, maxX: minX + rentangX * 1.08, maxY: minY + rentangY * 1.08 };

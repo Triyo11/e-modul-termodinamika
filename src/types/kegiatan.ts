@@ -263,6 +263,8 @@ export interface BlokGrafikData {
   hubungkanTitik?: boolean;
   /** Garis acuan mendatar, misalnya nilai ramalan. */
   garisAcuanY?: { nilai: number; label: string };
+  /** Sumbu Y dimulai dari nol agar perubahan kecil tidak tampak dilebih-lebihkan. */
+  yMulaiNol?: boolean;
 }
 
 export interface BlokRefleksi {
