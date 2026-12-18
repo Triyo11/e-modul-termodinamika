@@ -257,6 +257,12 @@ export interface BlokGrafikData {
   labelY: string;
   garisTren?: "linear-melalui-nol" | string;
   instruksi?: string;
+  /** Beberapa seri pada sumbu Y (menggantikan sumbuY bila diisi); tiap seri diberi legenda. */
+  seri?: { kunci: string; label: string }[];
+  /** Hubungkan titik-titik setiap seri dengan garis (untuk data terhadap waktu). */
+  hubungkanTitik?: boolean;
+  /** Garis acuan mendatar, misalnya nilai ramalan. */
+  garisAcuanY?: { nilai: number; label: string };
 }
 
 export interface BlokRefleksi {
