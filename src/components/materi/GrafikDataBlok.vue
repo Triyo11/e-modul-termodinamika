@@ -88,11 +88,11 @@ const tickX = computed(() => {
   const bulat = xs.length > 0 && xs.every((x) => Number.isInteger(x));
   const { minX, maxX } = skala.value;
   if (!bulat) return tick(minX, maxX);
-  const awal = Math.ceil(minX);
   const akhir = Math.floor(maxX);
-  const langkah = Math.max(1, Math.ceil((akhir - awal) / 10));
+  const kasar = (akhir - minX) / 8;
+  const langkah = [1, 2, 5, 10, 20, 50, 100].find((l) => l >= kasar) ?? Math.ceil(kasar);
   const hasil: number[] = [];
-  for (let v = awal; v <= akhir; v += langkah) hasil.push(v);
+  for (let v = Math.ceil(minX / langkah) * langkah; v <= akhir; v += langkah) hasil.push(v);
   return hasil;
 });
 </script>

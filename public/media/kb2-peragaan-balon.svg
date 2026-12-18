@@ -1,11 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">Peragaan balon di mulut labu</title>
-<desc id="d">Labu kaca berisi udara dengan balon kempis terpasang di mulutnya, dijepit statif dan direndam dalam wadah air di atas kaki tiga dan pembakar spiritus. Termometer dicelupkan di air. Di samping ada baskom berisi air dingin.</desc>
+<title id="t">Peragaan balon di mulut botol kaca</title>
+<desc id="d">Botol kaca berisi udara dengan balon kempis terpasang di mulutnya, dipegang dengan penjepit pada lehernya dan direndam dalam wadah air di atas kaki tiga dan pembakar spiritus. Termometer dicelupkan di air. Di samping ada baskom berisi air dingin.</desc>
 <rect width="480" height="330" fill="#161616"/>
-<!-- statif -->
-<rect x="20" y="292" width="70" height="8" rx="2" fill="#5E5E5E"/>
-<rect x="30" y="40" width="6" height="252" fill="#5E5E5E"/>
-<rect x="36" y="96" width="72" height="6" fill="#5E5E5E"/>
 <!-- kaki tiga dan pembakar -->
 <line x1="65" y1="235" x2="55" y2="300" stroke="#BDB8AF" stroke-width="3"/><line x1="215" y1="235" x2="225" y2="300" stroke="#BDB8AF" stroke-width="3"/>
 <line x1="55" y1="235" x2="225" y2="235" stroke="#BDB8AF" stroke-width="4"/>
@@ -16,10 +12,13 @@
 <path d="M70,120 v105 a8,8 0 0 0 8,8 h124 a8,8 0 0 0 8,-8 v-105" fill="none" stroke="#FFF8EC" stroke-width="2.5"/>
 <rect x="73" y="140" width="134" height="90" rx="5" fill="#FDBA8C" opacity=".25"/>
 <text x="140" y="224" fill="#BDB8AF" font-size="11.5" text-anchor="middle">air dipanaskan</text>
-<!-- labu -->
-<path d="M125,92 v48 l-28,45 a10,10 0 0 0 9,15 h68 a10,10 0 0 0 9,-15 l-28,-45 v-48 z" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/>
-<text x="140" y="183" fill="#FFF8EC" font-size="12" text-anchor="middle">udara</text>
-<!-- balon kempis di mulut labu -->
+<!-- botol kaca -->
+<path d="M132,92 v22 q0,10 -14,18 q-16,8 -16,22 v42 a8,8 0 0 0 8,8 h60 a8,8 0 0 0 8,-8 v-42 q0,-14 -16,-22 q-14,-8 -14,-18 v-22 z" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/>
+<text x="140" y="180" fill="#FFF8EC" font-size="12" text-anchor="middle">udara</text>
+<!-- penjepit -->
+<rect x="40" y="99" width="96" height="7" rx="2" fill="#5E5E5E" transform="rotate(-8 136 102)"/>
+<text x="22" y="86" fill="#BDB8AF" font-size="12">penjepit</text>
+<!-- balon kempis di mulut botol -->
 <path d="M124,92 c-2,-10 2,-16 16,-16 c14,0 18,6 16,16 z" fill="#F9A8D4"/>
 <path d="M131,78 c-6,-14 -2,-30 9,-34 c11,4 15,20 9,34 z" fill="#F9A8D4" opacity=".85"/>
 <text x="168" y="58" fill="#F9A8D4" font-size="12">balon</text>
