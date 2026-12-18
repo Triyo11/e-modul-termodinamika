@@ -113,7 +113,27 @@
     "15 Des 2026 (keputusan pengguna): Student e-Worksheet yang melatih BK dan LI sekaligus dipisah agar setiap worksheet melatih satu keterampilan dan berlabel satu pita. lkpd-1-23/24 (LI4) + lkpd-1-25/26 (BK3); lkpd-1-8 dikode BK2 saja, lkpd-1-9 (LI3) + lkpd-1-27 (BK2); lkpd-1-13 (LI3) + lkpd-1-28 (BK2); lkpd-1-10 (LI4) + lkpd-1-29 (BK4); lkpd-1-14 (LI4) + lkpd-1-30 (BK4); lkpd-1-11 (BK5) + lkpd-1-31 (LI5, wajib sumber). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!; indikatornya tetap di rubrik. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
     "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. Penelusuran mandiri (telusur-1-1) menjadi alur bawaan, tautan lembar data keselamatan dan isian versi 1 dihapus. Konteks ban pada Hukum Gay-Lussac, contoh soal, kuis-1-2, kuis-1-6, dan glosarium diganti kaleng semprot; angka contoh soal adalah data ilustratif. Id ganda diperbaiki: lkpd-1-20 dan lkpd-1-21 milik kelompok penganalisis menjadi lkpd-1-32 dan lkpd-1-33.",
     "Revisi 7.0 (17 Des 2026, keputusan pengguna; rincian di claude/tiga-produk-mingguan-keputusan.md): masalah kaleng aerosol diganti rumah kaca melon yang terlalu panas; tugas rekayasa diganti produk fisik pembuka ventilasi otomatis mini (botol udara kering di penangas → botol air bersumbat dua lubang → gelas gantung di tuas → tali ke jendela rumah kaca mini). Botol udara dipisah dari air agar uap air tidak ikut mendorong (koreksi Claude atas rancangan satu botol). Variasi A/B/C dan pembagian penyaji/penganalisis dihapus; 6 kelompok merakit prototipe sama dengan suhu penangas 40, 45, 50, 55, 60, 65 °C (dijaga dengan pembakar spiritus di lab). Ramalan ΔV = V_b(1 − T0/T) diturunkan dari n dan p tetap (udara yang pindah kembali ke suhu kamar); rumus ini tidak bernomor dan belum ada di kajian teori Bab II. Data kelas dibandingkan sebagai ΔV/V_b terhadap 1 − T0/T (kemiringan 1). Tabel isobutana diganti tabel tekanan uap jenuh air (LibreTexts). Video ledakan kaleng dan gambar kontainer/label aerosol dilepas; gambar baru kb1-rumah-kaca.svg dan kb1-pembuka-ventilasi.svg (ilustrasi penulis). Prototipe BELUM diuji; angka contoh (500 mL, 30 → 50 °C, ≈ 31 mL) adalah ramalan. alokasiWaktu = 225 menit (5 JP × 45 menit, pola 2 + 3).",
-    "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan."
+    "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
+    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB."
+  ],
+  "pertemuan": [
+    {
+      "ke": 1,
+      "tahap": [
+        "konstruktivisme",
+        "inkuiri"
+      ]
+    },
+    {
+      "ke": 2,
+      "tahap": [
+        "bertanya",
+        "masyarakat-belajar",
+        "pemodelan",
+        "refleksi",
+        "penilaian-autentik"
+      ]
+    }
   ],
   "layar": [
     {

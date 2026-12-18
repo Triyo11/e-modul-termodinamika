@@ -175,7 +175,27 @@
     "14 Des 2026 (keputusan pengguna): (1) Koreksi fisika: udara di pompa memulai setiap pemanasan pada tekanan udara luar, jadi air baru terdorong setelah tekanannya mencapai p0 + ρgh. Dengan tandon 2 m dan suhu maks 80 °C, air tidak pernah terdorong (perlu ± 89 °C). Tandon diturunkan menjadi 1,0 m: air mulai terdorong ± 59 °C; contoh soal 10 L: ΔV ≈ 0,62 L, W ≈ 69 J, Q ≈ 485 J (245 J tahap volume tetap + 240 J tahap tekanan tetap), angkat air ≈ 6,1 J (1,3%). (2) Peragaan mesin spuit diganti balon di mulut labu (kb2-peragaan-balon.svg) karena sama dengan variasi B. (3) Tiga variasi rancangan untuk 3 kelompok penyaji (2 penganalisis per variasi): A pendorong air langsung (dua tahap), B pompa piston berbeban (isobarik; beban setara kolom air 1 m ≈ 0,57 kg untuk spuit 50 mL), C pompa bersiklus dua katup (siklus; usaha bersih = ρghΔV). Tabel hitung per variasi memuat baris prototipe dan skala penuh. Rubrik-2: rancangan bekerja, penjelasan konsep dan perhitungan, penggunaan sumber. Lembar penganalisis: lkpd-2-17 dan lkpd-2-18.",
     "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-2-15 (LI3) + lkpd-2-19 (BK2); lkpd-2-11 (LI3) + lkpd-2-20 (BK2); lkpd-2-16 (LI4) + lkpd-2-21 (BK4); lkpd-2-13 (BK5) + lkpd-2-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
     "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-2-9 diganti penelusuran mandiri cara kerja mesin udara panas (telusur-2-1) dan lkpd-2-23 (LI3). kuis-2-9 ditulis ulang.",
-    "18 Des 2026 (keputusan pengguna), versi 7.0: tiga variasi (A, B, C) dan peran penyaji/penganalisis dihapus. Keenam kelompok merakit pompa air dua spuit yang sama (botol kaca ± 500 mL, spuit 60 mL, penangas 65 °C, pendingin air keran) dengan tinggi penampung 10, 20, 30, 40, 50, 60 cm. Konteks kebun + tungku tetap. Peragaan balon kini di mulut botol kaca (labu tidak diambil dari lab); gambar kb2-peragaan-balon.svg disesuaikan, gambar baru kb2-pompa-dua-spuit.svg. Blok baru: rancangan-2 (r2-1..r2-5), data-2-hitung (rumus variasi C lama), lkpd-2-24 (ramalan, BK3), data-2-uji, data-2-kelas + grafik-2-kelas (air terpompa ukur vs hitung terhadap h) + grafik-2-usaha + lkpd-2-25 (BK4). lkpd-2-17 dihapus; lkpd-2-18 menjadi analisis presentasi kelompok lain. Hitungan ilustratif (500 mL, 30 → 65 °C, gesekan diabaikan): h 10 cm → 52 mL; 30 cm → 42 mL; 60 cm → 27 mL. Prototipe BELUM diuji: gesekan spuit, tekanan pembuka katup akuarium untuk air, dan waktu pemanasan/pendinginan belum diketahui."
+    "18 Des 2026 (keputusan pengguna), versi 7.0: tiga variasi (A, B, C) dan peran penyaji/penganalisis dihapus. Keenam kelompok merakit pompa air dua spuit yang sama (botol kaca ± 500 mL, spuit 60 mL, penangas 65 °C, pendingin air keran) dengan tinggi penampung 10, 20, 30, 40, 50, 60 cm. Konteks kebun + tungku tetap. Peragaan balon kini di mulut botol kaca (labu tidak diambil dari lab); gambar kb2-peragaan-balon.svg disesuaikan, gambar baru kb2-pompa-dua-spuit.svg. Blok baru: rancangan-2 (r2-1..r2-5), data-2-hitung (rumus variasi C lama), lkpd-2-24 (ramalan, BK3), data-2-uji, data-2-kelas + grafik-2-kelas (air terpompa ukur vs hitung terhadap h) + grafik-2-usaha + lkpd-2-25 (BK4). lkpd-2-17 dihapus; lkpd-2-18 menjadi analisis presentasi kelompok lain. Hitungan ilustratif (500 mL, 30 → 65 °C, gesekan diabaikan): h 10 cm → 52 mL; 30 cm → 42 mL; 60 cm → 27 mL. Prototipe BELUM diuji: gesekan spuit, tekanan pembuka katup akuarium untuk air, dan waktu pemanasan/pendinginan belum diketahui.",
+    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB."
+  ],
+  "pertemuan": [
+    {
+      "ke": 3,
+      "tahap": [
+        "konstruktivisme",
+        "inkuiri",
+        "bertanya",
+        "masyarakat-belajar"
+      ]
+    },
+    {
+      "ke": 4,
+      "tahap": [
+        "pemodelan",
+        "refleksi",
+        "penilaian-autentik"
+      ]
+    }
   ],
   "layar": [
     {

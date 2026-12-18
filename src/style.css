@@ -903,3 +903,241 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--color-brand-dark);
   color: var(--color-teks-gelap);
 }
+
+/* ---------- Halaman cetak PDF (Cetak.vue, keputusan pengguna 19 Des 2026) ----------
+   Di layar, lembar tampil sebagai kertas putih di bawah formulir identitas. Saat dicetak,
+   hanya lembar yang tampil: latar aplikasi, tombol, dan formulir disembunyikan. */
+.kolom-isian {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-ink-200);
+  background: var(--color-ink-50);
+  padding: 0.6rem;
+  color: var(--color-ink-900);
+  outline: none;
+}
+.kolom-isian:focus {
+  border-color: var(--color-accent);
+}
+
+.lembar-cetak {
+  /* Palet terang di dalam lembar (komponen lain, mis. grafik, memakai token warna yang sama). */
+  --color-ink-50: #ffffff;
+  --color-ink-100: #f2f2f2;
+  --color-ink-200: #cfcfcf;
+  --color-ink-300: #b0b0b0;
+  --color-ink-400: #777777;
+  --color-ink-500: #555555;
+  --color-ink-600: #444444;
+  --color-ink-700: #2b2b2b;
+  --color-ink-800: #1a1a1a;
+  --color-ink-900: #000000;
+  --color-surface: #ffffff;
+  --color-accent-1: #be185d;
+  --color-accent-3: #be185d;
+  --color-accent-4: #15803d;
+  --kotak-isi: #ffffff;
+  --kotak-garis: #cfcfcf;
+  --kotak-bayangan: transparent;
+  background: #fff;
+  color: #000;
+  font-family: var(--font-sans, system-ui), sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  padding: 1.5cm 1.4cm;
+  border-radius: 0.25rem;
+  box-shadow: 0 0 0 1px #0002, 6px 6px 0 0 var(--color-brand);
+}
+.lembar-cetak h2 {
+  font-family: var(--heading);
+  font-size: 15pt;
+  font-weight: 700;
+  color: #000;
+  margin: 0.1rem 0;
+}
+.lembar-cetak h3 {
+  font-family: var(--heading);
+  font-size: 12.5pt;
+  font-weight: 700;
+  color: #000;
+  border-bottom: 2px solid #000;
+  padding-bottom: 0.15rem;
+  margin: 1.2rem 0 0.6rem;
+  break-after: avoid;
+}
+.lembar-emodul {
+  font-size: 9pt;
+  color: #555;
+}
+.lembar-jenis {
+  font-weight: 700;
+}
+.lembar-identitas {
+  margin-top: 0.6rem;
+  border-collapse: collapse;
+  min-width: 60%;
+}
+.lembar-identitas th,
+.lembar-identitas td {
+  border: 1px solid #999;
+  padding: 0.2rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+.lembar-identitas th {
+  width: 7rem;
+  background: #f2f2f2;
+}
+.ws-cetak {
+  border: 1px solid #bbb;
+  border-radius: 0.4rem;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.ws-kepala {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+  break-after: avoid;
+}
+.ws-nomor {
+  font-weight: 700;
+}
+.ws-pita {
+  font-size: 9pt;
+  font-weight: 700;
+  border: 1px solid #000;
+  border-radius: 999px;
+  padding: 0 0.5rem;
+}
+.ws-judul,
+.ws-subjudul {
+  font-weight: 700;
+}
+.ws-subjudul {
+  font-size: 10pt;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.ws-soal,
+.ws-instruksi {
+  break-after: avoid;
+}
+.ws-instruksi {
+  font-size: 10pt;
+  color: #333;
+}
+.ws-jawaban,
+.ws-pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.ws-jawaban {
+  border-left: 3px solid #555;
+  background: #f6f6f6;
+  padding: 0.35rem 0.6rem;
+  min-height: 1.8rem;
+}
+.ws-jawaban-awal {
+  border-left-style: dashed;
+}
+.ws-kosong {
+  color: #b91c1c;
+  font-style: italic;
+}
+.ws-catatan {
+  font-size: 10pt;
+}
+.ws-butir {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.ws-tabel {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+}
+.ws-tabel caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0.2rem 0;
+}
+.ws-tabel th,
+.ws-tabel td {
+  border: 1px solid #999;
+  padding: 0.2rem 0.35rem;
+  text-align: left;
+  vertical-align: top;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.ws-tabel th:first-child {
+  white-space: nowrap;
+}
+.ws-tabel thead th,
+.ws-tabel-label th {
+  background: #f2f2f2;
+}
+.ws-tabel-label th {
+  width: 40%;
+  font-weight: 600;
+}
+.ws-tabel tr {
+  break-inside: avoid;
+}
+.ws-url {
+  font-size: 8.5pt;
+}
+.ws-svg {
+  width: 100%;
+  max-width: 11cm;
+}
+.ws-grafik > div {
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 1.4cm 1.3cm;
+  }
+  body::before,
+  .tanpa-cetak {
+    display: none !important;
+  }
+  :root,
+  html,
+  body {
+    color-scheme: light;
+    background: #fff !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .lembar-cetak,
+  .lembar-cetak * {
+    visibility: visible;
+  }
+  .lembar-cetak {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    padding: 0;
+    box-shadow: none;
+    border-radius: 0;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .ws-cetak,
+  .ws-butir,
+  .ws-jawaban {
+    break-inside: avoid-page;
+  }
+}

@@ -448,6 +448,8 @@ export interface Kegiatan {
   alokasiWaktu: number | null;
   prasyarat: string[];
   tujuanPembelajaran: (string | TujuanPembelajaranBerkode)[];
+  /** Pembagian tahap per pertemuan tatap muka (nomor pertemuan dihitung sejak KB 1). Dipakai halaman cetak PDF. */
+  pertemuan?: { ke: number; tahap: string[] }[];
   layar: Layar[];
   rangkuman?: Rangkuman;
   glosarium: Glosarium[];

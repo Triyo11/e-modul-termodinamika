@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, provide, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
-import { PhArrowLeft, PhArrowRight, PhArrowUUpLeft, PhFlagCheckered } from "@phosphor-icons/vue";
+import { PhArrowLeft, PhArrowRight, PhArrowUUpLeft, PhFilePdf, PhFlagCheckered, PhUsersThree } from "@phosphor-icons/vue";
 import LayarSection from "@/components/materi/LayarSection.vue";
 import StepperTahap from "@/components/materi/StepperTahap.vue";
 import JalurTahap from "@/components/materi/JalurTahap.vue";
@@ -11,6 +11,7 @@ import { cariKegiatanKb, daftarKegiatan } from "@/content";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { hitungNomorWorksheet, nomorWorksheetKey } from "@/lib/worksheet";
 import { versiDariQuery } from "@/lib/versi";
+import { pertemuanBerakhirDi } from "@/lib/cetak";
 import {
   bacaTahapDibuka,
   bacaTahapTerakhir,
@@ -48,6 +49,21 @@ const indeksTahap = computed(() => daftarTahap.value.findIndex((t) => t.id === i
 const tahapAktif = computed(() => daftarTahap.value[indeksTahap.value]);
 const tahapSebelumnya = computed(() => (indeksTahap.value > 0 ? daftarTahap.value[indeksTahap.value - 1] : undefined));
 const tahapBerikutnya = computed(() => daftarTahap.value[indeksTahap.value + 1]);
+
+// Tombol cetak PDF muncul di akhir tahap terakhir setiap pertemuan (fitur cetak, 19 Des 2026).
+const cetakPertemuan = computed(() =>
+  tahapAktif.value
+    ? pertemuanBerakhirDi(
+        data.value,
+        tahapAktif.value.id,
+        daftarTahap.value.map((t) => t.id),
+      )
+    : undefined,
+);
+const pertemuanTerakhir = computed(() => {
+  const p = data.value.pertemuan ?? [];
+  return p.length ? p[p.length - 1]!.ke : undefined;
+});
 
 const kbBerikutnya = computed(() => daftarKegiatan[daftarKegiatan.indexOf(data.value) + 1]);
 
@@ -340,6 +356,35 @@ const tujuan = computed(() =>
         :layar="l"
         :kegiatan-id="data.id"
       />
+
+      <section
+        v-if="cetakPertemuan !== undefined"
+        class="flex flex-col gap-3 rounded-xl bg-brand-light p-5"
+        aria-label="Cetak jawaban"
+      >
+        <p class="font-judul font-semibold text-ink-900">Pertemuan {{ cetakPertemuan }} selesai</p>
+        <p class="text-sm text-ink-700">
+          Simpan jawaban Student e-Worksheet pertemuan ini sebagai PDF, lalu kumpulkan ke guru.
+          <template v-if="cetakPertemuan === pertemuanTerakhir">
+            Satu anggota kelompok juga mencetak PDF tugas rancangan kelompok.
+          </template>
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <RouterLink
+            :to="{ name: 'cetak', params: { kb: String(data.kb), bagian: `pertemuan-${cetakPertemuan}` } }"
+            class="tombol-retro inline-flex items-center gap-2 rounded-lg bg-pastel-mint px-4 py-2.5 text-sm font-semibold"
+          >
+            <PhFilePdf :size="18" weight="bold" /> Cetak PDF Pertemuan {{ cetakPertemuan }}
+          </RouterLink>
+          <RouterLink
+            v-if="cetakPertemuan === pertemuanTerakhir"
+            :to="{ name: 'cetak', params: { kb: String(data.kb), bagian: 'kelompok' } }"
+            class="tombol-retro inline-flex items-center gap-2 rounded-lg bg-pastel-pink px-4 py-2.5 text-sm font-semibold"
+          >
+            <PhUsersThree :size="18" weight="bold" /> Cetak PDF tugas kelompok
+          </RouterLink>
+        </div>
+      </section>
 
       <nav aria-label="Tahap sebelumnya dan berikutnya" class="grid grid-cols-2 gap-3">
         <button

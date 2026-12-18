@@ -58,6 +58,13 @@ const routes = [
     component: () => import("../views/Kuis.vue"),
   },
   {
+    // Cetak PDF jawaban: /cetak/1/pertemuan-2 (individu) atau /cetak/1/kelompok (tugas rancangan).
+    path: "/cetak/:kb(\\d+)/:bagian",
+    name: "cetak",
+    component: () => import("../views/Cetak.vue"),
+    meta: { tombolBerandaSendiri: true },
+  },
+  {
     path: "/profil",
     name: "profil",
     component: () => import("../views/Profil.vue"),
