@@ -1,12 +1,12 @@
 {
   "id": "kegiatan-01",
-  "versi": "8.0",
+  "versi": "9.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-18",
+  "revisiTerakhir": "2026-12-19",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 1,
   "judul": "Sistem Termodinamika dan Gas Ideal",
-  "subJudul": "Bagaimana menjaga kaleng aerosol tetap aman di dalam kontainer yang panas?",
+  "subJudul": "Bagaimana memberi tanda sebelum mesin tetas telur terlalu panas?",
   "bab": "Termodinamika",
   "model": "STEM-CTL",
   "fase": "F",
@@ -21,7 +21,7 @@
   "tujuanPembelajaran": [
     {
       "kode": "1.1",
-      "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu udara dalam botol yang dicelupkan ke penangas air",
+      "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu oleh penanda suhu berbasis udara tertutup",
       "kajianTeori": [
         "4.a"
       ]
@@ -57,7 +57,7 @@
     },
     {
       "kode": "1.6",
-      "teks": "Menerapkan persamaan pV = nRT untuk menganalisis hubungan tekanan dan suhu udara dalam botol tertutup melalui perakitan dan pengujian alarm suhu selang-U berkawat",
+      "teks": "Menerapkan persamaan pV = nRT untuk merancang, membuat, dan menguji penanda panas berlebih berbasis udara tertutup yang memenuhi kriteria dan batasan",
       "kajianTeori": [
         "1.a",
         "1.b"
@@ -73,7 +73,8 @@
     }
   ],
   "fenomena": [
-    "Kaleng aerosol di dalam kontainer yang terjemur di pelabuhan (skenario rekaan)"
+    "Mesin tetas telur yang termostatnya macet (skenario rekaan)",
+    "Simulasi partikel gas dalam wadah tertutup"
   ],
   "simulasiUtama": [
     "Simulasi partikel gas (widget e-modul)",
@@ -114,7 +115,8 @@
     "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. Penelusuran mandiri (telusur-1-1) menjadi alur bawaan, tautan lembar data keselamatan dan isian versi 1 dihapus. Konteks ban pada Hukum Gay-Lussac, contoh soal, kuis-1-2, kuis-1-6, dan glosarium diganti kaleng semprot; angka contoh soal adalah data ilustratif. Id ganda diperbaiki: lkpd-1-20 dan lkpd-1-21 milik kelompok penganalisis menjadi lkpd-1-32 dan lkpd-1-33.",
     "Revisi 7.0 (17 Des 2026, keputusan pengguna; rincian di claude/tiga-produk-mingguan-keputusan.md): masalah kaleng aerosol diganti rumah kaca melon yang terlalu panas; tugas rekayasa diganti produk fisik pembuka ventilasi otomatis mini (botol udara kering di penangas → botol air bersumbat dua lubang → gelas gantung di tuas → tali ke jendela rumah kaca mini). Botol udara dipisah dari air agar uap air tidak ikut mendorong (koreksi Claude atas rancangan satu botol). Variasi A/B/C dan pembagian penyaji/penganalisis dihapus; 6 kelompok merakit prototipe sama dengan suhu penangas 40, 45, 50, 55, 60, 65 °C (dijaga dengan pembakar spiritus di lab). Ramalan ΔV = V_b(1 − T0/T) diturunkan dari n dan p tetap (udara yang pindah kembali ke suhu kamar); rumus ini tidak bernomor dan belum ada di kajian teori Bab II. Data kelas dibandingkan sebagai ΔV/V_b terhadap 1 − T0/T (kemiringan 1). Tabel isobutana diganti tabel tekanan uap jenuh air (LibreTexts). Video ledakan kaleng dan gambar kontainer/label aerosol dilepas; gambar baru kb1-rumah-kaca.svg dan kb1-pembuka-ventilasi.svg (ilustrasi penulis). Prototipe BELUM diuji; angka contoh (500 mL, 30 → 50 °C, ≈ 31 mL) adalah ramalan. alokasiWaktu = 225 menit (5 JP × 45 menit, pola 2 + 3).",
     "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
-    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB."
+    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
+    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; kriteria lomba sederhana, tepat ukur, kreatif (tidak masuk nilai). Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan."
   ],
   "pertemuan": [
     {
@@ -151,94 +153,63 @@
           "LI1"
         ]
       },
-      "peranGuru": "Menyajikan skenario kaleng aerosol di dalam kontainer yang terjemur, lalu menggali pengetahuan awal murid.",
+      "peranGuru": "Menyajikan masalah rekaan mesin tetas dan simulasi partikel gas, lalu memancing dugaan awal murid.",
       "panduanGuru": {
         "kegiatan": [
-          "Menegaskan bahwa perusahaan pengiriman dan permintaannya adalah skenario rekaan untuk belajar, sedangkan label peringatan kaleng dan data suhu kontainer berasal dari sumber nyata.",
-          "Mengaitkan skenario dengan dampak perubahan iklim: panas ekstrem di pelabuhan tropis diperkirakan makin sering (Asariotis dkk., 2024), sehingga risiko muatan peka suhu ikut naik. Tanyakan barang apa lagi yang berisiko jika suhu di pelabuhan makin sering ekstrem.",
-          "Menampilkan gambar kontainer kaleng aerosol, lalu meminta murid mengamati apa yang berubah dan apa yang tetap pada kaleng ketika kontainer memanas.",
-          "Menayangkan video berita kaleng pengharum ruangan yang meledak di dekat kompor (Bogor, September 2023) sebagai bukti nyata bahwa kaleng aerosol dapat pecah hanya karena dipanaskan, lalu bertanya apa yang berubah di dalam kaleng.",
-          "Memperagakan alat botol tertutup dan selang-U (sekitar 10 menit) untuk menunjukkan hubungan tekanan, volume, dan suhu gas. Sebelum pelajaran, rakit alat, tutup botol pada suhu kamar, dan panaskan air penangas dengan pembakar spiritus sampai sekitar 50 °C. Urutan peragaan: (1) genggam botol selama 1 menit, (2) rendam badan botol sampai permukaan air garam di lengan terbuka naik jelas, (3) longgarkan sumbat. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}. Rincian alat, ukuran selang-U, dan keselamatan ada di dokumen Prosedur Percobaan KB 1.",
-          "Menunjukkan kaleng aerosol asli (misalnya semprot nyamuk) dan meminta murid membaca label peringatannya.",
-          "Menyampaikan tantangan: setiap kelompok merakit alarm suhu selang-U berkawat yang berbunyi sebelum suhu muatan mencapai 50 °C, mengujinya dengan botol kaca dan botol plastik, serta memikirkan cara menjaga tekanan kaleng tetap aman. Tegaskan bahwa di kontainer, muatan menghangat perlahan selama berjam-jam; air penangas di kelas hanya untuk mempercepat pengujian. Tantangan ini dikerjakan kelompok di tahap masyarakat belajar.",
+          "Menegaskan bahwa cerita Bu Sari adalah skenario rekaan untuk belajar. Batas suhu telur akan dicari murid sendiri di tahap Penyelidikan. Rujukan guru: suhu optimal 37–38 °C dan 42–44 °C bersifat mematikan bagi embrio (Universitas Airlangga, t.t.); 105 °F (40,6 °C) selama 30 menit sangat merugikan embrio (University of Missouri Extension, t.t.).",
+          "Membuka simulasi partikel gas bersama murid. Minta murid menjaga volume tetap lalu menaikkan suhu, kemudian menjaga tekanan tetap lalu menaikkan suhu. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}.",
+          "Tidak memperagakan alat jadi apa pun. Bentuk penanda suhu sepenuhnya dirancang murid di tahap Perancangan Solusi.",
+          "Menyampaikan tantangan lomba: penanda panas berlebih berbasis udara tertutup yang tidak aktif pada 38 °C dan sudah aktif pada 41 °C, dengan tiga kriteria lomba: sederhana, tepat ukur, dan kreatif.",
           "Meminta murid menulis dugaan awal di {lkpd-1-1} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
           "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel ({lkpd-1-2}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
         ],
         "pertanyaanPemantik": [
-          "Botol tidak diisi udara tambahan dan ukurannya tidak berubah. Lalu apa yang mendorong air garam ketika botol direndam air hangat?",
-          "Gas di dalam kaleng tidak ditambah dan kalengnya hampir tidak membesar. Lalu apa yang membuat tekanannya naik?",
-          "Kontainer tidak kedap udara. Apakah tekanan udara di dalam kontainer ikut naik ketika kontainer panas?",
-          "Bagaimana cara menurunkan tekanan di dalam kaleng tanpa membukanya?",
-          "Jika hari yang sangat panas makin sering terjadi, apa akibatnya bagi barang yang dikirim lewat pelabuhan?"
+          "Di simulasi, jumlah partikel tidak ditambah. Lalu mengapa tekanan naik ketika suhunya naik?",
+          "Bagaimana perubahan tekanan atau volume udara dapat dijadikan tanda bahwa suhu sudah terlalu tinggi?"
         ],
         "antisipasi": [
-          "Murid menduga air garam terdorong karena botol kaca memuai. Tanyakan apakah ukuran botol terlihat berubah, dan mengapa air garam kembali turun saat sumbat dilonggarkan.",
-          "Murid menjawab 'gasnya memuai'. Tanyakan: kaleng hampir tidak membesar, jadi ke mana pemuaian itu?",
-          "Murid ingin memasang sensor tekanan di dinding kontainer. Tanyakan apakah udara kontainer terkurung rapat dan apakah tekanannya ikut naik ketika kontainer memanas. Gagasan rancangan dibahas lebih lanjut di tahap masyarakat belajar.",
-          "Murid ingin mengurangi tekanan udara di dalam kontainer. Tanyakan tekanan mana yang ditahan dinding kaleng: tekanan di dalam kaleng atau udara kontainer?",
-          "Pertanyaan masalah belum menyebut variabel tetap. Arahkan dengan pola di petunjuk {lkpd-1-2}."
+          "Murid langsung mengusulkan termometer digital atau sensor elektronik. Ingatkan batasan lomba: penanda harus memanfaatkan udara di dalam wadah tertutup.",
+          "Murid mengira yang bertambah adalah jumlah udara. Arahkan ke angka jumlah partikel di simulasi yang tidak berubah."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Ribuan kaleng aerosol seperti kaleng semprot nyamuk, parfum badan, dan deodoran yang diimpor itu diangkut dalam kontainer. Puluhan kontainer itu terpapar sinar matahari berjam-jam selama dalam perjalanan.",
-          "subjudul": ""
+          "subjudul": "Mesin tetas Bu Sari",
+          "isi": "Bayangkan Bu Sari, peternak ayam kampung di sebuah desa, menetaskan 60 butir telur dengan **mesin tetas sederhana**: kotak kayu, lampu pijar sebagai pemanas, dan termostat yang mematikan lampu ketika suhu cukup. Suatu malam termostatnya macet. Lampu terus menyala, dan esok paginya termometer di dalam kotak menunjukkan 43 °C. Sebagian besar telur gagal menetas. Bu Sari ingin punya **penanda sederhana yang memberi tahu ketika suhu mulai terlalu panas**, tanpa harus membeli alat elektronik yang mahal. (Cerita ini rekaan.)"
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb1-kontainer-aerosol.jpeg",
-          "alt": "Kontainer baja cokelat berisi tumpukan kaleng aerosol berdiri di bawah matahari. Bagian atas kontainer paling panas.",
-          "rasio": "4/3",
-          "caption": "Ilustrasi kontainer berisi kaleng aerosol yang menunggu di pelabuhan di bawah terik matahari.",
+          "src": "/media/kb1-mesin-tetas.svg",
+          "alt": "Mesin tetas sederhana: kotak kayu bertutup kaca berisi lampu pijar pemanas, termostat, termometer, rak berisi delapan telur, wadah air untuk kelembapan, dan lubang ventilasi di kedua sisi.",
+          "rasio": "520/330",
+          "caption": "Mesin tetas telur sederhana.",
           "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "teks",
-          "isi": "Padahal **kaleng aerosol tidak boleh terpapar suhu hingga di atas 45-50 °C**. Selama dalam perjalanan dengan suhu udara luar sekitar 25 °C dan terpapar sinar matahari terik, **udara di dalam kontainer cokelat bisa mencapai sekitar 50 °C** (kontainer putih sekitar 38 °C). Kaleng aerosol yang terlalu panas bisa meledak karena tekanan udara di dalamnya meningkat.",
-          "subjudul": ""
+          "subjudul": "Mengamati fenomena",
+          "isi": "Udara di dalam wadah tertutup ikut berubah ketika suhunya berubah. Tekan **\"Buka simulasi\"** di bawah, lalu amati apa yang terjadi pada udara yang dipanaskan di dalam wadah tertutup."
         },
         {
-          "tipe": "gambar",
-          "src": "/media/kb1-label-aerosol.jpeg",
-          "alt": "Kaleng aerosol berisi semprot nyamuk. Label peringatan: jangan disemprotkan ke api atau benda panas, jangan dibakar, jangan ditusuk atau dibuka paksa, jangan disimpan di suhu di atas 50 °C.",
-          "rasio": "4/3",
-          "caption": "Label peringatan pada kaleng aerosol berisi semprot nyamuk.",
-          "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "teks",
-          "isi": "Pada September 2023, penghuni rumah di Bogor, Jawa Barat, menyemprotkan pengharum ruangan di dapur dan **meletakkan kalengnya di samping kompor**. Lalu dia menyalakan kompor untuk merebus air. Sekitar lima menit kemudian terjadi ledakan. **Panas dari kompor menaikkan suhu gas di dalam kaleng pengharum ruangan. Akibatnya, tekanan udara di dalam kaleng juga ikut naik**. Kondisi tersebut bisa membuat kaleng meledak karena tekanan gas di dalamnya tinggi.",
-          "subjudul": "Menyimak peristiwa nyata"
-        },
-        {
-          "tipe": "video",
-          "src": "https://www.youtube.com/watch?v=pIviIBhVWlI",
-          "youtube": "pIviIBhVWlI",
-          "mulai": 30,
-          "selesai": 56,
-          "alt": "Berita tentang kaleng pengharum ruangan yang meledak karena terpapar suhu panas dari kompor yang ada di dekatnya.",
-          "caption": "Peristiwa nyata: kaleng pengharum ruangan meledak karena terpapar suhu panas dari kompor yang ada di dekatnya (Bogor, Jawa Barat, September 2023).",
-          "sumber": "tvOneNews, YouTube (2023)"
-        },
-        {
-          "tipe": "teks",
-          "isi": "Perhatikan alat peragaan sederhana di samping. Botol kaca kering hanya berisi udara disumbat rapat lalu disambungkan dengan selang ke selang-U berisi air garam. Botol lalu diberi **tiga perlakuan: digenggam, direndam di air penangas yang dipanaskan, dan ketika sumbatnya kemudian dilonggarkan**. Amati permukaan air garam di kedua lengan selang-U pada setiap perlakuan.",
-          "subjudul": "Mengamati fenomena"
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb1-peragaan-botol-selang-u.jpeg",
-          "alt": "Botol kaca kering berisi udara ditutup sumbat karet, dijepit statif, dan berada dalam wadah air di atas pembakar spiritus; termometer dicelupkan di samping botol. Selang dari sumbat menuju selang-U berisi air garam di samping mistar. Permukaan air garam di kedua lengan masih sama tinggi pada garis awal.",
-          "rasio": "4/3",
-          "caption": "Ilustrasi alat peragaan",
-          "sumber": "ilustrasi penulis"
+          "tipe": "simulasi",
+          "widget": "partikel-gas",
+          "judul": "Udara dalam wadah tertutup yang dipanaskan",
+          "sematkan": true,
+          "instruksi": [
+            "Pilih \"Volume\" di panel \"Jaga tetap\", lalu naikkan suhu perlahan. Amati angka tekanan.",
+            "Pilih \"Tekanan\" di panel \"Jaga tetap\", lalu naikkan suhu perlahan. Amati lebar wadah (mewakili volume).",
+            "Perhatikan angka jumlah partikel selama kedua percobaan."
+          ],
+          "lembarKerja": [
+            "lkpd-1-16"
+          ]
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-16",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu pada tiga perlakuan: botol digenggam, botol direndam air hangat, dan sumbat lalu dilonggarkan. Apa yang terjadi pada permukaan air garam di kedua lengan selang-U pada setiap perlakuan? Menurutmu, apa yang berubah dan apa yang tetap di dalam botol?",
+          "pertanyaan": "Catat pengamatanmu dari simulasi. (1) Apa yang terjadi pada tekanan ketika volume dijaga tetap dan suhu dinaikkan? (2) Apa yang terjadi pada volume ketika tekanan dijaga tetap dan suhu dinaikkan? (3) Apakah jumlah partikel berubah?",
           "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
           "baris": 5,
           "indikatorVariabel": [
@@ -247,14 +218,14 @@
         },
         {
           "tipe": "teks",
-          "isi": "Kembali pada kasus tumpukan kaleng aerosol di dalam kontainer. Udara di dalam botol tadi mendorong air garam ketika memanas, dan dorongan itu dapat dijadikan tanda bahaya. Kelompokmu akan **merakit alarm suhu selang-U berkawat** yang berbunyi sebelum suhu muatan mencapai 50 °C. Alarm itu diuji dengan **dua bahan botol, kaca dan plastik**, sehingga kelompokmu dapat menentukan bahan mana yang lebih tepat. Selain itu, pikirkan **cara menjaga agar tekanan di dalam kaleng tetap jauh dari batas amannya**. Perlu diingat bahwa kontainer tidak kedap udara dan muatannya memanas secara perlahan.",
-          "subjudul": "Tantangan untuk kelompokmu"
+          "subjudul": "Tantangan untuk kelompokmu: lomba penanda panas berlebih",
+          "isi": "Kelompokmu ditantang merancang **penanda panas berlebih untuk mesin tetas** yang memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **tidak aktif pada 38 °C** dan **sudah aktif pada 41 °C**. Bentuk penandanya bebas: bunyi buzzer, nyala lampu LED, gerakan mekanik, atau gagasan lain. Rancangan antarkelompok akan dilombakan dengan tiga kriteria: **sederhana, tepat ukur, dan kreatif**."
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-1",
           "format": "teks-panjang",
-          "pertanyaan": "Apa dugaan awalmu tentang penyebab naiknya tekanan pada kaleng aerosol di dalam kontainer yang panas, padahal tidak ada gas yang ditambahkan ke dalam kaleng?",
+          "pertanyaan": "Apa dugaan awalmu: bagaimana udara di dalam wadah tertutup dapat dipakai untuk memberi tanda ketika suhu mesin tetas melewati batas aman?",
           "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap Perbaikan dan Kesimpulan.",
           "baris": 4,
           "indikatorVariabel": [
@@ -306,11 +277,11 @@
       "peranGuru": "Membimbing murid mengamati aliran energi sampai suhu dua benda sama, lalu merumuskan Hukum Ke-Nol.",
       "panduanGuru": {
         "kegiatan": [
-          "Mengingatkan pengamatan peragaan: air garam naik perlahan setelah botol direndam, tidak seketika.",
+          "Mengingatkan bahwa mesin tetas, termometer, dan penanda suhu baru menunjukkan suhu yang sama setelah setimbang termal.",
           "Meminta murid menjalankan simulasi energi termal dan mengisi tabel pengamatan suhu besi dan bata.",
           "Menegaskan kesetimbangan termal dan Hukum Ke-Nol dengan ilustrasi dua gelas dan satu termometer.",
-          "Membahas termometer badan ({lkpd-1-17}) dan alat peragaan ({lkpd-1-18}) sebagai penerapan Hukum Ke-Nol.",
-          "Menegaskan bahwa aturan yang sama dipakai di tahap masyarakat belajar: beda tinggi air garam baru dicatat setelah berhenti naik, yaitu ketika udara di dalam botol setimbang termal dengan penangas."
+          "Membahas termometer badan ({lkpd-1-17}) dan penanda suhu di mesin tetas ({lkpd-1-18}) sebagai penerapan Hukum Ke-Nol.",
+          "Menegaskan bahwa aturan yang sama dipakai saat menguji rancangan: penanda baru menunjukkan suhu penangas setelah udara di dalamnya setimbang termal, jadi penangas perlu dipanaskan perlahan."
         ],
         "pertanyaanPemantik": [
           "Kapan aliran energi antara dua benda berhenti?",
@@ -431,8 +402,8 @@
           "tipe": "isian",
           "id": "lkpd-1-18",
           "format": "teks-panjang",
-          "pertanyaan": "Terapkan Hukum Ke-Nol pada alat peragaan tadi. Misalkan termometer di air penangas menunjukkan 45 °C, lalu botol bersuhu kamar dimasukkan ke dalam air tersebut. (1) Apakah suhu udara di dalam botol langsung menjadi 45 °C? (2) Kapan suhu udara di dalam botol sama dengan angka yang ditunjukkan termometer? Tanda apa yang dapat kamu amati pada air garam di selang-U?",
-          "petunjuk": "Tentukan benda mana yang berperan sebagai A, B, dan C, lalu pikirkan kapan udara di dalam botol setimbang termal dengan air.",
+          "pertanyaan": "Terapkan Hukum Ke-Nol pada mesin tetas. Termometer di dalam mesin tetas menunjukkan 41 °C, lalu sebuah penanda suhu berisi udara bersuhu kamar baru dimasukkan. (1) Apakah udara di dalam penanda langsung bersuhu 41 °C? (2) Kapan penanda menunjukkan keadaan yang sesuai dengan termometer? (3) Apa akibatnya bagi rancanganmu jika suhu mesin tetas naik dengan cepat?",
+          "petunjuk": "Tentukan benda mana yang berperan sebagai A, B, dan C, lalu pikirkan kapan udara di dalam penanda setimbang termal dengan udara mesin tetas.",
           "indikatorVariabel": [
             "BK3"
           ]
@@ -455,16 +426,16 @@
           "LI2"
         ]
       },
-      "peranGuru": "Membimbing murid menetapkan sistem dan lingkungan pada alat peragaan serta membedakan sifat intensif dan ekstensif.",
+      "peranGuru": "Membimbing murid menetapkan sistem dan lingkungan pada penanda suhu berbasis udara tertutup serta membedakan sifat intensif dan ekstensif.",
       "panduanGuru": {
         "kegiatan": [
-          "Menunjuk bagian alat peragaan: udara di dalam botol sebagai sistem, dinding botol dan sumbat sebagai batas, air rendaman dan udara ruangan sebagai lingkungan.",
-          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam botol sebelum dan sesudah sumbat dilonggarkan ({lkpd-1-20}).",
+          "Menunjuk contoh sistem: udara di dalam wadah tertutup sebagai sistem, dinding dan tutup wadah sebagai batas, udara mesin tetas atau air penangas sebagai lingkungan.",
+          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam wadah penanda sebelum dan sesudah bocor ({lkpd-1-20}).",
           "Membahas contoh membagi sistem, lalu meminta murid menguji sendiri dengan simulasi dan mengelompokkan besaran ({lkpd-1-21}).",
           "Meminta murid merumuskan aturan umum sifat intensif dan ekstensif ({lkpd-1-22})."
         ],
         "pertanyaanPemantik": [
-          "Jika sumbat botol dilonggarkan, apa yang dapat keluar-masuk melewati batas sistem?",
+          "Jika tutup wadah penanda bocor, apa yang dapat keluar-masuk melewati batas sistem?",
           "Jika sebuah wadah gas disekat menjadi dua, besaran mana yang ikut terbagi?"
         ],
         "antisipasi": [
@@ -475,7 +446,7 @@
         {
           "tipe": "teks",
           "subjudul": "Sistem dan lingkungan",
-          "isi": "Bagian yang diamati disebut **sistem**, segala sesuatu di luarnya disebut **lingkungan**, dan pemisah keduanya disebut **batas sistem**. Pada alat peragaan, sistemnya yaitu udara di dalam botol, batasnya yaitu dinding botol dan sumbat, sedangkan air rendaman dan udara ruangan sekitar merupakan lingkungan."
+          "isi": "Bagian yang diamati disebut **sistem**, segala sesuatu di luarnya disebut **lingkungan**, dan pemisah keduanya disebut **batas sistem**. Pada penanda suhu berbasis udara tertutup, sistemnya adalah udara di dalam wadah, batasnya adalah dinding dan tutup wadah, sedangkan udara mesin tetas di sekitarnya merupakan lingkungan."
         },
         {
           "tipe": "gambar",
@@ -535,7 +506,7 @@
           "tipe": "isian",
           "id": "lkpd-1-20",
           "format": "teks-panjang",
-          "pertanyaan": "Pada proses peragaan, sumbat pada botol dilonggarkan setelah air garam naik. Termasuk jenis sistem apakah udara di dalam botol sebelum dan sesudah sumbat dilonggarkan? Mengapa air garam kembali turun dan alat itu tidak lagi dapat dipakai sebagai penanda suhu?",
+          "pertanyaan": "Sebuah penanda suhu memakai udara di dalam wadah tertutup. Ternyata tutupnya sedikit bocor. Termasuk jenis sistem apakah udara di dalam wadah sebelum dan sesudah bocor? Mengapa penanda yang bocor tidak dapat dipakai untuk menandai suhu?",
           "indikatorVariabel": [
             "BK3"
           ]
@@ -914,22 +885,19 @@
           "Mencontohkan cara memakai panel Jaga tetap pada simulasi partikel gas, lalu membagi kelompok untuk Percobaan A sampai D.",
           "Berkeliling memeriksa bahwa setiap kelompok hanya mengubah satu besaran dan menahan besaran lain tetap.",
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
-          "Menunjukkan celah simulasi: wadah di simulasi hanya berisi gas, sedangkan isi kaleng aerosol belum diketahui. Tunjukkan label kaleng asli yang hanya menulis isi bertekanan.",
-          "Meminta murid menelusuri sendiri isi dan batas suhu kaleng aerosol ({telusur-1-1}). Murid menulis pertanyaan dan kata kunci, lalu e-modul membuka hasil Google di tab baru. Setiap sumber dinilai dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
-          "Memeriksa apakah murid sampai pada lembar data keselamatan (LDK/SDS) dari produsen: Bagian 3 memuat komposisi dan Bagian 2 memuat bahaya serta batas suhu. Minta murid yang hanya menemukan blog atau forum untuk mengubah kata kuncinya.",
-          "Meminta murid memadukan isi sumbernya dengan simulasi ({lkpd-1-24}), lalu menilai apakah pola Percobaan C boleh dipakai ({lkpd-1-26}). Jawaban kedua belum perlu dinilai benar atau salah, dan dibahas di tahap Pengolahan Data.",
-          "Sebagai rujukan guru: WD-40 Aerosol mencantumkan karbon dioksida 2–3% tanpa gas cair, sedangkan WD-40 Specialist Degreaser berisi LPG 20–30%. Keduanya memuat batas suhu 50 °C."
+          "Menunjukkan bahwa kriteria lomba memakai angka 38 °C dan 41 °C, lalu bertanya dari mana angka batas seperti itu dapat dipastikan.",
+          "Meminta murid menelusuri sendiri suhu inkubasi telur ayam yang dianjurkan dan suhu yang membahayakan embrio ({telusur-1-1}). Murid menulis pertanyaan dan kata kunci, lalu e-modul membuka hasil Google di tab baru. Setiap sumber dinilai dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
+          "Memeriksa apakah murid sampai pada sumber penelitian atau penyuluhan (jurnal peternakan, laman universitas, dinas peternakan), bukan hanya iklan penjual mesin tetas. Minta murid yang hanya menemukan iklan untuk mengubah kata kuncinya.",
+          "Meminta murid memadukan isi sumbernya ({lkpd-1-24}), lalu menilai angka mana yang dipakai sebagai batas rancangan ({lkpd-1-26}). Rujukan guru: Universitas Airlangga (t.t.) menyebut 37–38 °C optimal dan 42–44 °C mematikan; University of Missouri Extension (t.t.) menyebut rentang kerja 99–101 °F dan 105 °F selama 30 menit sangat merugikan; University of Kentucky (ASC-195) menyebut 37–38 °C ideal."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
-          "Apakah wadah di simulasi sama dengan kaleng aerosol? Apa yang belum kamu ketahui tentang isi kaleng?",
-          "Siapa yang paling tahu isi sebuah produk, dan di dokumen apa ia menuliskannya?"
+          "Siapa yang paling tahu suhu yang aman bagi telur yang sedang ditetaskan, dan di mana ia menuliskannya?"
         ],
         "antisipasi": [
           "Tekanan di simulasi bersifat ilustratif. Tekankan bahwa yang dipakai adalah polanya, bukan angkanya.",
           "Pada Percobaan B dan D suhu dapat ikut berubah. Minta murid mencatatnya, bukan menghapus datanya.",
-          "Murid hanya menulis kata kunci umum seperti isi kaleng aerosol. Tanyakan sumber mana yang wajib dibuat produsen, lalu arahkan ke lembar data keselamatan.",
-          "Murid bingung karena Bagian 9 WD-40 Aerosol mencantumkan tekanan uap 0,023 kPa. Jelaskan bahwa angka itu untuk cairan pelumasnya, bukan tekanan di dalam kaleng."
+          "Murid menemukan angka yang sedikit berbeda antarsumber (misalnya 37–38 °C, 37,5 °C, atau 99–101 °F). Ajak murid membandingkan jenis unggas, jenis mesin tetas, dan satuan suhunya sebelum menyimpulkan."
         ]
       },
       "blok": [
@@ -1102,17 +1070,17 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Apa isi kaleng aerosol?",
+          "subjudul": "Berapa suhu yang aman bagi telur?",
           "kotakBaru": true,
-          "isi": "Hasil Percobaan C akan kamu pakai untuk kaleng aerosol. Tetapi wadah di simulasi hanya berisi gas. Label kaleng hanya menulis **isi bertekanan**, tanpa menyebut isinya. Sebelum memakai pola Percobaan C, kamu perlu tahu apa sebenarnya yang ada di dalam kaleng."
+          "isi": "Kriteria lomba memakai angka 38 °C dan 41 °C. Sebelum merancang, kamu perlu tahu dari mana angka seperti itu berasal: berapa suhu yang dianjurkan untuk menetaskan telur ayam, dan pada suhu berapa embrio di dalam telur mulai terancam?"
         },
         {
           "tipe": "penelusuran",
           "id": "telusur-1-1",
           "judul": "Ayo berliterasi!",
-          "pengantar": "Cari sendiri di internet apa isi sebuah kaleng aerosol dan batas suhu amannya. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
-          "petunjuk": "Pikirkan siapa yang paling tahu isi kaleng itu dan dokumen apa yang wajib ia buat. Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
-          "contohKataKunci": "\"kaleng aerosol\" komposisi",
+          "pengantar": "Cari sendiri di internet suhu yang dianjurkan untuk menetaskan telur ayam dan suhu yang membahayakan embrionya. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "petunjuk": "Pikirkan siapa yang paling tahu: peneliti peternakan, penyuluh pertanian, atau penjual mesin tetas? Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
+          "contohKataKunci": "\"suhu inkubasi\" telur ayam",
           "minSumber": 1,
           "daftarPeriksa": [
             {
@@ -1144,7 +1112,7 @@
           "tipe": "isian",
           "id": "lkpd-1-24",
           "format": "teks-panjang",
-          "pertanyaan": "Berdasarkan sumber yang kamu temukan: (1) Apa saja isi kaleng aerosol itu? Apakah isinya hanya gas seperti wadah di simulasi, atau ada gas cair? (2) Batas suhu berapa yang tertulis di sumbermu?",
+          "pertanyaan": "Berdasarkan sumber yang kamu temukan: (1) Berapa suhu yang dianjurkan untuk menetaskan telur ayam? (2) Pada suhu berapa embrio mulai terancam atau mati? (3) Apakah kriteria lomba (tidak aktif pada 38 °C, sudah aktif pada 41 °C) sesuai dengan sumbermu?",
           "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
           "baris": 5,
           "indikatorVariabel": [
@@ -1155,8 +1123,8 @@
           "tipe": "isian",
           "id": "lkpd-1-26",
           "format": "teks-panjang",
-          "pertanyaan": "Kamu sudah tahu isi kaleng aerosol dari sumbermu. Menurutmu, bolehkah pola Percobaan C langsung dipakai untuk meramalkan tekanan kaleng itu ketika suhunya naik? Berikan alasanmu.",
-          "petunjuk": "Jawabanmu akan kamu periksa lagi di tahap Pengolahan Data.",
+          "pertanyaan": "Sumber yang berbeda dapat menyebut angka yang sedikit berbeda. Bandingkan angka dari sumber-sumbermu. Mengapa angkanya bisa berbeda? Angka mana yang akan kamu pakai sebagai suhu aktif rancanganmu, dan apa alasannya?",
+          "petunjuk": "Perhatikan jenis unggas, cara pengukuran, dan satuan suhu (°C atau °F) di setiap sumber.",
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
@@ -1184,13 +1152,13 @@
       "panduanGuru": {
         "kegiatan": [
           "Menghubungkan pola data dengan Persamaan 1.2 dan 1.3.",
-          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang tekanan kaleng aerosol yang memanas ({tanya-1-1}).",
+          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang penanda panas berlebih untuk mesin tetas ({tanya-1-1}).",
           "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-1-2}).",
           "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
         ],
         "pertanyaanPemantik": [
           "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
-          "Apa yang ingin kamu ketahui lebih lanjut tentang tekanan kaleng aerosol yang memanas?"
+          "Apa yang ingin kamu ketahui lebih lanjut sebelum merancang penanda panas berlebih?"
         ],
         "antisipasi": [
           "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
@@ -1256,7 +1224,7 @@
           "tipe": "isian",
           "id": "tanya-1-1",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan satu pertanyaan tentang hasil penyelidikanmu atau tentang tekanan kaleng aerosol yang memanas yang belum dapat kamu jawab.",
+          "pertanyaan": "Tuliskan satu pertanyaan tentang hasil penyelidikanmu atau tentang penanda panas berlebih untuk mesin tetas yang belum dapat kamu jawab.",
           "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
           "baris": 4,
           "indikatorVariabel": [
@@ -1277,7 +1245,7 @@
     },
     {
       "id": "l5",
-      "judul": "Merakit dan menguji alarm suhu selang-U berkawat",
+      "judul": "Merancang, membuat, dan menguji penanda panas berlebih",
       "tahap": "masyarakat-belajar",
       "stem": [
         "E",
@@ -1291,35 +1259,34 @@
           "LI4"
         ]
       },
-      "peranGuru": "Membagi peran dalam kelompok, memeriksa perhitungan tinggi kawat, dan mendampingi perakitan serta pengujian alarm dengan botol kaca dan botol plastik.",
+      "peranGuru": "Memfasilitasi curah pendapat, memeriksa perhitungan dan rancangan, menyediakan bahan, serta mendampingi pembuatan dan pengujian penanda setiap kelompok.",
       "panduanGuru": {
         "kegiatan": [
-          "Membentuk 6 kelompok (6 murid per kelompok). Semua kelompok merakit alarm yang sama dan menguji dua bahan botol, kaca dan plastik, pada penangas 45 °C.",
-          "Mengulas Hukum Gay-Lussac dari peragaan awal, lalu contoh soal tinggi kawat. Tegaskan pemakaian tekanan mutlak, suhu kelvin, dan Δh = 2x.",
-          "Meminta penelusur informasi membawa batas suhu dari sumber hasil penelusurannya ({telusur-1-1}) sebagai dasar menentukan suhu ambang alarm.",
-          "Menyiapkan bahan sebelum pelajaran. Kedua botol harus benar-benar kering di dalam dan volumenya hampir sama. Tutup botol plastik dilubangi pas dengan selang lalu direkatkan; sumbat botol kaca dirapatkan dengan plastisin.",
-          "Mengajarkan cara menjaga suhu penangas: panaskan sampai 45 °C sambil diaduk, lalu geser atau tutup pembakar ketika suhu naik lebih dari 2 °C, dan nyalakan lagi ketika suhu turun. Botol dimasukkan setelah suhu penangas mantap.",
-          "Memeriksa tabel hitung setiap kelompok ({data-1-hitung}) dan ramalan kelompok ({lkpd-1-32}) sebelum pengujian, lalu mendampingi pengukuran setiap menit ({data-1-waktu}) dan pengisian tabel uji ({data-1-uji}).",
-          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan botol, selang dan kabel dijauhkan dari api, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
+          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang penandanya sendiri; tidak ada contoh alat dari guru.",
+          "Membahas kriteria dan batasan lomba, lalu contoh soal: selisih antara 38 °C dan 41 °C hanya sekitar 1 kPa atau sekitar 5 mL untuk 500 mL udara. Tegaskan pemakaian tekanan mutlak dan suhu kelvin.",
+          "Meminta kelompok mengajukan paling sedikit tiga gagasan dan menilainya dengan matriks ({r1-2}) sebelum memilih satu dan membuat rancangan rinci ({r1-3}).",
+          "Memeriksa tabel hitung ({data-1-hitung}) dan ramalan kelompok ({lkpd-1-32}) sebelum bahan dibagikan.",
+          "Mengajarkan cara menguji: tahan penangas pada 38 °C selama 3 menit, lalu naikkan perlahan sekitar 1 °C per menit sambil diaduk dan catat suhu saat penanda aktif ({r1-4}, {data-1-uji}). Ulangi tiga kali setelah penanda kembali ke keadaan awal.",
+          "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kriteria dapat dicapai dengan bahan yang tersedia.",
+          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan, kabel dan plastik dijauhkan dari api, baterai paling tinggi 3 V, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
         ],
         "pertanyaanPemantik": [
-          "Besaran apa yang tetap dan besaran apa yang berubah pada udara di dalam botol ketika alarm bekerja?",
-          "Mengapa hitungan dengan suhu Celsius memberi tinggi kawat yang keliru?",
-          "Syarat apa dari Hukum Gay-Lussac yang mungkin tidak dipenuhi oleh botol plastik?"
+          "Besaran apa yang akan berubah pada udara di dalam wadah rancanganmu: tekanannya, volumenya, atau keduanya?",
+          "Bagaimana perubahan sekitar 1 kPa atau sekitar 5 mL dapat diubah menjadi tanda yang jelas terlihat atau terdengar?",
+          "Bagian mana dari rancanganmu yang paling menentukan ketepatan suhu aktifnya?"
         ],
         "antisipasi": [
-          "Murid menganggap Δh sama dengan x. Minta mereka menandai pada sketsa bahwa satu lengan turun x dan lengan lain naik x.",
-          "Air garam tidak bergerak sama sekali. Periksa kebocoran: genggam botol dan lihat apakah permukaan di lengan terbuka naik; rapatkan sambungan dengan plastisin.",
-          "Murid mencatat beda tinggi sebelum permukaan berhenti naik. Ingatkan Hukum Ke-Nol: udara di botol belum setimbang termal dengan penangas.",
-          "Botol plastik tertekan tangan atau penjepit saat ditahan di penangas sehingga datanya kacau. Tahan botol pada lehernya saja.",
-          "Murid mengusulkan membuang udara dari kontainer untuk mengurangi tekanan kaleng. Ingatkan bahwa dinding kaleng menahan selisih tekanan di dalam dan di luar kaleng."
+          "Semua kelompok memilih gagasan yang sama. Minta setiap kelompok menunjukkan matriks gagasannya dan alasan memilih.",
+          "Murid memakai suhu Celsius pada perhitungan. Tunjukkan bahwa hasilnya sekitar sepuluh kali terlalu besar.",
+          "Penanda aktif jauh lebih lambat daripada rancangan. Periksa kebocoran, laju pemanasan, dan bagian udara yang tidak ikut terendam penangas.",
+          "Penanda aktif lebih awal daripada rancangan. Periksa apakah wadah udara basah (uap air ikut menambah tekanan) atau suhu saat wadah ditutup tidak dicatat dengan benar."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
           "subjudul": "Hukum Gay-Lussac",
-          "isi": "Pada peragaan di awal kegiatan, udara di dalam botol tertutup tidak dapat memuai karena botol kaku dan air garam menahannya. Volume dan jumlah gasnya hampir tetap, sehingga suhu yang naik membuat tekanannya naik. Persamaan 1.2 dengan V dan n tetap menghasilkan hubungan berikut, yang dikenal sebagai **Hukum Gay-Lussac**."
+          "isi": "Pada simulasi di awal kegiatan, ketika volume wadah dijaga tetap dan jumlah partikel tidak berubah, suhu yang naik membuat tekanan naik. Persamaan 1.2 dengan V dan n tetap menghasilkan hubungan berikut, yang dikenal sebagai **Hukum Gay-Lussac**."
         },
         {
           "tipe": "rumus",
@@ -1346,225 +1313,178 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Cara kerja alarm suhu selang-U berkawat",
-          "isi": "Botol kering berisi udara ditutup rapat lalu disambung dengan selang ke selang-U berisi air garam. Dua kawat dimasukkan ke lengan terbuka setinggi $x$ di atas garis awal, kemudian dirangkai seri dengan baterai 2 × AA, resistor 100 Ω, dan LED atau buzzer. Ketika udara di botol memanas, **volume dan jumlah gasnya dianggap tetap sehingga tekanannya naik**. Selisih tekanan itu mendorong air garam: permukaan di lengan dekat botol turun $x$, sedangkan permukaan di lengan terbuka naik $x$. Begitu air garam menyentuh kedua kawat, rangkaian tertutup dan alarm berbunyi. Jadi, **tinggi kawat menentukan suhu ambang alarm**."
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb1-alarm-suhu-selang-u.svg",
-          "alt": "Botol kaca berisi udara di dalam air yang dipanaskan pembakar spiritus, termometer di samping botol. Selang dari sumbat menuju selang-U berisi air garam di papan bermistar. Permukaan di lengan dekat botol turun, permukaan di lengan terbuka naik sampai menyentuh dua kawat yang tersambung ke baterai, resistor, dan LED atau buzzer.",
-          "rasio": "4/3",
-          "caption": "Rangkaian alarm suhu selang-U berkawat saat udara di botol sudah hangat.",
-          "sumber": "ilustrasi penulis"
+          "subjudul": "Alat bantu hitung untuk rancanganmu",
+          "isi": "Rancanganmu boleh memanfaatkan **kenaikan tekanan** udara (volume wadah dijaga tetap) atau **pemuaian** udara (tekanan dijaga tetap). Persamaan berikut membantumu menghitung besar perubahan itu dari suhu saat wadah ditutup ($T_0$) sampai suhu aktif penanda ($T$). Mengubah perubahan tekanan atau volume itu menjadi bunyi, cahaya, atau gerakan adalah bagian rancanganmu sendiri. Konsep tekanan dari materi fluida boleh kamu pakai."
         },
         {
           "tipe": "rumus",
-          "tex": "\\Delta p = p_0\\left(\\frac{T}{T_0}-1\\right) = \\rho g \\Delta h, \\qquad \\Delta h = 2x",
+          "tex": "\\Delta p = p_0\\left(\\frac{T}{T_0} - 1\\right), \\qquad \\Delta V = V_0\\left(\\frac{T}{T_0} - 1\\right)",
           "keterangan": [
             {
               "simbol": "\\Delta p",
-              "arti": "selisih tekanan udara di botol terhadap udara luar",
+              "arti": "kenaikan tekanan udara jika volumenya dijaga tetap",
               "satuan": "Pa"
             },
             {
-              "simbol": "p_0",
-              "arti": "tekanan udara luar saat botol ditutup",
-              "satuan": "Pa"
+              "simbol": "\\Delta V",
+              "arti": "pemuaian udara jika tekanannya dijaga tetap",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "p_0, V_0",
+              "arti": "tekanan dan volume udara saat wadah ditutup",
+              "satuan": "Pa, m³"
             },
             {
               "simbol": "T_0, T",
-              "arti": "suhu mutlak saat botol ditutup dan suhu mutlak udara di botol",
+              "arti": "suhu mutlak saat wadah ditutup dan suhu mutlak saat penanda harus aktif",
               "satuan": "K"
-            },
-            {
-              "simbol": "\\rho",
-              "arti": "massa jenis air garam",
-              "satuan": "kg/m³"
-            },
-            {
-              "simbol": "\\Delta h",
-              "arti": "beda tinggi permukaan air garam di kedua lengan",
-              "satuan": "m"
-            },
-            {
-              "simbol": "x",
-              "arti": "kenaikan permukaan di lengan terbuka, sama dengan tinggi kawat di atas garis awal",
-              "satuan": "m"
             }
           ]
         },
         {
           "tipe": "contoh",
-          "judul": "Contoh soal (data ilustratif)",
-          "soal": "Botol kaca kering ditutup pada suhu kamar 30 °C dan tekanan udara luar 101 kPa. Alarm harus berbunyi ketika udara di botol mencapai 40 °C. Air garam dianggap bermassa jenis 1.000 kg/m³ dan g = 9,8 m/s². Setinggi apa kawat harus dipasang di atas garis awal? Berapa beda tinggi air garam jika botol dibiarkan sampai setimbang di penangas 45 °C?",
+          "judul": "Contoh soal: seberapa besar perubahan yang harus dikenali penandamu?",
+          "soal": "Wadah berisi 500 mL udara ditutup pada suhu kamar 30 °C dan tekanan 101 kPa. Berapa kenaikan tekanan (jika volume tetap) dan pemuaian (jika tekanan tetap) pada 38 °C dan pada 41 °C?",
           "langkah": [
-            "Ubah suhu ke kelvin: $T_0 = 30 + 273 = 303$ K dan $T = 40 + 273 = 313$ K.",
-            "Volume dan jumlah mol udara tetap, sehingga $\\Delta p = 101\\,000 \\times \\left(\\dfrac{313}{303}-1\\right) \\approx 3\\,333$ Pa.",
-            "Beda tinggi: $\\Delta h = \\dfrac{\\Delta p}{\\rho g} = \\dfrac{3\\,333}{1\\,000 \\times 9{,}8} \\approx 0{,}340$ m $= 34{,}0$ cm.",
-            "Tinggi kawat: $x = \\Delta h/2 \\approx 17{,}0$ cm di atas garis awal.",
-            "Pada 45 °C ($T = 318$ K): $\\Delta p \\approx 5\\,000$ Pa dan $\\Delta h \\approx 51{,}0$ cm, sehingga permukaan di lengan terbuka naik sekitar 25,5 cm dan alarm berbunyi."
+            "Ubah ke kelvin: $T_0 = 303$ K, $T = 311$ K (38 °C) dan $T = 314$ K (41 °C).",
+            "Pada 38 °C: $\\Delta p = 101\\left(\\dfrac{311}{303} - 1\\right) \\approx 2{,}67$ kPa dan $\\Delta V = 500\\left(\\dfrac{311}{303} - 1\\right) \\approx 13{,}2$ mL.",
+            "Pada 41 °C: $\\Delta p \\approx 3{,}67$ kPa dan $\\Delta V \\approx 18{,}2$ mL.",
+            "Jadi penandamu harus **tetap diam** sampai sekitar 2,67 kPa (atau 13,2 mL) dan **sudah aktif** sebelum sekitar 3,67 kPa (atau 18,2 mL). Selisihnya hanya sekitar 1 kPa atau 5 mL, kira-kira 0,33 kPa atau 1,65 mL untuk setiap 1 °C."
           ],
-          "catatan": "Jika suhu ditulis dalam Celsius, $\\Delta p = 101\\,000 \\times (40/30 - 1) \\approx 33\\,700$ Pa dan $\\Delta h \\approx 3{,}4$ m, jauh melebihi panjang selang. Pada alat nyata, sebagian udara ikut mengisi selang dan tidak ikut memanas, sehingga alarm biasanya berbunyi sedikit di atas suhu ambang hitungan."
+          "catatan": "Jika suhu ditulis dalam Celsius, $\\Delta p = 101 \\times (38/30 - 1) \\approx 26{,}9$ kPa, sekitar sepuluh kali terlalu besar. Wadah yang lebih besar memberi pemuaian yang lebih besar untuk kenaikan suhu yang sama, tetapi kenaikan tekanannya tidak bergantung pada ukuran wadah."
         },
         {
           "tipe": "teks",
-          "subjudul": "Pembagian kelompok",
-          "isi": "Kelas dibagi menjadi **6 kelompok**. Semua kelompok merakit alarm yang sama dan menguji **dua bahan botol, kaca dan plastik**, pada penangas **45 °C**. Volume kedua botol dibuat hampir sama agar yang berbeda hanya bahannya. Data keenam kelompok digabung di tahap Pengolahan Data untuk melihat pengaruh bahan botol."
+          "subjudul": "Pembagian kelompok dan aturan lomba",
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang penandanya sendiri. Rancangan dilombakan dengan tiga kriteria: **sederhana**, **tepat ukur**, dan **kreatif** (lihat tabel). Hasil lomba tidak menentukan nilaimu. Nilaimu ditentukan oleh rubrik, yaitu ketepatan pengukuran, penjelasan konsep, dan penggunaan informasi."
         },
         {
           "tipe": "tabel",
-          "judul": "Lembar spesifikasi dari perusahaan (rekaan)",
+          "judul": "Kriteria dan batasan lomba penanda panas berlebih",
           "mobile": "kartu",
           "kolom": [
             "Butir",
-            "Nilai"
+            "Ketentuan"
           ],
           "baris": [
             [
-              "Suhu muatan saat kontainer mulai menunggu",
-              "27 °C"
+              "Kriteria wajib 1",
+              "Penanda tidak aktif selama penangas ditahan pada 38 °C selama 3 menit"
             ],
             [
-              "Tekanan udara luar",
-              "101 kPa"
+              "Kriteria wajib 2",
+              "Penanda sudah aktif ketika penangas dinaikkan perlahan (sekitar 1 °C per menit) dan mencapai 41 °C"
             ],
             [
-              "Batas suhu pada label kaleng",
-              "50 °C"
+              "Kriteria wajib 3",
+              "Tanda yang muncul jelas terlihat atau terdengar, dan penanda dapat dipakai ulang setelah didinginkan"
             ],
             [
-              "Tanda peringatan harus sudah muncul paling lambat pada suhu",
-              "45 °C (agar petugas masih sempat bertindak)"
+              "Lomba: tepat ukur",
+              "Ketiga uji memenuhi kriteria wajib 1 dan 2, dan suhu aktif terukur paling dekat dengan suhu aktif rancangan kelompok"
             ],
             [
-              "Tanda peringatan tidak boleh muncul di bawah suhu",
-              "40 °C (agar tidak sering memberi peringatan palsu)"
+              "Lomba: sederhana",
+              "Jumlah bahan dan langkah pembuatan sesedikit mungkin, dan mudah dibuat ulang oleh peternak"
             ],
             [
-              "Panjang selang yang muat di dinding kontainer",
-              "paling panjang 80 cm"
+              "Lomba: kreatif",
+              "Cara mengubah perubahan udara menjadi tanda berbeda dari kelompok lain dan berguna; dipilih lewat suara kelas"
             ],
             [
-              "Cara kerja alat",
-              "bekerja sendiri selama kontainer menunggu, tanpa diawasi terus-menerus"
-            ]
-          ],
-          "sumber": "data rekaan untuk keperluan pembelajaran; batas 50 °C sesuai label peringatan kaleng aerosol yang sebenarnya (Council of the European Communities, 1975)"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Bahan dan alat setiap kelompok",
-          "mobile": "kartu",
-          "kolom": [
-            "Bahan atau alat",
-            "Jumlah",
-            "Kegunaan"
-          ],
-          "baris": [
-            [
-              "Pembakar spiritus dan spiritus",
-              "1",
-              "memanaskan air penangas"
+              "Batasan 1",
+              "Bagian pengindera suhu harus memanfaatkan udara di dalam wadah tertutup; termometer digital, bimetal, atau termostat jadi tidak boleh dipakai sebagai pengindera"
             ],
             [
-              "Kaki tiga dan kasa kawat",
-              "1",
-              "dudukan wadah penangas"
+              "Batasan 2",
+              "Bagian yang diuji harus muat dicelupkan ke penangas lab dan tahan air"
             ],
             [
-              "Gelas kimia besar atau panci bekas",
-              "1",
-              "penangas air untuk botol"
+              "Batasan 3",
+              "Memakai bahan dari daftar yang disediakan dan bahan bekas di sekitar rumah; jika memakai listrik, baterai paling tinggi 3 V"
             ],
             [
-              "Termometer",
-              "2",
-              "mengukur suhu penangas dan suhu kamar"
-            ],
-            [
-              "Botol kaca kering ± 500 mL dengan sumbat atau tutup berlubang",
-              "1",
-              "botol kaca"
-            ],
-            [
-              "Botol plastik kering bervolume hampir sama dengan tutup berlubang",
-              "1",
-              "botol plastik"
-            ],
-            [
-              "Selang bening 1/4\"",
-              "± 1,5 m",
-              "selang penghubung dan selang-U"
-            ],
-            [
-              "Papan ± 25 × 80 cm, mistar, selotip",
-              "1",
-              "penyangga selang-U"
-            ],
-            [
-              "Air keran dan garam dapur (± 1 sendok teh untuk 500 mL air)",
-              "secukupnya",
-              "air garam yang menghantarkan listrik"
-            ],
-            [
-              "Kabel tembaga, baterai 2 × AA dan tempatnya, resistor 100 Ω, LED atau buzzer",
-              "1 set",
-              "rangkaian alarm"
-            ],
-            [
-              "Plastisin",
-              "secukupnya",
-              "merapatkan sambungan"
-            ],
-            [
-              "Gelas ukur",
-              "1",
-              "mengukur volume botol"
-            ],
-            [
-              "Penjepit, sarung tangan, kacamata pelindung",
-              "1 set",
-              "keselamatan"
+              "Batasan 4",
+              "Dibuat dan diuji dalam waktu yang tersedia di kelas"
             ]
           ],
           "sumber": "rancangan penulis"
         },
         {
+          "tipe": "tabel",
+          "judul": "Bahan dan alat yang disediakan",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan atau alat",
+            "Kegunaan"
+          ],
+          "baris": [
+            [
+              "Pembakar spiritus, kaki tiga, kasa kawat, gelas kimia besar",
+              "penangas untuk menguji penanda"
+            ],
+            [
+              "Termometer (2 per kelompok)",
+              "mengukur suhu penangas dan suhu kamar"
+            ],
+            [
+              "Botol kaca dan botol plastik berbagai ukuran, tutup atau sumbat",
+              "wadah udara"
+            ],
+            [
+              "Selang bening, sedotan, spuit, balon, plastisin, lem, selotip",
+              "penghubung, perapat, dan bagian bergerak"
+            ],
+            [
+              "Kabel, baterai 2 × AA dan tempatnya, buzzer, LED, resistor 100 Ω, garam dapur",
+              "tanda listrik (jika dipilih)"
+            ],
+            [
+              "Kardus, stik es krim, kawat, penggaris, gunting",
+              "rangka dan bagian mekanik"
+            ],
+            [
+              "Penjepit, sarung tangan, kacamata pelindung",
+              "keselamatan"
+            ]
+          ],
+          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+        },
+        {
           "tipe": "tugas-rancangan",
           "id": "rancangan-1",
-          "judul": "Alarm suhu selang-U berkawat",
-          "masalah": "Rakit alarm suhu selang-U berkawat yang berbunyi sebelum suhu muatan mencapai 45 °C, tetapi tidak berbunyi di bawah 40 °C. Uji alarm itu dengan botol kaca dan botol plastik pada penangas 45 °C, lalu tentukan bahan botol yang lebih tepat dipakai. Lengkapi rancangan dengan cara menjaga tekanan di dalam kaleng agar tidak mendekati batas amannya.",
+          "judul": "Penanda panas berlebih untuk mesin tetas",
+          "masalah": "Rancang, buat, dan uji penanda panas berlebih untuk mesin tetas Bu Sari yang memanfaatkan udara di dalam wadah tertutup. Penanda harus tidak aktif pada 38 °C, sudah aktif pada 41 °C, dan dilombakan dengan kriteria sederhana, tepat ukur, dan kreatif.",
           "kriteria": [
-            "Tinggi kawat dihitung dengan tekanan mutlak, suhu kelvin, dan satuan SI sebelum pengujian",
-            "Suhu penangas dijaga dalam rentang ± 2 °C dari 45 °C",
-            "Beda tinggi air garam dicatat setiap menit sampai berhenti naik (setimbang termal)",
-            "Kedua bahan botol diuji dengan cara yang sama",
-            "Perbedaan hasil botol kaca dan botol plastik dijelaskan dengan syarat Hukum Gay-Lussac",
-            "Cara menjaga tekanan kaleng tetap aman dijelaskan dengan persamaan gas ideal"
+            "Paling sedikit tiga gagasan diajukan dan dinilai dengan matriks sebelum satu gagasan dipilih",
+            "Suhu aktif rancangan dan besar perubahan tekanan atau volume yang dimanfaatkan dihitung dengan suhu kelvin dan tekanan mutlak",
+            "Penanda tidak aktif pada 38 °C selama 3 menit dan sudah aktif ketika penangas mencapai 41 °C, pada tiga kali uji",
+            "Suhu aktif terukur dibandingkan dengan suhu aktif rancangan, dan selisihnya dijelaskan",
+            "Rancangan diperbaiki berdasarkan hasil uji"
           ],
           "batasan": [
-            "Udara kering di dalam botol dianggap gas ideal dengan jumlah mol tetap",
-            "Tekanan udara luar 101 kPa; suhu saat botol ditutup dicatat sendiri",
-            "Panjang lengan selang-U paling panjang 80 cm; permukaan awal harus lebih tinggi dari $x$",
-            "Pengaruh udara yang ikut mengisi selang diabaikan pada perhitungan dasar",
-            "Botol tidak dipanaskan langsung dengan api"
+            "Pengindera suhu memanfaatkan udara di dalam wadah tertutup",
+            "Tekanan udara luar dianggap 101 kPa; suhu saat wadah ditutup dicatat sendiri",
+            "Bagian yang diuji muat dicelupkan ke penangas lab dan tahan air",
+            "Bahan dari daftar yang disediakan dan bahan bekas; baterai paling tinggi 3 V"
           ],
           "peranKelompok": [
             {
               "peran": "Penjaga suhu",
-              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, dan membaca termometer"
+              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca termometer, dan menjaga laju pemanasan"
             },
             {
-              "peran": "Perakit",
-              "tugas": "Merakit sambungan yang kedap, selang-U, kawat, dan rangkaian alarm"
+              "peran": "Perancang dan perakit",
+              "tugas": "Menyusun sketsa berlabel, merakit penanda, dan memastikan wadah udara kedap"
             },
             {
-              "peran": "Pengukur dan pencatat",
-              "tugas": "Membaca beda tinggi air garam setiap menit, mencatat waktu alarm berbunyi, dan mengisi tabel"
+              "peran": "Penghitung dan pencatat",
+              "tugas": "Mengisi tabel hitung, mencatat hasil setiap uji, dan menghitung selisih suhu aktif"
             },
             {
               "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun sketsa berlabel, dan menyajikan hasil kelompok"
+              "tugas": "Memilih informasi dari hasil penelusuran, menyusun alasan pemilihan gagasan, dan menyajikan hasil kelompok"
             }
           ],
           "langkah": [
@@ -1572,22 +1492,36 @@
               "id": "r1-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah perusahaan dengan kata-kata kelompokmu. Sebutkan besaran yang berubah dan besaran yang tetap pada udara di dalam botol saat muatan memanas, dan jelaskan mengapa tekanannya naik."
+              "instruksi": "Tuliskan masalah Bu Sari dengan kata-kata kelompokmu. Sebutkan siapa pengguna penanda, kriteria yang harus dipenuhi, batasannya, dan besaran udara yang akan kalian manfaatkan (tekanan, volume, atau keduanya)."
             },
             {
               "id": "r1-2",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel yang menunjukkan botol, selang, selang-U, garis awal, tinggi kawat $x$, dan rangkaian alarm. Ukur volume kedua botol dengan mengisinya penuh air lalu menuangnya ke gelas ukur (keringkan lagi botolnya). Hitung tinggi kawat untuk suhu ambang pilihan kelompokmu (antara 40 °C dan 45 °C) dengan Tabel hitung, lalu tetapkan tinggi kawat dan tinggi permukaan awal yang kalian pakai. Tuliskan juga minimal dua cara menjaga kaleng tetap aman selama kontainer menunggu, beserta alasannya menurut Persamaan 1.2. Sebutkan sumber hasil penelusuranmu yang mendukung batas suhu rancangan kalian."
+              "tahap": "bertukar-pikiran",
+              "format": "tabel",
+              "instruksi": "Ajukan paling sedikit tiga gagasan penanda yang berbeda. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, lalu beri skor 1–3 untuk kesederhanaan, perkiraan ketepatan ukur, dan kekreatifan. Tuliskan gagasan yang kalian pilih dan alasannya di bawah tabel.",
+              "kolom": [
+                "Gagasan",
+                "Cara kerja singkat",
+                "Sederhana (1–3)",
+                "Tepat ukur (1–3)",
+                "Kreatif (1–3)"
+              ],
+              "jumlahBaris": 4
             },
             {
               "id": "r1-3",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa berlabel gagasan terpilih, lengkap dengan ukuran wadah, bagian yang bergerak atau menyentuh, dan tanda yang muncul. Tentukan suhu aktif rancangan kalian (antara 38 °C dan 41 °C), lalu isi Tabel hitung. Tuliskan bagaimana perubahan tekanan atau volume itu menjadi tanda, beserta hitungannya, daftar bahan, dan langkah pembuatan. Sebutkan sumber hasil penelusuranmu yang mendukung pilihan suhu aktif."
+            },
+            {
+              "id": "r1-4",
               "tahap": "menguji-prototipe",
               "format": "teks-panjang",
-              "instruksi": "Tutup botol kaca pada suhu kamar dan catat suhunya. Masukkan botol ke penangas yang sudah 45 °C, lalu baca beda tinggi air garam setiap menit sampai berhenti naik dan catat kapan alarm berbunyi. Ulangi dengan botol plastik memakai selang-U dan kawat yang sama, setelah permukaan air garam kembali ke garis awal. Isi Tabel pengamatan setiap menit dan Tabel uji. Apakah kedua botol membunyikan alarm? Jika hasilnya berbeda, jelaskan penyebabnya dengan syarat Hukum Gay-Lussac."
+              "instruksi": "Buat penanda sesuai rancangan. Catat suhu saat wadah ditutup. Tahan penangas pada 38 °C selama 3 menit, lalu naikkan perlahan sekitar 1 °C per menit sambil diaduk dan catat suhu saat penanda aktif. Ulangi tiga kali setelah penanda kembali ke keadaan awal, lalu isi Tabel uji. Apakah kriteria wajib terpenuhi? Jika tidak, tuliskan perubahan rancangan yang kalian coba."
             }
           ],
-          "produk": "Sketsa berlabel, tabel hitung, alarm yang sudah diuji dengan dua bahan botol, hasil uji, dan cara menjaga kaleng tetap aman",
+          "produk": "Matriks gagasan, sketsa berlabel, tabel hitung, penanda yang sudah diuji, hasil uji, dan rancangan perbaikan",
           "rubrik": "rubrik-1",
           "indikatorVariabel": [
             "BK2",
@@ -1598,58 +1532,66 @@
           "tipe": "tabel-isian",
           "id": "data-1-hitung",
           "judul": "Tabel hitung",
-          "instruksi": "Isi suhu saat botol ditutup dan suhu ambang alarm. Kolom lain dihitung otomatis untuk tekanan udara luar 101 kPa, massa jenis air garam 1.000 kg/m³, dan g = 9,8 m/s². Baris kedua menghitung keadaan di penangas 45 °C.",
+          "instruksi": "Isi suhu saat wadah ditutup, volume udara di dalam wadah, dan suhu aktif rancangan kelompokmu di baris ketiga. Kolom lain dihitung otomatis (tekanan udara luar 101 kPa). Baris pertama dan kedua menunjukkan batas kriteria wajib.",
           "kolom": [
             {
-              "kunci": "t0",
-              "label": "Suhu saat botol ditutup",
+              "kunci": "ket",
+              "label": "Keterangan",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "ta",
+              "label": "Suhu",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "ta",
-              "label": "Suhu udara di botol",
+              "kunci": "t0",
+              "label": "Suhu saat wadah ditutup",
               "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "V0",
+              "label": "Volume udara",
+              "satuan": "mL",
               "tipe": "angka"
             },
             {
               "kunci": "p",
-              "label": "Tekanan mutlak udara di botol",
+              "label": "Tekanan mutlak jika volume tetap",
               "satuan": "kPa",
               "tipe": "hitung",
               "hitung": "101*(ta+273)/(t0+273)"
             },
             {
               "kunci": "dp",
-              "label": "Δp",
+              "label": "Kenaikan tekanan Δp",
               "satuan": "kPa",
               "tipe": "hitung",
               "hitung": "p-101"
             },
             {
-              "kunci": "dh",
-              "label": "Δh",
-              "satuan": "cm",
+              "kunci": "dV",
+              "label": "Pemuaian ΔV jika tekanan tetap",
+              "satuan": "mL",
               "tipe": "hitung",
-              "hitung": "dp*1000/(1000*9.8)*100"
-            },
-            {
-              "kunci": "x",
-              "label": "Kenaikan di lengan terbuka x",
-              "satuan": "cm",
-              "tipe": "hitung",
-              "hitung": "dh/2"
+              "hitung": "V0*((ta+273)/(t0+273)-1)"
             }
           ],
-          "jumlahBaris": 2,
+          "jumlahBaris": 3,
           "barisAwal": [
             [
-              "",
-              ""
+              "Batas: tidak boleh aktif",
+              "38"
             ],
             [
-              "",
-              "45"
+              "Batas: harus sudah aktif",
+              "41"
+            ],
+            [
+              "Suhu aktif rancangan kami"
             ]
           ],
           "indikatorVariabel": [
@@ -1660,8 +1602,8 @@
           "tipe": "isian",
           "id": "lkpd-1-32",
           "format": "teks-panjang",
-          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Pada penangas 45 °C, apakah beda tinggi air garam botol plastik akan sama, lebih besar, atau lebih kecil daripada botol kaca? (2) Botol mana yang akan membunyikan alarm lebih cepat? Berikan alasan untuk setiap ramalan.",
-          "petunjuk": "Pikirkan besaran apa yang harus tetap agar Hukum Gay-Lussac berlaku. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. Apakah penandamu akan aktif tepat pada suhu aktif rancangan, lebih rendah, atau lebih tinggi? Berikan alasannya dengan konsep gas ideal dan kesetimbangan termal.",
+          "petunjuk": "Pikirkan bagian udara yang mungkin tidak ikut terendam penangas, gesekan bagian yang bergerak, dan laju pemanasan. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
           "baris": 5,
           "indikatorVariabel": [
             "BK3"
@@ -1669,142 +1611,43 @@
         },
         {
           "tipe": "tabel-isian",
-          "id": "data-1-waktu",
-          "judul": "Tabel pengamatan setiap menit",
-          "instruksi": "Mulai mencatat saat botol dimasukkan ke penangas (menit ke-0). Baca beda tinggi kedua permukaan air garam pada mistar setiap menit. Jika permukaan masih naik pada menit ke-10, catat keadaan akhirnya di Tabel uji.",
-          "kolom": [
-            {
-              "kunci": "t",
-              "label": "Waktu",
-              "satuan": "menit",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "hk",
-              "label": "Δh botol kaca",
-              "satuan": "cm",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "hp",
-              "label": "Δh botol plastik",
-              "satuan": "cm",
-              "tipe": "angka"
-            }
-          ],
-          "jumlahBaris": 11,
-          "barisAwal": [
-            [
-              "0"
-            ],
-            [
-              "1"
-            ],
-            [
-              "2"
-            ],
-            [
-              "3"
-            ],
-            [
-              "4"
-            ],
-            [
-              "5"
-            ],
-            [
-              "6"
-            ],
-            [
-              "7"
-            ],
-            [
-              "8"
-            ],
-            [
-              "9"
-            ],
-            [
-              "10"
-            ]
-          ],
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        },
-        {
-          "tipe": "grafik-data",
-          "id": "grafik-1-waktu",
-          "sumberData": "data-1-waktu",
-          "sumbuX": "t",
-          "sumbuY": "hk",
-          "seri": [
-            {
-              "kunci": "hk",
-              "label": "botol kaca"
-            },
-            {
-              "kunci": "hp",
-              "label": "botol plastik"
-            }
-          ],
-          "hubungkanTitik": true,
-          "labelX": "waktu (menit)",
-          "labelY": "Δh (cm)",
-          "instruksi": "Amati kedua kurva. Kapan setiap kurva berhenti naik? Kurva mana yang berhenti lebih tinggi?"
-        },
-        {
-          "tipe": "tabel-isian",
           "id": "data-1-uji",
           "judul": "Tabel uji",
-          "instruksi": "Catat keadaan akhir setiap botol setelah permukaan air garam berhenti naik.",
+          "instruksi": "Catat hasil setiap uji. Suhu aktif rancangan diambil dari baris ketiga Tabel hitung.",
           "kolom": [
             {
-              "kunci": "bahan",
-              "label": "Bahan botol",
+              "kunci": "t0",
+              "label": "Suhu saat wadah ditutup",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "aktif38",
+              "label": "Aktif saat ditahan 38 °C? (ya/tidak)",
               "satuan": "",
               "tipe": "teks"
             },
             {
-              "kunci": "Vb",
-              "label": "Volume botol",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "t0",
-              "label": "Suhu saat botol ditutup",
+              "kunci": "tr",
+              "label": "Suhu aktif rancangan",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "ts",
-              "label": "Suhu penangas saat stabil",
+              "kunci": "tu",
+              "label": "Suhu penangas saat penanda aktif",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "dh",
-              "label": "Δh saat stabil",
-              "satuan": "cm",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "w",
-              "label": "Waktu alarm berbunyi (kosongkan jika tidak berbunyi)",
-              "satuan": "menit",
-              "tipe": "angka"
+              "kunci": "s",
+              "label": "Selisih (terukur − rancangan)",
+              "satuan": "°C",
+              "tipe": "hitung",
+              "hitung": "tu-tr"
             }
           ],
-          "jumlahBaris": 2,
-          "barisAwal": [
-            [
-              "kaca"
-            ],
-            [
-              "plastik"
-            ]
-          ],
+          "jumlahBaris": 3,
           "indikatorVariabel": [
             "BK2"
           ]
@@ -1813,7 +1656,7 @@
           "tipe": "rubrik",
           "jenisPenilaian": "autentik",
           "id": "rubrik-1",
-          "judul": "Rubrik pengujian dan penjelasan alarm suhu selang-U berkawat",
+          "judul": "Rubrik perancangan dan pengujian penanda panas berlebih",
           "untuk": "rancangan-1",
           "skala": [
             4,
@@ -1823,26 +1666,26 @@
           ],
           "kriteria": [
             {
-              "aspek": "Pengukuran dan data sebagai bukti",
+              "aspek": "Pengujian dan data sebagai bukti",
               "indikatorVariabel": [
                 "BK2"
               ],
               "deskriptor": {
-                "4": "Suhu penangas dijaga dalam ± 2 °C, beda tinggi dicatat setiap menit sampai stabil untuk kedua botol, dan data dipakai untuk membandingkan kedua bahan dengan hitungan",
-                "3": "Pengukuran kedua botol benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
-                "2": "Hanya satu botol yang diuji lengkap, atau beda tinggi dicatat sebelum stabil",
+                "4": "Tiga uji dilakukan dengan laju pemanasan yang dijaga, kriteria wajib diperiksa pada setiap uji, dan data dipakai untuk membandingkan suhu aktif terukur dengan rancangan serta memperbaiki rancangan",
+                "3": "Tiga uji lengkap dan benar, tetapi data belum dipakai untuk memperbaiki rancangan",
+                "2": "Hanya satu atau dua uji, atau suhu aktif dicatat tanpa menjaga laju pemanasan",
                 "1": "Data tidak dicatat atau tidak dapat dipakai"
               }
             },
             {
-              "aspek": "Penjelasan konsep dan perhitungan",
+              "aspek": "Penjelasan konsep, perhitungan, dan alasan rancangan",
               "indikatorVariabel": [
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Kelompok menjelaskan besaran yang berubah dan yang tetap, peran kesetimbangan termal, dan penyebab perbedaan botol kaca dan plastik dengan syarat Hukum Gay-Lussac; perhitungan memakai tekanan mutlak, suhu kelvin, dan satuan SI",
-                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau penyebab perbedaan kedua botol belum dijelaskan",
-                "2": "Perhitungan memakai suhu Celsius atau mencampur tekanan terukur dan mutlak, atau besaran yang tetap dan yang berubah tertukar",
+                "4": "Pemilihan gagasan didukung matriks dan alasan; perubahan tekanan atau volume dihitung dengan suhu kelvin dan tekanan mutlak; cara kerja penanda dan selisih suhu aktif dijelaskan dengan hukum gas dan Hukum Ke-Nol",
+                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih suhu aktif belum dijelaskan",
+                "2": "Perhitungan memakai suhu Celsius atau tekanan terukur sebagai tekanan mutlak, atau alasan pemilihan gagasan tidak jelas",
                 "1": "Konsep dan perhitungan keliru"
               }
             },
@@ -1853,7 +1696,7 @@
                 "LI4"
               ],
               "deskriptor": {
-                "4": "Memadukan hasil uji, persamaan dari buku, sumber hasil penelusuran tentang kaleng aerosol, dan spesifikasi perusahaan secara tepat serta mencantumkan sumbernya lengkap",
+                "4": "Memadukan hasil uji, persamaan dari buku, dan sumber hasil penelusuran tentang suhu inkubasi telur secara tepat untuk menentukan suhu aktif, serta mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"
@@ -1885,32 +1728,32 @@
       "panduanGuru": {
         "kegiatan": [
           "Mengumpulkan data keenam kelompok di papan tulis, lalu meminta setiap murid menyalinnya ke Tabel data kelas ({data-1-kelas}).",
-          "Memodelkan cara membaca grafik data kelas: jika botol memenuhi syarat Hukum Gay-Lussac, titiknya berada di dekat garis perbandingan 1 ({grafik-1-kelas}). Ajak murid membandingkan letak titik botol kaca dan botol plastik.",
+          "Memodelkan cara membaca grafik data kelas: titik yang memenuhi kriteria berada di antara garis 38 °C dan 41 °C, dan jarak titik terukur dari titik rancangan menunjukkan ketepatan ukur ({grafik-1-kelas}, {lkpd-1-34}).",
           "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti ({lkpd-1-10}) dan menuliskan pola umumnya ({lkpd-1-29}).",
-          "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas propelan kaleng aerosol (tabel isobutana) dan uap air di botol yang basah.",
-          "Meminta murid menjelaskan bagaimana data kelas, simulasi, buku, dan sumber penelusuran tentang kaleng aerosol dipadukan ({lkpd-1-14}) dan bagian data simulasi mana yang tetap dapat dipakai ({lkpd-1-30}), lalu menyiapkan sajian kelompok ({r1-4})."
+          "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas uap air di dalam wadah yang basah.",
+          "Meminta murid menjelaskan bagaimana data kelas, simulasi, buku, dan sumber penelusuran tentang suhu inkubasi dipadukan ({lkpd-1-14}) dan bagian data simulasi mana yang tetap dapat dipakai ({lkpd-1-30}), lalu menyiapkan sajian kelompok ({r1-5})."
         ],
         "pertanyaanPemantik": [
-          "Mengapa titik botol plastik berada lebih jauh dari garis perbandingan 1 daripada titik botol kaca?",
+          "Mengapa suhu aktif terukur cenderung berbeda dari suhu aktif rancangan?",
           "Ke mana garis V terhadap T mengarah jika diperpanjang?",
-          "Mengapa botol udara harus kering?"
+          "Mengapa wadah udara harus kering?"
         ],
         "antisipasi": [
-          "Murid menghitung Δh dengan suhu Celsius. Tunjukkan bahwa hasilnya beberapa meter, jauh melebihi panjang selang.",
-          "Data satu kelompok jauh dari pola. Ajak kelas mencari penyebabnya (bocor, belum setimbang, botol basah, botol plastik tertekan) sebelum memutuskan data itu dipakai atau tidak."
+          "Murid menilai rancangan hanya dari rata-rata. Tegaskan bahwa kriteria wajib harus terpenuhi pada setiap uji.",
+          "Data satu kelompok jauh dari pola. Ajak kelas mencari penyebabnya (bocor, laju pemanasan terlalu cepat, wadah basah, suhu tutup tidak dicatat) sebelum memutuskan data itu dipakai atau tidak."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
           "subjudul": "Data kelas",
-          "isi": "Salin data keenam kelompok dari papan tulis. Suhu kamar setiap kelompok bisa berbeda, sehingga hasil pengukuran dibandingkan dengan hitungan masing-masing sebagai **perbandingan** $\\Delta h_{\\text{ukur}}/\\Delta h_{\\text{hitung}}$. Jika botol memenuhi syarat Hukum Gay-Lussac, perbandingan itu mendekati 1."
+          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat rancangan yang berbeda, jadi data kelas menunjukkan **rancangan mana yang paling tepat ukur** dan apakah suhu aktif terukur cenderung lebih tinggi atau lebih rendah daripada rancangan."
         },
         {
           "tipe": "tabel-isian",
           "id": "data-1-kelas",
           "judul": "Tabel data kelas",
-          "instruksi": "Isi suhu kamar, suhu penangas saat stabil, beda tinggi kedua botol, dan waktu alarm berbunyi setiap kelompok. Kolom abu-abu dihitung otomatis (tekanan udara luar 101 kPa, massa jenis air garam 1.000 kg/m³).",
+          "instruksi": "Isi data setiap kelompok. Suhu aktif terukur adalah rata-rata tiga uji. Kolom abu-abu dihitung otomatis.",
           "kolom": [
             {
               "kunci": "kel",
@@ -1919,61 +1762,41 @@
               "tipe": "angka"
             },
             {
-              "kunci": "t0",
-              "label": "Suhu kamar",
+              "kunci": "cara",
+              "label": "Besaran dan bentuk tanda",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "nb",
+              "label": "Jumlah jenis bahan",
+              "satuan": "",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tr",
+              "label": "Suhu aktif rancangan",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "ts",
-              "label": "Suhu penangas saat stabil",
+              "kunci": "tu",
+              "label": "Suhu aktif terukur (rata-rata)",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "hh",
-              "label": "Δh hitung",
-              "satuan": "cm",
-              "tipe": "hitung",
-              "hitung": "101000*((ts+273)/(t0+273)-1)/(1000*9.8)*100"
-            },
-            {
-              "kunci": "hk",
-              "label": "Δh botol kaca",
-              "satuan": "cm",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "hp",
-              "label": "Δh botol plastik",
-              "satuan": "cm",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "wk",
-              "label": "Waktu alarm botol kaca",
-              "satuan": "menit",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "wp",
-              "label": "Waktu alarm botol plastik",
-              "satuan": "menit",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "rk",
-              "label": "Perbandingan kaca",
+              "kunci": "ok",
+              "label": "Lolos ketiga uji? (ya/tidak)",
               "satuan": "",
-              "tipe": "hitung",
-              "hitung": "hk/hh"
+              "tipe": "teks"
             },
             {
-              "kunci": "rp",
-              "label": "Perbandingan plastik",
-              "satuan": "",
+              "kunci": "s",
+              "label": "Selisih (terukur − rancangan)",
+              "satuan": "°C",
               "tipe": "hitung",
-              "hitung": "hp/hh"
+              "hitung": "tu-tr"
             }
           ],
           "jumlahBaris": 6,
@@ -2003,24 +1826,30 @@
           "id": "grafik-1-kelas",
           "sumberData": "data-1-kelas",
           "sumbuX": "kel",
-          "sumbuY": "rk",
+          "sumbuY": "tu",
           "seri": [
             {
-              "kunci": "rk",
-              "label": "botol kaca"
+              "kunci": "tu",
+              "label": "suhu aktif terukur"
             },
             {
-              "kunci": "rp",
-              "label": "botol plastik"
+              "kunci": "tr",
+              "label": "suhu aktif rancangan"
             }
           ],
-          "garisAcuanY": {
-            "nilai": 1,
-            "label": "sesuai hitungan"
-          },
+          "garisAcuanY": [
+            {
+              "nilai": 38,
+              "label": "38 °C: tidak boleh aktif"
+            },
+            {
+              "nilai": 41,
+              "label": "41 °C: harus sudah aktif"
+            }
+          ],
           "labelX": "kelompok",
-          "labelY": "Δh ukur / Δh hitung",
-          "instruksi": "Bandingkan letak titik botol kaca dan botol plastik terhadap garis putus-putus. Bahan mana yang datanya lebih dekat dengan hitungan?",
+          "labelY": "suhu (°C)",
+          "instruksi": "Titik mana yang berada di antara kedua garis putus-putus? Apakah titik suhu terukur cenderung berada di atas atau di bawah titik rancangan?",
           "indikatorVariabel": [
             "BK4"
           ]
@@ -2029,9 +1858,9 @@
           "tipe": "isian",
           "id": "lkpd-1-34",
           "format": "teks-panjang",
-          "pertanyaan": "Dari data kelas, tuliskan pola pengaruh bahan botol terhadap beda tinggi air garam dan waktu alarm berbunyi. Apakah pola itu muncul di semua kelompok? Jika ada kelompok yang datanya menyimpang, apa kemungkinan penyebabnya?",
-          "petunjuk": "Gunakan kalimat seperti \"pada botol ..., beda tinggi air garam ... karena ...\". Kaitkan penyebab dengan syarat volume tetap, kesetimbangan termal, kebocoran, atau botol yang tidak kering.",
-          "baris": 5,
+          "pertanyaan": "Dari data kelas: (1) Rancangan kelompok mana yang paling tepat ukur, dan apa yang membuatnya tepat? (2) Apakah suhu aktif terukur cenderung lebih tinggi atau lebih rendah daripada rancangan? (3) Jelaskan penyebabnya dengan konsep gas ideal dan Hukum Ke-Nol.",
+          "petunjuk": "Kaitkan dengan laju pemanasan, bagian udara yang tidak ikut terendam, gesekan bagian yang bergerak, kebocoran, atau wadah yang basah.",
+          "baris": 6,
           "indikatorVariabel": [
             "BK4"
           ]
@@ -2073,7 +1902,7 @@
           "labelX": "T (K)",
           "labelY": "p (kPa)",
           "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Bandingkan dengan peragaan botol tertutup di awal kegiatan.",
+          "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Bandingkan dengan yang kamu amati di simulasi pada awal kegiatan.",
           "indikatorVariabel": [
             "BK4"
           ]
@@ -2237,46 +2066,8 @@
         },
         {
           "tipe": "teks",
-          "isi": "Sumber yang kamu temukan saat menelusuri isi kaleng menunjukkan bahwa tidak semua kaleng aerosol hanya berisi gas. Banyak kaleng memakai propelan gas cair seperti propana, butana, dan isobutana, sehingga di dalam kaleng ada cairan propelan beserta uapnya. Tekanan kaleng seperti itu sama dengan **tekanan uap jenuh** propelan, yang naik jauh lebih cepat terhadap suhu daripada ramalan Hukum Gay-Lussac.",
-          "subjudul": "Propelan di dalam kaleng aerosol"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Tekanan uap jenuh isobutana dan ramalan model gas ideal",
-          "mobile": "kartu",
-          "kolom": [
-            "Suhu",
-            "Tekanan uap jenuh isobutana (mutlak)",
-            "Ramalan Persamaan 1.4 dari keadaan 27 °C"
-          ],
-          "baris": [
-            [
-              "27 °C",
-              "3,70 bar",
-              "3,70 bar"
-            ],
-            [
-              "45 °C",
-              "6,02 bar",
-              "3,92 bar"
-            ],
-            [
-              "50 °C",
-              "6,83 bar",
-              "3,98 bar"
-            ],
-            [
-              "60 °C",
-              "8,69 bar",
-              "4,11 bar"
-            ]
-          ],
-          "sumber": "Dihitung dari persamaan Antoine isobutana di NIST Chemistry WebBook (data Das et al., 1973)"
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Mengapa botol harus kering?",
-          "isi": "Udara kering di dalam botol berperilaku seperti gas ideal pada suhu 30–45 °C dan tekanan sekitar 1 atm. Lain halnya jika di dalam botol masih ada air. Air itu ikut menguap ketika dipanaskan, sehingga **jumlah molekul gas di dalam botol bertambah** dan beda tinggi air garam lebih besar daripada hitungan. Uap air adalah contoh gas yang dekat dengan titik cairnya: banyaknya uap yang dapat ditampung udara ditentukan oleh **tekanan uap jenuh**, yang naik jauh lebih cepat daripada ramalan Hukum Gay-Lussac."
+          "subjudul": "Mengapa wadah udara harus kering?",
+          "isi": "Udara kering di dalam wadah berperilaku seperti gas ideal pada suhu 30–45 °C dan tekanan sekitar 1 atm. Lain halnya jika di dalam wadah masih ada air. Air itu ikut menguap ketika dipanaskan, sehingga **jumlah molekul gas di dalam wadah bertambah** dan penanda dapat aktif lebih awal daripada hitungan. Uap air adalah contoh gas yang dekat dengan titik cairnya: banyaknya uap yang dapat ditampung udara ditentukan oleh **tekanan uap jenuh**, yang naik jauh lebih cepat daripada ramalan Hukum Gay-Lussac."
         },
         {
           "tipe": "tabel",
@@ -2308,21 +2099,22 @@
         },
         {
           "tipe": "contoh",
-          "judul": "Contoh pengolahan data: menilai data satu kelompok (data ilustratif)",
-          "soal": "Misalkan kelompok 2 menutup botol pada 30 °C dan menguji pada penangas 45 °C. Beda tinggi saat stabil adalah 47 cm untuk botol kaca dan 31 cm untuk botol plastik. Apakah data ini mendukung hitungan Hukum Gay-Lussac?",
+          "judul": "Contoh pengolahan data: menilai hasil uji satu kelompok (data ilustratif)",
+          "soal": "Misalkan sebuah kelompok merancang penandanya aktif pada 40 °C. Pada uji 38 °C penanda tidak aktif. Saat penangas dinaikkan, penanda aktif pada 40,8 °C, 41,2 °C, dan 40,6 °C. Apakah rancangan ini memenuhi kriteria wajib, dan apa yang perlu diperbaiki?",
           "langkah": [
-            "Hitung beda tinggi dengan persamaan tinggi air garam di tahap Perancangan Solusi: $\\Delta h = \\dfrac{101\\,000}{1\\,000 \\times 9{,}8}\\left(\\dfrac{318}{303}-1\\right) \\approx 0{,}510$ m $= 51{,}0$ cm.",
-            "Perbandingan botol kaca: $47/51{,}0 \\approx 0{,}92$. Perbandingan botol plastik: $31/51{,}0 \\approx 0{,}61$.",
-            "Botol kaca hanya sedikit di bawah hitungan. Penyebab yang masuk akal: udara di selang tidak ikut memanas dan permukaan air garam yang turun menambah sedikit volume gas.",
-            "Botol plastik jauh di bawah hitungan. Dinding plastik dapat melendut ketika tekanan di dalamnya naik, sehingga volume udara bertambah dan syarat volume tetap pada Hukum Gay-Lussac tidak terpenuhi."
+            "Rata-rata suhu aktif terukur: $(40{,}8 + 41{,}2 + 40{,}6)/3 \\approx 40{,}9$ °C. Selisih terhadap rancangan: $+0{,}9$ °C.",
+            "Kriteria wajib 1 terpenuhi karena penanda tidak aktif pada 38 °C.",
+            "Kriteria wajib 2 tidak terpenuhi pada uji kedua (41,2 °C), walaupun rata-ratanya di bawah 41 °C. Kriteria harus terpenuhi pada setiap uji, bukan hanya pada rata-rata.",
+            "Suhu aktif terukur selalu lebih tinggi daripada rancangan. Penyebab yang masuk akal: penangas terus dipanaskan sehingga udara di dalam wadah tertinggal dari suhu air (Hukum Ke-Nol), dan sebagian udara di selang atau bagian di atas air tidak ikut memanas.",
+            "Perbaikan yang dapat diuji: menurunkan suhu aktif rancangan sekitar 1 °C, memperkecil bagian udara yang tidak terendam, atau menurunkan laju pemanasan saat pengujian."
           ],
-          "catatan": "Angka di contoh ini rekaan, bukan hasil uji. Data kelasmu yang menentukan apakah botol plastik memang berbeda dari botol kaca. Data yang jauh lebih besar daripada hitungan perlu dicurigai: apakah botolnya masih basah?"
+          "catatan": "Angka di contoh ini rekaan, bukan hasil uji. Data kelasmu yang menentukan apakah penanda cenderung terlambat atau terlalu cepat."
         },
         {
           "tipe": "isian",
           "id": "lkpd-1-14",
           "format": "teks-panjang",
-          "pertanyaan": "Kesimpulanmu tentang alarm suhu memadukan beberapa sumber informasi, yaitu data kelas, data simulasi, persamaan dari buku, dan sumber hasil penelusuran tentang kaleng aerosol. Jelaskan peran setiap sumber.",
+          "pertanyaan": "Kesimpulanmu tentang penanda panas berlebih memadukan beberapa sumber informasi, yaitu data kelas, data simulasi, persamaan dari buku, dan sumber hasil penelusuran tentang suhu inkubasi telur. Jelaskan peran setiap sumber.",
           "baris": 5,
           "indikatorVariabel": [
             "LI3"
@@ -2343,10 +2135,10 @@
           "tugas": "rancangan-1",
           "langkah": [
             {
-              "id": "r1-4",
+              "id": "r1-5",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat sketsa berlabel, perhitungan tinggi kawat dari keadaan awal sampai suhu ambang, grafik pengamatan setiap menit untuk kedua botol, letak titik data kelompokmu pada grafik data kelas, penjelasan konsep yang bekerja pada alarm (termasuk kesetimbangan termal dan syarat volume tetap), serta cara menjaga kaleng tetap aman."
+              "instruksi": "Siapkan sajian kelompokmu. Muat matriks gagasan dan alasan memilih, sketsa berlabel, perhitungan perubahan tekanan atau volume, hasil ketiga uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan konsep yang bekerja (hukum gas dan kesetimbangan termal)."
             }
           ],
           "indikatorVariabel": [
@@ -2377,24 +2169,24 @@
       "peranGuru": "Memfasilitasi presentasi keenam kelompok, memberi pertanyaan refleksi dan umpan balik.",
       "panduanGuru": {
         "kegiatan": [
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan alarmnya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan konsep yang bekerja.",
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan penandanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan konsep yang bekerja.",
           "Meminta setiap kelompok menganalisis data satu kelompok lain ({lkpd-1-33}) dan mengajukan pertanyaannya.",
-          "Memberi umpan balik tentang pengaruh tekanan udara luar pada alarm ({lkpd-1-15}).",
-          "Meminta kelompok memperbaiki alarm atau penjelasannya berdasarkan analisis dan umpan balik ({r1-5}).",
+          "Memberi umpan balik tentang pengaruh tekanan udara luar pada penanda berbasis udara tertutup ({lkpd-1-15}).",
+          "Meminta kelompok memperbaiki rancangannya berdasarkan data, analisis, dan umpan balik ({r1-6}).",
           "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
-          "Menilai setiap kelompok dengan rubrik-1: ketepatan pengukuran dan penjelasan konsep, bukan bagus tidaknya alarm."
+          "Menilai setiap kelompok dengan rubrik-1. Mengumumkan hasil lomba (tepat ukur dari data, sederhana dari jumlah bahan dan langkah, kreatif dari suara kelas) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
-          "Apakah alarm kelompokmu tetap berbunyi pada suhu yang sama jika tekanan udara luar turun setelah botol ditutup?"
+          "Apakah penanda kelompokmu tetap aktif pada suhu yang sama jika tekanan udara luar berubah setelah wadah ditutup?"
         ],
         "antisipasi": [
-          "Murid mengira tekanan udara luar tidak berpengaruh. Tunjukkan bahwa alarm membandingkan tekanan di dalam botol dengan tekanan udara luar saat itu, sedangkan tekanan di dalam botol hanya bergantung pada keadaan saat botol ditutup dan suhunya."
+          "Murid mengira tekanan udara luar tidak berpengaruh. Tunjukkan bahwa penanda membandingkan udara di dalam wadah dengan tekanan udara luar saat itu, sedangkan keadaan udara di dalam wadah ditentukan saat wadah ditutup."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok mempresentasikan alarm, hasil uji kedua botol, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki alarm atau penjelasanmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok mempresentasikan penandanya, hasil ketiga uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki rancanganmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -2403,9 +2195,9 @@
           "pengantar": "Ini dugaan awalmu di awal kegiatan.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Mengapa beda tinggi air garam botol plastik berbeda dari botol kaca? Jelaskan dengan syarat Hukum Gay-Lussac dan tentukan bahan botol yang lebih tepat untuk alarm.",
-            "Ingat kembali tabel tekanan uap jenuh isobutana di tahap Pengolahan Data, lalu bandingkan kedua kolomnya. Mengapa tekanan kaleng aerosol tidak dapat diramalkan dengan model gas ideal, sedangkan udara kering di dalam botol alarm dapat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata di tahap yang sama.",
-            "Mengapa alarm baru berbunyi beberapa saat setelah botol dimasukkan ke penangas? Kaitkan dengan Hukum Ke-Nol."
+            "Keputusan rancangan apa yang paling menentukan ketepatan ukur penandamu? Jelaskan dengan hukum gas yang bekerja pada rancanganmu.",
+            "Mengapa penanda aktif beberapa saat setelah suhu penangas melewati suhu aktif rancangan? Kaitkan dengan Hukum Ke-Nol.",
+            "Jika wadah udaramu basah, apakah penanda akan aktif lebih awal atau lebih lambat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata."
           ],
           "indikatorVariabel": [
             "BK3"
@@ -2429,7 +2221,7 @@
           "tipe": "isian",
           "id": "lkpd-1-33",
           "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Berapa beda tinggi botol kaca dan botol plastiknya, dan seberapa dekat dengan hitungan? (2) Bandingkan dengan data kelompokmu: apakah pola pengaruh bahan botolnya sama? (3) Apakah penjelasan konsepnya tepat: besaran apa yang tetap, besaran apa yang berubah, dan kapan udara setimbang termal? (4) Tuliskan satu saran perbaikan.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Besaran apa yang dimanfaatkan dan bagaimana tandanya muncul? (2) Seberapa tepat penandanya: apakah kriteria wajib terpenuhi pada ketiga uji, dan berapa selisih suhu aktif terukur terhadap rancangan? (3) Apakah penjelasan konsepnya tepat? (4) Tuliskan satu saran perbaikan.",
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
@@ -2442,10 +2234,10 @@
           "tugas": "rancangan-1",
           "langkah": [
             {
-              "id": "r1-5",
+              "id": "r1-6",
               "tahap": "memperbaiki",
               "format": "teks-panjang",
-              "instruksi": "Perbaiki alarm atau penjelasan kelompokmu berdasarkan hasil analisis kelompok lain, tanggapan saat presentasi, dan kasus tekanan udara luar di atas. Tuliskan apa yang diubah, alasannya menurut konsep gas ideal, dan data pendukungnya."
+              "instruksi": "Perbaiki rancangan kelompokmu berdasarkan data uji, hasil analisis kelompok lain, tanggapan saat presentasi, dan kasus tekanan udara luar di atas. Tuliskan apa yang diubah, alasannya menurut konsep gas ideal, dan, jika sempat diuji ulang, hasilnya."
             }
           ],
           "indikatorVariabel": [
@@ -2457,7 +2249,7 @@
           "tipe": "isian",
           "id": "lkpd-1-11",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan kesimpulanmu tentang hubungan tekanan dan suhu udara di dalam wadah yang volumenya tetap, pengaruh bahan wadah terhadap hasil alarm, peran kesetimbangan termal dalam pengukuran suhu, serta batas berlakunya model gas ideal.",
+          "pertanyaan": "Tuliskan kesimpulanmu tentang hubungan tekanan, volume, dan suhu udara di dalam wadah tertutup, peran kesetimbangan termal dalam pengukuran suhu, keputusan rancangan yang membuat penanda tepat ukur, serta batas berlakunya model gas ideal.",
           "baris": 5,
           "indikatorVariabel": [
             "BK4"
@@ -2467,7 +2259,7 @@
           "tipe": "isian",
           "id": "lkpd-1-31",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan cara kerja alarm suhu kelompokmu, bahan botol yang sebaiknya dipakai, dan cara menjaga tekanan kaleng tetap aman. Cantumkan sumber yang kamu pakai.",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah Bu Sari. Jelaskan penanda yang kamu sarankan, mengapa suhu aktifnya tepat untuk menjaga telur, dan bagaimana Bu Sari memakainya. Cantumkan sumber yang kamu pakai.",
           "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
@@ -2496,11 +2288,11 @@
           "LI4"
         ]
       },
-      "peranGuru": "Menilai student e-worksheet serta pengujian dan penjelasan alarm suhu dengan rubrik.",
+      "peranGuru": "Menilai student e-worksheet serta perancangan dan pengujian penanda panas berlebih dengan rubrik.",
       "panduanGuru": {
         "kegiatan": [
           "Meminta murid mengerjakan kuis formatif dan membaca pembahasannya.",
-          "Menilai student e-worksheet serta pengujian dan penjelasan alarm suhu setiap kelompok dengan rubrik di tampilan guru.",
+          "Menilai student e-worksheet serta perancangan dan pengujian penanda setiap kelompok dengan rubrik di tampilan guru.",
           "Memberi umpan balik tertulis singkat pada setiap aspek rubrik."
         ],
         "pertanyaanPemantik": [],
@@ -2511,33 +2303,33 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta pengujian dan penjelasan alarm suhu kelompokmu dengan rubrik dari tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta perancangan dan pengujian penanda kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-1",
-          "pertanyaan": "Dalam skenario kontainer, kaleng aerosol yang terjemur tekanannya naik padahal tidak ada gas yang ditambahkan. Rumusan masalah yang paling dapat diselidiki adalah ...",
+          "pertanyaan": "Dalam skenario mesin tetas, udara di dalam wadah tertutup dipakai untuk menandai suhu. Rumusan masalah yang paling dapat diselidiki adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Mengapa kaleng aerosol berbahaya?"
+              "teks": "Mengapa telur gagal menetas?"
             },
             {
               "id": "b",
-              "teks": "Bagaimana pengaruh suhu gas di dalam wadah tertutup terhadap tekanannya jika volume dan jumlah gas dijaga tetap?"
+              "teks": "Bagaimana pengaruh suhu udara di dalam wadah tertutup terhadap tekanannya jika volume dan jumlah udara dijaga tetap?"
             },
             {
               "id": "c",
-              "teks": "Berapa lama kontainer boleh menunggu di pelabuhan?"
+              "teks": "Berapa harga mesin tetas yang paling baik?"
             },
             {
               "id": "d",
-              "teks": "Apakah kaleng mahal lebih kuat daripada kaleng murah?"
+              "teks": "Apakah telur ayam kampung lebih kuat daripada telur ayam ras?"
             }
           ],
           "kunci": "b",
-          "pembahasan": "Rumusan b menyebut variabel yang diubah (suhu), variabel yang diamati (tekanan), dan variabel yang dijaga tetap (volume dan jumlah gas). Rumusan lain tidak menyebut hubungan antarvariabel yang dapat diukur.",
+          "pembahasan": "Rumusan b menyebut variabel yang diubah (suhu), variabel yang diamati (tekanan), dan variabel yang dijaga tetap (volume dan jumlah udara). Rumusan lain tidak menyebut hubungan antarvariabel yang dapat diukur.",
           "indikatorVariabel": [
             "BK1"
           ]
@@ -2633,7 +2425,7 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-2",
-          "pertanyaan": "Seorang teman berkata, \"Kaleng semprot yang diisi nitrogen tidak bertambah tekanannya ketika panas.\" Argumen yang paling tepat untuk menanggapinya adalah ...",
+          "pertanyaan": "Seorang teman berkata, \"Jika wadah penanda diisi gas nitrogen, bukan udara, tekanannya tidak bertambah ketika panas.\" Argumen yang paling tepat untuk menanggapinya adalah ...",
           "opsi": [
             {
               "id": "a",
@@ -2749,11 +2541,11 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-6",
-          "pertanyaan": "Rina mencari komposisi isi kaleng semprot merek tertentu dan menemukan empat halaman. Halaman yang paling layak ia pilih adalah ...",
+          "pertanyaan": "Rina mencari suhu yang tepat untuk menetaskan telur ayam dan menemukan empat halaman. Halaman yang paling layak ia pilih adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Halaman toko daring yang menulis \"isi aman dan berkualitas\""
+              "teks": "Halaman toko daring mesin tetas yang menulis \"suhu terbaik, pasti menetas\""
             },
             {
               "id": "b",
@@ -2765,11 +2557,11 @@
             },
             {
               "id": "d",
-              "teks": "Lembar data keselamatan dari produsen yang memuat daftar bahan dan tanggal penyusunan"
+              "teks": "Artikel penelitian atau lembar penyuluhan universitas yang memuat data suhu, rujukan, dan tanggal"
             }
           ],
           "kunci": "d",
-          "pembahasan": "Lembar data keselamatan lolos keempat pemeriksaan: pembuatnya jelas, tujuannya memberi informasi keselamatan, isinya memuat daftar bahan, dan tanggalnya tertulis. Tiga halaman lain tidak menunjukkan bukti yang dapat diperiksa.",
+          "pembahasan": "Artikel penelitian atau lembar penyuluhan lolos keempat pemeriksaan: penulis atau lembaganya jelas, tujuannya memberi informasi, isinya didukung data dan rujukan, dan tanggalnya tertulis. Tiga halaman lain tidak menunjukkan bukti yang dapat diperiksa.",
           "indikatorVariabel": [
             "LI2"
           ]
@@ -2807,27 +2599,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-9",
-          "pertanyaan": "Kamu ingin memastikan suhu tertinggi yang aman bagi sebuah kaleng semprot nyamuk merek tertentu. Strategi penelusuran yang paling tepat adalah ...",
+          "pertanyaan": "Kamu ingin memastikan suhu yang membahayakan embrio ayam di dalam telur. Strategi penelusuran yang paling tepat adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Mencari \"kaleng meledak\" di media sosial, lalu memakai video yang paling banyak ditonton"
+              "teks": "Mencari \"telur gagal menetas\" di media sosial, lalu memakai video yang paling banyak ditonton"
             },
             {
               "id": "b",
-              "teks": "Menanyakan kepada teman yang pernah memakai produk itu berapa suhu yang aman"
+              "teks": "Menanyakan kepada teman yang pernah menetaskan telur berapa suhu yang aman"
             },
             {
               "id": "c",
-              "teks": "Membaca label kaleng, lalu mencari lembar data keselamatan produk itu di situs produsen dengan kata kunci nama produknya"
+              "teks": "Mencari dengan kata kunci \"suhu inkubasi\" dan \"embrio ayam\" di jurnal peternakan atau laman penyuluhan universitas"
             },
             {
               "id": "d",
-              "teks": "Mencari \"suhu aerosol\" di mesin pencari, lalu memakai hasil pertama yang muncul"
+              "teks": "Mencari \"suhu telur\" di mesin pencari, lalu memakai hasil pertama yang muncul"
             }
           ],
           "kunci": "c",
-          "pembahasan": "Label kaleng dan lembar data keselamatan berasal langsung dari produsen dan memuat batas suhu penyimpanan. Kata kunci yang menyebut nama produk mempersempit hasil ke informasi yang benar-benar dibutuhkan.",
+          "pembahasan": "Jurnal peternakan dan laman penyuluhan universitas memuat hasil penelitian tentang suhu inkubasi. Kata kunci yang khusus mempersempit hasil ke informasi yang benar-benar dibutuhkan.",
           "indikatorVariabel": [
             "LI2"
           ]
@@ -2836,27 +2628,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-10",
-          "pertanyaan": "Tiga informasi tersedia. (1) Label kaleng: jangan terpapar suhu di atas 50 °C. (2) Pengukuran: udara di dalam kontainer cokelat dapat mencapai sekitar 50 °C, sedangkan kontainer putih sekitar 38 °C. (3) Tekanan di dalam kaleng naik ketika suhunya naik. Kesimpulan yang memadukan ketiganya dengan tepat adalah ...",
+          "pertanyaan": "Tiga informasi tersedia. (1) Suhu optimal untuk perkembangan embrio ayam sekitar 37–38 °C. (2) Suhu 42–44 °C bersifat mematikan bagi embrio. (3) Penanda lomba harus sudah aktif pada 41 °C. Kesimpulan yang memadukan ketiganya dengan tepat adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Kontainer putih menjaga kaleng jauh di bawah batas suhu label, sehingga tekanannya lebih jauh dari batas aman"
+              "teks": "Penanda yang aktif paling lambat 41 °C memberi waktu bertindak sebelum suhu mencapai rentang mematikan, walaupun suhu itu sudah di atas rentang optimal"
             },
             {
               "id": "b",
-              "teks": "Warna kontainer tidak berpengaruh karena tekanan kaleng hanya bergantung pada volume kaleng"
+              "teks": "Penanda cukup aktif pada 44 °C karena embrio baru mati di atas 44 °C"
             },
             {
               "id": "c",
-              "teks": "Kontainer cokelat sudah aman karena suhunya belum melewati 50 °C"
+              "teks": "Penanda harus aktif pada 37 °C karena suhu di atas 37 °C sudah mematikan"
             },
             {
               "id": "d",
-              "teks": "Kedua kontainer sama berbahayanya karena kaleng aerosol selalu bertekanan tinggi"
+              "teks": "Ketiga informasi tidak saling berhubungan"
             }
           ],
           "kunci": "a",
-          "pembahasan": "Ketiga informasi saling melengkapi. Label memberi batas, pengukuran menunjukkan kontainer cokelat sudah mencapai batas itu tanpa sisa pengaman, dan hubungan tekanan-suhu menjelaskan mengapa suhu yang lebih rendah berarti tekanan yang lebih jauh dari batas aman.",
+          "pembahasan": "Informasi (1) menunjukkan suhu yang harus dijaga, informasi (2) menunjukkan batas yang tidak boleh dicapai, dan informasi (3) menempatkan tanda bahaya di antara keduanya. Pilihan b memberi tanda terlambat, dan pilihan c membuat penanda aktif pada suhu kerja yang normal.",
           "indikatorVariabel": [
             "LI3"
           ]
@@ -2870,7 +2662,7 @@
     "poin": [
       {
         "tp": "1.1",
-        "teks": "Dua benda yang bersentuhan mencapai kesetimbangan termal ketika suhunya sama. Hukum Ke-Nol: jika A dan B masing-masing setimbang termal dengan C, maka A dan B setimbang termal. Termometer berperan sebagai benda C, dan baru menunjukkan suhu benda setelah keduanya setimbang termal. Alarm suhu baru berbunyi setelah udara di dalam botol setimbang termal dengan penangas, bukan saat botol pertama kali dimasukkan."
+        "teks": "Dua benda yang bersentuhan mencapai kesetimbangan termal ketika suhunya sama. Hukum Ke-Nol: jika A dan B masing-masing setimbang termal dengan C, maka A dan B setimbang termal. Termometer berperan sebagai benda C, dan baru menunjukkan suhu benda setelah keduanya setimbang termal. Penanda suhu berbasis udara tertutup baru menunjukkan suhu lingkungannya setelah udara di dalamnya setimbang termal, sehingga penanda cenderung tertinggal ketika suhu naik cepat."
       },
       {
         "tp": "1.2",
@@ -2890,14 +2682,14 @@
       },
       {
         "tp": "1.6",
-        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Gas yang memanas pada volume dan jumlah mol tetap mengalami kenaikan tekanan sesuai Persamaan 1.4. Pada alarm suhu selang-U berkawat, selisih tekanan itu mendorong air garam setinggi $\\Delta h = \\Delta p/(\\rho g)$, sehingga tinggi kawat menentukan suhu ambang alarm. Wadah yang dindingnya melendut, seperti botol plastik, tidak memenuhi syarat volume tetap. Tekanan di dalam wadah tertutup seperti kaleng hanya dapat diturunkan dengan menurunkan suhunya."
+        "teks": "Persamaan pV = nRT (Persamaan 1.2) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Udara yang memanas di dalam wadah tertutup mengalami kenaikan tekanan jika volumenya tetap (Persamaan 1.4) atau memuai jika tekanannya tetap. Untuk 500 mL udara yang ditutup pada 30 °C, perbedaan antara 38 °C dan 41 °C hanya sekitar 1 kPa atau 5 mL, sehingga penanda yang tepat ukur harus mengubah perubahan kecil itu menjadi tanda yang jelas."
       },
       {
         "tp": "1.7",
-        "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.9). Propelan gas cair di dalam kaleng aerosol adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
+        "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.9). Uap air di dalam wadah yang basah adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
       }
     ],
-    "literasiInformasi": "Sumber yang layak dipakai dipilih dengan memeriksa penulis, tujuan, bukti, dan kebaruannya. Isi kaleng aerosol dan batas suhunya dapat ditemukan di lembar data keselamatan dari produsen. Batas suhu itulah yang menjadi dasar menentukan kapan tanda peringatan harus muncul.",
+    "literasiInformasi": "Sumber yang layak dipakai dipilih dengan memeriksa penulis, tujuan, bukti, dan kebaruannya. Batas suhu inkubasi telur dapat dipastikan dari penelitian dan lembar penyuluhan yang menyebut data dan rujukannya, bukan dari iklan penjual mesin tetas.",
     "rumusKunci": [
       "1.1",
       "1.2",
@@ -2981,22 +2773,17 @@
     }
   ],
   "referensi": [
-    "Asariotis, R., Monioudi, I. N., Mohos Naray, V., Velegrakis, A. F., Vousdoukas, M. I., Mentaschi, L., & Feyen, L. (2024). Climate change and seaports: Hazards, impacts and policies and legislation for adaptation. Anthropocene Coasts, 7, Article 14. https://doi.org/10.1007/s44218-024-00047-9",
-    "Council of the European Communities. (1975). Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers. Official Journal of the European Communities, L 147, 40–47. https://www.legislation.gov.uk/eudr/1975/324",
-    "Das, T. R., Reed, C. O., Jr., & Eubank, P. T. (1973). PVT surface and thermodynamic properties of isobutane. Journal of Chemical and Engineering Data, 18(3), 253–262. https://doi.org/10.1021/je60058a001",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
     "Hukum-hukum gas. (2026, 31 Oktober). Dalam Wikipedia bahasa Indonesia. https://id.wikipedia.org/wiki/Hukum-hukum_gas",
     "LibreTexts. (t.t.). S3: Vapor pressure of water. Chemistry LibreTexts. https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Solvents/S3%3A_Vapor_Pressure_of_Water",
-    "National Institute of Standards and Technology. (t.t.). Isobutane: Phase change data. NIST Chemistry WebBook, SRD 69. https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4",
     "Perangin Angin, K. (2013). Teknik pembenihan ikan: Kelas XI semester 3. Direktorat Pembinaan Sekolah Menengah Kejuruan, Kementerian Pendidikan dan Kebudayaan. https://mirror.unpad.ac.id/bse/Kurikulum_2013/Kelas_11_SMK_Teknik_Pembenihan_Ikan_3.pdf",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
-    "Setiawan, M. F. (2023, 7 September). Polres Bogor menangani dampak ledakan tabung gas elpiji di Bogor. ANTARA Kalimantan Barat. https://kalbar.antaranews.com/berita/548472/polres-bogor-menangani-dampak-ledakan-tabung-gas-elpiji-di-bogor",
-    "Transport Information Service, German Insurance Association. (t.t.). Climate. https://www.tis-gdv.de/?p=10745",
-    "WD-40 Company. (2017). Lembar data keselamatan WD-40 Specialist Automotive Machine & Engine Degreaser. https://wd40.asia/app/uploads/2024/02/SDS_WD-40_Specialist_Automotive_Machine_Engine_Degreaser-Indonesia.pdf",
-    "WD-40 Company. (2018). Lembar data keselamatan WD-40 Aerosol. https://wd40.asia/app/uploads/2024/02/SDS_WD-40-Aerosol-Indonesia.pdf",
+    "Universitas Airlangga. (t.t.). Infografik: Dampak suhu terhadap perkembangan embrio ayam broiler. UNAIR News. https://unair.ac.id/infografik-dampak-suhu-terhadap-perkembangan-embrio-ayam-broiler/",
+    "University of Kentucky College of Agriculture, Food and Environment. (t.t.). ASC-195 [Lembar penyuluhan inkubasi telur]. https://afs.ca.uky.edu/sites/afs.ca.uky.edu/files/ASC195.pdf",
+    "University of Missouri Extension. (t.t.). Temperature of the incubator. https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Osage/Docs/Hatch-IncubatorTemp.pdf",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ]
 }

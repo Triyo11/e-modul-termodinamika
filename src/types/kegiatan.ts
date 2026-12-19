@@ -262,7 +262,7 @@ export interface BlokGrafikData {
   /** Hubungkan titik-titik setiap seri dengan garis (untuk data terhadap waktu). */
   hubungkanTitik?: boolean;
   /** Garis acuan mendatar, misalnya nilai ramalan. */
-  garisAcuanY?: { nilai: number; label: string };
+  garisAcuanY?: { nilai: number; label: string } | { nilai: number; label: string }[];
   /** Sumbu Y dimulai dari nol agar perubahan kecil tidak tampak dilebih-lebihkan. */
   yMulaiNol?: boolean;
 }

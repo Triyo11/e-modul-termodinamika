@@ -16,6 +16,7 @@ const kosong = (t: unknown) => typeof t !== "string" || !t.trim();
 
 const labelTahapRancangan: Record<string, string> = {
   "menetapkan-masalah": "Menetapkan masalah",
+  "bertukar-pikiran": "Bertukar pikiran menentukan solusi",
   merancang: "Merancang",
   "menguji-prototipe": "Merakit dan menguji prototipe",
   "analisis-kelayakan": "Analisis kelayakan",

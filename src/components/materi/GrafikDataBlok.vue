@@ -15,6 +15,12 @@ const baris = useJawabanTersimpan<BarisTabel[]>(
 type Titik = { x: number; y: number };
 
 /** Daftar seri: dari `seri` bila ada, jika tidak satu seri dari `sumbuY`. */
+/** Garis acuan mendatar selalu dalam bentuk daftar. */
+const acuan = computed(() => {
+  const g = props.blok.garisAcuanY;
+  return g ? (Array.isArray(g) ? g : [g]) : [];
+});
+
 const daftarSeri = computed(() => props.blok.seri ?? [{ kunci: props.blok.sumbuY, label: props.blok.labelY }]);
 const banyakSeri = computed(() => daftarSeri.value.length > 1);
 
@@ -46,9 +52,9 @@ const melaluiNol = computed(() => props.blok.garisTren === "linear-melalui-nol")
 const skala = computed(() => {
   const xs = titik.value.map((t) => t.x);
   const ys = titik.value.map((t) => t.y);
-  if (props.blok.garisAcuanY) ys.push(props.blok.garisAcuanY.nilai);
+  acuan.value.forEach((a) => ys.push(a.nilai));
   const minX = melaluiNol.value ? Math.min(0, ...xs) : Math.min(...xs);
-  const minY = melaluiNol.value || props.blok.garisAcuanY || props.blok.yMulaiNol ? Math.min(0, ...ys) : Math.min(...ys);
+  const minY = melaluiNol.value || props.blok.yMulaiNol ? Math.min(0, ...ys) : Math.min(...ys);
   const rentangX = Math.max(...xs) - minX || 1;
   const rentangY = Math.max(...ys) - minY || 1;
   return { minX, minY, maxX: minX + rentangX * 1.08, maxY: minY + rentangY * 1.08 };
@@ -135,18 +141,18 @@ const tickX = computed(() => {
           {{ blok.labelY }}
         </text>
 
-        <g v-if="blok.garisAcuanY">
+        <g v-for="a in acuan" :key="a.label">
           <line
             :x1="pad.kiri"
             :x2="pad.kiri + lebar"
-            :y1="py(blok.garisAcuanY.nilai)"
-            :y2="py(blok.garisAcuanY.nilai)"
+            :y1="py(a.nilai)"
+            :y2="py(a.nilai)"
             class="stroke-ink-500"
             stroke-width="1"
             stroke-dasharray="4 3"
           />
-          <text :x="pad.kiri + lebar - 2" :y="py(blok.garisAcuanY.nilai) - 4" text-anchor="end" class="fill-ink-600 text-[9px]">
-            {{ blok.garisAcuanY.label }}
+          <text :x="pad.kiri + lebar - 2" :y="py(a.nilai) - 4" text-anchor="end" class="fill-ink-600 text-[9px]">
+            {{ a.label }}
           </text>
         </g>
 
