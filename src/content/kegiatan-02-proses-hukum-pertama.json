@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-02-proses-hukum-pertama",
-  "versi": "7.0",
+  "versi": "8.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-18",
+  "revisiTerakhir": "2026-12-19",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 2,
   "judul": "Proses Termodinamika dan Hukum Pertama",
@@ -35,7 +35,7 @@
     },
     {
       "kode": "2.3",
-      "teks": "Menerapkan Hukum Pertama (ΔU = Q − W) untuk menganalisis kalor, usaha, dan energi dalam pada pompa air dua spuit yang dirakit dan diuji, termasuk pengaruh tinggi angkat air terhadap volume air terpompa",
+      "teks": "Menerapkan Hukum Pertama (ΔU = Q − W) untuk merancang, membuat, dan menguji pompa air bertenaga udara panas, serta menganalisis kalor, usaha, dan energi dalam pada setiap proses pemompaan",
       "kajianTeori": [
         "4.b"
       ]
@@ -58,7 +58,7 @@
   ],
   "fenomena": [
     "Pompa air bertenaga udara panas untuk kebun (skenario rekaan)",
-    "Peragaan balon di mulut botol kaca"
+    "Simulasi partikel gas yang dipanaskan pada tekanan tetap"
   ],
   "simulasiUtama": [
     "Widget simulasi partikel gas (buatan sendiri)",
@@ -78,7 +78,7 @@
       },
       {
         "tp": "2.3",
-        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pompa air dua spuit, udara mula-mula dipanaskan pada volume tetap sampai tekanannya mencapai $p_0 + \\rho g h$, baru kemudian memuai pada tekanan tetap dan mendorong air. Makin tinggi penampung, makin banyak kalor yang habis di tahap volume tetap dan makin sedikit air yang terpompa setiap siklus, walaupun usaha untuk mengangkat air dapat bertambah. Pada pemanasan bertekanan tetap, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara, dan bagian yang mengangkat air lebih kecil lagi."
+        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pompa udara panas, udara mula-mula dipanaskan pada volume tetap sampai tekanannya mencapai $p_0 + \\rho g h$, baru kemudian memuai pada tekanan tetap dan mendorong air. Kalor pada tahap volume tetap seluruhnya menaikkan energi dalam tanpa mengangkat air. Pada pemanasan bertekanan tetap, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara, dan bagian yang mengangkat air lebih kecil lagi. Air terpompa setiap proses sebanding dengan volume udara yang ikut dipanaskan."
       },
       {
         "tp": "2.4",
@@ -176,7 +176,8 @@
     "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-2-15 (LI3) + lkpd-2-19 (BK2); lkpd-2-11 (LI3) + lkpd-2-20 (BK2); lkpd-2-16 (LI4) + lkpd-2-21 (BK4); lkpd-2-13 (BK5) + lkpd-2-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
     "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-2-9 diganti penelusuran mandiri cara kerja mesin udara panas (telusur-2-1) dan lkpd-2-23 (LI3). kuis-2-9 ditulis ulang.",
     "18 Des 2026 (keputusan pengguna), versi 7.0: tiga variasi (A, B, C) dan peran penyaji/penganalisis dihapus. Keenam kelompok merakit pompa air dua spuit yang sama (botol kaca ± 500 mL, spuit 60 mL, penangas 65 °C, pendingin air keran) dengan tinggi penampung 10, 20, 30, 40, 50, 60 cm. Konteks kebun + tungku tetap. Peragaan balon kini di mulut botol kaca (labu tidak diambil dari lab); gambar kb2-peragaan-balon.svg disesuaikan, gambar baru kb2-pompa-dua-spuit.svg. Blok baru: rancangan-2 (r2-1..r2-5), data-2-hitung (rumus variasi C lama), lkpd-2-24 (ramalan, BK3), data-2-uji, data-2-kelas + grafik-2-kelas (air terpompa ukur vs hitung terhadap h) + grafik-2-usaha + lkpd-2-25 (BK4). lkpd-2-17 dihapus; lkpd-2-18 menjadi analisis presentasi kelompok lain. Hitungan ilustratif (500 mL, 30 → 65 °C, gesekan diabaikan): h 10 cm → 52 mL; 30 cm → 42 mL; 60 cm → 27 mL. Prototipe BELUM diuji: gesekan spuit, tekanan pembuka katup akuarium untuk air, dan waktu pemanasan/pendinginan belum diketahui.",
-    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB."
+    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
+    "19 Des 2026 (keputusan pengguna), versi 8.0: KB 2 dijadikan tugas PERANCANGAN. Konteks kebun kelompok tani tetap. Lomba: total air terbanyak ke tandon atas 30 cm dari paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan guru (angka waktu dihitung pengguna dari waktu penangas mencapai 65 °C; belum ditulis di e-modul). Kriteria wajib: ≥ 20 mL per proses. Batasan: tinggi 30 cm sama, penangas ≤ 65 °C dan pendingin air keran, wadah udara muat di penangas yang disediakan, ≤ 5 proses dalam batas waktu, hanya air yang sampai di tandon dihitung. Mekanisme dan bahan bebas (spuit tidak wajib). Peragaan balon dan gambar/penjelasan pompa dua spuit dilepas (tidak memberi petunjuk desain); fenomena pembuka = simulasi partikel-gas tekanan tetap. Variasi tinggi penampung 10–60 cm dihapus. Langkah: r2-1 masalah, r2-2 bertukar pikiran, r2-3 merancang, r2-4 membuat & menguji, r2-5 menyajikan (l5), r2-6 memperbaiki (l6). Data kelas: volume wadah, jumlah proses, total air, rata-rata vs hitungan, bagian kalor; grafik air per proses vs volume wadah dan total air per kelompok. Hasil lomba tidak masuk nilai."
   ],
   "pertemuan": [
     {
@@ -213,21 +214,21 @@
           "LI1"
         ]
       },
-      "peranGuru": "Menyajikan masalah kontekstual dan peragaan balon di mulut botol kaca, lalu memancing dugaan awal murid.",
+      "peranGuru": "Menyajikan masalah kontekstual dan simulasi partikel gas, lalu memancing dugaan awal murid.",
       "panduanGuru": {
         "kegiatan": [
           "Menegaskan bahwa Kelompok Tani Sumber Rejeki dan permintaannya adalah skenario rekaan, sedangkan pompa air bertenaga udara panas pada masa lalu adalah fakta bersumber (koleksi museum Ingenium).",
-          "Memperagakan balon di mulut botol kaca: botol kering berisi udara dengan balon kempis dipegang dengan penjepit pada lehernya, direndam di air yang dipanaskan pembakar spiritus sampai balon mengembang, lalu dipindahkan ke baskom air dingin.",
+          "Membuka simulasi partikel gas bersama murid. Minta murid memilih \"Tekanan\" di panel \"Jaga tetap\", menaikkan suhu, lalu mengamati wadah yang melebar karena partikel gas mendorong dindingnya. Tidak memperagakan pompa atau alat jadi apa pun, karena bentuk pompa dirancang murid sendiri.",
           "Meminta murid mencatat pengamatan ({lkpd-2-1}) dan dugaan awal ({lkpd-2-2}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan: setiap kelompok merakit pompa air dua spuit yang sama dengan tinggi penampung berbeda. Peragaan balon hanya menunjukkan bahwa udara yang dipanaskan dapat melakukan usaha, bukan contoh pompa. Cara kerja pompa dibahas di tahap Perancangan Solusi.",
+          "Menyampaikan tantangan lomba: setiap kelompok merancang pompa air bertenaga udara panas sendiri. Air dinaikkan ke tandon atas setinggi 30 cm, paling banyak 5 kali proses pemompaan dalam batas waktu yang guru umumkan. Pemenangnya kelompok dengan total air terbanyak. Bentuk, mekanisme, dan bahan bebas.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-2-3}) dan daftar informasi yang dibutuhkan ({lkpd-2-4})."
         ],
         "pertanyaanPemantik": [
-          "Dari mana energi untuk mengembangkan balon berasal?",
-          "Apa yang berubah pada udara di dalam botol: suhunya, tekanannya, atau volumenya?"
+          "Di simulasi, apa yang mendorong dinding wadah ketika gas dipanaskan pada tekanan tetap?",
+          "Apa yang berubah pada gas di dalam wadah: suhunya, tekanannya, atau volumenya?"
         ],
         "antisipasi": [
-          "Murid mengira udara panas \"lebih ringan\" sehingga balon mengembang. Arahkan ke pemuaian udara di dalam sistem tertutup yang mendorong dinding balon."
+          "Murid mengira gas panas \"lebih ringan\" sehingga wadah melebar. Arahkan ke partikel yang bergerak makin cepat dan menumbuk dinding makin keras."
         ]
       },
       "blok": [
@@ -243,22 +244,27 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Peragaan dari gurumu",
-          "isi": "Pada peragaan gurumu, sebuah balon kempis dipasang di mulut botol kaca berisi udara. Botol direndam di air yang dipanaskan, lalu dipindahkan ke air dingin. Amati balonnya: dari mana energi untuk mengembangkan balon?"
+          "subjudul": "Mengamati fenomena",
+          "isi": "Pompa udara panas memanfaatkan gas yang dipanaskan. Tekan **\"Buka simulasi\"** di bawah, lalu amati apa yang dilakukan gas ketika dipanaskan pada tekanan tetap."
         },
         {
-          "tipe": "gambar",
-          "src": "/media/kb2-peragaan-balon.svg",
-          "alt": "Botol kaca berisi udara dengan balon kempis di mulutnya, dipegang penjepit pada lehernya dan direndam dalam wadah air di atas pembakar spiritus. Termometer dicelupkan di air, dan di sampingnya ada baskom berisi air dingin.",
-          "rasio": "480/330",
-          "caption": "Peragaan balon di mulut botol kaca.",
-          "sumber": "ilustrasi penulis"
+          "tipe": "simulasi",
+          "widget": "partikel-gas",
+          "judul": "Gas yang dipanaskan mendorong dinding wadah",
+          "instruksi": [
+            "Pilih \"Tekanan\" di panel \"Jaga tetap\".",
+            "Naikkan suhu perlahan. Amati lebar wadah (mewakili volume) dan gerak partikel.",
+            "Turunkan lagi suhunya. Amati apa yang terjadi pada wadah."
+          ],
+          "lembarKerja": [
+            "lkpd-2-1"
+          ]
         },
         {
           "tipe": "isian",
           "id": "lkpd-2-1",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu dari peragaan. Apa yang terjadi pada balon ketika botol dipanaskan? Apa yang terjadi ketika botol dipindahkan ke air dingin?",
+          "pertanyaan": "Catat pengamatanmu dari simulasi. Apa yang terjadi pada lebar wadah dan gerak partikel ketika suhu dinaikkan pada tekanan tetap? Apa yang terjadi ketika suhu diturunkan lagi?",
           "petunjuk": "Tuliskan yang kamu lihat dulu, belum penjelasannya.",
           "indikatorVariabel": [
             "BK1"
@@ -268,7 +274,7 @@
           "tipe": "isian",
           "id": "lkpd-2-2",
           "format": "teks-panjang",
-          "pertanyaan": "Apa dugaan awalmu: dari mana energi untuk mengembangkan balon berasal? Apakah semua panas dari pembakar berubah menjadi energi untuk mengembangkan balon?",
+          "pertanyaan": "Apa dugaan awalmu: dari mana energi untuk mendorong dinding wadah berasal? Jika gas itu dipakai mendorong air ke tandon, apakah semua panas dari tungku berubah menjadi energi untuk mengangkat air?",
           "petunjuk": "Tidak ada jawaban salah di tahap ini.",
           "indikatorVariabel": [
             "BK1"
@@ -276,8 +282,8 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Misalkan kelompok tani itu ingin melihat pompa air bertenaga udara panas bekerja sebelum membuatnya dalam ukuran besar. Setiap kelompok merakit **pompa air dua spuit** yang sama, tetapi menaikkan air ke penampung dengan **ketinggian berbeda, 10 sampai 60 cm**. Dari data seluruh kelas, kalian akan menemukan bagaimana tinggi angkat memengaruhi air yang terpompa setiap siklus, usaha, dan kalor yang dibutuhkan, lalu memperkirakan apa artinya untuk tandon 200 liter setinggi 1 meter."
+          "subjudul": "Tantangan untuk kelompokmu: lomba pompa air udara panas",
+          "isi": "Kelompok tani itu ingin melihat pompa air bertenaga udara panas bekerja sebelum membuatnya dalam ukuran besar. Kelompokmu ditantang **merancang pompa sendiri** yang menaikkan air ke **tandon atas setinggi 30 cm** dengan tenaga **udara yang dipanaskan**. Bentuk, mekanisme, dan bahannya **bebas** sesuai kreativitasmu, dari bahan sederhana dan murah. Setiap kelompok boleh menjalankan **paling banyak 5 kali proses pemompaan** dalam batas waktu yang diumumkan gurumu. Pemenangnya kelompok yang **memindahkan air paling banyak** ke tandon atas."
         },
         {
           "tipe": "isian",
@@ -500,7 +506,7 @@
         "kegiatan": [
           "Menjelaskan energi dalam dan Persamaan 2.1, serta perbedaannya untuk udara yang diatomik.",
           "Menegaskan kesepakatan tanda Q dan W, lalu memeriksa jawaban murid ({lkpd-2-5}).",
-          "Menurunkan Hukum Pertama (Persamaan 2.2) sebagai kekekalan energi, lalu menerapkannya pada peragaan balon ({lkpd-2-6}).",
+          "Menurunkan Hukum Pertama (Persamaan 2.2) sebagai kekekalan energi, lalu menerapkannya pada gas yang dipanaskan pada tekanan tetap di simulasi ({lkpd-2-6}).",
           "Membahas bahwa kalor dan usaha bergantung pada lintasan, sedangkan perubahan energi dalam hanya bergantung pada keadaan awal dan akhir."
         ],
         "pertanyaanPemantik": [
@@ -515,7 +521,7 @@
         {
           "tipe": "teks",
           "subjudul": "Energi dalam, kalor, dan usaha",
-          "isi": "Udara di dalam botol menerima energi dari air panas dan memakai sebagiannya untuk mengembangkan balon. Ada tiga besaran yang perlu dibedakan di sini. **Energi dalam** ($U$) adalah jumlah energi kinetik dan potensial acak seluruh molekul; **kalor** ($Q$) adalah energi yang berpindah karena beda suhu; **usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong."
+          "isi": "Gas di dalam wadah menerima energi dari luar dan memakai sebagiannya untuk mendorong dinding wadah. Ada tiga besaran yang perlu dibedakan di sini. **Energi dalam** ($U$) adalah jumlah energi kinetik dan potensial acak seluruh molekul; **kalor** ($Q$) adalah energi yang berpindah karena beda suhu; **usaha** ($W$) adalah energi yang berpindah ketika sistem mendorong atau didorong."
         },
         {
           "tipe": "teks",
@@ -611,7 +617,7 @@
           "tipe": "isian",
           "id": "lkpd-2-6",
           "format": "teks-panjang",
-          "pertanyaan": "Terapkan Persamaan 2.2 pada peragaan balon saat botol dipanaskan. Tentukan tanda $Q$, $W$, dan $\\Delta U$ untuk udara di dalam botol dan balon. Apakah seluruh kalor yang diserap udara berubah menjadi usaha untuk mengembangkan balon? Jelaskan.",
+          "pertanyaan": "Terapkan Persamaan 2.2 pada gas yang dipanaskan pada tekanan tetap di simulasi. Tentukan tanda $Q$, $W$, dan $\\Delta U$ untuk gas di dalam wadah. Apakah seluruh kalor yang diserap gas berubah menjadi usaha untuk mendorong dinding wadah? Jelaskan.",
           "petunjuk": "Ingat bahwa suhu udara naik selama dipanaskan.",
           "indikatorVariabel": [
             "BK3"
@@ -699,7 +705,7 @@
     },
     {
       "id": "l4",
-      "judul": "Merakit dan menguji pompa air dua spuit",
+      "judul": "Merancang, membuat, dan menguji pompa air udara panas",
       "tahap": "masyarakat-belajar",
       "stem": [
         "E",
@@ -713,34 +719,37 @@
           "LI4"
         ]
       },
-      "peranGuru": "Membagikan tinggi penampung setiap kelompok, memeriksa perhitungan, dan mendampingi perakitan serta pengujian pompa.",
+      "peranGuru": "Memfasilitasi curah pendapat, memeriksa perhitungan dan rancangan, menyediakan bahan, serta mendampingi pembuatan dan pengujian pompa setiap kelompok.",
       "panduanGuru": {
         "kegiatan": [
-          "Membentuk 6 kelompok (6 murid per kelompok) dan membagikan tinggi penampung: kelompok 1 sampai 6 berturut-turut 10, 20, 30, 40, 50, dan 60 cm. Semua kelompok memakai botol kaca ± 500 mL, spuit 60 mL, penangas 65 °C, dan baskom air keran untuk mendinginkan.",
+          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang pompanya sendiri; tidak ada contoh pompa dari guru.",
           "Membacakan permintaan kelompok tani rekaan dan lembar spesifikasinya, lalu mengerjakan contoh soal dua tahap: tegaskan bahwa udara mulai pada tekanan udara luar, sehingga air baru terdorong setelah tekanannya mencapai $p_0 + \\rho g h$.",
-          "Menjelaskan cara kerja pompa dua spuit dan empat tahap satu siklus dengan gambar, lalu contoh soal pompa kelompok.",
-          "Meminta penelusur informasi membawa hasil penelusurannya ({telusur-2-1}) sebagai bahan rancangan, misalnya bagian yang dipanaskan dan didinginkan pada mesin udara panas.",
-          "Menyiapkan bahan sebelum pelajaran: botol kering, kedua pendorong spuit dilem pada ujungnya, dan arah kedua katup diuji dengan meniupnya. Spuit pompa diletakkan hampir setinggi permukaan air bak sumber, lalu tinggi penampung diukur dari permukaan air bak sumber.",
-          "Memeriksa tabel hitung ({data-2-hitung}) dan ramalan kelompok ({lkpd-2-24}) sebelum pengujian, lalu mendampingi tiga siklus pengujian ({data-2-uji}).",
-          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan botol panas, selang dijauhkan dari api, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
+          "Membahas empat tahap satu proses pemompaan dan contoh soal 500 mL, lalu kriteria, batasan, dan aturan lomba.",
+          "Mengumumkan batas waktu pengujian. Batas waktu ditentukan guru dari uji purwarupa sendiri, yaitu lama penangas mencapai 65 °C dan lama satu proses pemanasan-pendinginan.",
+          "Meminta penelusur informasi membawa hasil penelusurannya ({telusur-2-1}) sebagai bahan curah pendapat ({r2-2}).",
+          "Memeriksa tabel hitung ({data-2-hitung}) dan ramalan kelompok ({lkpd-2-24}) sebelum bahan dibagikan.",
+          "Mendampingi pengujian ({r2-4}, {data-2-uji}): tinggi 30 cm diukur dari permukaan air sumber sampai ujung selang di tandon atas, dan air di tandon atas diukur dengan gelas ukur setiap selesai satu proses.",
+          "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kriteria dapat dicapai dengan bahan yang tersedia dan untuk menentukan batas waktu.",
+          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan wadah panas, selang dan plastik dijauhkan dari api, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
         ],
         "pertanyaanPemantik": [
           "Mengapa air tidak langsung terdorong begitu udara mulai dipanaskan?",
-          "Proses apa saja yang dialami udara dalam satu siklus, dan bagaimana lintasannya pada diagram p-V?",
-          "Mengapa penampung yang lebih tinggi membuat air yang terpompa setiap siklus lebih sedikit?"
+          "Bagian mana dari rancanganmu yang menentukan banyaknya air terpompa dalam satu proses?",
+          "Ke mana saja kalor dari penangas pergi, dan berapa bagian yang benar-benar mengangkat air?"
         ],
         "antisipasi": [
           "Murid menganggap udara langsung memuai pada tekanan tetap sejak suhu awal. Minta mereka menghitung suhu saat air mulai terdorong.",
           "Murid memakai tekanan terukur sebagai tekanan gas pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak.",
-          "Pendorong spuit macet atau baru bergerak pada suhu yang jauh lebih tinggi daripada hitungan. Gesekan kedua spuit menambah tekanan yang dibutuhkan; catat suhu saat air mulai keluar dan bahas sebagai sumber selisih.",
-          "Air tidak terisap saat botol didinginkan. Periksa arah katup masuk dan kerapatan sambungan; katup akuarium dibuat untuk udara, jadi uji dulu dengan air."
+          "Air jauh lebih sedikit daripada hitungan. Periksa kebocoran, udara di selang yang tidak terendam, gesekan bagian bergerak, dan arah katup.",
+          "Air tidak terisap kembali saat wadah didinginkan. Periksa arah katup dan kerapatan sambungan; katup akuarium dibuat untuk udara, jadi uji dulu dengan air.",
+          "Kelompok memakai wadah sebesar mungkin. Itu boleh selama muat di penangas, tetapi ingatkan bahwa wadah besar lebih lama panas dan dingin, padahal waktu dibatasi."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Pembagian kelompok",
-          "isi": "Kelas dibagi menjadi **6 kelompok**. Semua kelompok merakit pompa air dua spuit yang sama: botol kaca ± 500 mL, spuit 60 mL, penangas **65 °C**, dan baskom air keran untuk mendinginkan. Yang berbeda hanya **tinggi penampung**: kelompok 1 sampai 6 berturut-turut **10, 20, 30, 40, 50, dan 60 cm**. Data keenam kelompok digabung di tahap Pengolahan Data."
+          "subjudul": "Pembagian kelompok dan aturan lomba",
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang pompanya sendiri. Bentuk, mekanisme, dan bahannya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Semua kelompok menaikkan air ke **tandon atas setinggi 30 cm**. Pemenang lomba adalah kelompok dengan **total air terbanyak** di tandon atas dari paling banyak 5 proses pemompaan. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
         },
         {
           "tipe": "tabel",
@@ -798,25 +807,12 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Cara kerja pompa air dua spuit",
-          "isi": "Botol kaca kering berisi udara disambung dengan selang ke **spuit penggerak**. Ujung pendorong spuit penggerak dilem ke ujung pendorong **spuit pompa** yang berisi air, sehingga keduanya bergerak bersama. Ujung spuit pompa tersambung ke sambungan T: cabang atas melewati **katup keluar** menuju penampung, cabang bawah melewati **katup masuk** dari bak sumber. Udara di botol tidak pernah bersentuhan dengan air, jadi uap air tidak ikut mendorong."
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb2-pompa-dua-spuit.svg",
-          "alt": "Botol kaca kering di penangas yang dipanaskan pembakar spiritus, disambung selang ke spuit penggerak. Pendorong spuit penggerak dilem ke pendorong spuit pompa berisi air. Dari spuit pompa, sambungan T bercabang ke katup keluar menuju penampung setinggi h dan ke katup masuk dari bak sumber.",
-          "rasio": "600/360",
-          "caption": "Pompa air dua spuit. Tinggi h diukur dari permukaan air bak sumber ke ujung selang di penampung.",
-          "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Empat tahap satu siklus",
-          "isi": "Satu siklus pompa terdiri atas empat tahap pada tabel berikut. Udara kembali ke keadaan awalnya, jadi keempat tahap membentuk **siklus** pada diagram p-V. Usaha bersih satu siklus sama dengan luas yang dikelilingi lintasannya."
+          "subjudul": "Empat tahap satu proses pemompaan",
+          "isi": "Apa pun bentuk pompamu, udara yang dipanaskan lalu didinginkan mengalami empat tahap pada tabel berikut. Udara kembali ke keadaan awalnya, jadi satu proses pemompaan membentuk **siklus** pada diagram p-V. Usaha bersih satu siklus sama dengan luas yang dikelilingi lintasannya."
         },
         {
           "tipe": "tabel",
-          "judul": "Empat tahap satu siklus pompa air dua spuit",
+          "judul": "Empat tahap satu proses pemompaan udara panas",
           "mobile": "kartu",
           "kolom": [
             "Tahap",
@@ -825,19 +821,19 @@
           "baris": [
             [
               "1. Dipanaskan, volume tetap",
-              "Tekanan udara naik, tetapi pendorong belum bergerak karena katup keluar baru terbuka pada tekanan p₀ + ρgh."
+              "Tekanan udara naik, tetapi air belum terdorong sampai tekanannya mencapai p₀ + ρgh."
             ],
             [
               "2. Dipanaskan, tekanan tetap",
-              "Udara memuai dan mendorong pendorong spuit penggerak; spuit pompa menekan air keluar ke penampung."
+              "Udara memuai dan mendorong air naik ke tandon atas."
             ],
             [
               "3. Didinginkan, volume tetap",
-              "Botol dipindahkan ke baskom air keran. Tekanan udara turun sampai sekitar p₀ dan katup keluar menutup."
+              "Tekanan udara turun sampai sekitar p₀, sehingga air berhenti terdorong."
             ],
             [
               "4. Didinginkan, tekanan tetap",
-              "Udara menyusut, pendorong tertarik kembali, dan air baru terisap dari bak sumber lewat katup masuk."
+              "Udara menyusut kembali ke volume awal, dan pompa siap untuk proses berikutnya."
             ]
           ]
         },
@@ -852,121 +848,140 @@
             },
             {
               "simbol": "\\Delta V",
-              "arti": "volume air yang dipompa per siklus",
+              "arti": "volume air yang terdorong ke tandon dalam satu proses pemompaan",
               "satuan": "m³"
             }
           ]
         },
         {
           "tipe": "contoh",
-          "judul": "Contoh soal: satu siklus pompa kelompok (data ilustratif)",
-          "soal": "Botol kaca 500 mL berisi udara 30 °C dan 101 kPa dipanaskan sampai 65 °C. Penampungnya 30 cm di atas permukaan air bak sumber. Pada suhu berapa air mulai terdorong? Berapa air terpompa, usaha bersih, dan kalor per pemanasan?",
+          "judul": "Contoh soal: satu proses pemompaan (data ilustratif)",
+          "soal": "Wadah berisi 500 mL udara 30 °C dan 101 kPa dipanaskan sampai 65 °C. Tandon atas 30 cm di atas permukaan air sumber. Pada suhu berapa air mulai terdorong? Berapa air terpompa, usaha bersih, dan kalor per pemanasan?",
           "langkah": [
             "Tekanan untuk mendorong air: $p_{\\text{atas}} = 101 + \\dfrac{(1000)(9{,}8)(0{,}30)}{1000} \\approx 103{,}94$ kPa.",
             "Tahap 1 (volume tetap): $T = 303 \\times \\dfrac{103{,}94}{101} \\approx 311{,}8$ K, yaitu sekitar 38,8 °C. Sebelum suhu ini belum ada air yang keluar.",
-            "Tahap 2 (tekanan tetap): $\\Delta V = 500 \\times \\dfrac{101}{103{,}94} \\times \\dfrac{338}{303} - 500 \\approx 42{,}0$ mL. Itulah air yang terpompa, dan masih muat di spuit 60 mL.",
+            "Tahap 2 (tekanan tetap): $\\Delta V = 500 \\times \\dfrac{101}{103{,}94} \\times \\dfrac{338}{303} - 500 \\approx 42{,}0$ mL. Itulah air yang terpompa dalam satu proses.",
             "Usaha bersih satu siklus: $W = \\rho g h\\,\\Delta V = 2{,}94 \\times 0{,}0420 \\approx 0{,}123$ J (kPa × L = J).",
             "Kalor per pemanasan: $Q = \\tfrac{5}{2}V\\,\\Delta p + \\tfrac{7}{2}p_{\\text{atas}}\\Delta V = \\tfrac{5}{2}(0{,}5)(2{,}94) + \\tfrac{7}{2}(103{,}94)(0{,}0420) \\approx 3{,}7 + 15{,}3 \\approx 19$ J.",
             "Bagian kalor yang menjadi usaha mengangkat air hanya $0{,}123/19 \\approx 0{,}65\\%$."
           ],
-          "catatan": "Hitungan ini mengabaikan gesekan spuit, tekanan untuk membuka katup, dan udara di selang yang tidak ikut memanas. Karena itu air yang terpompa pada alat nyata biasanya lebih sedikit."
+          "catatan": "Hitungan ini mengabaikan gesekan bagian yang bergerak, tekanan untuk membuka katup, dan udara di selang yang tidak ikut memanas. Karena itu air yang terpompa pada alat nyata biasanya lebih sedikit. Dari hitungan ini terlihat juga bahwa air terpompa sebanding dengan volume udara yang ikut dipanaskan."
         },
         {
           "tipe": "tabel",
-          "judul": "Bahan dan alat setiap kelompok",
+          "judul": "Kriteria, batasan, dan aturan lomba pompa air udara panas",
           "mobile": "kartu",
           "kolom": [
-            "Bahan atau alat",
-            "Jumlah",
-            "Kegunaan"
+            "Butir",
+            "Ketentuan"
           ],
           "baris": [
             [
-              "Pembakar spiritus dan spiritus",
-              "1",
-              "memanaskan air penangas"
+              "Kriteria wajib",
+              "Setiap proses pemompaan menaikkan paling sedikit 20 mL air ke tandon atas setinggi 30 cm"
             ],
             [
-              "Kaki tiga dan kasa kawat",
-              "1",
-              "dudukan wadah penangas"
+              "Penentu pemenang lomba",
+              "Total air di tandon atas dari paling banyak 5 proses pemompaan, diukur dengan gelas ukur"
             ],
             [
-              "Gelas kimia besar atau panci bekas",
-              "1",
-              "penangas air"
+              "Batasan 1",
+              "Tinggi tandon atas 30 cm untuk semua kelompok, diukur dari permukaan air sumber sampai ujung selang di tandon atas"
             ],
             [
-              "Baskom berisi air keran",
-              "1",
-              "mendinginkan botol"
+              "Batasan 2",
+              "Suhu air penangas paling tinggi 65 °C; pendinginnya air keran"
             ],
             [
-              "Termometer",
-              "2",
-              "mengukur suhu penangas dan air pendingin"
+              "Batasan 3",
+              "Wadah udara harus muat di penangas yang disediakan; ukuran dan bahannya bebas selama muat"
             ],
             [
-              "Botol kaca kering ± 500 mL dengan sumbat atau tutup berlubang",
-              "1",
-              "wadah udara"
+              "Batasan 4",
+              "Paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan gurumu"
             ],
             [
-              "Spuit plastik 60 mL",
-              "2",
-              "spuit penggerak dan spuit pompa"
+              "Batasan 5",
+              "Air yang dihitung hanya air yang sampai di tandon atas"
             ],
             [
-              "Lem tembak atau lem epoksi",
-              "secukupnya",
-              "menyatukan ujung kedua pendorong"
-            ],
-            [
-              "Sambungan T dan katup searah akuarium",
-              "1 dan 2",
-              "mengatur arah aliran air"
-            ],
-            [
-              "Selang akuarium dan plastisin",
-              "± 2 m",
-              "penghubung dan perapat sambungan"
-            ],
-            [
-              "Bak sumber, gelas plastik sebagai penampung, dan mistar",
-              "1 set",
-              "sumber air, penampung setinggi h"
-            ],
-            [
-              "Gelas ukur",
-              "1",
-              "mengukur volume botol dan air terpompa"
-            ],
-            [
-              "Penjepit, sarung tangan, kacamata pelindung",
-              "1 set",
-              "keselamatan"
+              "Kebebasan rancangan",
+              "Bentuk, mekanisme, dan bahan bebas sesuai kreativitas kelompok, asalkan digerakkan oleh udara yang dipanaskan dan didinginkan"
             ]
           ],
           "sumber": "rancangan penulis"
         },
         {
+          "tipe": "tabel",
+          "judul": "Bahan dan alat yang disediakan",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan atau alat",
+            "Kegunaan"
+          ],
+          "baris": [
+            [
+              "Pembakar spiritus, kaki tiga, kasa kawat, gelas kimia besar atau panci",
+              "penangas"
+            ],
+            [
+              "Baskom berisi air keran",
+              "pendingin"
+            ],
+            [
+              "Termometer (2 per kelompok)",
+              "mengukur suhu penangas dan air pendingin"
+            ],
+            [
+              "Botol kaca dan botol plastik berbagai ukuran, tutup atau sumbat",
+              "wadah udara dan wadah air"
+            ],
+            [
+              "Spuit berbagai ukuran, balon, kantong plastik",
+              "bagian yang bergerak atau mengembang"
+            ],
+            [
+              "Selang akuarium, sambungan T, katup searah akuarium",
+              "penghubung dan pengatur arah aliran"
+            ],
+            [
+              "Lem tembak atau lem epoksi, plastisin, selotip",
+              "perapat sambungan"
+            ],
+            [
+              "Bak air sumber, gelas plastik sebagai tandon atas, penyangga, mistar",
+              "sumber air dan tandon atas setinggi 30 cm"
+            ],
+            [
+              "Gelas ukur",
+              "mengukur volume wadah dan air terpompa"
+            ],
+            [
+              "Penjepit, sarung tangan, kacamata pelindung",
+              "keselamatan"
+            ]
+          ],
+          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+        },
+        {
           "tipe": "tugas-rancangan",
           "id": "rancangan-2",
-          "judul": "Pompa air dua spuit",
-          "masalah": "Rakit pompa air dua spuit yang menaikkan air ke penampung setinggi h pilihan gurumu. Uji pompa itu dalam tiga siklus pemanasan dan pendinginan, lalu bandingkan volume air terpompa dengan hitunganmu. Gunakan hitungan yang sama untuk memperkirakan pompa skala penuh bagi tandon 200 L setinggi 1 m.",
+          "judul": "Pompa air bertenaga udara panas",
+          "masalah": "Rancang, buat, dan uji pompa air bertenaga udara panas yang menaikkan air ke tandon atas setinggi 30 cm. Jalankan paling banyak 5 kali proses pemompaan dalam batas waktu yang diumumkan gurumu, lalu bandingkan air terpompa dengan hitunganmu. Gunakan hitungan yang sama untuk memperkirakan pompa skala penuh bagi tandon 200 L setinggi 1 m.",
           "kriteria": [
+            "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
             "Suhu saat air mulai terdorong, volume air terpompa, usaha, dan kalor dihitung dengan suhu kelvin dan tekanan mutlak sebelum pengujian",
-            "Suhu penangas dijaga dalam rentang ± 2 °C dari 65 °C dan botol didinginkan sampai kembali ke suhu awal",
-            "Volume air terpompa diukur dengan gelas ukur pada setiap siklus",
-            "Siklus digambarkan pada diagram p-V dan usaha bersihnya ditunjukkan sebagai luas siklus",
-            "Selisih hasil uji dan hitungan dijelaskan",
-            "Dijelaskan mengapa hanya sebagian kecil kalor menjadi usaha mengangkat air"
+            "Setiap proses pemompaan menaikkan paling sedikit 20 mL air ke tandon atas setinggi 30 cm",
+            "Air di tandon atas diukur dengan gelas ukur setiap selesai satu proses",
+            "Satu proses pemompaan digambarkan pada diagram p-V dan usaha bersihnya ditunjukkan sebagai luas siklus",
+            "Selisih hasil uji dan hitungan dijelaskan, termasuk mengapa hanya sebagian kecil kalor menjadi usaha mengangkat air"
           ],
           "batasan": [
-            "Udara di dalam botol berperilaku sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$)",
-            "Setiap pemanasan dimulai dari suhu air pendingin dan tekanan udara luar 101 kPa",
-            "Gesekan spuit, tekanan pembuka katup, dan kalor untuk memanaskan dinding botol diabaikan pada perhitungan dasar",
-            "Air terpompa per siklus tidak boleh melebihi isi spuit pompa (60 mL)"
+            "Pompa digerakkan oleh udara yang dipanaskan dan didinginkan",
+            "Suhu air penangas paling tinggi 65 °C; pendinginnya air keran",
+            "Wadah udara harus muat di penangas yang disediakan",
+            "Paling banyak 5 kali proses pemompaan dalam batas waktu yang diumumkan gurumu",
+            "Perhitungan dasar menganggap udara sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$) dan mengabaikan gesekan, tekanan pembuka katup, serta kalor untuk memanaskan dinding wadah"
           ],
           "peranKelompok": [
             {
@@ -975,15 +990,15 @@
             },
             {
               "peran": "Perakit",
-              "tugas": "Merakit kedua spuit, katup, selang, dan penampung setinggi h dengan sambungan yang kedap"
+              "tugas": "Menyusun sketsa berlabel, merakit pompa, dan memastikan semua sambungan kedap"
             },
             {
               "peran": "Penghitung dan pencatat",
-              "tugas": "Mengisi tabel hitung, mengukur air terpompa setiap siklus, dan mengisi tabel uji"
+              "tugas": "Mengisi tabel hitung, mengukur air di tandon atas setiap proses, dan mengisi tabel uji"
             },
             {
               "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun sketsa berlabel dan diagram p-V, dan menyajikan hasil kelompok"
+              "tugas": "Memilih informasi dari hasil penelusuran, menyusun diagram p-V dan alasan pemilihan gagasan, dan menyajikan hasil kelompok"
             }
           ],
           "langkah": [
@@ -991,22 +1006,36 @@
               "id": "r2-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah kelompok tani dengan kata-kata kelompokmu. Sebutkan sistemnya, lalu jelaskan empat tahap satu siklus: besaran apa yang tetap dan apa yang berubah pada setiap tahap, serta katup mana yang terbuka."
+              "instruksi": "Tuliskan masalah kelompok tani dengan kata-kata kelompokmu. Sebutkan kriteria dan batasan lomba, sistem yang kalian amati, dan empat tahap yang akan dialami udara dalam satu proses pemompaan."
             },
             {
               "id": "r2-2",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel pompa kelompokmu, lalu gambarkan satu siklus pada diagram p-V dan arsir usaha bersihnya. Ukur volume botol dengan mengisinya penuh air lalu menuangnya ke gelas ukur (keringkan lagi botolnya). Isi Tabel hitung untuk pompa kelompokmu dan untuk skala penuh. Tuliskan juga cara agar pompa dapat dipakai berulang kali dengan aman, misalnya batas suhu tungku dan kekuatan sambungan pipa. Tuliskan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini, lalu cantumkan sumbernya."
+              "tahap": "bertukar-pikiran",
+              "format": "tabel",
+              "instruksi": "Ajukan paling sedikit tiga gagasan pompa yang berbeda. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan air terpompa setiap proses beserta alasannya. Pilih gagasan yang paling mungkin memindahkan air terbanyak dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
+              "kolom": [
+                "Gagasan",
+                "Cara kerja singkat",
+                "Bahan yang dibutuhkan",
+                "Perkiraan air per proses (mL)",
+                "Alasan"
+              ],
+              "jumlahBaris": 4
             },
             {
               "id": "r2-3",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa berlabel gagasan terpilih, lalu gambarkan satu proses pemompaan pada diagram p-V dan arsir usaha bersihnya. Ukur volume wadah udara dengan mengisinya penuh air lalu menuangnya ke gelas ukur (keringkan lagi wadahnya). Isi Tabel hitung untuk pompa kelompokmu dan untuk skala penuh. Tuliskan daftar bahan, langkah pembuatan, dan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini beserta sumbernya."
+            },
+            {
+              "id": "r2-4",
               "tahap": "menguji-prototipe",
               "format": "teks-panjang",
-              "instruksi": "Isi spuit pompa dengan air dan pastikan pendorong spuit penggerak masuk penuh. Masukkan botol ke penangas 65 °C, catat suhu saat air mulai keluar, dan tunggu sampai air berhenti keluar. Pindahkan botol ke baskom air keran sampai air dari bak sumber berhenti terisap. Ukur air di penampung dengan gelas ukur. Ulangi sampai tiga siklus dan isi Tabel uji. Apakah hasilnya sesuai hitungan? Jika berbeda, jelaskan penyebabnya dengan konsep gas ideal dan Hukum Pertama."
+              "instruksi": "Buat pompa sesuai rancangan. Panaskan udara di penangas paling tinggi 65 °C, catat suhu saat air mulai keluar, dan tunggu sampai air berhenti keluar. Dinginkan dengan air keran sampai pompa siap lagi. Ukur air di tandon atas dengan gelas ukur. Jalankan paling banyak 5 proses dalam batas waktu yang diumumkan gurumu, lalu isi Tabel uji. Apakah setiap proses menaikkan paling sedikit 20 mL? Jika hasilnya jauh dari hitungan, jelaskan penyebabnya dengan konsep gas ideal dan Hukum Pertama, lalu tuliskan perubahan yang kalian coba."
             }
           ],
-          "produk": "Sketsa berlabel, diagram p-V siklus, tabel hitung pompa kelompok dan skala penuh, pompa yang sudah diuji, dan hasil uji",
+          "produk": "Perbandingan gagasan, sketsa berlabel, diagram p-V, tabel hitung pompa kelompok dan skala penuh, pompa yang sudah diuji, dan hasil uji",
           "rubrik": "rubrik-2",
           "indikatorVariabel": [
             "BK2",
@@ -1017,7 +1046,7 @@
           "tipe": "tabel-isian",
           "id": "data-2-hitung",
           "judul": "Tabel hitung",
-          "instruksi": "Baris pertama untuk pompa kelompokmu, baris kedua untuk skala penuh (volume udara paling besar 20 L = 20.000 mL, suhu paling tinggi 80 °C, tinggi 100 cm). Kolom hitung memakai dua tahap: udara dipanaskan pada volume tetap sampai tekanannya cukup untuk mendorong air, lalu memuai pada tekanan tetap. Jika suhu pemanasan lebih rendah daripada suhu saat air mulai terdorong, tidak ada air yang terpompa. Untuk satu siklus, usaha bersih udara sama dengan usaha mengangkat air (ρghΔV).",
+          "instruksi": "Baris pertama untuk pompa kelompokmu (tinggi tandon atas 30 cm), baris kedua untuk skala penuh (volume udara paling besar 20 L = 20.000 mL, suhu paling tinggi 80 °C, tinggi 100 cm). Kolom hitung memakai dua tahap: udara dipanaskan pada volume tetap sampai tekanannya cukup untuk mendorong air, lalu memuai pada tekanan tetap. Jika suhu pemanasan lebih rendah daripada suhu saat air mulai terdorong, tidak ada air yang terpompa.",
           "kolom": [
             {
               "kunci": "ket",
@@ -1045,7 +1074,7 @@
             },
             {
               "kunci": "h",
-              "label": "Tinggi angkat air",
+              "label": "Tinggi tandon atas",
               "satuan": "cm",
               "tipe": "angka"
             },
@@ -1065,10 +1094,17 @@
             },
             {
               "kunci": "dV",
-              "label": "Air terpompa per siklus (ΔV)",
+              "label": "Air terpompa per proses (ΔV)",
               "satuan": "mL",
               "tipe": "hitung",
               "hitung": "V*(101/p)*((t2+273)/(t1+273))-V"
+            },
+            {
+              "kunci": "tot",
+              "label": "Ramalan total 5 proses",
+              "satuan": "mL",
+              "tipe": "hitung",
+              "hitung": "5*dV"
             },
             {
               "kunci": "W",
@@ -1100,7 +1136,7 @@
             },
             {
               "kunci": "n",
-              "label": "Jumlah siklus untuk 200 L",
+              "label": "Jumlah proses untuk 200 L",
               "satuan": "kali",
               "tipe": "hitung",
               "hitung": "200000/dV"
@@ -1109,10 +1145,18 @@
           "jumlahBaris": 2,
           "barisAwal": [
             [
-              "Pompa kelompok"
+              "Pompa kelompok",
+              "",
+              "",
+              "",
+              "30"
             ],
             [
-              "Skala penuh"
+              "Skala penuh",
+              "",
+              "",
+              "",
+              "100"
             ]
           ],
           "indikatorVariabel": [
@@ -1123,7 +1167,7 @@
           "tipe": "isian",
           "id": "lkpd-2-24",
           "format": "teks-panjang",
-          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Jika penampung dinaikkan, apakah air yang terpompa setiap siklus bertambah, berkurang, atau tetap? (2) Bagaimana dengan usaha untuk mengangkat air setiap siklus? Berikan alasan untuk setiap ramalan.",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Berapa total air yang akan sampai di tandon atas dalam 5 proses? (2) Apakah hasilnya akan sama dengan hitungan, lebih sedikit, atau lebih banyak? Bagian mana dari rancanganmu yang paling memengaruhinya? Berikan alasan untuk setiap ramalan.",
           "petunjuk": "Pikirkan tekanan yang dibutuhkan untuk mendorong air dan kapan udara mulai memuai. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
           "baris": 5,
           "indikatorVariabel": [
@@ -1134,11 +1178,11 @@
           "tipe": "tabel-isian",
           "id": "data-2-uji",
           "judul": "Tabel uji",
-          "instruksi": "Catat hasil setiap siklus. Volume menurut hitungan diambil dari baris pertama Tabel hitung.",
+          "instruksi": "Catat hasil setiap proses pemompaan. Air terpompa menurut hitungan diambil dari baris pertama Tabel hitung. Biarkan baris kosong jika waktu habis sebelum proses itu dijalankan. Jumlahkan air terpompa semua proses sebagai hasil lomba kelompokmu.",
           "kolom": [
             {
               "kunci": "sik",
-              "label": "Siklus",
+              "label": "Proses",
               "satuan": "",
               "tipe": "teks"
             },
@@ -1180,7 +1224,7 @@
               "hitung": "(vu-vp)/vp*100"
             }
           ],
-          "jumlahBaris": 3,
+          "jumlahBaris": 5,
           "barisAwal": [
             [
               "1"
@@ -1190,6 +1234,12 @@
             ],
             [
               "3"
+            ],
+            [
+              "4"
+            ],
+            [
+              "5"
             ]
           ],
           "indikatorVariabel": [
@@ -1200,7 +1250,7 @@
           "tipe": "rubrik",
           "jenisPenilaian": "autentik",
           "id": "rubrik-2",
-          "judul": "Rubrik pengujian dan penjelasan pompa air dua spuit",
+          "judul": "Rubrik perancangan dan pengujian pompa air udara panas",
           "untuk": "rancangan-2",
           "skala": [
             4,
@@ -1215,9 +1265,9 @@
                 "BK2"
               ],
               "deskriptor": {
-                "4": "Suhu penangas dijaga dalam ± 2 °C, tiga siklus diukur lengkap, dan data dipakai untuk membandingkan dengan hitungan",
-                "3": "Pengukuran tiga siklus benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
-                "2": "Hanya satu atau dua siklus yang diukur, atau volume air tidak diukur dengan gelas ukur",
+                "4": "Suhu penangas dijaga, setiap proses yang dijalankan diukur lengkap dengan gelas ukur, dan data dipakai untuk membandingkan dengan hitungan serta memperbaiki rancangan",
+                "3": "Pengukuran setiap proses benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
+                "2": "Hanya sebagian proses yang diukur, atau volume air tidak diukur dengan gelas ukur",
                 "1": "Data tidak dicatat atau tidak dapat dipakai"
               }
             },
@@ -1227,7 +1277,7 @@
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Siklus digambarkan dengan benar pada diagram p-V; volume, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama; selisih hasil uji dan hitungan dijelaskan",
+                "4": "Pemilihan gagasan didukung perbandingan dan alasan; siklus digambarkan dengan benar pada diagram p-V; volume, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama; selisih hasil uji dan hitungan dijelaskan",
                 "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih hasil uji belum dijelaskan",
                 "2": "Siklus digambarkan keliru, atau perhitungan memakai suhu Celsius, tekanan terukur sebagai tekanan mutlak, atau tanda Hukum Pertama yang keliru",
                 "1": "Konsep dan perhitungan keliru"
@@ -1271,15 +1321,15 @@
       "peranGuru": "Mencontohkan perhitungan W = pΔV dan W = nRT ln(V2/V1), lalu meminta murid memeriksa hasilnya dengan widget diagram p-V.",
       "panduanGuru": {
         "kegiatan": [
-          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-2-kelas}), lalu membahas kedua grafik dan pola pengaruh tinggi penampung ({lkpd-2-25}).",
+          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-2-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok pemenang, dan bagian kalor yang mengangkat air ({lkpd-2-25}).",
           "Mengerjakan contoh soal isobarik dan isotermal langkah demi langkah sebagai model, termasuk konversi L ke m³.",
           "Meminta murid menghitung usaha isotermal sendiri ({lkpd-2-10}) dan memeriksanya dengan widget.",
           "Membahas Hukum Pertama pada empat proses dan contoh isobarik, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
           "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan.",
-          "Mengerjakan contoh pemampatan cepat dan lambat, lalu meminta murid mengumpulkan informasi dari contoh, widget, dan tabel ({lkpd-2-16}), merumuskan pola umumnya ({lkpd-2-21}), serta menyajikan rancangan ({r2-4})."
+          "Mengerjakan contoh pemampatan cepat dan lambat, lalu meminta murid mengumpulkan informasi dari contoh, widget, dan tabel ({lkpd-2-16}), merumuskan pola umumnya ({lkpd-2-21}), serta menyajikan rancangan ({r2-5})."
         ],
         "pertanyaanPemantik": [
-          "Mengapa air yang terpompa makin sedikit, tetapi usaha mengangkat air makin besar, ketika penampung makin tinggi?",
+          "Mengapa wadah udara yang lebih besar memindahkan air lebih banyak, tetapi bagian kalor yang mengangkat air tetap sangat kecil?",
           "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?"
         ],
         "antisipasi": [
@@ -1290,13 +1340,13 @@
         {
           "tipe": "teks",
           "subjudul": "Data kelas",
-          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok memakai tinggi penampung berbeda, sehingga data kelas menunjukkan **pengaruh tinggi angkat terhadap air yang terpompa setiap siklus**. Bandingkan juga hasil ukur dengan hitungan dua tahap."
+          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat pompa yang berbeda, sehingga data kelas menunjukkan **rancangan mana yang memindahkan air paling banyak** dan **seberapa dekat hasil ukur dengan hitungan**. Bandingkan juga bagian kalor yang benar-benar mengangkat air."
         },
         {
           "tipe": "tabel-isian",
           "id": "data-2-kelas",
           "judul": "Tabel data kelas",
-          "instruksi": "Isi volume botol, suhu, dan rata-rata air terpompa dari tiga siklus setiap kelompok. Kolom abu-abu dihitung otomatis (tekanan udara luar 101 kPa).",
+          "instruksi": "Isi data setiap kelompok. Rata-rata air per proses dihitung dari total air dibagi jumlah proses yang dijalankan. Kolom abu-abu dihitung otomatis (tinggi tandon atas 30 cm, tekanan udara luar 101 kPa).",
           "kolom": [
             {
               "kunci": "kel",
@@ -1305,14 +1355,14 @@
               "tipe": "angka"
             },
             {
-              "kunci": "h",
-              "label": "Tinggi penampung",
-              "satuan": "cm",
-              "tipe": "angka"
+              "kunci": "cara",
+              "label": "Cara kerja pompa",
+              "satuan": "",
+              "tipe": "teks"
             },
             {
               "kunci": "V",
-              "label": "Volume botol",
+              "label": "Volume wadah udara",
               "satuan": "mL",
               "tipe": "angka"
             },
@@ -1329,31 +1379,44 @@
               "tipe": "angka"
             },
             {
-              "kunci": "vu",
-              "label": "Rata-rata air terpompa",
+              "kunci": "np",
+              "label": "Jumlah proses dijalankan",
+              "satuan": "",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tot",
+              "label": "Total air di tandon atas",
               "satuan": "mL",
               "tipe": "angka"
             },
             {
-              "kunci": "vh",
-              "label": "Air terpompa menurut hitungan",
+              "kunci": "vu",
+              "label": "Rata-rata air per proses",
               "satuan": "mL",
               "tipe": "hitung",
-              "hitung": "V*(101/(101+0.098*h))*((t2+273)/(t1+273))-V"
+              "hitung": "tot/np"
+            },
+            {
+              "kunci": "vh",
+              "label": "Air per proses menurut hitungan",
+              "satuan": "mL",
+              "tipe": "hitung",
+              "hitung": "V*(101/103.94)*((t2+273)/(t1+273))-V"
             },
             {
               "kunci": "Wa",
-              "label": "Usaha mengangkat air (ρgh × air terpompa)",
+              "label": "Usaha mengangkat air per proses",
               "satuan": "mJ",
               "tipe": "hitung",
-              "hitung": "0.098*h*vu"
+              "hitung": "2.94*vu"
             },
             {
               "kunci": "Q",
               "label": "Kalor per pemanasan (hitungan)",
               "satuan": "J",
               "tipe": "hitung",
-              "hitung": "(2.5*V*0.098*h+3.5*(101+0.098*h)*vh)/1000"
+              "hitung": "(2.5*V*2.94+3.5*103.94*vh)/1000"
             },
             {
               "kunci": "eta",
@@ -1366,28 +1429,22 @@
           "jumlahBaris": 6,
           "barisAwal": [
             [
-              "1",
-              "10"
+              "1"
             ],
             [
-              "2",
-              "20"
+              "2"
             ],
             [
-              "3",
-              "30"
+              "3"
             ],
             [
-              "4",
-              "40"
+              "4"
             ],
             [
-              "5",
-              "50"
+              "5"
             ],
             [
-              "6",
-              "60"
+              "6"
             ]
           ]
         },
@@ -1395,7 +1452,7 @@
           "tipe": "grafik-data",
           "id": "grafik-2-kelas",
           "sumberData": "data-2-kelas",
-          "sumbuX": "h",
+          "sumbuX": "V",
           "sumbuY": "vu",
           "seri": [
             {
@@ -1407,9 +1464,9 @@
               "label": "hitungan"
             }
           ],
-          "labelX": "tinggi penampung (cm)",
-          "labelY": "air terpompa per siklus (mL)",
-          "instruksi": "Bagaimana air terpompa berubah ketika penampung makin tinggi? Apakah titik hasil ukur selalu di bawah titik hitungan?",
+          "labelX": "volume wadah udara (mL)",
+          "labelY": "air per proses (mL)",
+          "instruksi": "Bagaimana air per proses berubah ketika wadah udara makin besar? Apakah titik hasil ukur selalu di bawah titik hitungan? Kelompok mana yang hasil ukurnya paling dekat dengan hitungan?",
           "indikatorVariabel": [
             "BK4"
           ]
@@ -1418,18 +1475,18 @@
           "tipe": "grafik-data",
           "id": "grafik-2-usaha",
           "sumberData": "data-2-kelas",
-          "sumbuX": "h",
-          "sumbuY": "Wa",
-          "labelX": "tinggi penampung (cm)",
-          "labelY": "usaha mengangkat air (mJ)",
-          "instruksi": "Air terpompa makin sedikit ketika penampung makin tinggi. Bagaimana dengan usaha untuk mengangkatnya?"
+          "sumbuX": "kel",
+          "sumbuY": "tot",
+          "labelX": "kelompok",
+          "labelY": "total air di tandon atas (mL)",
+          "instruksi": "Kelompok mana yang memindahkan air paling banyak? Apakah pemenangnya juga kelompok dengan wadah udara terbesar?"
         },
         {
           "tipe": "isian",
           "id": "lkpd-2-25",
           "format": "teks-panjang",
-          "pertanyaan": "Dari data kelas, tuliskan pola pengaruh tinggi penampung terhadap air terpompa setiap siklus dan terhadap usaha mengangkat air. Jelaskan pola itu dengan proses dua tahap yang dialami udara. Mengapa hasil ukur berbeda dari hitungan?",
-          "petunjuk": "Gunakan kalimat seperti \"makin tinggi penampung, ... karena ...\". Kaitkan selisih dengan gesekan spuit, tekanan pembuka katup, udara di selang, atau suhu udara yang belum setimbang.",
+          "pertanyaan": "Dari data kelas: (1) Rancangan kelompok mana yang memindahkan air paling banyak, dan keputusan rancangan apa yang membuatnya unggul? (2) Bagaimana pengaruh volume wadah udara terhadap air per proses? (3) Mengapa hasil ukur berbeda dari hitungan? (4) Mengapa bagian kalor yang mengangkat air sangat kecil pada semua pompa?",
+          "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan selisih dengan kebocoran, gesekan, tekanan pembuka katup, udara di selang, atau suhu udara yang belum setimbang. Kaitkan bagian kalor yang kecil dengan tahap volume tetap dan Hukum Pertama.",
           "baris": 5,
           "indikatorVariabel": [
             "BK4"
@@ -1602,7 +1659,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V, dan usaha bersihnya sama dengan luas daerah yang dikelilingi lintasan itu. Pompa udara panas bekerja dalam siklus (dipanaskan, didinginkan, dipanaskan lagi); konsep ini dipakai lagi pada mesin kalor di KB 3.",
+          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V, dan usaha bersihnya sama dengan luas daerah yang dikelilingi lintasan itu. Setiap proses pemompaan udara panas adalah satu siklus (dipanaskan, didinginkan, dipanaskan lagi); konsep ini dipakai lagi pada mesin kalor di KB 3.",
           "subjudul": "Siklus"
         },
         {
@@ -1758,10 +1815,10 @@
           "tugas": "rancangan-2",
           "langkah": [
             {
-              "id": "r2-4",
+              "id": "r2-5",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat sketsa berlabel, diagram p-V satu siklus, perhitungan lengkap untuk pompa kelompok dan skala penuh, hasil tabel uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan ke mana kalor dari penangas pergi."
+              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, diagram p-V satu proses, perhitungan lengkap untuk pompa kelompok dan skala penuh, hasil tabel uji dan total air, letak titik data kelompokmu pada grafik data kelas, dan penjelasan ke mana kalor dari penangas pergi."
             }
           ],
           "indikatorVariabel": [
@@ -1794,12 +1851,12 @@
         "kegiatan": [
           "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan pompanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan siklus yang dialami udara.",
           "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-2-18}).",
-          "Membimbing murid meninjau dugaan awal dan menjelaskan aliran energi pada peragaan balon dengan Hukum Pertama ({refleksi-2}).",
-          "Meminta kelompok memperbaiki pompa atau penjelasannya ({r2-5}) dan murid menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
-          "Menilai setiap kelompok dengan rubrik-2: ketepatan pengukuran dan penjelasan konsep, bukan banyaknya air yang terpompa."
+          "Membimbing murid meninjau dugaan awal dan menjelaskan aliran energi pada pompanya dengan Hukum Pertama ({refleksi-2}).",
+          "Meminta kelompok memperbaiki rancangannya ({r2-6}) dan murid menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
+          "Menilai setiap kelompok dengan rubrik-2: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (total air terbanyak) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
-          "Mengapa penampung yang lebih tinggi menghasilkan air lebih sedikit, padahal kalor dari penangas sama?",
+          "Mengapa pompa yang memindahkan air paling banyak pun hanya memakai sebagian kecil kalor untuk mengangkat air?",
           "Ke mana perginya energi dalam udara saat udara didinginkan?"
         ],
         "antisipasi": [
@@ -1809,16 +1866,16 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok mempresentasikan pompa, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki pompa atau penjelasanmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok mempresentasikan pompanya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki rancanganmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
           "id": "refleksi-2",
           "tinjauUlang": "lkpd-2-2",
-          "pengantar": "Ini dugaan awalmu tentang sumber energi untuk mengembangkan balon.",
+          "pengantar": "Ini dugaan awalmu tentang sumber energi untuk mendorong dinding wadah dan mengangkat air.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari pembakar pergi pada peragaan balon. Mengapa hanya sebagian kecil yang menjadi usaha untuk mengembangkan balon?"
+            "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari penangas pergi pada pompa kelompokmu. Mengapa hanya sebagian kecil yang menjadi usaha untuk mengangkat air?"
           ],
           "indikatorVariabel": [
             "BK3"
@@ -1828,7 +1885,7 @@
           "tipe": "isian",
           "id": "lkpd-2-18",
           "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Berapa tinggi penampung dan air terpompa setiap siklus, dan seberapa dekat dengan hitungan? (2) Bandingkan dengan data kelompokmu: apakah sesuai dengan pola pada grafik data kelas? (3) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? (4) Tuliskan satu saran perbaikan.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Bagaimana cara kerja pompanya, berapa total air dan jumlah prosesnya, dan seberapa dekat dengan hitungan? (2) Keputusan rancangan apa yang membuat pompanya lebih unggul atau kalah dari pompa kelompokmu? (3) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? (4) Tuliskan satu saran perbaikan.",
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
@@ -1841,10 +1898,10 @@
           "tugas": "rancangan-2",
           "langkah": [
             {
-              "id": "r2-5",
+              "id": "r2-6",
               "tahap": "memperbaiki",
               "format": "teks-panjang",
-              "instruksi": "Perbaiki pompa atau penjelasan kelompokmu berdasarkan hasil analisis kelompok lain dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Pertama, dan data atau perhitungan pendukungnya."
+              "instruksi": "Perbaiki rancangan pompa kelompokmu berdasarkan data uji, hasil analisis kelompok lain, dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Pertama, dan data atau perhitungan pendukungnya."
             }
           ],
           "indikatorVariabel": [
