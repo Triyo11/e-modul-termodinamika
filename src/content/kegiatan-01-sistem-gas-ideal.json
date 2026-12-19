@@ -116,7 +116,7 @@
     "Revisi 7.0 (17 Des 2026, keputusan pengguna; rincian di claude/tiga-produk-mingguan-keputusan.md): masalah kaleng aerosol diganti rumah kaca melon yang terlalu panas; tugas rekayasa diganti produk fisik pembuka ventilasi otomatis mini (botol udara kering di penangas → botol air bersumbat dua lubang → gelas gantung di tuas → tali ke jendela rumah kaca mini). Botol udara dipisah dari air agar uap air tidak ikut mendorong (koreksi Claude atas rancangan satu botol). Variasi A/B/C dan pembagian penyaji/penganalisis dihapus; 6 kelompok merakit prototipe sama dengan suhu penangas 40, 45, 50, 55, 60, 65 °C (dijaga dengan pembakar spiritus di lab). Ramalan ΔV = V_b(1 − T0/T) diturunkan dari n dan p tetap (udara yang pindah kembali ke suhu kamar); rumus ini tidak bernomor dan belum ada di kajian teori Bab II. Data kelas dibandingkan sebagai ΔV/V_b terhadap 1 − T0/T (kemiringan 1). Tabel isobutana diganti tabel tekanan uap jenuh air (LibreTexts). Video ledakan kaleng dan gambar kontainer/label aerosol dilepas; gambar baru kb1-rumah-kaca.svg dan kb1-pembuka-ventilasi.svg (ilustrasi penulis). Prototipe BELUM diuji; angka contoh (500 mL, 30 → 50 °C, ≈ 31 mL) adalah ramalan. alokasiWaktu = 225 menit (5 JP × 45 menit, pola 2 + 3).",
     "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
-    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; kriteria lomba sederhana, tepat ukur, kreatif (tidak masuk nilai). Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan."
+    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan."
   ],
   "pertemuan": [
     {
@@ -159,7 +159,7 @@
           "Menegaskan bahwa cerita Bu Sari adalah skenario rekaan untuk belajar. Batas suhu telur akan dicari murid sendiri di tahap Penyelidikan. Rujukan guru: suhu optimal 37–38 °C dan 42–44 °C bersifat mematikan bagi embrio (Universitas Airlangga, t.t.); 105 °F (40,6 °C) selama 30 menit sangat merugikan embrio (University of Missouri Extension, t.t.).",
           "Membuka simulasi partikel gas bersama murid. Minta murid menjaga volume tetap lalu menaikkan suhu, kemudian menjaga tekanan tetap lalu menaikkan suhu. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}.",
           "Tidak memperagakan alat jadi apa pun. Bentuk penanda suhu sepenuhnya dirancang murid di tahap Perancangan Solusi.",
-          "Menyampaikan tantangan lomba: penanda panas berlebih berbasis udara tertutup yang tidak aktif pada 38 °C dan sudah aktif pada 41 °C, dengan tiga kriteria lomba: sederhana, tepat ukur, dan kreatif.",
+          "Menyampaikan tantangan lomba: penanda panas berlebih berbasis udara tertutup yang tidak aktif pada 38 °C dan sudah aktif pada 41 °C. Pemenang lomba ditentukan oleh ketepatan ukur. Tegaskan bahwa bentuk dan bahan penanda bebas: murid tidak perlu membeli bahan mahal, cukup bahan sederhana dari sekitar, asalkan penandanya tepat ukur.",
           "Meminta murid menulis dugaan awal di {lkpd-1-1} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
           "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel ({lkpd-1-2}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
         ],
@@ -219,7 +219,7 @@
         {
           "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu: lomba penanda panas berlebih",
-          "isi": "Kelompokmu ditantang merancang **penanda panas berlebih untuk mesin tetas** yang memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **tidak aktif pada 38 °C** dan **sudah aktif pada 41 °C**. Bentuk penandanya bebas: bunyi buzzer, nyala lampu LED, gerakan mekanik, atau gagasan lain. Rancangan antarkelompok akan dilombakan dengan tiga kriteria: **sederhana, tepat ukur, dan kreatif**."
+          "isi": "Kelompokmu ditantang merancang **penanda panas berlebih untuk mesin tetas** yang memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **tidak aktif pada 38 °C** dan **sudah aktif pada 41 °C**. Bentuk penandanya **bebas sesuai kreativitasmu**: bunyi buzzer, nyala lampu LED, gerakan mekanik, atau gagasan lain, dari bahan sederhana di sekitarmu. Kamu tidak perlu membeli bahan yang mahal. Yang dilombakan hanya satu: **penanda yang paling tepat ukur**."
         },
         {
           "tipe": "isian",
@@ -1263,8 +1263,8 @@
       "panduanGuru": {
         "kegiatan": [
           "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang penandanya sendiri; tidak ada contoh alat dari guru.",
-          "Membahas kriteria dan batasan lomba, lalu contoh soal: selisih antara 38 °C dan 41 °C hanya sekitar 1 kPa atau sekitar 5 mL untuk 500 mL udara. Tegaskan pemakaian tekanan mutlak dan suhu kelvin.",
-          "Meminta kelompok mengajukan paling sedikit tiga gagasan dan menilainya dengan matriks ({r1-2}) sebelum memilih satu dan membuat rancangan rinci ({r1-3}).",
+          "Membahas kriteria dan batasan lomba (pemenang ditentukan oleh ketepatan ukur; bentuk dan bahan bebas), lalu contoh soal: selisih antara 38 °C dan 41 °C hanya sekitar 1 kPa atau sekitar 5 mL untuk 500 mL udara. Tegaskan pemakaian tekanan mutlak dan suhu kelvin.",
+          "Meminta kelompok mengajukan paling sedikit tiga gagasan dan membandingkan perkiraan ketepatan ukurnya ({r1-2}) sebelum memilih satu dan membuat rancangan rinci ({r1-3}).",
           "Memeriksa tabel hitung ({data-1-hitung}) dan ramalan kelompok ({lkpd-1-32}) sebelum bahan dibagikan.",
           "Mengajarkan cara menguji: tahan penangas pada 38 °C selama 3 menit, lalu naikkan perlahan sekitar 1 °C per menit sambil diaduk dan catat suhu saat penanda aktif ({r1-4}, {data-1-uji}). Ulangi tiga kali setelah penanda kembali ke keadaan awal.",
           "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kriteria dapat dicapai dengan bahan yang tersedia.",
@@ -1276,7 +1276,7 @@
           "Bagian mana dari rancanganmu yang paling menentukan ketepatan suhu aktifnya?"
         ],
         "antisipasi": [
-          "Semua kelompok memilih gagasan yang sama. Minta setiap kelompok menunjukkan matriks gagasannya dan alasan memilih.",
+          "Semua kelompok memilih gagasan yang sama. Tidak masalah, asalkan setiap kelompok menunjukkan perbandingan gagasannya dan alasan memilih.",
           "Murid memakai suhu Celsius pada perhitungan. Tunjukkan bahwa hasilnya sekitar sepuluh kali terlalu besar.",
           "Penanda aktif jauh lebih lambat daripada rancangan. Periksa kebocoran, laju pemanasan, dan bagian udara yang tidak ikut terendam penangas.",
           "Penanda aktif lebih awal daripada rancangan. Periksa apakah wadah udara basah (uap air ikut menambah tekanan) atau suhu saat wadah ditutup tidak dicatat dengan benar."
@@ -1357,7 +1357,7 @@
         {
           "tipe": "teks",
           "subjudul": "Pembagian kelompok dan aturan lomba",
-          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang penandanya sendiri. Rancangan dilombakan dengan tiga kriteria: **sederhana**, **tepat ukur**, dan **kreatif** (lihat tabel). Hasil lomba tidak menentukan nilaimu. Nilaimu ditentukan oleh rubrik, yaitu ketepatan pengukuran, penjelasan konsep, dan penggunaan informasi."
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang penandanya sendiri. Bentuk tanda, mekanisme, dan bahannya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Rancangan dilombakan hanya dengan satu ukuran: **tepat ukur** (lihat tabel). Hasil lomba tidak menentukan nilaimu. Nilaimu ditentukan oleh rubrik, yaitu pengujian dan data, penjelasan konsep, dan penggunaan informasi."
         },
         {
           "tipe": "tabel",
@@ -1381,16 +1381,12 @@
               "Tanda yang muncul jelas terlihat atau terdengar, dan penanda dapat dipakai ulang setelah didinginkan"
             ],
             [
-              "Lomba: tepat ukur",
-              "Ketiga uji memenuhi kriteria wajib 1 dan 2, dan suhu aktif terukur paling dekat dengan suhu aktif rancangan kelompok"
+              "Penentu pemenang lomba: tepat ukur",
+              "Ketiga uji memenuhi kriteria wajib 1 dan 2, dan rata-rata suhu aktif terukur paling dekat dengan suhu aktif rancangan kelompok"
             ],
             [
-              "Lomba: sederhana",
-              "Jumlah bahan dan langkah pembuatan sesedikit mungkin, dan mudah dibuat ulang oleh peternak"
-            ],
-            [
-              "Lomba: kreatif",
-              "Cara mengubah perubahan udara menjadi tanda berbeda dari kelompok lain dan berguna; dipilih lewat suara kelas"
+              "Kebebasan rancangan",
+              "Bentuk tanda, mekanisme, dan bahan bebas sesuai kreativitas kelompok; tidak dinilai dan tidak dilombakan"
             ],
             [
               "Batasan 1",
@@ -1455,9 +1451,9 @@
           "tipe": "tugas-rancangan",
           "id": "rancangan-1",
           "judul": "Penanda panas berlebih untuk mesin tetas",
-          "masalah": "Rancang, buat, dan uji penanda panas berlebih untuk mesin tetas Bu Sari yang memanfaatkan udara di dalam wadah tertutup. Penanda harus tidak aktif pada 38 °C, sudah aktif pada 41 °C, dan dilombakan dengan kriteria sederhana, tepat ukur, dan kreatif.",
+          "masalah": "Rancang, buat, dan uji penanda panas berlebih untuk mesin tetas Bu Sari yang memanfaatkan udara di dalam wadah tertutup. Penanda harus tidak aktif pada 38 °C dan sudah aktif pada 41 °C. Bentuk dan bahannya bebas; yang dilombakan adalah ketepatan ukurnya.",
           "kriteria": [
-            "Paling sedikit tiga gagasan diajukan dan dinilai dengan matriks sebelum satu gagasan dipilih",
+            "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
             "Suhu aktif rancangan dan besar perubahan tekanan atau volume yang dimanfaatkan dihitung dengan suhu kelvin dan tekanan mutlak",
             "Penanda tidak aktif pada 38 °C selama 3 menit dan sudah aktif ketika penangas mencapai 41 °C, pada tiga kali uji",
             "Suhu aktif terukur dibandingkan dengan suhu aktif rancangan, dan selisihnya dijelaskan",
@@ -1498,13 +1494,13 @@
               "id": "r1-2",
               "tahap": "bertukar-pikiran",
               "format": "tabel",
-              "instruksi": "Ajukan paling sedikit tiga gagasan penanda yang berbeda. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, lalu beri skor 1–3 untuk kesederhanaan, perkiraan ketepatan ukur, dan kekreatifan. Tuliskan gagasan yang kalian pilih dan alasannya di bawah tabel.",
+              "instruksi": "Ajukan paling sedikit tiga gagasan penanda yang berbeda. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan ketepatan ukurnya (1–3) beserta alasannya. Pilih gagasan yang paling mungkin tepat ukur dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
               "kolom": [
                 "Gagasan",
                 "Cara kerja singkat",
-                "Sederhana (1–3)",
-                "Tepat ukur (1–3)",
-                "Kreatif (1–3)"
+                "Bahan yang dibutuhkan",
+                "Perkiraan tepat ukur (1–3)",
+                "Alasan"
               ],
               "jumlahBaris": 4
             },
@@ -1521,7 +1517,7 @@
               "instruksi": "Buat penanda sesuai rancangan. Catat suhu saat wadah ditutup. Tahan penangas pada 38 °C selama 3 menit, lalu naikkan perlahan sekitar 1 °C per menit sambil diaduk dan catat suhu saat penanda aktif. Ulangi tiga kali setelah penanda kembali ke keadaan awal, lalu isi Tabel uji. Apakah kriteria wajib terpenuhi? Jika tidak, tuliskan perubahan rancangan yang kalian coba."
             }
           ],
-          "produk": "Matriks gagasan, sketsa berlabel, tabel hitung, penanda yang sudah diuji, hasil uji, dan rancangan perbaikan",
+          "produk": "Perbandingan gagasan, sketsa berlabel, tabel hitung, penanda yang sudah diuji, hasil uji, dan rancangan perbaikan",
           "rubrik": "rubrik-1",
           "indikatorVariabel": [
             "BK2",
@@ -1683,7 +1679,7 @@
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Pemilihan gagasan didukung matriks dan alasan; perubahan tekanan atau volume dihitung dengan suhu kelvin dan tekanan mutlak; cara kerja penanda dan selisih suhu aktif dijelaskan dengan hukum gas dan Hukum Ke-Nol",
+                "4": "Pemilihan gagasan didukung perbandingan gagasan dan alasan; perubahan tekanan atau volume dihitung dengan suhu kelvin dan tekanan mutlak; cara kerja penanda dan selisih suhu aktif dijelaskan dengan hukum gas dan Hukum Ke-Nol",
                 "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih suhu aktif belum dijelaskan",
                 "2": "Perhitungan memakai suhu Celsius atau tekanan terukur sebagai tekanan mutlak, atau alasan pemilihan gagasan tidak jelas",
                 "1": "Konsep dan perhitungan keliru"
@@ -1766,12 +1762,6 @@
               "label": "Besaran dan bentuk tanda",
               "satuan": "",
               "tipe": "teks"
-            },
-            {
-              "kunci": "nb",
-              "label": "Jumlah jenis bahan",
-              "satuan": "",
-              "tipe": "angka"
             },
             {
               "kunci": "tr",
@@ -2138,7 +2128,7 @@
               "id": "r1-5",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat matriks gagasan dan alasan memilih, sketsa berlabel, perhitungan perubahan tekanan atau volume, hasil ketiga uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan konsep yang bekerja (hukum gas dan kesetimbangan termal)."
+              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, perhitungan perubahan tekanan atau volume, hasil ketiga uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan konsep yang bekerja (hukum gas dan kesetimbangan termal)."
             }
           ],
           "indikatorVariabel": [
@@ -2174,7 +2164,7 @@
           "Memberi umpan balik tentang pengaruh tekanan udara luar pada penanda berbasis udara tertutup ({lkpd-1-15}).",
           "Meminta kelompok memperbaiki rancangannya berdasarkan data, analisis, dan umpan balik ({r1-6}).",
           "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
-          "Menilai setiap kelompok dengan rubrik-1. Mengumumkan hasil lomba (tepat ukur dari data, sederhana dari jumlah bahan dan langkah, kreatif dari suara kelas) secara terpisah dari nilai."
+          "Menilai setiap kelompok dengan rubrik-1. Mengumumkan pemenang lomba, yaitu kelompok yang lolos ketiga uji dengan selisih suhu aktif terkecil, secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
           "Apakah penanda kelompokmu tetap aktif pada suhu yang sama jika tekanan udara luar berubah setelah wadah ditutup?"
