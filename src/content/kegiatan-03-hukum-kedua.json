@@ -1,6 +1,6 @@
 {
   "id": "kegiatan-03-hukum-kedua",
-  "versi": "7.0",
+  "versi": "8.0",
   "skema": "stem-ctl-2.0",
   "revisiTerakhir": "2026-12-19",
   "statusValidasi": "draf-sebelum-validasi-ahli",
@@ -48,7 +48,7 @@
     },
     {
       "kode": "3.5",
-      "teks": "Menyelidiki siklus mesin pengangkat beban berbasis spuit untuk menghitung usaha dan efisiensinya terhadap batas Carnot, serta menganalisis pengaruh suhu reservoir dingin yang makin tinggi akibat perubahan iklim",
+      "teks": "Merancang, membuat, dan menguji kapal otok-otok sebagai mesin kalor sederhana, lalu memperkirakan daya pemanas, energi yang terbuang, dan batas efisiensi Carnot, serta menganalisis pengaruh suhu reservoir dingin yang makin tinggi akibat perubahan iklim",
       "kajianTeori": [
         "5.a"
       ]
@@ -56,7 +56,8 @@
   ],
   "fenomena": [
     "Energi bahan bakar kendaraan bermesin bensin yang sebagian besar terbuang sebagai panas (data FuelEconomy.gov)",
-    "Animasi empat langkah mesin bensin dan mesin dua langkah"
+    "Animasi empat langkah mesin bensin dan mesin dua langkah",
+    "Kapal otok-otok, mainan tradisional bermesin uap"
   ],
   "simulasiUtama": [
     "Widget siklus Carnot (buatan sendiri)",
@@ -85,7 +86,7 @@
       },
       {
         "tp": "3.5",
-        "teks": "Mesin bensin dan mesin pengangkat beban spuit adalah mesin kalor: keduanya menyerap kalor dari sumber panas, membuang sebagian ke reservoir dingin, dan hanya sebagian kecil menjadi usaha. Itulah sebabnya hanya sekitar 12–30% energi bensin yang menggerakkan kendaraan. Pada mesin spuit, beban yang lebih berat menghasilkan usaha lebih besar dari kalor yang hampir sama, tetapi efisiensinya tetap jauh di bawah batas Carnot. Udara yang makin panas akibat perubahan iklim menurunkan efisiensi Carnot mesin yang membuang kalor ke udara."
+        "teks": "Mesin bensin dan kapal otok-otok adalah mesin kalor: keduanya menyerap kalor dari sumber panas, membuang sebagian ke reservoir dingin, dan hanya sebagian kecil menjadi usaha. Itulah sebabnya hanya sekitar 12–30% energi bensin yang menggerakkan kendaraan. Pada kapal otok-otok, uap harus mengembun di bagian yang didinginkan air agar siklus berulang; energi gerak kapal hanya bagian yang sangat kecil dari energi bahan bakarnya, jauh di bawah batas Carnot. Udara dan air yang makin panas akibat perubahan iklim menurunkan efisiensi Carnot mesin yang membuang kalor ke lingkungan."
       }
     ],
     "literasiInformasi": "Suhu udara untuk rancangan diambil dari data pengamatan BMKG yang menyebut tempat dan tanggal pengukuran. BMKG juga menegaskan bahwa Indonesia mengalami cuaca panas terik, bukan gelombang panas. Angka suhu hanya bermakna jika sumber dan keadaan pengukurannya diketahui.",
@@ -165,17 +166,22 @@
     }
   ],
   "referensi": [
+    "Adi, G. N. (2013, 4 Februari). Traditional 'pasar sekaten' toys endure. The Jakarta Post. https://www.thejakartapost.com/news/2013/02/04/traditional-pasar-sekaten-toys-endure",
     "Azizah, K. N. (2024, 4 Mei). Negara tetangga 'terpanggang' gelombang panas, Indonesia aman? Ini kata BMKG. detikHealth. https://health.detik.com/berita-detikhealth/d-7324061/negara-tetangga-terpanggang-gelombang-panas-indonesia-aman-ini-kata-bmkg",
     "Badan Meteorologi, Klimatologi, dan Geofisika. (2025, 6 Mei). BMKG: 2024 jadi tahun terpanas sepanjang sejarah, perubahan iklim kian membahayakan kesehatan publik. https://www.bmkg.go.id/siaran-pers/bmkg-2024-jadi-tahun-terpanas-sepanjang-sejarah-perubahan-iklim-kian-membahayakan-kesehatan-publik",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
+    "Hamins, A., Bundy, M., & Dillon, S. E. (2005). Characterization of candle flames. Journal of Fire Protection Engineering, 15(4), 265–285. https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=101159",
     "Kementerian Kesehatan Republik Indonesia. (2023, 25 April). Berikut tips menghadapi cuaca panas tak biasa. https://www.kemkes.go.id/id/berikut-tips-menghadapi-cuaca-panas-tak-biasa",
     "Pristiandaru, D. L. (2024, 7 Mei). BMKG ungkap penyebab cuaca panas di RI, bukan \"heatwave\". Kompas.com. https://lestari.kompas.com/read/2024/05/07/090000086/bmkg-ungkap-penyebab-cuaca-panas-di-ri-bukan-heatwave-",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
+    "Ramadhan, B. (2015, 20 Agustus). Kapal othok-othok, mainan tradisional dengan semangat maritim. Good News From Indonesia. https://ceritakawan.goodnewsfromindonesia.id/opini/kapal-othok-othok-mainan-tradisional-dengan-semangat-maritim",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
     "U.S. Department of Energy & U.S. Environmental Protection Agency. (t.t.). Where the energy goes: Gasoline vehicles. FuelEconomy.gov. https://www.fueleconomy.gov/feg/atv.shtml",
     "U.S. Department of Energy. (2012, 9 Januari). Fact #709: Engine energy use: Where does the energy go? https://www.energy.gov/eere/vehicles/fact-709-january-9-2012-engine-energy-use-where-does-energy-go",
+    "University of Maryland Physics Lecture Demonstration Facility. (t.t.). C5-20: Pop-pop boat. https://lecdem.physics.umd.edu/c/c5/c5-20.html",
+    "Wikipedia. (t.t.). Pop pop boat. https://en.wikipedia.org/wiki/Pop_pop_boat",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
@@ -188,7 +194,8 @@
     "15 Des 2026 (keputusan pengguna): Student e-Worksheet campuran BK+LI dipisah, satu keterampilan per worksheet. lkpd-3-15 (LI3) + lkpd-3-18 (BK2); lkpd-3-11 (LI3) + lkpd-3-19 (BK2); lkpd-3-9 (LI4) + lkpd-3-20 (BK4); lkpd-3-12 (LI4) + lkpd-3-21 (BK4); lkpd-3-13 (BK5) + lkpd-3-22 (LI5, wajib sumber, pembuka rangkuman). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
     "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-3-8 diganti penelusuran mandiri suhu udara maksimum di daerah murid (telusur-3-1) dan lkpd-3-23 (LI3). Tabel hitung ketiga variasi mendapat baris keempat untuk suhu itu. kuis-3-9 ditulis ulang.",
     "19 Des 2026 (keputusan pengguna), versi 7.0: konteks posyandu dan peragaan burung minum diganti kendaraan bermesin bensin (FuelEconomy.gov: 12–30% energi bahan bakar menggerakkan kendaraan; energy.gov Fact #709: kerugian termal 60–62%; data mobil) dan animasi SVG empat langkah (kb3-langkah-1..4, dengan poros nok, pegas katup, rantai) serta mesin dua langkah (kb3-2tak-1/2). Video tidak dipakai. Variasi A/B/C dan penyaji/penganalisis dihapus; keenam kelompok merakit mesin pengangkat beban spuit (botol ± 200 mL, spuit 60 mL tegak mulai skala 25 mL, penangas 65 °C, air keran) dengan beban 100–600 g. Gambar baru kb3-siklus-mesin-spuit.svg. Blok baru: rancangan-3 (r3-1..r3-5), data-3-hitung, lkpd-3-16 (ramalan, BK3), data-3-uji, data-3-kelas + grafik-3-kelas + grafik-3-efisiensi + lkpd-3-24 (BK4). lkpd-3-17 menjadi analisis presentasi kelompok lain. kuis-3-1, 3-8, 3-9 ditulis ulang. Hitungan ilustratif (V0 230 mL, A 5,7 cm², 28 → 65 °C, gesekan diabaikan): Δh 4,9 → 4,5 cm, Q ≈ 10 J untuk semua beban, efisiensi 0,48% (100 g) → 2,65% (600 g), Carnot 10,9%. Prototipe BELUM diuji.",
-    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB."
+    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
+    "19 Des 2026 (keputusan pengguna), versi 8.0: KB 3 dijadikan tugas PERANCANGAN. Mesin pengangkat beban spuit (variasi massa 100–600 g) diganti KAPAL OTOK-OTOK rancangan murid. Lomba: waktu tercepat menempuh talang air 2 m (tiga percobaan, waktu tercepat yang sah). Sumber panas bebas (keputusan pengguna); Claude menambahkan batasan keselamatan: tanpa bahan bakar mudah menguap (spiritus, bensin, alkohol, gas). Pembuka kendaraan bensin, animasi 4 tak dan 2 tak, dan cuaca panas tetap; tantangan beralih ke otok-otok; tidak ada contoh kapal jadi. l4: prinsip mesin otok-otok (tabel 4 tahap tanpa gambar), penelusuran baru telusur-3-2 (cara kerja dan kalor pembakaran), rumus P = Δm c / t, E = P t, η_C, W_maks, E_k, contoh lilin parafin 43 kJ/g (Hamins dkk., 2005), tabel kriteria/batasan/lomba, bahan, rancangan-3 r3-1..r3-4, lkpd-3-16, data-3-uji (3 percobaan), data-3-hitung (2 baris: suhu air talang dan suhu udara maksimum), rubrik-3. l5: data kelas (daya pemanas, waktu tercepat/rata-rata, kecepatan, energi, η_C, E_k), grafik waktu per kelompok dan kecepatan vs daya pemanas, r3-5 menyajikan. l6: r3-6 memperbaiki. kuis-3-1 dan kuis-3-8 ditulis ulang. Gambar kb3-siklus-mesin-spuit.svg tidak dipakai lagi. Hasil lomba tidak masuk nilai."
   ],
   "pertemuan": [
     {
@@ -232,7 +239,7 @@
           "Menayangkan keempat animasi mesin empat langkah satu per satu. Pada setiap langkah, minta murid menyebut posisi katup, arah gerak piston, dan apa yang terjadi pada gas. Tunjukkan bahwa katup dibuka oleh nok pada poros nok dan ditutup oleh pegas katup.",
           "Menayangkan kedua animasi mesin dua langkah dan meminta murid membandingkannya dengan mesin empat langkah: mesin dua langkah tidak memakai katup dan poros nok; lubang di dinding silinder dibuka-tutup oleh piston.",
           "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal ({lkpd-3-2}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan: setiap kelompok merakit mesin pengangkat beban spuit dengan massa beban berbeda. Animasi mesin bensin hanya menunjukkan bahwa mesin kalor bekerja dalam siklus dan membuang gas panas, bukan contoh produk.",
+          "Menyampaikan tantangan lomba: setiap kelompok merancang kapal otok-otok sendiri, lalu dilombakan menempuh talang air sepanjang 2 m secepat mungkin. Tidak menunjukkan kapal otok-otok jadi atau gambarnya, karena bentuk kapal dirancang murid sendiri. Animasi mesin bensin hanya menunjukkan bahwa mesin kalor bekerja dalam siklus dan membuang kalor, bukan contoh produk.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-3-3}) dan daftar informasi yang dibutuhkan ({lkpd-3-4})."
         ],
         "pertanyaanPemantik": [
@@ -335,14 +342,14 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Tantangan untuk kelompokmu",
-          "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi prinsipnya dapat diselidiki dengan mesin kalor sederhana. Setiap kelompok merakit **mesin pengangkat beban spuit**: udara dalam botol dipanaskan dan didinginkan bergantian sehingga pendorong spuit mengangkat beban dalam satu siklus. Kelompok 1 sampai 6 memakai **massa beban berbeda, 100 sampai 600 gram**, seperti kendaraan yang membawa muatan berbeda. Dari data seluruh kelas, kalian akan menemukan bagaimana massa beban memengaruhi usaha dan efisiensi mesin, lalu membandingkannya dengan batas efisiensi Carnot."
+          "subjudul": "Tantangan untuk kelompokmu: lomba kapal otok-otok",
+          "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi mesin kalor sederhana dapat kalian rancang sendiri. Salah satunya **kapal otok-otok**, mainan tradisional yang setiap tahun dijual di Pasar Sekaten (Adi, 2013) dan bergerak hanya dengan nyala api kecil yang memanaskan air di dalam ketelnya (Ramadhan, 2015). Kelompokmu ditantang **merancang dan membuat kapal otok-otok sendiri**. Bentuk kapal, bahan, dan sumber panasnya **bebas** sesuai kreativitasmu. Kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal yang **menempuh lintasan dengan waktu tercepat**."
         },
         {
           "tipe": "isian",
           "id": "lkpd-3-3",
           "format": "teks-panjang",
-          "pertanyaan": "Rumuskan satu pertanyaan masalah tentang hubungan massa beban dengan usaha atau efisiensi mesin pengangkat beban spuit.",
+          "pertanyaan": "Rumuskan satu pertanyaan masalah tentang hubungan rancangan atau sumber panas kapal otok-otok dengan kecepatannya atau dengan energi yang terbuang.",
           "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
           "indikatorVariabel": [
             "BK1"
@@ -669,7 +676,7 @@
         {
           "tipe": "teks",
           "subjudul": "Suhu udara di daerahmu",
-          "isi": "Mesin kendaraan membuang kalor ke udara, dan mesin spuit kelompokmu membuang kalor ke air keran yang suhunya mengikuti suhu udara di daerahmu. Jadi udara berperan sebagai **reservoir dingin**. Widget memakai suhu yang kamu atur sendiri, sedangkan perhitunganmu memerlukan suhu udara yang sebenarnya."
+          "isi": "Mesin kendaraan membuang kalor ke udara, dan kapal otok-otok kelompokmu membuang kalor ke air di sekitarnya yang suhunya mengikuti suhu udara di daerahmu. Jadi udara dan air di sekitar mesin berperan sebagai **reservoir dingin**. Widget memakai suhu yang kamu atur sendiri, sedangkan perhitunganmu memerlukan suhu udara yang sebenarnya."
         },
         {
           "tipe": "penelusuran",
@@ -709,7 +716,7 @@
           "tipe": "isian",
           "id": "lkpd-3-23",
           "format": "teks-panjang",
-          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. (1) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? (2) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? (3) Apa artinya bagi mesin yang membuang kalor ke udara, misalnya mesin kendaraan atau mesin spuit kelompokmu, pada siang yang terik?",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. (1) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? (2) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? (3) Apa artinya bagi mesin yang membuang kalor ke udara, misalnya mesin kendaraan atau kapal otok-otok kelompokmu, pada siang yang terik?",
           "petunjuk": "Sebutkan sumber yang kamu pakai. Suhu ini akan kamu masukkan ke baris kedua tabel hitung rancangan.",
           "baris": 6,
           "indikatorVariabel": [
@@ -738,13 +745,13 @@
       "panduanGuru": {
         "kegiatan": [
           "Menjelaskan prinsip mesin pendingin dan koefisien performansi.",
-          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan, mesin bensin, atau mesin pengangkat beban spuit ({tanya-3-1}).",
+          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan, mesin bensin, atau kapal otok-otok ({tanya-3-1}).",
           "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-3-2}).",
           "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
         ],
         "pertanyaanPemantik": [
           "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
-          "Apa yang ingin kamu ketahui lebih lanjut tentang mesin bensin atau mesin spuit?"
+          "Apa yang ingin kamu ketahui lebih lanjut tentang mesin bensin atau kapal otok-otok?"
         ],
         "antisipasi": [
           "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
@@ -805,7 +812,7 @@
           "tipe": "isian",
           "id": "tanya-3-1",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu, tentang mesin bensin, atau tentang mesin pengangkat beban spuit yang belum dapat kamu jawab.",
+          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu, tentang mesin bensin, atau tentang kapal otok-otok yang belum dapat kamu jawab.",
           "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
           "baris": 4,
           "indikatorVariabel": [
@@ -826,7 +833,7 @@
     },
     {
       "id": "l4",
-      "judul": "Merakit dan menguji mesin pengangkat beban spuit",
+      "judul": "Merancang, membuat, dan menguji kapal otok-otok",
       "tahap": "masyarakat-belajar",
       "stem": [
         "E",
@@ -840,236 +847,289 @@
           "LI4"
         ]
       },
-      "peranGuru": "Membagikan massa beban setiap kelompok, memeriksa perhitungan, dan mendampingi perakitan serta pengujian mesin.",
+      "peranGuru": "Memfasilitasi curah pendapat, memeriksa rancangan dan perhitungan, menyediakan bahan, mengawasi keselamatan, serta memimpin lomba kapal otok-otok.",
       "panduanGuru": {
         "kegiatan": [
-          "Membentuk 6 kelompok (6 murid per kelompok) dan membagikan massa beban: kelompok 1 sampai 6 berturut-turut 100, 200, 300, 400, 500, dan 600 g. Semua kelompok memakai botol kaca ± 200 mL, spuit 60 mL yang berdiri tegak, penangas 65 °C, dan baskom air keran.",
-          "Menjelaskan empat tahap siklus dengan gambar, lalu contoh soal. Tegaskan bahwa usaha yang berguna adalah usaha mengangkat beban ($mg\\Delta h$) dan bahwa suhu harus dalam kelvin.",
-          "Meminta penelusur informasi memasukkan suhu udara hasil penelusurannya ({telusur-3-1}) ke baris kedua tabel hitung.",
-          "Menyiapkan bahan sebelum pelajaran: botol kering, spuit dipasang tegak pada penyangga, sambungan dirapatkan plastisin, dan pendorong spuit diatur pada skala 25 mL saat botol di air keran tanpa beban.",
-          "Memeriksa tabel hitung ({data-3-hitung}) dan ramalan kelompok ({lkpd-3-16}) sebelum pengujian, lalu mendampingi tiga siklus pengujian ({data-3-uji}).",
-          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan botol panas, selang dijauhkan dari api, beban tidak dipasang di atas kepala, dan pembakar tidak ditinggalkan menyala."
+          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang kapalnya sendiri; tidak ada contoh kapal jadi dari guru.",
+          "Menjelaskan prinsip mesin kapal otok-otok dengan tabel satu siklus, lalu contoh soal energi lilin. Tegaskan bahwa suhu dalam kelvin dan bahwa uap harus mengembun agar siklus berulang.",
+          "Meminta penelusur informasi mencari cara kerja kapal otok-otok dan kalor pembakaran bahan bakar kelompoknya ({telusur-3-2}), serta memasukkan suhu udara hasil penelusuran sebelumnya ({telusur-3-1}) ke baris kedua tabel hitung.",
+          "Membahas kriteria, batasan, dan aturan lomba, lalu meminta kelompok membandingkan paling sedikit tiga gagasan ({r3-2}) sebelum merancang rinci ({r3-3}).",
+          "Memeriksa rancangan dan ramalan kelompok ({lkpd-3-16}) sebelum bahan dibagikan.",
+          "Memimpin lomba: talang 2 m berisi air, garis mulai dan garis akhir ditandai, setiap kelompok tiga kali percobaan ({r3-4}, {data-3-uji}). Mencatat waktu tercepat dari percobaan yang sah.",
+          "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kapal dapat dibuat dengan bahan yang tersedia.",
+          "Mengawasi keselamatan: kacamata pelindung dan sarung tangan saat memotong kaleng, api hanya dinyalakan di dekat talang berisi air, bahan bakar mudah menguap dilarang, wadah air pemadam disiapkan, dan api tidak ditinggalkan menyala."
         ],
         "pertanyaanPemantik": [
-          "Pada mesin spuit, apa reservoir panasnya, apa reservoir dinginnya, dan apa zat kerjanya?",
-          "Mengapa botol harus didinginkan lagi sebelum beban berikutnya dapat diangkat?",
-          "Mengapa efisiensi mesin spuit jauh di bawah efisiensi Carnot?"
+          "Pada kapal otok-otok, apa reservoir panasnya, apa reservoir dinginnya, dan apa zat kerjanya?",
+          "Mengapa kapal berhenti berdenyut jika uap di pipa tidak dapat mengembun?",
+          "Berapa bagian energi bahan bakar yang benar-benar menjadi energi gerak kapal?"
         ],
         "antisipasi": [
           "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot. Ingatkan bahwa suhu harus dalam kelvin.",
-          "Pendorong tidak naik atau naik tersendat. Gesekan spuit plastik menahan pendorong; ketuk pelan penyangga dan catat selisihnya sebagai sumber galat.",
-          "Pendorong turun terus walaupun suhu tetap. Ada kebocoran; rapatkan sambungan dan ulangi siklus.",
-          "Murid mengira beban yang lebih berat selalu lebih boros. Arahkan ke data kelas: kalor yang diserap hampir sama, sedangkan usahanya bertambah."
+          "Kapal tidak bergerak. Periksa kebocoran ketel, apakah pipa dan ketel sudah terisi air, dan apakah ujung pipa terendam.",
+          "Kapal hanya bergetar di tempat. Arahkan murid ke prinsip semburan keluar yang searah dan isapan dari segala arah, lalu bandingkan arah dan panjang pipanya.",
+          "Bahan bakar yang terbakar terlalu sedikit untuk terbaca timbangan. Minta murid menimbang sebelum dan sesudah seluruh pengujian, bukan per percobaan."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Pembagian kelompok",
-          "isi": "Kelas dibagi menjadi **6 kelompok**. Semua kelompok merakit mesin pengangkat beban spuit yang sama: botol kaca ± 200 mL, spuit 60 mL yang berdiri tegak, penangas **65 °C**, dan baskom **air keran** sebagai pendingin. Yang berbeda hanya **massa beban**: kelompok 1 sampai 6 berturut-turut **100, 200, 300, 400, 500, dan 600 g**. Data keenam kelompok digabung di tahap Pengolahan Data."
+          "subjudul": "Pembagian kelompok dan aturan lomba",
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang kapal otok-otoknya sendiri. Bentuk kapal, bahan, dan sumber panasnya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Semua kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal dengan **waktu tempuh tercepat**. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
         },
         {
           "tipe": "teks",
-          "subjudul": "Cara kerja mesin pengangkat beban spuit",
-          "isi": "Botol kaca kering berisi udara disambung dengan selang ke ujung spuit yang berdiri tegak. Beban diletakkan di atas pendorong spuit. Udara di botol adalah **zat kerja**, penangas adalah **reservoir panas**, dan air keran adalah **reservoir dingin**. Satu siklus terdiri atas empat tahap pada gambar dan tabel berikut. Setelah empat tahap, udara kembali ke keadaan awalnya, sedangkan beban sudah berpindah ke tempat yang lebih tinggi."
-        },
-        {
-          "tipe": "gambar",
-          "src": "/media/kb3-siklus-mesin-spuit.svg",
-          "alt": "Empat gambar siklus mesin pengangkat beban spuit: beban dipasang saat botol di air keran; botol dipindah ke penangas dan beban terangkat setinggi delta h; beban diambil dan dipindah ke rak; botol dipindah ke air keran dan pendorong kembali turun.",
-          "rasio": "920/330",
-          "caption": "Siklus empat tahap mesin pengangkat beban spuit.",
-          "sumber": "ilustrasi penulis"
+          "subjudul": "Prinsip mesin kapal otok-otok",
+          "isi": "Mesin kapal otok-otok tidak memiliki bagian yang bergerak. Di dalamnya ada **ketel** kecil berisi air yang tersambung ke **pipa** yang ujungnya terendam di air. Mesin ini bekerja dalam siklus yang berulang beberapa kali setiap detik, seperti pada tabel berikut. Air keluar dari pipa sebagai semburan yang searah, tetapi terisap kembali dari segala arah, sehingga rata-rata gayanya mendorong kapal ke depan."
         },
         {
           "tipe": "tabel",
-          "judul": "Empat tahap satu siklus mesin spuit",
+          "judul": "Satu siklus mesin kapal otok-otok",
           "mobile": "kartu",
           "kolom": [
             "Tahap",
-            "Yang terjadi pada udara"
+            "Yang terjadi",
+            "Kaitan dengan mesin kalor"
           ],
           "baris": [
             [
-              "1. Beban dipasang (di air keran)",
-              "Udara dimampatkan sedikit pada suhu tetap sampai tekanannya p₀ + mg/A."
+              "1. Dipanaskan",
+              "Api memanaskan ketel, sebagian air menguap, dan tekanan di dalam ketel naik.",
+              "Menyerap kalor Q_H dari reservoir panas"
             ],
             [
-              "2. Botol dipanaskan",
-              "Udara menyerap kalor dan memuai pada tekanan tetap; beban terangkat setinggi Δh (usaha berguna)."
+              "2. Mendorong",
+              "Uap memuai dan mendorong air keluar dari pipa.",
+              "Melakukan usaha W"
             ],
             [
-              "3. Beban diambil (di penangas)",
-              "Tekanan turun ke p₀ dan udara memuai sedikit lagi pada suhu tetap."
+              "3. Mengembun",
+              "Uap sampai di bagian pipa yang dingin karena bersentuhan dengan air di luar, lalu mengembun; tekanan turun.",
+              "Membuang kalor Q_C ke reservoir dingin"
             ],
             [
-              "4. Botol didinginkan",
-              "Udara membuang kalor ke air keran dan menyusut pada tekanan tetap kembali ke keadaan awal."
+              "4. Mengisap",
+              "Air dari luar terisap kembali ke pipa, dan siklus berulang.",
+              "Zat kerja kembali ke keadaan awal"
             ]
+          ],
+          "sumber": "disusun dari Wikipedia (t.t.) dan University of Maryland Physics Lecture Demonstration Facility (t.t.)"
+        },
+        {
+          "tipe": "penelusuran",
+          "id": "telusur-3-2",
+          "judul": "Ayo berliterasi!",
+          "pengantar": "Cari sendiri di internet cara kerja kapal otok-otok dan kalor pembakaran bahan bakar yang akan kalian pakai (misalnya lilin parafin atau minyak goreng). Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "petunjuk": "Pikirkan siapa yang paling tahu: laman fisika universitas, artikel ilmiah, atau penjual mainan? Kalor pembakaran biasanya ditulis dalam kJ/g atau MJ/kg. Catat sumbernya untuk dipakai di Tabel hitung.",
+          "contohKataKunci": "\"pop-pop boat\" heat engine",
+          "minSumber": 2,
+          "daftarPeriksa": [
+            {
+              "id": "penulis",
+              "aspek": "Penulis",
+              "pertanyaan": "Apakah nama penulis atau lembaganya jelas dan sesuai dengan topik ini?"
+            },
+            {
+              "id": "tujuan",
+              "aspek": "Tujuan",
+              "pertanyaan": "Apakah sumber ini dibuat untuk memberi informasi, bukan untuk menjual atau membujuk?"
+            },
+            {
+              "id": "bukti",
+              "aspek": "Bukti",
+              "pertanyaan": "Apakah isinya didukung data, hasil uji, atau rujukan?"
+            },
+            {
+              "id": "kebaruan",
+              "aspek": "Kebaruan",
+              "pertanyaan": "Apakah tanggalnya tertulis dan informasinya masih berlaku?"
+            }
+          ],
+          "indikatorVariabel": [
+            "LI2"
           ]
         },
         {
           "tipe": "rumus",
-          "tex": "\\begin{gathered} p = p_0 + \\frac{mg}{A}, \\qquad \\Delta V = V_1\\left(\\frac{T_H}{T_C} - 1\\right), \\qquad \\Delta h = \\frac{\\Delta V}{A} \\\\ W = mg\\,\\Delta h, \\qquad Q_H \\approx \\tfrac{7}{2}\\,p\\,\\Delta V, \\qquad e = \\frac{W}{Q_H} \\end{gathered}",
+          "tex": "\\begin{gathered} P = \\frac{\\Delta m \\, c}{t_{\\text{nyala}}}, \\qquad E = P\\,t_{\\text{tempuh}} \\\\ \\eta_C = 1 - \\frac{T_C}{T_H}, \\qquad W_{\\text{maks}} = \\eta_C\\,E, \\qquad E_k = \\tfrac{1}{2} M v^2 \\end{gathered}",
           "keterangan": [
             {
-              "simbol": "m",
-              "arti": "massa beban",
-              "satuan": "kg"
+              "simbol": "P",
+              "arti": "daya pemanas, yaitu energi bahan bakar setiap sekon",
+              "satuan": "W"
             },
             {
-              "simbol": "A",
-              "arti": "luas penampang pendorong spuit",
-              "satuan": "m²"
+              "simbol": "\\Delta m",
+              "arti": "massa bahan bakar yang terbakar",
+              "satuan": "g"
             },
             {
-              "simbol": "V_1",
-              "arti": "volume udara setelah beban dipasang, pada suhu air keran",
-              "satuan": "m³"
+              "simbol": "c",
+              "arti": "kalor pembakaran bahan bakar",
+              "satuan": "J/g"
             },
             {
-              "simbol": "T_H, T_C",
-              "arti": "suhu penangas dan suhu air keran",
-              "satuan": "K"
+              "simbol": "t_{\\text{nyala}}, t_{\\text{tempuh}}",
+              "arti": "lama api menyala dan waktu tempuh lintasan",
+              "satuan": "s"
             },
             {
-              "simbol": "\\Delta h",
-              "arti": "tinggi angkat beban",
-              "satuan": "m"
-            },
-            {
-              "simbol": "W",
-              "arti": "usaha mengangkat beban dalam satu siklus",
+              "simbol": "E",
+              "arti": "energi bahan bakar selama kapal menempuh lintasan",
               "satuan": "J"
             },
             {
-              "simbol": "Q_H",
-              "arti": "kalor yang diserap dari penangas pada tahap 2",
+              "simbol": "T_H, T_C",
+              "arti": "suhu mutlak uap di ketel (anggap 373 K) dan air di sekitar kapal",
+              "satuan": "K"
+            },
+            {
+              "simbol": "W_{\\text{maks}}",
+              "arti": "usaha paling besar yang diizinkan Hukum Kedua dari energi E",
+              "satuan": "J"
+            },
+            {
+              "simbol": "E_k",
+              "arti": "energi gerak kapal bermassa M dengan kecepatan rata-rata v",
               "satuan": "J"
             }
           ]
         },
         {
           "tipe": "contoh",
-          "judul": "Contoh soal: satu siklus mesin spuit (data ilustratif)",
-          "soal": "Udara di dalam botol, selang, dan spuit mula-mula 230 mL pada suhu air keran 28 °C dan tekanan 101 kPa. Luas penampang pendorong spuit 5,7 cm². Beban 300 g dipasang, lalu botol dipindah ke penangas 65 °C. Hitung tinggi angkat beban, usaha mengangkat beban, kalor yang diserap, efisiensi, dan efisiensi Carnot.",
+          "judul": "Contoh soal: ke mana energi lilin pergi? (data ilustratif)",
+          "soal": "Sebuah kapal otok-otok bermassa 40 g memakai lilin parafin. Selama 6 menit menyala, massa lilin berkurang 0,30 g. Kapal menempuh talang 2 m dalam 25 s, dan suhu air talang 28 °C. Kalor pembakaran parafin sekitar 43 kJ/g (Hamins dkk., 2005). Hitung daya pemanas, energi lilin selama menempuh lintasan, batas usaha menurut Carnot, dan energi gerak kapal.",
           "langkah": [
-            "Tekanan tambahan dari beban: $\\Delta p = \\dfrac{mg}{A} = \\dfrac{(0{,}3)(9{,}8)}{5{,}7 \\times 10^{-4}} \\approx 5{,}16$ kPa, jadi $p = 106{,}16$ kPa.",
-            "Saat beban dipasang (suhu tetap), volume udara menjadi $V_1 = 230 \\times \\dfrac{101}{106{,}16} \\approx 218{,}8$ mL.",
-            "Dipanaskan pada tekanan tetap: $\\Delta V = V_1\\left(\\dfrac{338}{301} - 1\\right) \\approx 26{,}9$ mL, sehingga $\\Delta h = \\dfrac{26{,}9}{5{,}7} \\approx 4{,}72$ cm.",
-            "Usaha mengangkat beban: $W = mg\\Delta h = (0{,}3)(9{,}8)(0{,}0472) \\approx 0{,}139$ J.",
-            "Kalor yang diserap saat memuai pada tekanan tetap: $Q_H \\approx \\tfrac{7}{2}p\\,\\Delta V = \\tfrac{7}{2}(106{,}16)(0{,}0269) \\approx 10{,}0$ J.",
-            "Efisiensi: $e = \\dfrac{0{,}139}{10{,}0} \\approx 1{,}4\\%$. Efisiensi Carnot: $e_C = 1 - \\dfrac{301}{338} \\approx 10{,}9\\%$."
+            "Daya pemanas: $P = \\dfrac{(0{,}30)(43\\,000)}{360} \\approx 35{,}8$ W.",
+            "Energi lilin selama 25 s: $E = (35{,}8)(25) \\approx 896$ J.",
+            "Efisiensi Carnot: $\\eta_C = 1 - \\dfrac{301}{373} \\approx 0{,}193$, jadi $W_{\\text{maks}} \\approx (0{,}193)(896) \\approx 173$ J.",
+            "Kecepatan rata-rata $v = 2/25 = 0{,}08$ m/s, sehingga $E_k = \\tfrac{1}{2}(0{,}040)(0{,}08)^2 \\approx 1{,}3 \\times 10^{-4}$ J.",
+            "Energi gerak kapal jauh lebih kecil daripada batas Carnot, apalagi daripada energi lilin. Sebagian besar energi lilin terbuang sebagai kalor ke udara dan ke air."
           ],
-          "catatan": "Kalor untuk tahap 3 (udara terus memuai setelah beban diambil) diabaikan, dan gesekan spuit tidak dihitung, jadi efisiensi nyata lebih kecil lagi. Hitung juga untuk massa bebanmu: kalor yang diserap hampir sama untuk semua beban, tetapi usahanya berbeda."
+          "catatan": "Energi gerak bukan satu-satunya usaha kapal; sebagian usaha habis melawan hambatan air. Walaupun begitu, perbandingan ini menunjukkan bahwa mesin kalor nyata bekerja jauh di bawah batas Carnot."
         },
         {
           "tipe": "tabel",
-          "judul": "Bahan dan alat setiap kelompok",
+          "judul": "Kriteria, batasan, dan aturan lomba kapal otok-otok",
           "mobile": "kartu",
           "kolom": [
-            "Bahan atau alat",
-            "Jumlah",
-            "Kegunaan"
+            "Butir",
+            "Ketentuan"
           ],
           "baris": [
             [
-              "Pembakar spiritus dan spiritus",
-              "1",
-              "memanaskan air penangas"
+              "Kriteria wajib",
+              "Kapal menempuh talang 2 m dengan mesinnya sendiri tanpa disentuh, tanpa tenggelam, dan api tetap menyala"
             ],
             [
-              "Kaki tiga dan kasa kawat",
-              "1",
-              "dudukan wadah penangas"
+              "Penentu pemenang lomba",
+              "Waktu tercepat dari tiga kali percobaan yang sah; waktu diukur sejak kapal dilepas di garis mulai sampai haluannya melewati garis akhir"
             ],
             [
-              "Gelas kimia besar atau panci bekas",
-              "1",
-              "penangas air"
+              "Batasan 1",
+              "Kapal hanya digerakkan oleh mesin kalor yang memanaskan air di dalam ketel; tidak boleh didorong, ditiup, atau memakai baterai, karet, maupun balon"
             ],
             [
-              "Baskom berisi air keran",
-              "1",
-              "reservoir dingin"
+              "Batasan 2",
+              "Sumber panas bebas, asalkan berupa nyala api kecil dari bahan bakar yang tidak mudah menguap; spiritus, bensin, alkohol, dan gas tidak boleh dipakai"
             ],
             [
-              "Termometer",
-              "2",
-              "mengukur suhu penangas dan air keran"
+              "Batasan 3",
+              "Kapal harus muat di talang yang disediakan"
             ],
             [
-              "Botol kaca kering ± 200 mL dengan sumbat atau tutup berlubang",
-              "1",
-              "wadah udara (zat kerja)"
+              "Batasan 4",
+              "Setelah api dinyalakan, kapal boleh ditahan di garis mulai sampai mesinnya mulai berdenyut"
             ],
             [
-              "Spuit plastik 60 mL dan penyangga tegak (kayu atau kardus tebal)",
-              "1",
-              "silinder dan pendorong"
-            ],
-            [
-              "Selang akuarium ± 50 cm dan plastisin",
-              "secukupnya",
-              "penghubung dan perapat sambungan"
-            ],
-            [
-              "Beban (koin, mur, atau anak timbangan) sesuai massa kelompok, wadah kecil di atas pendorong",
-              "1 set",
-              "beban yang diangkat"
-            ],
-            [
-              "Mistar",
-              "1",
-              "mengukur panjang skala spuit (untuk luas penampang) dan tinggi angkat"
-            ],
-            [
-              "Gelas ukur",
-              "1",
-              "mengukur volume botol"
-            ],
-            [
-              "Penjepit, sarung tangan, kacamata pelindung",
-              "1 set",
-              "keselamatan"
+              "Kebebasan rancangan",
+              "Bentuk kapal, bahan, ukuran ketel dan pipa, serta jenis sumber panas bebas sesuai kreativitas kelompok"
             ]
           ],
           "sumber": "rancangan penulis"
         },
         {
+          "tipe": "tabel",
+          "judul": "Bahan dan alat yang disediakan",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan atau alat",
+            "Kegunaan"
+          ],
+          "baris": [
+            [
+              "Kaleng minuman bekas, lempeng aluminium atau seng tipis",
+              "bahan ketel"
+            ],
+            [
+              "Pipa logam kecil (tembaga atau aluminium), sedotan logam",
+              "pipa"
+            ],
+            [
+              "Gabus, styrofoam, kayu tipis, botol plastik bekas",
+              "lambung kapal"
+            ],
+            [
+              "Lem epoksi, plastisin, kawat, selotip aluminium",
+              "perapat dan pengikat"
+            ],
+            [
+              "Lilin kecil, sumbu, minyak goreng, wadah kecil, korek api",
+              "sumber panas"
+            ],
+            [
+              "Gunting, tang, amplas, spuit kecil",
+              "membentuk bahan dan mengisi air ke pipa"
+            ],
+            [
+              "Talang air 2 m berisi air, penanda garis mulai dan garis akhir",
+              "lintasan lomba"
+            ],
+            [
+              "Stopwatch, termometer, timbangan digital (0,1 g atau lebih teliti)",
+              "mengukur waktu, suhu air, dan massa bahan bakar"
+            ],
+            [
+              "Sarung tangan, kacamata pelindung, wadah air pemadam",
+              "keselamatan"
+            ]
+          ],
+          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+        },
+        {
           "tipe": "tugas-rancangan",
           "id": "rancangan-3",
-          "judul": "Mesin pengangkat beban spuit",
-          "masalah": "Rakit mesin pengangkat beban spuit dengan massa beban pilihan gurumu. Jalankan tiga siklus, ukur tinggi angkat beban, lalu hitung usaha, kalor yang diserap, efisiensi, dan efisiensi Carnot. Bandingkan hasilmu dengan data kelompok lain untuk menemukan pengaruh massa beban.",
+          "judul": "Kapal otok-otok tercepat",
+          "masalah": "Rancang, buat, dan uji kapal otok-otok yang menempuh talang air sepanjang 2 m secepat mungkin. Ukur daya pemanasnya, lalu bandingkan energi bahan bakar, batas usaha menurut Carnot, dan energi gerak kapalmu.",
           "kriteria": [
-            "Tinggi angkat, usaha, kalor, efisiensi, dan efisiensi Carnot dihitung dengan suhu kelvin dan tekanan mutlak sebelum pengujian",
-            "Suhu penangas dijaga dalam rentang ± 2 °C dari 65 °C dan botol didinginkan sampai kembali ke suhu air keran",
-            "Tinggi angkat beban diukur pada setiap siklus",
-            "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C ditunjukkan pada diagram aliran energi",
-            "Selisih hasil uji dan hitungan serta selisih efisiensi dengan batas Carnot dijelaskan"
+            "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
+            "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C kapal ditunjukkan pada diagram aliran energi",
+            "Kapal menempuh talang 2 m dengan mesinnya sendiri pada tiga kali percobaan, dan waktunya dicatat",
+            "Daya pemanas, energi bahan bakar, efisiensi Carnot, dan energi gerak kapal dihitung dengan suhu kelvin",
+            "Selisih antara energi gerak kapal, batas Carnot, dan energi bahan bakar dijelaskan dengan Hukum Kedua"
           ],
           "batasan": [
-            "Udara di dalam botol berperilaku sebagai gas ideal diatomik",
-            "Tekanan udara luar 101 kPa; suhu air keran dan penangas dianggap tetap selama satu tahap",
-            "Gesekan spuit dan kalor pada tahap 3 diabaikan pada perhitungan dasar",
-            "Pendorong spuit tidak boleh melewati skala 60 mL"
+            "Kapal hanya digerakkan oleh mesin kalor yang memanaskan air di dalam ketel",
+            "Sumber panas berupa nyala api kecil dari bahan bakar yang tidak mudah menguap",
+            "Kapal muat di talang 2 m yang disediakan",
+            "Suhu uap di ketel dianggap 100 °C (373 K) pada perhitungan efisiensi Carnot"
           ],
           "peranKelompok": [
             {
-              "peran": "Penjaga suhu",
-              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca kedua termometer, dan memindahkan botol"
+              "peran": "Penjaga api dan keselamatan",
+              "tugas": "Menyalakan dan memadamkan api, menimbang bahan bakar sebelum dan sesudah pengujian, serta mencatat lama api menyala"
             },
             {
-              "peran": "Perakit",
-              "tugas": "Merakit botol, selang, dan spuit tegak dengan sambungan yang kedap, lalu memasang dan mengambil beban"
+              "peran": "Perancang dan perakit",
+              "tugas": "Menyusun sketsa berlabel, membuat ketel, pipa, dan lambung, serta memastikan sambungan kedap"
             },
             {
-              "peran": "Penghitung dan pencatat",
-              "tugas": "Mengisi tabel hitung, membaca skala spuit pada setiap tahap, dan mengisi tabel uji"
+              "peran": "Pengukur dan pencatat",
+              "tugas": "Mengukur waktu tempuh dan suhu air talang, mengisi tabel uji dan tabel hitung"
             },
             {
               "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun sketsa dan diagram aliran energi, dan menyajikan hasil kelompok"
+              "tugas": "Memilih informasi dari hasil penelusuran, menyusun diagram aliran energi dan alasan pemilihan gagasan, dan menyajikan hasil kelompok"
             }
           ],
           "langkah": [
@@ -1077,22 +1137,36 @@
               "id": "r3-1",
               "tahap": "menetapkan-masalah",
               "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah dengan kata-kata kelompokmu. Tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada mesin spuit, lalu jelaskan dengan rumusan Kelvin-Planck mengapa botol harus didinginkan sebelum beban berikutnya dapat diangkat."
+              "instruksi": "Tuliskan masalah dengan kata-kata kelompokmu. Sebutkan kriteria dan batasan lomba, lalu tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada kapal otok-otok. Jelaskan dengan rumusan Kelvin-Planck mengapa uap harus mengembun agar mesin terus berdenyut."
             },
             {
               "id": "r3-2",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel dan diagram aliran energi (Q_H, W, dan Q_C). Ukur luas penampang spuit: bagi 60 mL dengan panjang skala 0–60 mL yang kamu ukur dengan mistar. Ukur volume botol dengan gelas ukur, lalu isi Tabel hitung. Baris pertama memakai suhu air keran yang kamu ukur; baris kedua memakai suhu udara maksimum di daerahmu hasil penelusuran. Cantumkan sumbernya."
+              "tahap": "bertukar-pikiran",
+              "format": "tabel",
+              "instruksi": "Ajukan paling sedikit tiga gagasan kapal yang berbeda. Untuk setiap gagasan, tuliskan bentuk ketel, pipa, lambung, dan sumber panasnya, bahan yang dibutuhkan, dan perkiraan kecepatannya beserta alasannya. Pilih gagasan yang paling mungkin tercepat dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
+              "kolom": [
+                "Gagasan",
+                "Ketel, pipa, lambung, dan sumber panas",
+                "Bahan yang dibutuhkan",
+                "Perkiraan kecepatan (cepat/sedang/lambat)",
+                "Alasan"
+              ],
+              "jumlahBaris": 4
             },
             {
               "id": "r3-3",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa berlabel gagasan terpilih dan diagram aliran energi kapal (Q_H, W, dan Q_C). Tuliskan daftar bahan, langkah pembuatan, dan cara keselamatannya. Tuliskan informasi dari hasil penelusuranmu tentang cara kerja kapal otok-otok dan kalor pembakaran bahan bakar yang kalian pakai, beserta sumbernya."
+            },
+            {
+              "id": "r3-4",
               "tahap": "menguji-prototipe",
               "format": "teks-panjang",
-              "instruksi": "Atur pendorong pada skala 25 mL saat botol di air keran tanpa beban. Jalankan empat tahap siklus: pasang beban dan catat skala, pindahkan botol ke penangas sampai pendorong berhenti naik dan catat skala, ambil beban, lalu kembalikan botol ke air keran. Ulangi sampai tiga siklus dan isi Tabel uji. Apakah tinggi angkat sesuai hitungan? Jika berbeda, jelaskan penyebabnya."
+              "instruksi": "Buat kapal sesuai rancangan. Timbang bahan bakar sebelum api dinyalakan, ukur suhu air talang, lalu jalankan tiga percobaan di talang 2 m dan catat waktunya di Tabel uji. Catat lama api menyala selama seluruh pengujian, padamkan api, lalu timbang lagi bahan bakarnya dan isi Tabel hitung. Jika kapal tidak bergerak atau lambat, tuliskan penyebabnya menurut konsep mesin kalor dan perubahan yang kalian coba."
             }
           ],
-          "produk": "Sketsa berlabel, diagram aliran energi, tabel hitung, mesin yang sudah diuji, dan hasil uji",
+          "produk": "Perbandingan gagasan, sketsa berlabel, diagram aliran energi, kapal yang sudah diuji, tabel uji, dan tabel hitung",
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",
@@ -1100,116 +1174,11 @@
           ]
         },
         {
-          "tipe": "tabel-isian",
-          "id": "data-3-hitung",
-          "judul": "Tabel hitung",
-          "instruksi": "Isi massa beban, luas penampang spuit, volume udara mula-mula (volume botol + 25 mL di spuit + ± 5 mL di selang), serta suhu air keran dan penangas. Kolom lain dihitung otomatis (tekanan udara luar 101 kPa). Baris kedua memakai suhu udara maksimum di daerahmu sebagai suhu air keran.",
-          "kolom": [
-            {
-              "kunci": "ket",
-              "label": "Keterangan",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "m",
-              "label": "Massa beban",
-              "satuan": "g",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "A",
-              "label": "Luas penampang spuit",
-              "satuan": "cm²",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "V0",
-              "label": "Volume udara mula-mula",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tC",
-              "label": "Suhu air keran",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tH",
-              "label": "Suhu penangas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "p",
-              "label": "Tekanan udara saat beban terpasang",
-              "satuan": "kPa",
-              "tipe": "hitung",
-              "hitung": "101+0.098*m/A"
-            },
-            {
-              "kunci": "dV",
-              "label": "Pemuaian udara ΔV",
-              "satuan": "mL",
-              "tipe": "hitung",
-              "hitung": "V0*101/p*((tH+273)/(tC+273)-1)"
-            },
-            {
-              "kunci": "dh",
-              "label": "Tinggi angkat Δh",
-              "satuan": "cm",
-              "tipe": "hitung",
-              "hitung": "dV/A"
-            },
-            {
-              "kunci": "W",
-              "label": "Usaha mengangkat beban",
-              "satuan": "mJ",
-              "tipe": "hitung",
-              "hitung": "m*9.8*dh/100"
-            },
-            {
-              "kunci": "Q",
-              "label": "Kalor yang diserap",
-              "satuan": "J",
-              "tipe": "hitung",
-              "hitung": "3.5*p*dV/1000"
-            },
-            {
-              "kunci": "e",
-              "label": "Efisiensi",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "W/Q/10"
-            },
-            {
-              "kunci": "eC",
-              "label": "Efisiensi Carnot",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "(1-(tC+273)/(tH+273))*100"
-            }
-          ],
-          "jumlahBaris": 2,
-          "barisAwal": [
-            [
-              "Suhu air keran terukur"
-            ],
-            [
-              "Suhu udara maksimum di daerahmu"
-            ]
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
           "tipe": "isian",
           "id": "lkpd-3-16",
           "format": "teks-panjang",
-          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Jika beban lebih berat, apakah tinggi angkat bertambah, berkurang, atau tetap? (2) Bagaimana dengan usaha dan efisiensinya? Berikan alasan untuk setiap ramalan.",
-          "petunjuk": "Pikirkan tekanan udara saat beban terpasang dan kalor yang diserap. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Berapa detik kapalmu akan menempuh talang 2 m? (2) Bagian mana dari rancanganmu yang paling menentukan kecepatannya? (3) Menurutmu, berapa bagian energi bahan bakar yang akan menjadi energi gerak kapal: besar, sedang, atau sangat kecil? Berikan alasan untuk setiap ramalan.",
+          "petunjuk": "Pikirkan cara uap mengembun di pipa dan peran air di sekitar kapal sebagai reservoir dingin. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
           "baris": 5,
           "indikatorVariabel": [
             "BK3"
@@ -1219,51 +1188,44 @@
           "tipe": "tabel-isian",
           "id": "data-3-uji",
           "judul": "Tabel uji",
-          "instruksi": "Baca skala spuit setelah beban dipasang (tahap 1) dan setelah pendorong berhenti naik di penangas (tahap 2). Tinggi angkat dihitung dari selisih skala dibagi luas penampang. Tinggi angkat menurut hitungan diambil dari baris pertama Tabel hitung.",
+          "instruksi": "Catat hasil setiap percobaan. Percobaan sah jika kapal menempuh 2 m dengan mesinnya sendiri tanpa disentuh.",
           "kolom": [
             {
-              "kunci": "sik",
-              "label": "Siklus",
+              "kunci": "no",
+              "label": "Percobaan",
               "satuan": "",
               "tipe": "teks"
             },
             {
-              "kunci": "A",
-              "label": "Luas penampang spuit",
-              "satuan": "cm²",
+              "kunci": "tC",
+              "label": "Suhu air talang",
+              "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "s1",
-              "label": "Skala setelah beban dipasang",
-              "satuan": "mL",
+              "kunci": "t",
+              "label": "Waktu tempuh 2 m",
+              "satuan": "s",
               "tipe": "angka"
             },
             {
-              "kunci": "s2",
-              "label": "Skala setelah dipanaskan",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "dh",
-              "label": "Tinggi angkat terukur",
-              "satuan": "cm",
+              "kunci": "v",
+              "label": "Kecepatan rata-rata",
+              "satuan": "cm/s",
               "tipe": "hitung",
-              "hitung": "(s2-s1)/A"
+              "hitung": "200/t"
             },
             {
-              "kunci": "dhh",
-              "label": "Tinggi angkat menurut hitungan",
-              "satuan": "cm",
-              "tipe": "angka"
+              "kunci": "sah",
+              "label": "Sah? (ya/tidak)",
+              "satuan": "",
+              "tipe": "teks"
             },
             {
-              "kunci": "s",
-              "label": "Selisih",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "(dh-dhh)/dhh*100"
+              "kunci": "cat",
+              "label": "Catatan (misalnya mesin berhenti, api padam)",
+              "satuan": "",
+              "tipe": "teks"
             }
           ],
           "jumlahBaris": 3,
@@ -1283,10 +1245,107 @@
           ]
         },
         {
+          "tipe": "tabel-isian",
+          "id": "data-3-hitung",
+          "judul": "Tabel hitung",
+          "instruksi": "Baris pertama untuk kapal kelompokmu dengan suhu air talang yang kamu ukur. Baris kedua sama, tetapi suhu air diganti suhu udara maksimum di daerahmu hasil penelusuran. Waktu tempuh diambil dari rata-rata Tabel uji. Kalor pembakaran diambil dari hasil penelusuranmu. Kolom abu-abu dihitung otomatis; suhu uap di ketel dianggap 100 °C.",
+          "kolom": [
+            {
+              "kunci": "ket",
+              "label": "Keterangan",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "c",
+              "label": "Kalor pembakaran bahan bakar",
+              "satuan": "kJ/g",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dm",
+              "label": "Bahan bakar terbakar",
+              "satuan": "g",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tn",
+              "label": "Lama api menyala",
+              "satuan": "s",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "t",
+              "label": "Waktu tempuh rata-rata",
+              "satuan": "s",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "M",
+              "label": "Massa kapal",
+              "satuan": "g",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "tC",
+              "label": "Suhu air di sekitar kapal",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "P",
+              "label": "Daya pemanas",
+              "satuan": "W",
+              "tipe": "hitung",
+              "hitung": "dm*c*1000/tn"
+            },
+            {
+              "kunci": "E",
+              "label": "Energi bahan bakar selama menempuh 2 m",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "P*t"
+            },
+            {
+              "kunci": "eC",
+              "label": "Efisiensi Carnot",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "(1-(tC+273)/373)*100"
+            },
+            {
+              "kunci": "Wm",
+              "label": "Usaha paling besar menurut Carnot",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "eC/100*E"
+            },
+            {
+              "kunci": "Ek",
+              "label": "Energi gerak kapal",
+              "satuan": "mJ",
+              "tipe": "hitung",
+              "hitung": "0.5*M*(2/t)*(2/t)"
+            }
+          ],
+          "jumlahBaris": 2,
+          "barisAwal": [
+            [
+              "Suhu air talang terukur"
+            ],
+            [
+              "Suhu udara maksimum di daerahmu"
+            ]
+          ],
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        },
+        {
           "tipe": "rubrik",
           "jenisPenilaian": "autentik",
           "id": "rubrik-3",
-          "judul": "Rubrik pengujian dan penjelasan mesin pengangkat beban spuit",
+          "judul": "Rubrik perancangan dan pengujian kapal otok-otok",
           "untuk": "rancangan-3",
           "skala": [
             4,
@@ -1301,9 +1360,9 @@
                 "BK2"
               ],
               "deskriptor": {
-                "4": "Suhu penangas dijaga dalam ± 2 °C, tiga siklus diukur lengkap, dan data dipakai untuk membandingkan dengan hitungan",
-                "3": "Pengukuran tiga siklus benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
-                "2": "Hanya satu atau dua siklus yang diukur, atau skala dibaca sebelum pendorong berhenti",
+                "4": "Tiga percobaan, suhu air, massa bahan bakar, dan lama api menyala diukur lengkap, lalu data dipakai untuk menghitung energi dan memperbaiki rancangan",
+                "3": "Pengukuran lengkap dan benar, tetapi data belum dipakai untuk memperbaiki rancangan",
+                "2": "Hanya sebagian percobaan atau besaran yang diukur, atau bahan bakar tidak ditimbang",
                 "1": "Data tidak dicatat atau tidak dapat dipakai"
               }
             },
@@ -1313,7 +1372,7 @@
                 "BK3"
               ],
               "deskriptor": {
-                "4": "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C ditunjukkan dengan benar; Kelvin-Planck dan efisiensi Carnot dipakai dengan suhu kelvin; selisih efisiensi dengan batas Carnot dan pengaruh massa beban dijelaskan",
+                "4": "Pemilihan gagasan didukung perbandingan dan alasan; reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C ditunjukkan dengan benar; efisiensi Carnot dihitung dengan suhu kelvin; selisih energi gerak, batas Carnot, dan energi bahan bakar dijelaskan dengan Hukum Kedua",
                 "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih dengan batas Carnot belum dijelaskan",
                 "2": "Reservoir atau aliran energi keliru, atau efisiensi Carnot dihitung dengan suhu Celsius",
                 "1": "Konsep dan perhitungan keliru"
@@ -1326,7 +1385,7 @@
                 "LI4"
               ],
               "deskriptor": {
-                "4": "Memadukan hasil uji, persamaan dari buku, suhu udara hasil penelusuran, dan data energi kendaraan bensin secara tepat serta mencantumkan sumbernya lengkap",
+                "4": "Memadukan hasil uji, persamaan dari buku, kalor pembakaran dan cara kerja kapal hasil penelusuran, suhu udara, serta data energi kendaraan bensin secara tepat dan mencantumkan sumbernya lengkap",
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"
@@ -1357,15 +1416,15 @@
       "peranGuru": "Membimbing murid mengolah data kelas, menghitung batas Carnot, menemukan pola koefisien performansi, dan mengaitkan arah proses dengan entropi serta neraca energi Bumi.",
       "panduanGuru": {
         "kegiatan": [
-          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-3-kelas}), lalu membahas kedua grafik dan pola pengaruh massa beban ({lkpd-3-24}).",
+          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-3-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok tercepat, dan perbandingan energi gerak dengan batas Carnot ({lkpd-3-24}).",
           "Mengerjakan contoh mesin kalor dan contoh batas teoretis AC sebagai model.",
           "Meminta murid menghitung K_C untuk suhu luar 40 °C dan mencatat nilai K_C yang diperoleh ({lkpd-3-9}), lalu merumuskan pola umumnya ({lkpd-3-20}).",
           "Meminta murid mengamati simulasi efek rumah kaca dan menganalisis neraca energi Bumi ({lkpd-3-10}), lalu mengaitkan pemanasan global dengan kinerja mesin pendingin.",
           "Mengerjakan contoh entropi aliran kalor, lalu meminta murid mengisi tabel entropi dan mengumpulkan hasilnya ({lkpd-3-12}), lalu merumuskan pola umumnya ({lkpd-3-21}).",
-          "Meminta setiap kelompok menyajikan hasilnya ({r3-4})."
+          "Meminta setiap kelompok menyajikan hasilnya ({r3-5})."
         ],
         "pertanyaanPemantik": [
-          "Mengapa mesin spuit lebih efisien ketika bebannya lebih berat, padahal tinggi angkatnya hampir sama?",
+          "Mengapa kapal tercepat pun hanya mengubah sebagian sangat kecil energi bahan bakarnya menjadi gerak?",
           "Apa yang terjadi pada koefisien performansi ketika selisih suhu makin besar?",
           "Mengapa entropi total selalu bertambah pada aliran kalor spontan?"
         ],
@@ -1377,13 +1436,13 @@
         {
           "tipe": "teks",
           "subjudul": "Data kelas",
-          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok memakai massa beban berbeda, sehingga data kelas menunjukkan **pengaruh massa beban terhadap tinggi angkat, usaha, dan efisiensi** mesin."
+          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat kapal yang berbeda, sehingga data kelas menunjukkan **rancangan mana yang tercepat**, bagaimana **daya pemanas** memengaruhi kecepatan, dan seberapa kecil bagian energi bahan bakar yang menjadi gerak kapal."
         },
         {
           "tipe": "tabel-isian",
           "id": "data-3-kelas",
           "judul": "Tabel data kelas",
-          "instruksi": "Isi luas penampang spuit, volume udara mula-mula, suhu, dan rata-rata tinggi angkat dari tiga siklus setiap kelompok. Kolom abu-abu dihitung otomatis.",
+          "instruksi": "Isi data setiap kelompok dari tabel uji dan tabel hitungnya. Kolom abu-abu dihitung otomatis; suhu uap di ketel dianggap 100 °C.",
           "kolom": [
             {
               "kunci": "kel",
@@ -1392,102 +1451,95 @@
               "tipe": "angka"
             },
             {
-              "kunci": "m",
-              "label": "Massa beban",
+              "kunci": "ciri",
+              "label": "Ciri rancangan",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "bb",
+              "label": "Bahan bakar",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "M",
+              "label": "Massa kapal",
               "satuan": "g",
               "tipe": "angka"
             },
             {
-              "kunci": "A",
-              "label": "Luas penampang spuit",
-              "satuan": "cm²",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "V0",
-              "label": "Volume udara mula-mula",
-              "satuan": "mL",
+              "kunci": "P",
+              "label": "Daya pemanas",
+              "satuan": "W",
               "tipe": "angka"
             },
             {
               "kunci": "tC",
-              "label": "Suhu air keran",
+              "label": "Suhu air talang",
               "satuan": "°C",
               "tipe": "angka"
             },
             {
-              "kunci": "tH",
-              "label": "Suhu penangas",
-              "satuan": "°C",
+              "kunci": "tb",
+              "label": "Waktu tercepat",
+              "satuan": "s",
               "tipe": "angka"
             },
             {
-              "kunci": "dh",
-              "label": "Rata-rata tinggi angkat",
-              "satuan": "cm",
+              "kunci": "tr",
+              "label": "Waktu rata-rata",
+              "satuan": "s",
               "tipe": "angka"
             },
             {
-              "kunci": "dhh",
-              "label": "Tinggi angkat menurut hitungan",
-              "satuan": "cm",
+              "kunci": "v",
+              "label": "Kecepatan rata-rata",
+              "satuan": "cm/s",
               "tipe": "hitung",
-              "hitung": "V0*101/(101+0.098*m/A)*((tH+273)/(tC+273)-1)/A"
+              "hitung": "200/tr"
             },
             {
-              "kunci": "W",
-              "label": "Usaha mengangkat beban",
-              "satuan": "mJ",
-              "tipe": "hitung",
-              "hitung": "m*9.8*dh/100"
-            },
-            {
-              "kunci": "Q",
-              "label": "Kalor yang diserap (hitungan)",
+              "kunci": "E",
+              "label": "Energi bahan bakar selama menempuh 2 m",
               "satuan": "J",
               "tipe": "hitung",
-              "hitung": "3.5*(101+0.098*m/A)*dhh*A/1000"
-            },
-            {
-              "kunci": "e",
-              "label": "Efisiensi",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "W/Q/10"
+              "hitung": "P*tr"
             },
             {
               "kunci": "eC",
               "label": "Efisiensi Carnot",
               "satuan": "%",
               "tipe": "hitung",
-              "hitung": "(1-(tC+273)/(tH+273))*100"
+              "hitung": "(1-(tC+273)/373)*100"
+            },
+            {
+              "kunci": "Ek",
+              "label": "Energi gerak kapal",
+              "satuan": "mJ",
+              "tipe": "hitung",
+              "hitung": "0.5*M*(2/tr)*(2/tr)"
             }
           ],
           "jumlahBaris": 6,
           "barisAwal": [
             [
-              "1",
-              "100"
+              "1"
             ],
             [
-              "2",
-              "200"
+              "2"
             ],
             [
-              "3",
-              "300"
+              "3"
             ],
             [
-              "4",
-              "400"
+              "4"
             ],
             [
-              "5",
-              "500"
+              "5"
             ],
             [
-              "6",
-              "600"
+              "6"
             ]
           ]
         },
@@ -1495,43 +1547,42 @@
           "tipe": "grafik-data",
           "id": "grafik-3-kelas",
           "sumberData": "data-3-kelas",
-          "sumbuX": "m",
-          "sumbuY": "dh",
+          "sumbuX": "kel",
+          "sumbuY": "tb",
           "seri": [
             {
-              "kunci": "dh",
-              "label": "hasil ukur"
+              "kunci": "tb",
+              "label": "waktu tercepat"
             },
             {
-              "kunci": "dhh",
-              "label": "hitungan"
+              "kunci": "tr",
+              "label": "waktu rata-rata"
             }
           ],
-          "labelX": "massa beban (g)",
-          "labelY": "tinggi angkat (cm)",
-          "instruksi": "Bagaimana tinggi angkat berubah ketika beban makin berat? Apakah titik hasil ukur berada di bawah titik hitungan?",
+          "labelX": "kelompok",
+          "labelY": "waktu tempuh 2 m (s)",
+          "instruksi": "Kelompok mana yang tercepat? Apakah kapal yang tercepat juga paling konsisten (waktu tercepat dekat dengan rata-ratanya)?",
           "indikatorVariabel": [
             "BK4"
-          ],
-          "yMulaiNol": true
+          ]
         },
         {
           "tipe": "grafik-data",
           "id": "grafik-3-efisiensi",
           "sumberData": "data-3-kelas",
-          "sumbuX": "m",
-          "sumbuY": "e",
-          "labelX": "massa beban (g)",
-          "labelY": "efisiensi (%)",
-          "garisTren": "linear-melalui-nol",
-          "instruksi": "Tinggi angkat hampir tidak berubah, tetapi bagaimana dengan efisiensinya? Bandingkan juga dengan kolom efisiensi Carnot."
+          "sumbuX": "P",
+          "sumbuY": "v",
+          "labelX": "daya pemanas (W)",
+          "labelY": "kecepatan rata-rata (cm/s)",
+          "instruksi": "Apakah kapal dengan pemanas yang lebih besar selalu lebih cepat? Rancangan apa yang membuat kapal tetap cepat dengan pemanas kecil?",
+          "yMulaiNol": true
         },
         {
           "tipe": "isian",
           "id": "lkpd-3-24",
           "format": "teks-panjang",
-          "pertanyaan": "Dari data kelas, tuliskan pola pengaruh massa beban terhadap tinggi angkat, usaha, dan efisiensi mesin spuit. Mengapa efisiensinya naik walaupun kalor yang diserap hampir sama? Mengapa semua efisiensi jauh di bawah efisiensi Carnot?",
-          "petunjuk": "Gunakan kalimat seperti \"makin berat beban, ... karena ...\". Kaitkan selisih dengan gesekan spuit, kebocoran, kalor yang terbuang ke dinding botol, dan proses yang tidak reversibel.",
+          "pertanyaan": "Dari data kelas: (1) Rancangan kelompok mana yang tercepat, dan keputusan rancangan apa yang membuatnya unggul? (2) Apakah daya pemanas yang lebih besar selalu membuat kapal lebih cepat? (3) Bandingkan energi gerak kapal dengan energi bahan bakar dan batas Carnot. Mengapa semua kapal bekerja jauh di bawah batas Carnot?",
+          "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan dengan kalor yang terbuang dari api ke udara, kalor yang terbuang dari pipa ke air, hambatan air, dan proses yang tidak reversibel.",
           "baris": 6,
           "indikatorVariabel": [
             "BK4"
@@ -1742,10 +1793,10 @@
           "tugas": "rancangan-3",
           "langkah": [
             {
-              "id": "r3-4",
+              "id": "r3-5",
               "tahap": "menyajikan",
               "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat sketsa, diagram aliran energi, perhitungan tinggi angkat, usaha, kalor, efisiensi, dan efisiensi Carnot, hasil tabel uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan mengapa mesinmu memerlukan reservoir dingin."
+              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, diagram aliran energi, hasil tiga percobaan, perhitungan daya pemanas, energi bahan bakar, efisiensi Carnot, dan energi gerak kapal, letak titik data kelompokmu pada grafik data kelas, dan penjelasan mengapa kapalmu memerlukan reservoir dingin."
             }
           ],
           "indikatorVariabel": [
@@ -1776,11 +1827,11 @@
       "peranGuru": "Memfasilitasi presentasi dan memberi umpan balik.",
       "panduanGuru": {
         "kegiatan": [
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan mesinnya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok menunjukkan kapalnya, letak titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
           "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-3-17}).",
           "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
-          "Meminta kelompok memperbaiki mesin atau penjelasannya ({r3-5}) dan murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
-          "Menilai setiap kelompok dengan rubrik-3: ketepatan pengukuran dan penjelasan konsep, bukan tinggi beban yang terangkat."
+          "Meminta kelompok memperbaiki rancangannya ({r3-6}) dan murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
+          "Menilai setiap kelompok dengan rubrik-3: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (waktu tercepat) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
           "Mengapa mesin nyata tidak mencapai batas Carnot?",
@@ -1793,7 +1844,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok mempresentasikan mesin, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki mesin atau penjelasanmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok mempresentasikan kapalnya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki rancanganmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -1802,7 +1853,7 @@
           "pengantar": "Ini dugaan awalmu tentang energi bensin yang terbuang sebagai panas.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan mesin spuit kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
+            "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan kapal otok-otok kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
             "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot mesin yang membuang kalor ke udara?"
           ],
           "indikatorVariabel": [
@@ -1813,7 +1864,7 @@
           "tipe": "isian",
           "id": "lkpd-3-17",
           "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Berapa massa beban, tinggi angkat, dan efisiensinya, dan seberapa dekat dengan hitungan? (2) Bandingkan dengan data kelompokmu: apakah sesuai dengan pola pada grafik data kelas? (3) Apakah penjelasan konsepnya tepat: reservoir panas, reservoir dingin, zat kerja, dan alasan efisiensinya jauh di bawah Carnot? (4) Tuliskan satu saran perbaikan.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Bagaimana rancangan kapalnya, berapa waktu tercepat dan rata-ratanya, dan berapa daya pemanasnya? (2) Keputusan rancangan apa yang membuat kapalnya lebih unggul atau kalah dari kapal kelompokmu? (3) Apakah penjelasan konsepnya tepat: reservoir panas, reservoir dingin, zat kerja, dan alasan energi gerak kapal jauh di bawah batas Carnot? (4) Tuliskan satu saran perbaikan.",
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
@@ -1826,10 +1877,10 @@
           "tugas": "rancangan-3",
           "langkah": [
             {
-              "id": "r3-5",
+              "id": "r3-6",
               "tahap": "memperbaiki",
               "format": "teks-panjang",
-              "instruksi": "Perbaiki mesin atau penjelasan kelompokmu berdasarkan hasil analisis kelompok lain dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan data atau perhitungan pendukungnya. Jelaskan juga mengapa efisiensi mesin nyata jauh di bawah batas Carnot."
+              "instruksi": "Perbaiki rancangan kapal kelompokmu berdasarkan data uji, hasil analisis kelompok lain, dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan data atau perhitungan pendukungnya. Jelaskan juga mengapa mesin kalor nyata bekerja jauh di bawah batas Carnot."
             }
           ],
           "indikatorVariabel": [
@@ -1851,7 +1902,7 @@
           "tipe": "isian",
           "id": "lkpd-3-22",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan mengapa sebagian besar energi bensin terbuang sebagai panas, kaitkan dengan hasil mesin spuit kelompokmu, dan jelaskan pengaruh suhu udara yang makin panas terhadap mesin kalor dan AC. Cantumkan sumber yang kamu pakai.",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan mengapa sebagian besar energi bensin terbuang sebagai panas, kaitkan dengan hasil kapal otok-otok kelompokmu, dan jelaskan pengaruh suhu udara yang makin panas terhadap mesin kalor dan AC. Cantumkan sumber yang kamu pakai.",
           "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
@@ -1880,11 +1931,11 @@
           "LI4"
         ]
       },
-      "peranGuru": "Menilai student e-worksheet serta pengujian dan penjelasan mesin spuit dengan rubrik.",
+      "peranGuru": "Menilai student e-worksheet serta perancangan dan pengujian kapal otok-otok dengan rubrik.",
       "panduanGuru": {
         "kegiatan": [
           "Meminta murid mengerjakan kuis formatif dan membaca pembahasannya.",
-          "Menilai student e-worksheet serta pengujian dan penjelasan mesin spuit setiap kelompok dengan rubrik.",
+          "Menilai student e-worksheet serta perancangan dan pengujian kapal otok-otok setiap kelompok dengan rubrik.",
           "Memberi umpan balik tertulis singkat pada setiap aspek rubrik."
         ],
         "pertanyaanPemantik": [],
@@ -1895,17 +1946,17 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta pengujian dan penjelasan mesin spuit kelompokmu dengan rubrik dari tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta perancangan dan pengujian kapal otok-otok kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-1",
-          "pertanyaan": "Dalam penyelidikan mesin pengangkat beban spuit, rumusan masalah yang paling dapat diselidiki adalah ...",
+          "pertanyaan": "Dalam penyelidikan kapal otok-otok, rumusan masalah yang paling dapat diselidiki adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Apakah mesin spuit lebih bagus daripada mesin bensin?"
+              "teks": "Apakah kapal otok-otok lebih bagus daripada kapal bermesin bensin?"
             },
             {
               "id": "b",
@@ -1917,11 +1968,11 @@
             },
             {
               "id": "d",
-              "teks": "Bagaimana pengaruh massa beban terhadap efisiensi mesin spuit jika suhu penangas dan suhu air keran dijaga tetap?"
+              "teks": "Bagaimana pengaruh panjang pipa terhadap waktu tempuh kapal otok-otok jika ketel, sumber panas, dan lintasan dijaga tetap?"
             }
           ],
           "kunci": "d",
-          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (massa beban), variabel yang diamati (efisiensi), dan variabel yang dijaga tetap (suhu penangas dan air keran). Pilihan lain tidak dapat dijawab dengan pengukuran atau perhitungan fisika.",
+          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (panjang pipa), variabel yang diamati (waktu tempuh), dan variabel yang dijaga tetap (ketel, sumber panas, dan lintasan). Pilihan lain tidak dapat dijawab dengan pengukuran atau perhitungan fisika.",
           "indikatorVariabel": [
             "BK1"
           ]
@@ -2104,27 +2155,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-8",
-          "pertanyaan": "Sebuah kelompok membiarkan botol mesin spuit tetap di penangas setelah beban diambil, lalu memasang beban baru. Pendorong tidak naik lagi selama botol tetap di penangas. Kesimpulan yang tepat adalah ...",
+          "pertanyaan": "Sebuah kelompok menguji kapal otok-otoknya di talang berisi air yang hampir mendidih. Api tetap menyala, tetapi kapal berdenyut makin lemah lalu berhenti. Kesimpulan yang tepat adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Udara sudah kehabisan energi dalam sehingga tidak dapat memuai"
+              "teks": "Air di dalam ketel sudah kehabisan energi dalam sehingga tidak dapat menguap"
             },
             {
               "id": "b",
-              "teks": "Mesin harus membuang kalor ke reservoir dingin agar udara kembali ke keadaan awal dan siklus dapat berulang"
+              "teks": "Uap tidak dapat membuang kalor dan mengembun karena reservoir dinginnya terlalu panas, sehingga siklus tidak dapat berulang"
             },
             {
               "id": "c",
-              "teks": "Beban baru terlalu ringan untuk diangkat"
+              "teks": "Kapal terlalu ringan untuk didorong uap"
             },
             {
               "id": "d",
-              "teks": "Penangas berhenti memberikan kalor karena suhunya tetap"
+              "teks": "Api berhenti memberikan kalor karena suhunya tetap"
             }
           ],
           "kunci": "b",
-          "pembahasan": "Menurut rumusan Kelvin-Planck, mesin siklus tidak dapat mengubah seluruh kalor dari satu reservoir menjadi usaha. Udara baru dapat mengangkat beban lagi setelah membuang kalor ke air keran dan menyusut ke keadaan awalnya. Mesin bensin membuang kalor lewat gas buang dan radiator karena alasan yang sama.",
+          "pembahasan": "Menurut rumusan Kelvin-Planck, mesin siklus tidak dapat mengubah seluruh kalor dari satu reservoir menjadi usaha. Uap harus membuang kalor ke air yang lebih dingin agar mengembun dan tekanannya turun. Jika air di sekitarnya hampir sama panasnya, siklus berhenti. Mesin bensin membuang kalor lewat gas buang dan radiator karena alasan yang sama.",
           "indikatorVariabel": [
             "BK3"
           ]
