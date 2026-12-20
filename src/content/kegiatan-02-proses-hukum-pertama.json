@@ -178,7 +178,8 @@
     "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. lkpd-2-9 diganti penelusuran mandiri cara kerja mesin udara panas (telusur-2-1) dan lkpd-2-23 (LI3). kuis-2-9 ditulis ulang.",
     "18 Des 2026 (keputusan pengguna), versi 7.0: tiga variasi (A, B, C) dan peran penyaji/penganalisis dihapus. Keenam kelompok merakit pompa air dua spuit yang sama (botol kaca ± 500 mL, spuit 60 mL, penangas 65 °C, pendingin air keran) dengan tinggi penampung 10, 20, 30, 40, 50, 60 cm. Konteks kebun + tungku tetap. Peragaan balon kini di mulut botol kaca (labu tidak diambil dari lab); gambar kb2-peragaan-balon.svg disesuaikan, gambar baru kb2-pompa-dua-spuit.svg. Blok baru: rancangan-2 (r2-1..r2-5), data-2-hitung (rumus variasi C lama), lkpd-2-24 (ramalan, BK3), data-2-uji, data-2-kelas + grafik-2-kelas (air terpompa ukur vs hitung terhadap h) + grafik-2-usaha + lkpd-2-25 (BK4). lkpd-2-17 dihapus; lkpd-2-18 menjadi analisis presentasi kelompok lain. Hitungan ilustratif (500 mL, 30 → 65 °C, gesekan diabaikan): h 10 cm → 52 mL; 30 cm → 42 mL; 60 cm → 27 mL. Prototipe BELUM diuji: gesekan spuit, tekanan pembuka katup akuarium untuk air, dan waktu pemanasan/pendinginan belum diketahui.",
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
-    "19 Des 2026 (keputusan pengguna), versi 8.0: KB 2 dijadikan tugas PERANCANGAN. Konteks kebun kelompok tani tetap. Lomba: total air terbanyak ke tandon atas 30 cm dari paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan guru (angka waktu dihitung pengguna dari waktu penangas mencapai 65 °C; belum ditulis di e-modul). Kriteria wajib: ≥ 20 mL per proses. Batasan: tinggi 30 cm sama, penangas ≤ 65 °C dan pendingin air keran, wadah udara muat di penangas yang disediakan, ≤ 5 proses dalam batas waktu, hanya air yang sampai di tandon dihitung. Mekanisme dan bahan bebas (spuit tidak wajib). Peragaan balon dan gambar/penjelasan pompa dua spuit dilepas (tidak memberi petunjuk desain); fenomena pembuka = simulasi partikel-gas tekanan tetap. Variasi tinggi penampung 10–60 cm dihapus. Langkah: r2-1 masalah, r2-2 bertukar pikiran, r2-3 merancang, r2-4 membuat & menguji, r2-5 menyajikan (l5), r2-6 memperbaiki (l6). Data kelas: volume wadah, jumlah proses, total air, rata-rata vs hitungan, bagian kalor; grafik air per proses vs volume wadah dan total air per kelompok. Hasil lomba tidak masuk nilai."
+    "19 Des 2026 (keputusan pengguna), versi 8.0: KB 2 dijadikan tugas PERANCANGAN. Konteks kebun kelompok tani tetap. Lomba: total air terbanyak ke tandon atas 30 cm dari paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan guru (angka waktu dihitung pengguna dari waktu penangas mencapai 65 °C; belum ditulis di e-modul). Kriteria wajib: ≥ 20 mL per proses. Batasan: tinggi 30 cm sama, penangas ≤ 65 °C dan pendingin air keran, wadah udara muat di penangas yang disediakan, ≤ 5 proses dalam batas waktu, hanya air yang sampai di tandon dihitung. Mekanisme dan bahan bebas (spuit tidak wajib). Peragaan balon dan gambar/penjelasan pompa dua spuit dilepas (tidak memberi petunjuk desain); fenomena pembuka = simulasi partikel-gas tekanan tetap. Variasi tinggi penampung 10–60 cm dihapus. Langkah: r2-1 masalah, r2-2 bertukar pikiran, r2-3 merancang, r2-4 membuat & menguji, r2-5 menyajikan (l5), r2-6 memperbaiki (l6). Data kelas: volume wadah, jumlah proses, total air, rata-rata vs hitungan, bagian kalor; grafik air per proses vs volume wadah dan total air per kelompok. Hasil lomba tidak masuk nilai.",
+    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c)."
   ],
   "pertemuan": [
     {
@@ -477,7 +478,7 @@
           "tipe": "isian",
           "id": "lkpd-2-23",
           "format": "teks-panjang",
-          "pertanyaan": "Padukan sumber yang kamu temukan dengan hasil penyelidikanmu. (1) Bagian mana dari mesin itu yang dipanaskan dan bagian mana yang didinginkan? Tuliskan suhunya jika ada. (2) Kapan udara di dalamnya memuai dan kapan menyusut? (3) Lintasan mana pada diagram p-V yang mirip dengan proses itu?",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan hasil penyelidikanmu. a) Bagian mana dari mesin itu yang dipanaskan dan bagian mana yang didinginkan? Tuliskan suhunya jika ada. b) Kapan udara di dalamnya memuai dan kapan menyusut? c) Lintasan mana pada diagram p-V yang mirip dengan proses itu?",
           "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
           "baris": 6,
           "indikatorVariabel": [
@@ -1168,7 +1169,7 @@
           "tipe": "isian",
           "id": "lkpd-2-24",
           "format": "teks-panjang",
-          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Berapa total air yang akan sampai di tandon atas dalam 5 proses? (2) Apakah hasilnya akan sama dengan hitungan, lebih sedikit, atau lebih banyak? Bagian mana dari rancanganmu yang paling memengaruhinya? Berikan alasan untuk setiap ramalan.",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. a) Berapa total air yang akan sampai di tandon atas dalam 5 proses? b) Apakah hasilnya akan sama dengan hitungan, lebih sedikit, atau lebih banyak? Bagian mana dari rancanganmu yang paling memengaruhinya? Berikan alasan untuk setiap ramalan.",
           "petunjuk": "Pikirkan tekanan yang dibutuhkan untuk mendorong air dan kapan udara mulai memuai. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
           "baris": 5,
           "indikatorVariabel": [
@@ -1486,7 +1487,7 @@
           "tipe": "isian",
           "id": "lkpd-2-25",
           "format": "teks-panjang",
-          "pertanyaan": "Dari data kelas: (1) Rancangan kelompok mana yang memindahkan air paling banyak, dan keputusan rancangan apa yang membuatnya unggul? (2) Bagaimana pengaruh volume wadah udara terhadap air per proses? (3) Mengapa hasil ukur berbeda dari hitungan? (4) Mengapa bagian kalor yang mengangkat air sangat kecil pada semua pompa?",
+          "pertanyaan": "Dari data kelas: a) Rancangan kelompok mana yang memindahkan air paling banyak, dan keputusan rancangan apa yang membuatnya unggul? b) Bagaimana pengaruh volume wadah udara terhadap air per proses? c) Mengapa hasil ukur berbeda dari hitungan? d) Mengapa bagian kalor yang mengangkat air sangat kecil pada semua pompa?",
           "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan selisih dengan kebocoran, gesekan, tekanan pembuka katup, udara di selang, atau suhu udara yang belum setimbang. Kaitkan bagian kalor yang kecil dengan tahap volume tetap dan Hukum Pertama.",
           "baris": 5,
           "indikatorVariabel": [
@@ -1886,7 +1887,7 @@
           "tipe": "isian",
           "id": "lkpd-2-18",
           "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Bagaimana cara kerja pompanya, berapa total air dan jumlah prosesnya, dan seberapa dekat dengan hitungan? (2) Keputusan rancangan apa yang membuat pompanya lebih unggul atau kalah dari pompa kelompokmu? (3) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? (4) Tuliskan satu saran perbaikan.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Bagaimana cara kerja pompanya, berapa total air dan jumlah prosesnya, dan seberapa dekat dengan hitungan? b) Keputusan rancangan apa yang membuat pompanya lebih unggul atau kalah dari pompa kelompokmu? c) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? d) Tuliskan satu saran perbaikan.",
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [

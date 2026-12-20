@@ -51,7 +51,7 @@ function periksa() {
 <template>
   <div class="rounded-xl border border-ink-200 p-4">
     <p class="font-medium text-ink-800">
-      <span v-if="blok.soalLanjutan?.length" class="mr-1">a.</span><span v-html="pertanyaanHtml"></span>
+      <span v-if="blok.soalLanjutan?.length" class="mr-1">(1)</span><span v-html="pertanyaanHtml"></span>
     </p>
 
     <div v-if="blok.format === 'pilih-kelompok'" class="mt-3 flex flex-col gap-2">
@@ -131,7 +131,7 @@ function periksa() {
       v-for="(soal, i) in blok.soalLanjutan ?? []"
       :key="soal.id"
       :soal="soal"
-      :huruf="String.fromCharCode(98 + i)"
+      :nomor="i + 2"
       :kegiatan-id="kegiatanId"
     />
   </div>

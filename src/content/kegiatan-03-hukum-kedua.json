@@ -197,7 +197,8 @@
     "19 Des 2026 (keputusan pengguna), versi 7.0: konteks posyandu dan peragaan burung minum diganti kendaraan bermesin bensin (FuelEconomy.gov: 12–30% energi bahan bakar menggerakkan kendaraan; energy.gov Fact #709: kerugian termal 60–62%; data mobil) dan animasi SVG empat langkah (kb3-langkah-1..4, dengan poros nok, pegas katup, rantai) serta mesin dua langkah (kb3-2tak-1/2). Video tidak dipakai. Variasi A/B/C dan penyaji/penganalisis dihapus; keenam kelompok merakit mesin pengangkat beban spuit (botol ± 200 mL, spuit 60 mL tegak mulai skala 25 mL, penangas 65 °C, air keran) dengan beban 100–600 g. Gambar baru kb3-siklus-mesin-spuit.svg. Blok baru: rancangan-3 (r3-1..r3-5), data-3-hitung, lkpd-3-16 (ramalan, BK3), data-3-uji, data-3-kelas + grafik-3-kelas + grafik-3-efisiensi + lkpd-3-24 (BK4). lkpd-3-17 menjadi analisis presentasi kelompok lain. kuis-3-1, 3-8, 3-9 ditulis ulang. Hitungan ilustratif (V0 230 mL, A 5,7 cm², 28 → 65 °C, gesekan diabaikan): Δh 4,9 → 4,5 cm, Q ≈ 10 J untuk semua beban, efisiensi 0,48% (100 g) → 2,65% (600 g), Carnot 10,9%. Prototipe BELUM diuji.",
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
     "19 Des 2026 (keputusan pengguna), versi 8.0: KB 3 dijadikan tugas PERANCANGAN. Mesin pengangkat beban spuit (variasi massa 100–600 g) diganti KAPAL OTOK-OTOK rancangan murid. Lomba: waktu tercepat menempuh talang air 2 m (tiga percobaan, waktu tercepat yang sah). Sumber panas bebas (keputusan pengguna); Claude menambahkan batasan keselamatan: tanpa bahan bakar mudah menguap (spiritus, bensin, alkohol, gas). Pembuka kendaraan bensin, animasi 4 tak dan 2 tak, dan cuaca panas tetap; tantangan beralih ke otok-otok; tidak ada contoh kapal jadi. l4: prinsip mesin otok-otok (tabel 4 tahap tanpa gambar), penelusuran baru telusur-3-2 (cara kerja dan kalor pembakaran), rumus P = Δm c / t, E = P t, η_C, W_maks, E_k, contoh lilin parafin 43 kJ/g (Hamins dkk., 2005), tabel kriteria/batasan/lomba, bahan, rancangan-3 r3-1..r3-4, lkpd-3-16, data-3-uji (3 percobaan), data-3-hitung (2 baris: suhu air talang dan suhu udara maksimum), rubrik-3. l5: data kelas (daya pemanas, waktu tercepat/rata-rata, kecepatan, energi, η_C, E_k), grafik waktu per kelompok dan kecepatan vs daya pemanas, r3-5 menyajikan. l6: r3-6 memperbaiki. kuis-3-1 dan kuis-3-8 ditulis ulang. Gambar kb3-siklus-mesin-spuit.svg tidak dipakai lagi. Hasil lomba tidak masuk nilai.",
-    "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-3-1 + lkpd-3-2. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung."
+    "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-3-1 + lkpd-3-2. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
+    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c)."
   ],
   "pertemuan": [
     {
@@ -240,7 +241,7 @@
           "Menegaskan bahwa data energi kendaraan berasal dari situs resmi Departemen Energi AS (FuelEconomy.gov) dan diukur pada mobil bensin; prinsip mesinnya sama dengan mesin bensin sepeda motor.",
           "Menayangkan keempat animasi mesin empat langkah satu per satu. Pada setiap langkah, minta murid menyebut posisi katup, arah gerak piston, dan apa yang terjadi pada gas. Tunjukkan bahwa katup dibuka oleh nok pada poros nok dan ditutup oleh pegas katup.",
           "Menayangkan kedua animasi mesin dua langkah dan meminta murid membandingkannya dengan mesin empat langkah: mesin dua langkah tidak memakai katup dan poros nok; lubang di dinding silinder dibuka-tutup oleh piston.",
-          "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal (soal b di {lkpd-3-1}) tanpa langsung dikoreksi.",
+          "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal (soal (2) di {lkpd-3-1}) tanpa langsung dikoreksi.",
           "Menyampaikan tantangan lomba: setiap kelompok merancang kapal otok-otok sendiri, lalu dilombakan menempuh talang air sepanjang 2 m secepat mungkin. Tidak menunjukkan kapal otok-otok jadi atau gambarnya, karena bentuk kapal dirancang murid sendiri. Animasi mesin bensin hanya menunjukkan bahwa mesin kalor bekerja dalam siklus dan membuang kalor, bukan contoh produk.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-3-3}) dan daftar informasi yang dibutuhkan ({lkpd-3-4})."
         ],
@@ -321,7 +322,7 @@
           "tipe": "isian",
           "id": "lkpd-3-1",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu dari animasi. (1) Pada langkah mana gas mendorong piston? (2) Apa yang terjadi pada gas yang masih panas setelah langkah usaha? (3) Apa perbedaan cara mesin dua langkah memasukkan dan membuang gas?",
+          "pertanyaan": "Catat pengamatanmu dari animasi. a) Pada langkah mana gas mendorong piston? b) Apa yang terjadi pada gas yang masih panas setelah langkah usaha? c) Apa perbedaan cara mesin dua langkah memasukkan dan membuang gas?",
           "petunjuk": "Tuliskan yang kamu lihat dulu, belum penjelasannya.",
           "indikatorVariabel": [
             "BK1"
@@ -718,7 +719,7 @@
           "tipe": "isian",
           "id": "lkpd-3-23",
           "format": "teks-panjang",
-          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. (1) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? (2) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? (3) Apa artinya bagi mesin yang membuang kalor ke udara, misalnya mesin kendaraan atau kapal otok-otok kelompokmu, pada siang yang terik?",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan data dari widget siklus Carnot. a) Berapa suhu udara maksimum di daerahmu, di mana dan kapan diukur? b) Menurut data widgetmu, apa yang terjadi pada efisiensi Carnot ketika suhu reservoir dingin naik? c) Apa artinya bagi mesin yang membuang kalor ke udara, misalnya mesin kendaraan atau kapal otok-otok kelompokmu, pada siang yang terik?",
           "petunjuk": "Sebutkan sumber yang kamu pakai. Suhu ini akan kamu masukkan ke baris kedua tabel hitung rancangan.",
           "baris": 6,
           "indikatorVariabel": [
@@ -1179,7 +1180,7 @@
           "tipe": "isian",
           "id": "lkpd-3-16",
           "format": "teks-panjang",
-          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. (1) Berapa detik kapalmu akan menempuh talang 2 m? (2) Bagian mana dari rancanganmu yang paling menentukan kecepatannya? (3) Menurutmu, berapa bagian energi bahan bakar yang akan menjadi energi gerak kapal: besar, sedang, atau sangat kecil? Berikan alasan untuk setiap ramalan.",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. a) Berapa detik kapalmu akan menempuh talang 2 m? b) Bagian mana dari rancanganmu yang paling menentukan kecepatannya? c) Menurutmu, berapa bagian energi bahan bakar yang akan menjadi energi gerak kapal: besar, sedang, atau sangat kecil? Berikan alasan untuk setiap ramalan.",
           "petunjuk": "Pikirkan cara uap mengembun di pipa dan peran air di sekitar kapal sebagai reservoir dingin. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
           "baris": 5,
           "indikatorVariabel": [
@@ -1583,7 +1584,7 @@
           "tipe": "isian",
           "id": "lkpd-3-24",
           "format": "teks-panjang",
-          "pertanyaan": "Dari data kelas: (1) Rancangan kelompok mana yang tercepat, dan keputusan rancangan apa yang membuatnya unggul? (2) Apakah daya pemanas yang lebih besar selalu membuat kapal lebih cepat? (3) Bandingkan energi gerak kapal dengan energi bahan bakar dan batas Carnot. Mengapa semua kapal bekerja jauh di bawah batas Carnot?",
+          "pertanyaan": "Dari data kelas: a) Rancangan kelompok mana yang tercepat, dan keputusan rancangan apa yang membuatnya unggul? b) Apakah daya pemanas yang lebih besar selalu membuat kapal lebih cepat? c) Bandingkan energi gerak kapal dengan energi bahan bakar dan batas Carnot. Mengapa semua kapal bekerja jauh di bawah batas Carnot?",
           "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan dengan kalor yang terbuang dari api ke udara, kalor yang terbuang dari pipa ke air, hambatan air, dan proses yang tidak reversibel.",
           "baris": 6,
           "indikatorVariabel": [
@@ -1866,7 +1867,7 @@
           "tipe": "isian",
           "id": "lkpd-3-17",
           "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. (1) Bagaimana rancangan kapalnya, berapa waktu tercepat dan rata-ratanya, dan berapa daya pemanasnya? (2) Keputusan rancangan apa yang membuat kapalnya lebih unggul atau kalah dari kapal kelompokmu? (3) Apakah penjelasan konsepnya tepat: reservoir panas, reservoir dingin, zat kerja, dan alasan energi gerak kapal jauh di bawah batas Carnot? (4) Tuliskan satu saran perbaikan.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Bagaimana rancangan kapalnya, berapa waktu tercepat dan rata-ratanya, dan berapa daya pemanasnya? b) Keputusan rancangan apa yang membuat kapalnya lebih unggul atau kalah dari kapal kelompokmu? c) Apakah penjelasan konsepnya tepat: reservoir panas, reservoir dingin, zat kerja, dan alasan energi gerak kapal jauh di bawah batas Carnot? d) Tuliskan satu saran perbaikan.",
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
