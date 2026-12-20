@@ -106,7 +106,7 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
             Rubrik rancangan ditampilkan di tahap Perancangan Solusi. Bacalah kriterianya sebelum merancang, karena guru
             menilai rancangan akhirmu dengan rubrik itu.
           </li>
-          <li>Rangkuman KB terbuka setelah kamu mengirim kesimpulanmu di tahap Perbaikan dan Kesimpulan.</li>
+          <li>Rangkuman KB terbuka setelah kamu mengirim kesimpulanmu di tahap Pemaparan dan Peninjauan Konsep.</li>
         </ul>
       </section>
 

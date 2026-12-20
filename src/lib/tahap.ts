@@ -14,7 +14,7 @@ export const labelTahap: Record<string, string> = {
   bertanya: "Pengajuan Pertanyaan",
   "masyarakat-belajar": "Perancangan Solusi",
   pemodelan: "Pengolahan Data",
-  refleksi: "Perbaikan dan Kesimpulan",
+  refleksi: "Pemaparan dan Peninjauan Konsep",
   "penilaian-autentik": "Evaluasi Pemahaman",
 };
 
@@ -36,7 +36,7 @@ export const penjelasTahap: Record<string, string> = {
   bertanya: "Ajukan pertanyaan tentang hasil penyelidikanmu, lalu jawab pertanyaan temanmu dengan konsep atau data.",
   "masyarakat-belajar": "Bersama kelompokmu, tetapkan masalah, rancang solusi, dan periksa kelayakannya.",
   pemodelan: "Ikuti contoh analisis, olah datamu menjadi grafik, lalu sajikan rancangan kelompokmu.",
-  refleksi: "Presentasikan rancanganmu, tinjau lagi dugaan awalmu, perbaiki rancangan, lalu tulis dan paparkan kesimpulanmu.",
+  refleksi: "Paparkan alat rancanganmu, tinjau lagi dugaan awalmu, jelaskan cara kerja alatmu dengan konsep termodinamika, lalu tulis kesimpulanmu.",
   "penilaian-autentik": "Kerjakan kuis dan kumpulkan hasil kerjamu untuk dinilai guru.",
 };
 
