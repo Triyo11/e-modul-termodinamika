@@ -120,7 +120,8 @@
     "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan.",
     "20 Des 2026 (permintaan pengguna): di tahap Pengenalan Masalah, tantangan lomba disampaikan sebelum murid membuka simulasi. Dugaan awal (lkpd-1-1) dan rumusan pertanyaan (lkpd-1-2) digabung dalam satu kotak worksheet BK lewat soalLanjutan; id lkpd-1-2 dan jawabannya tetap.",
     "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-1-17 + lkpd-1-18; lkpd-1-19 + lkpd-1-20; lkpd-1-4 + lkpd-1-5. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
-    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c)."
+    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
+    "21 Des 2026 (permintaan pengguna): penelusuran batas suhu mesin tetas (telusur-1-1, lkpd-1-24, lkpd-1-26) dipindah dari akhir layar l3 ke layar baru l2-telusur di awal tahap Penyelidikan, sebelum Suhu dan termometer. Panduan guru ikut dipindah."
   ],
   "pertemuan": [
     {
@@ -261,6 +262,102 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l2-telusur",
+      "judul": "",
+      "tahap": "inkuiri",
+      "stem": [
+        "S",
+        "T"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing murid menelusuri sendiri batas suhu mesin tetas dan menilai sumbernya.",
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Berapa suhu yang aman bagi telur?",
+          "kotakBaru": true,
+          "isi": "Kriteria lomba memakai angka 38 °C dan 41 °C. Sebelum merancang, kamu perlu tahu dari mana angka seperti itu berasal: berapa suhu yang dianjurkan untuk menetaskan telur ayam, dan pada suhu berapa embrio di dalam telur mulai terancam?"
+        },
+        {
+          "tipe": "penelusuran",
+          "id": "telusur-1-1",
+          "judul": "Ayo berliterasi!",
+          "pengantar": "Cari sendiri di internet suhu yang dianjurkan untuk menetaskan telur ayam dan suhu yang membahayakan embrionya. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "petunjuk": "Pikirkan siapa yang paling tahu: peneliti peternakan, penyuluh pertanian, atau penjual mesin tetas? Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
+          "contohKataKunci": "\"suhu inkubasi\" telur ayam",
+          "minSumber": 1,
+          "daftarPeriksa": [
+            {
+              "id": "penulis",
+              "aspek": "Penulis",
+              "pertanyaan": "Apakah nama penulis atau lembaganya jelas dan sesuai dengan topik ini?"
+            },
+            {
+              "id": "tujuan",
+              "aspek": "Tujuan",
+              "pertanyaan": "Apakah sumber ini dibuat untuk memberi informasi, bukan untuk menjual atau membujuk?"
+            },
+            {
+              "id": "bukti",
+              "aspek": "Bukti",
+              "pertanyaan": "Apakah isinya didukung data, hasil uji, atau rujukan?"
+            },
+            {
+              "id": "kebaruan",
+              "aspek": "Kebaruan",
+              "pertanyaan": "Apakah tanggalnya tertulis dan informasinya masih berlaku?"
+            }
+          ],
+          "indikatorVariabel": [
+            "LI2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-24",
+          "format": "teks-panjang",
+          "pertanyaan": "Berdasarkan sumber yang kamu temukan: a) Berapa suhu yang dianjurkan untuk menetaskan telur ayam? b) Pada suhu berapa embrio mulai terancam atau mati? c) Apakah kriteria lomba (tidak aktif pada 38 °C, sudah aktif pada 41 °C) sesuai dengan sumbermu?",
+          "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-26",
+          "format": "teks-panjang",
+          "pertanyaan": "Sumber yang berbeda dapat menyebut angka yang sedikit berbeda. Bandingkan angka dari sumber-sumbermu. Mengapa angkanya bisa berbeda? Angka mana yang akan kamu pakai sebagai suhu aktif rancanganmu, dan apa alasannya?",
+          "petunjuk": "Perhatikan jenis unggas, cara pengukuran, dan satuan suhu (°C atau °F) di setiap sumber.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        }
+      ],
+      "panduanGuru": {
+        "kegiatan": [
+          "Menunjukkan bahwa kriteria lomba memakai angka 38 °C dan 41 °C, lalu bertanya dari mana angka batas seperti itu dapat dipastikan.",
+          "Meminta murid menelusuri sendiri suhu inkubasi telur ayam yang dianjurkan dan suhu yang membahayakan embrio ({telusur-1-1}). Murid menulis pertanyaan dan kata kunci, lalu e-modul membuka hasil Google di tab baru. Setiap sumber dinilai dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
+          "Memeriksa apakah murid sampai pada sumber penelitian atau penyuluhan (jurnal peternakan, laman universitas, dinas peternakan), bukan hanya iklan penjual mesin tetas. Minta murid yang hanya menemukan iklan untuk mengubah kata kuncinya.",
+          "Meminta murid memadukan isi sumbernya ({lkpd-1-24}), lalu menilai angka mana yang dipakai sebagai batas rancangan ({lkpd-1-26}). Rujukan guru: Universitas Airlangga (t.t.) menyebut 37–38 °C optimal dan 42–44 °C mematikan; University of Missouri Extension (t.t.) menyebut rentang kerja 99–101 °F dan 105 °F selama 30 menit sangat merugikan; University of Kentucky (ASC-195) menyebut 37–38 °C ideal."
+        ],
+        "pertanyaanPemantik": [
+          "Siapa yang paling tahu suhu yang aman bagi telur yang sedang ditetaskan, dan di mana ia menuliskannya?"
+        ],
+        "antisipasi": [
+          "Murid menemukan angka yang sedikit berbeda antarsumber (misalnya 37–38 °C, 37,5 °C, atau 99–101 °F). Ajak murid membandingkan jenis unggas, jenis mesin tetas, dan satuan suhunya sebelum menyimpulkan."
+        ]
+      }
     },
     {
       "id": "l2-setimbang",
@@ -883,25 +980,19 @@
           "LI2"
         ]
       },
-      "peranGuru": "Membimbing pengendalian variabel, pencatatan data simulasi, dan penelusuran sumber secara mandiri.",
+      "peranGuru": "Membimbing pengendalian variabel dan pencatatan data simulasi.",
       "panduanGuru": {
         "kegiatan": [
           "Mencontohkan cara memakai panel Jaga tetap pada simulasi partikel gas, lalu membagi kelompok untuk Percobaan A sampai D.",
           "Berkeliling memeriksa bahwa setiap kelompok hanya mengubah satu besaran dan menahan besaran lain tetap.",
-          "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
-          "Menunjukkan bahwa kriteria lomba memakai angka 38 °C dan 41 °C, lalu bertanya dari mana angka batas seperti itu dapat dipastikan.",
-          "Meminta murid menelusuri sendiri suhu inkubasi telur ayam yang dianjurkan dan suhu yang membahayakan embrio ({telusur-1-1}). Murid menulis pertanyaan dan kata kunci, lalu e-modul membuka hasil Google di tab baru. Setiap sumber dinilai dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
-          "Memeriksa apakah murid sampai pada sumber penelitian atau penyuluhan (jurnal peternakan, laman universitas, dinas peternakan), bukan hanya iklan penjual mesin tetas. Minta murid yang hanya menemukan iklan untuk mengubah kata kuncinya.",
-          "Meminta murid memadukan isi sumbernya ({lkpd-1-24}), lalu menilai angka mana yang dipakai sebagai batas rancangan ({lkpd-1-26}). Rujukan guru: Universitas Airlangga (t.t.) menyebut 37–38 °C optimal dan 42–44 °C mematikan; University of Missouri Extension (t.t.) menyebut rentang kerja 99–101 °F dan 105 °F selama 30 menit sangat merugikan; University of Kentucky (ASC-195) menyebut 37–38 °C ideal."
+          "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6})."
         ],
         "pertanyaanPemantik": [
-          "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?",
-          "Siapa yang paling tahu suhu yang aman bagi telur yang sedang ditetaskan, dan di mana ia menuliskannya?"
+          "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?"
         ],
         "antisipasi": [
           "Tekanan di simulasi bersifat ilustratif. Tekankan bahwa yang dipakai adalah polanya, bukan angkanya.",
-          "Pada Percobaan B dan D suhu dapat ikut berubah. Minta murid mencatatnya, bukan menghapus datanya.",
-          "Murid menemukan angka yang sedikit berbeda antarsumber (misalnya 37–38 °C, 37,5 °C, atau 99–101 °F). Ajak murid membandingkan jenis unggas, jenis mesin tetas, dan satuan suhunya sebelum menyimpulkan."
+          "Pada Percobaan B dan D suhu dapat ikut berubah. Minta murid mencatatnya, bukan menghapus datanya."
         ]
       },
       "blok": [
@@ -1067,68 +1158,6 @@
           "id": "lkpd-1-6",
           "format": "teks-panjang",
           "pertanyaan": "Bandingkan hasil Percobaan C dengan dugaan awal kamu tadi. Apakah data percobaan mendukung dugaan awalmu? Jelaskan baris data percobaan yang mana yang menjadi buktinya.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK3"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Berapa suhu yang aman bagi telur?",
-          "kotakBaru": true,
-          "isi": "Kriteria lomba memakai angka 38 °C dan 41 °C. Sebelum merancang, kamu perlu tahu dari mana angka seperti itu berasal: berapa suhu yang dianjurkan untuk menetaskan telur ayam, dan pada suhu berapa embrio di dalam telur mulai terancam?"
-        },
-        {
-          "tipe": "penelusuran",
-          "id": "telusur-1-1",
-          "judul": "Ayo berliterasi!",
-          "pengantar": "Cari sendiri di internet suhu yang dianjurkan untuk menetaskan telur ayam dan suhu yang membahayakan embrionya. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
-          "petunjuk": "Pikirkan siapa yang paling tahu: peneliti peternakan, penyuluh pertanian, atau penjual mesin tetas? Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
-          "contohKataKunci": "\"suhu inkubasi\" telur ayam",
-          "minSumber": 1,
-          "daftarPeriksa": [
-            {
-              "id": "penulis",
-              "aspek": "Penulis",
-              "pertanyaan": "Apakah nama penulis atau lembaganya jelas dan sesuai dengan topik ini?"
-            },
-            {
-              "id": "tujuan",
-              "aspek": "Tujuan",
-              "pertanyaan": "Apakah sumber ini dibuat untuk memberi informasi, bukan untuk menjual atau membujuk?"
-            },
-            {
-              "id": "bukti",
-              "aspek": "Bukti",
-              "pertanyaan": "Apakah isinya didukung data, hasil uji, atau rujukan?"
-            },
-            {
-              "id": "kebaruan",
-              "aspek": "Kebaruan",
-              "pertanyaan": "Apakah tanggalnya tertulis dan informasinya masih berlaku?"
-            }
-          ],
-          "indikatorVariabel": [
-            "LI2"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-24",
-          "format": "teks-panjang",
-          "pertanyaan": "Berdasarkan sumber yang kamu temukan: a) Berapa suhu yang dianjurkan untuk menetaskan telur ayam? b) Pada suhu berapa embrio mulai terancam atau mati? c) Apakah kriteria lomba (tidak aktif pada 38 °C, sudah aktif pada 41 °C) sesuai dengan sumbermu?",
-          "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-26",
-          "format": "teks-panjang",
-          "pertanyaan": "Sumber yang berbeda dapat menyebut angka yang sedikit berbeda. Bandingkan angka dari sumber-sumbermu. Mengapa angkanya bisa berbeda? Angka mana yang akan kamu pakai sebagai suhu aktif rancanganmu, dan apa alasannya?",
-          "petunjuk": "Perhatikan jenis unggas, cara pengukuran, dan satuan suhu (°C atau °F) di setiap sumber.",
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
