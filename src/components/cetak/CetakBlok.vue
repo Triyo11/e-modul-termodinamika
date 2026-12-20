@@ -62,6 +62,7 @@ const teks = computed(() => {
   const b = props.blok;
   return b.tipe === "isian" && b.format !== "pilih-kelompok" ? (bacaJawaban<string>(kunci(b.id)) ?? "") : "";
 });
+const jawabanLanjutan = (id: string) => bacaJawaban<string>(kunci(id)) ?? "";
 const pilihKelompok = computed(() => {
   const b = props.blok;
   if (b.tipe !== "isian" || b.format !== "pilih-kelompok") return [];
@@ -110,7 +111,9 @@ function jawabanLangkah(tugasId: string, l: LangkahRancangan) {
 
     <!-- Isian -->
     <template v-if="blok.tipe === 'isian'">
-      <div class="ws-soal" v-html="html(blok.pertanyaan)"></div>
+      <div class="ws-soal">
+        <template v-if="blok.soalLanjutan?.length">(1) </template><span v-html="html(blok.pertanyaan)"></span>
+      </div>
       <table v-if="blok.format === 'pilih-kelompok'" class="ws-tabel">
         <tbody>
           <tr v-for="r in pilihKelompok" :key="r.butir">
@@ -121,6 +124,12 @@ function jawabanLangkah(tugasId: string, l: LangkahRancangan) {
       </table>
       <div v-else class="ws-jawaban" :class="{ 'ws-kosong': kosong(teks) }">
         {{ kosong(teks) ? "(belum diisi)" : teks }}<template v-if="!kosong(teks) && blok.satuan">{{ " " + blok.satuan }}</template>
+      </div>
+      <div v-for="(soal, i) in blok.soalLanjutan ?? []" :key="soal.id" class="ws-butir">
+        <div class="ws-soal">({{ i + 2 }}) <span v-html="html(soal.pertanyaan)"></span></div>
+        <div class="ws-jawaban" :class="{ 'ws-kosong': kosong(jawabanLanjutan(soal.id)) }">
+          {{ kosong(jawabanLanjutan(soal.id)) ? "(belum diisi)" : jawabanLanjutan(soal.id) }}
+        </div>
       </div>
     </template>
 

@@ -13,8 +13,13 @@ export const namaIndikator: Record<string, string> = {
 
 /** Kode indikator sebuah blok. Rubrik memakai gabungan kode dari setiap aspeknya. */
 export function kodeIndikatorBlok(blok: unknown): string[] {
-  const b = blok as { indikatorVariabel?: string[]; kriteria?: { indikatorVariabel?: string[] }[] };
+  const b = blok as {
+    indikatorVariabel?: string[];
+    kriteria?: { indikatorVariabel?: string[] }[];
+    soalLanjutan?: { indikatorVariabel?: string[] }[];
+  };
   const kode = new Set<string>(b.indikatorVariabel ?? []);
   for (const k of b.kriteria ?? []) for (const x of k.indikatorVariabel ?? []) kode.add(x);
+  for (const k of b.soalLanjutan ?? []) for (const x of k.indikatorVariabel ?? []) kode.add(x);
   return [...kode].sort();
 }

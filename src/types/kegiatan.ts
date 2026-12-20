@@ -88,6 +88,19 @@ export interface BlokIsian {
   kunci?: Record<string, string>;
   wajibSumber?: boolean;
   minSumber?: number;
+  /**
+   * Soal tambahan di dalam kotak worksheet yang sama (format teks panjang). Setiap soal punya id
+   * sendiri sehingga jawabannya tersimpan terpisah. Dipakai bila beberapa soal melatih variabel yang sama.
+   */
+  soalLanjutan?: SoalLanjutan[];
+}
+
+export interface SoalLanjutan {
+  id: string;
+  pertanyaan: string;
+  petunjuk?: string;
+  baris?: number;
+  indikatorVariabel?: string[];
 }
 
 export interface BlokTabel {

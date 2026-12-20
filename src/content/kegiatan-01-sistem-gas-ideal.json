@@ -117,7 +117,8 @@
     "Revisi 7.0 (17 Des 2026, keputusan pengguna; rincian di claude/tiga-produk-mingguan-keputusan.md): masalah kaleng aerosol diganti rumah kaca melon yang terlalu panas; tugas rekayasa diganti produk fisik pembuka ventilasi otomatis mini (botol udara kering di penangas → botol air bersumbat dua lubang → gelas gantung di tuas → tali ke jendela rumah kaca mini). Botol udara dipisah dari air agar uap air tidak ikut mendorong (koreksi Claude atas rancangan satu botol). Variasi A/B/C dan pembagian penyaji/penganalisis dihapus; 6 kelompok merakit prototipe sama dengan suhu penangas 40, 45, 50, 55, 60, 65 °C (dijaga dengan pembakar spiritus di lab). Ramalan ΔV = V_b(1 − T0/T) diturunkan dari n dan p tetap (udara yang pindah kembali ke suhu kamar); rumus ini tidak bernomor dan belum ada di kajian teori Bab II. Data kelas dibandingkan sebagai ΔV/V_b terhadap 1 − T0/T (kemiringan 1). Tabel isobutana diganti tabel tekanan uap jenuh air (LibreTexts). Video ledakan kaleng dan gambar kontainer/label aerosol dilepas; gambar baru kb1-rumah-kaca.svg dan kb1-pembuka-ventilasi.svg (ilustrasi penulis). Prototipe BELUM diuji; angka contoh (500 mL, 30 → 50 °C, ≈ 31 mL) adalah ramalan. alokasiWaktu = 225 menit (5 JP × 45 menit, pola 2 + 3).",
     "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
-    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan."
+    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan.",
+    "20 Des 2026 (permintaan pengguna): di tahap Pengenalan Masalah, tantangan lomba disampaikan sebelum murid membuka simulasi. Dugaan awal (lkpd-1-1) dan rumusan pertanyaan (lkpd-1-2) digabung dalam satu kotak worksheet BK lewat soalLanjutan; id lkpd-1-2 dan jawabannya tetap."
   ],
   "pertemuan": [
     {
@@ -158,11 +159,11 @@
       "panduanGuru": {
         "kegiatan": [
           "Menegaskan bahwa cerita Bu Sari adalah skenario rekaan untuk belajar. Batas suhu telur akan dicari murid sendiri di tahap Penyelidikan. Rujukan guru: suhu optimal 37–38 °C dan 42–44 °C bersifat mematikan bagi embrio (Universitas Airlangga, t.t.); 105 °F (40,6 °C) selama 30 menit sangat merugikan embrio (University of Missouri Extension, t.t.).",
+          "Menyampaikan tantangan lomba: penanda panas berlebih berbasis udara tertutup yang tidak aktif pada 38 °C dan sudah aktif pada 41 °C. Pemenang lomba ditentukan oleh ketepatan ukur. Tegaskan bahwa bentuk dan bahan penanda bebas: murid tidak perlu membeli bahan mahal, cukup bahan sederhana dari sekitar, asalkan penandanya tepat ukur.",
           "Membuka simulasi partikel gas bersama murid. Minta murid menjaga volume tetap lalu menaikkan suhu, kemudian menjaga tekanan tetap lalu menaikkan suhu. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}.",
           "Tidak memperagakan alat jadi apa pun. Bentuk penanda suhu sepenuhnya dirancang murid di tahap Perancangan Solusi.",
-          "Menyampaikan tantangan lomba: penanda panas berlebih berbasis udara tertutup yang tidak aktif pada 38 °C dan sudah aktif pada 41 °C. Pemenang lomba ditentukan oleh ketepatan ukur. Tegaskan bahwa bentuk dan bahan penanda bebas: murid tidak perlu membeli bahan mahal, cukup bahan sederhana dari sekitar, asalkan penandanya tepat ukur.",
           "Meminta murid menulis dugaan awal di {lkpd-1-1} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
-          "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel ({lkpd-1-2}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
+          "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel (soal kedua di {lkpd-1-1}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
         ],
         "pertanyaanPemantik": [
           "Di simulasi, jumlah partikel tidak ditambah. Lalu mengapa tekanan naik ketika suhunya naik?",
@@ -189,8 +190,13 @@
         },
         {
           "tipe": "teks",
+          "subjudul": "Tantangan untuk kelompokmu: lomba penanda panas berlebih",
+          "isi": "Kelompokmu ditantang merancang **penanda panas berlebih untuk mesin tetas** yang memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **tidak aktif pada 38 °C** dan **sudah aktif pada 41 °C**. Bentuk penandanya **bebas sesuai kreativitasmu**: bunyi buzzer, nyala lampu LED, gerakan mekanik, atau gagasan lain, dari bahan sederhana di sekitarmu. Kamu tidak perlu membeli bahan yang mahal. Yang dilombakan hanya satu: **penanda yang paling tepat ukur**."
+        },
+        {
+          "tipe": "teks",
           "subjudul": "Mengamati fenomena",
-          "isi": "Udara di dalam wadah tertutup ikut berubah ketika suhunya berubah. Tekan **\"Buka simulasi\"** di bawah, lalu amati apa yang terjadi pada udara yang dipanaskan di dalam wadah tertutup."
+          "isi": "Sebelum merancang, amati dulu bagaimana udara di dalam wadah tertutup berubah ketika suhunya berubah. Tekan **\"Buka simulasi\"** di bawah, lalu amati apa yang terjadi pada udara yang dipanaskan di dalam wadah tertutup."
         },
         {
           "tipe": "simulasi",
@@ -218,11 +224,6 @@
           ]
         },
         {
-          "tipe": "teks",
-          "subjudul": "Tantangan untuk kelompokmu: lomba penanda panas berlebih",
-          "isi": "Kelompokmu ditantang merancang **penanda panas berlebih untuk mesin tetas** yang memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **tidak aktif pada 38 °C** dan **sudah aktif pada 41 °C**. Bentuk penandanya **bebas sesuai kreativitasmu**: bunyi buzzer, nyala lampu LED, gerakan mekanik, atau gagasan lain, dari bahan sederhana di sekitarmu. Kamu tidak perlu membeli bahan yang mahal. Yang dilombakan hanya satu: **penanda yang paling tepat ukur**."
-        },
-        {
           "tipe": "isian",
           "id": "lkpd-1-1",
           "format": "teks-panjang",
@@ -231,17 +232,17 @@
           "baris": 4,
           "indikatorVariabel": [
             "BK1"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-2",
-          "format": "teks-panjang",
-          "pertanyaan": "Rumuskan satu pertanyaan yang dapat diselidiki dari fenomena di atas. Sebutkan besaran yang berubah dan besaran yang tetap.",
-          "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
-          "baris": 3,
-          "indikatorVariabel": [
-            "BK1"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "lkpd-1-2",
+              "pertanyaan": "Rumuskan satu pertanyaan yang dapat diselidiki dari fenomena di atas. Sebutkan besaran yang berubah dan besaran yang tetap.",
+              "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
+              "baris": 3,
+              "indikatorVariabel": [
+                "BK1"
+              ]
+            }
           ]
         },
         {

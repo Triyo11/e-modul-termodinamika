@@ -3,6 +3,7 @@ import { computed, ref, type Ref } from "vue";
 import { renderTeksCampuran } from "@/lib/mathText";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import type { BlokIsian } from "@/types/kegiatan";
+import SoalLanjutanIsian from "./SoalLanjutanIsian.vue";
 
 const props = defineProps<{ blok: BlokIsian; kegiatanId: string }>();
 
@@ -49,7 +50,9 @@ function periksa() {
 
 <template>
   <div class="rounded-xl border border-ink-200 p-4">
-    <p class="font-medium text-ink-800" v-html="pertanyaanHtml"></p>
+    <p class="font-medium text-ink-800">
+      <span v-if="blok.soalLanjutan?.length" class="mr-1">(1)</span><span v-html="pertanyaanHtml"></span>
+    </p>
 
     <div v-if="blok.format === 'pilih-kelompok'" class="mt-3 flex flex-col gap-2">
       <div
@@ -123,5 +126,13 @@ function periksa() {
       <summary class="cursor-pointer select-none">Petunjuk</summary>
       <p class="mt-1" v-html="petunjukHtml"></p>
     </details>
+
+    <SoalLanjutanIsian
+      v-for="(soal, i) in blok.soalLanjutan ?? []"
+      :key="soal.id"
+      :soal="soal"
+      :nomor="i + 2"
+      :kegiatan-id="kegiatanId"
+    />
   </div>
 </template>
