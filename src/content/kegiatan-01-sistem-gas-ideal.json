@@ -118,7 +118,8 @@
     "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
     "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan.",
-    "20 Des 2026 (permintaan pengguna): di tahap Pengenalan Masalah, tantangan lomba disampaikan sebelum murid membuka simulasi. Dugaan awal (lkpd-1-1) dan rumusan pertanyaan (lkpd-1-2) digabung dalam satu kotak worksheet BK lewat soalLanjutan; id lkpd-1-2 dan jawabannya tetap."
+    "20 Des 2026 (permintaan pengguna): di tahap Pengenalan Masalah, tantangan lomba disampaikan sebelum murid membuka simulasi. Dugaan awal (lkpd-1-1) dan rumusan pertanyaan (lkpd-1-2) digabung dalam satu kotak worksheet BK lewat soalLanjutan; id lkpd-1-2 dan jawabannya tetap.",
+    "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-1-17 + lkpd-1-18; lkpd-1-19 + lkpd-1-20; lkpd-1-4 + lkpd-1-5. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung."
   ],
   "pertemuan": [
     {
@@ -163,7 +164,7 @@
           "Membuka simulasi partikel gas bersama murid. Minta murid menjaga volume tetap lalu menaikkan suhu, kemudian menjaga tekanan tetap lalu menaikkan suhu. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}.",
           "Tidak memperagakan alat jadi apa pun. Bentuk penanda suhu sepenuhnya dirancang murid di tahap Perancangan Solusi.",
           "Meminta murid menulis dugaan awal di {lkpd-1-1} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
-          "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel (soal kedua di {lkpd-1-1}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
+          "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel (soal b di {lkpd-1-1}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
         ],
         "pertanyaanPemantik": [
           "Di simulasi, jumlah partikel tidak ditambah. Lalu mengapa tekanan naik ketika suhunya naik?",
@@ -282,7 +283,7 @@
           "Mengingatkan bahwa mesin tetas, termometer, dan penanda suhu baru menunjukkan suhu yang sama setelah setimbang termal.",
           "Meminta murid menjalankan simulasi energi termal dan mengisi tabel pengamatan suhu besi dan bata.",
           "Menegaskan kesetimbangan termal dan Hukum Ke-Nol dengan ilustrasi dua gelas dan satu termometer.",
-          "Membahas termometer badan ({lkpd-1-17}) dan penanda suhu di mesin tetas ({lkpd-1-18}) sebagai penerapan Hukum Ke-Nol.",
+          "Membahas termometer badan ({lkpd-1-17}) dan penanda suhu di mesin tetas (soal b di {lkpd-1-17}) sebagai penerapan Hukum Ke-Nol.",
           "Menegaskan bahwa aturan yang sama dipakai saat menguji rancangan: penanda baru menunjukkan suhu penangas setelah udara di dalamnya setimbang termal, jadi penangas perlu dipanaskan perlahan."
         ],
         "pertanyaanPemantik": [
@@ -398,16 +399,16 @@
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-18",
-          "format": "teks-panjang",
-          "pertanyaan": "Terapkan Hukum Ke-Nol pada mesin tetas. Termometer di dalam mesin tetas menunjukkan 41 °C, lalu sebuah penanda suhu berisi udara bersuhu kamar baru dimasukkan. (1) Apakah udara di dalam penanda langsung bersuhu 41 °C? (2) Kapan penanda menunjukkan keadaan yang sesuai dengan termometer? (3) Apa akibatnya bagi rancanganmu jika suhu mesin tetas naik dengan cepat?",
-          "petunjuk": "Tentukan benda mana yang berperan sebagai A, B, dan C, lalu pikirkan kapan udara di dalam penanda setimbang termal dengan udara mesin tetas.",
-          "indikatorVariabel": [
-            "BK3"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "lkpd-1-18",
+              "pertanyaan": "Terapkan Hukum Ke-Nol pada mesin tetas. Termometer di dalam mesin tetas menunjukkan 41 °C, lalu sebuah penanda suhu berisi udara bersuhu kamar baru dimasukkan. (1) Apakah udara di dalam penanda langsung bersuhu 41 °C? (2) Kapan penanda menunjukkan keadaan yang sesuai dengan termometer? (3) Apa akibatnya bagi rancanganmu jika suhu mesin tetas naik dengan cepat?",
+              "petunjuk": "Tentukan benda mana yang berperan sebagai A, B, dan C, lalu pikirkan kapan udara di dalam penanda setimbang termal dengan udara mesin tetas.",
+              "indikatorVariabel": [
+                "BK3"
+              ]
+            }
           ]
         }
       ]
@@ -432,7 +433,7 @@
       "panduanGuru": {
         "kegiatan": [
           "Menunjuk contoh sistem: udara di dalam wadah tertutup sebagai sistem, dinding dan tutup wadah sebagai batas, udara mesin tetas atau air penangas sebagai lingkungan.",
-          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam wadah penanda sebelum dan sesudah bocor ({lkpd-1-20}).",
+          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam wadah penanda sebelum dan sesudah bocor (soal b di {lkpd-1-19}).",
           "Membahas contoh membagi sistem, lalu meminta murid menguji sendiri dengan simulasi dan mengelompokkan besaran ({lkpd-1-21}).",
           "Meminta murid merumuskan aturan umum sifat intensif dan ekstensif ({lkpd-1-22})."
         ],
@@ -502,15 +503,15 @@
           "baris": 4,
           "indikatorVariabel": [
             "BK3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-20",
-          "format": "teks-panjang",
-          "pertanyaan": "Sebuah penanda suhu memakai udara di dalam wadah tertutup. Ternyata tutupnya sedikit bocor. Termasuk jenis sistem apakah udara di dalam wadah sebelum dan sesudah bocor? Mengapa penanda yang bocor tidak dapat dipakai untuk menandai suhu?",
-          "indikatorVariabel": [
-            "BK3"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "lkpd-1-20",
+              "pertanyaan": "Sebuah penanda suhu memakai udara di dalam wadah tertutup. Ternyata tutupnya sedikit bocor. Termasuk jenis sistem apakah udara di dalam wadah sebelum dan sesudah bocor? Mengapa penanda yang bocor tidak dapat dipakai untuk menandai suhu?",
+              "indikatorVariabel": [
+                "BK3"
+              ]
+            }
           ]
         },
         {
@@ -714,7 +715,7 @@
           "Membacakan atau menayangkan tabel asumsi gas ideal, lalu memutar animasi tumbukan molekul dengan dinding.",
           "Menegaskan makna Persamaan 1.1 bahwa suhu mutlak menunjukkan energi kinetik rata-rata molekul.",
           "Memeriksa pengelompokan sifat makroskopis dan mikroskopis ({lkpd-1-4}) dan membahas butir yang paling banyak keliru.",
-          "Meminta murid menalar dari postulat ke kasus gas di dalam wadah tertutup secara bertahap ({lkpd-1-5}), mulai dari pernyataan umum ke kasus khusus."
+          "Meminta murid menalar dari postulat ke kasus gas di dalam wadah tertutup secara bertahap (soal b di {lkpd-1-4}), mulai dari pernyataan umum ke kasus khusus."
         ],
         "pertanyaanPemantik": [
           "Jika molekul bergerak lebih cepat, apa yang berubah pada tumbukannya dengan dinding?"
@@ -850,17 +851,17 @@
           },
           "indikatorVariabel": [
             "BK3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-5",
-          "format": "teks-panjang",
-          "pertanyaan": "Gunakan [asumsi gas ideal](#tabel-asumsi-gas-ideal) dan [Persamaan 1.1](#persamaan-1-1). Sebuah wadah logam yang tertutup rapat berisi udara kering. Jika suhu udara itu dibuat naik sementara volume wadah tetap, apa yang terjadi pada gerak molekul, tumbukan pada dinding, dan tekanan udara di dalam wadah?",
-          "petunjuk": "Mulailah dari asumsi gas ideal, lalu terapkan pada kasus wadah tertutup.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK3"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "lkpd-1-5",
+              "pertanyaan": "Gunakan [asumsi gas ideal](#tabel-asumsi-gas-ideal) dan [Persamaan 1.1](#persamaan-1-1). Sebuah wadah logam yang tertutup rapat berisi udara kering. Jika suhu udara itu dibuat naik sementara volume wadah tetap, apa yang terjadi pada gerak molekul, tumbukan pada dinding, dan tekanan udara di dalam wadah?",
+              "petunjuk": "Mulailah dari asumsi gas ideal, lalu terapkan pada kasus wadah tertutup.",
+              "baris": 5,
+              "indikatorVariabel": [
+                "BK3"
+              ]
+            }
           ]
         }
       ]

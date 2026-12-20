@@ -4,8 +4,8 @@ import { renderTeksCampuran } from "@/lib/mathText";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import type { SoalLanjutan } from "@/types/kegiatan";
 
-// Soal kedua dan seterusnya di dalam satu kotak worksheet isian; jawabannya tersimpan dengan id soal sendiri.
-const props = defineProps<{ soal: SoalLanjutan; nomor: number; kegiatanId: string }>();
+// Soal b, c, dan seterusnya (huruf, karena soal sering memuat penomoran (1), (2) di dalamnya) di dalam satu kotak worksheet isian; jawabannya tersimpan dengan id soal sendiri.
+const props = defineProps<{ soal: SoalLanjutan; huruf: string; kegiatanId: string }>();
 const jawaban = useJawabanTersimpan<string>(`${props.kegiatanId}:${props.soal.id}`, "");
 const pertanyaanHtml = computed(() => renderTeksCampuran(props.soal.pertanyaan));
 const petunjukHtml = computed(() => renderTeksCampuran(props.soal.petunjuk ?? ""));
@@ -14,7 +14,7 @@ const petunjukHtml = computed(() => renderTeksCampuran(props.soal.petunjuk ?? ""
 <template>
   <div class="mt-5 border-t border-ink-200 pt-4">
     <p class="font-medium text-ink-800">
-      <span class="mr-1">({{ nomor }})</span><span v-html="pertanyaanHtml"></span>
+      <span class="mr-1">{{ huruf }}.</span><span v-html="pertanyaanHtml"></span>
     </p>
     <textarea
       v-model="jawaban"
