@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-01",
-  "versi": "9.0",
+  "versi": "9.1",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-19",
+  "revisiTerakhir": "2026-12-20",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 1,
   "judul": "Sistem Termodinamika dan Gas Ideal",
@@ -81,6 +81,7 @@
     "Simulasi energi termal (widget e-modul)"
   ],
   "catatanPengembang": [
+    "20 Des 2026 (keputusan pengguna): tahap refleksi bernama \"Pemaparan dan Peninjauan Konsep\" untuk murid. Kegiatan: memaparkan alat, menganalisis paparan kelompok lain, meninjau dugaan awal, menjelaskan cara kerja alat dengan konsep, dan menulis kesimpulan. Langkah memperbaiki rancangan di tahap refleksi dihapus; langkah rancangan lanjutan diganti menjadi menganalisis cara kerja alat (id dan indikator tetap). Perbaikan rancangan berdasarkan hasil uji tetap ada di langkah menguji prototipe.",
     "alokasiWaktu dibiarkan null sampai jumlah JP KB 1 dari ATP guru mitra tersedia.",
     "Revisi 3.0 (22 Nov 2026): tugas rekayasa diganti dari panduan tekanan ban menjadi rancangan katup pengaman kotak kedap udara (keputusan pengguna 22 Nov 2026). Luaran tetap rancangan di atas kertas, bukan produk fisik.",
     "Revisi 3.0: label STEM memakai E (Engineering/Rekayasa) agar sama dengan Tabel 2.3 Bab II. LayarSection.vue perlu menambah E pada labelStem.",
@@ -2139,7 +2140,7 @@
     },
     {
       "id": "l7",
-      "judul": "Presentasi, perbaikan, dan kesimpulan",
+      "judul": "Pemaparan penanda, peninjauan konsep, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -2162,7 +2163,7 @@
           "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan penandanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan konsep yang bekerja.",
           "Meminta setiap kelompok menganalisis data satu kelompok lain ({lkpd-1-33}) dan mengajukan pertanyaannya.",
           "Memberi umpan balik tentang pengaruh tekanan udara luar pada penanda berbasis udara tertutup ({lkpd-1-15}).",
-          "Meminta kelompok memperbaiki rancangannya berdasarkan data, analisis, dan umpan balik ({r1-6}).",
+          "Meminta kelompok menjelaskan cara kerja penandanya dengan hukum gas dan Hukum Ke-Nol, termasuk batas ketepatannya saat tekanan udara luar berubah ({r1-6}).",
           "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
           "Menilai setiap kelompok dengan rubrik-1. Mengumumkan pemenang lomba, yaitu kelompok yang lolos ketiga uji dengan selisih suhu aktif terkecil, secara terpisah dari nilai."
         ],
@@ -2176,7 +2177,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok mempresentasikan penandanya, hasil ketiga uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki rancanganmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok memaparkan penandanya, hasil ketiga uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis paparan itu. Setelah itu, tinjau lagi dugaan awalmu, jelaskan cara kerja penandamu dengan konsep yang sudah kamu pelajari, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -2225,9 +2226,9 @@
           "langkah": [
             {
               "id": "r1-6",
-              "tahap": "memperbaiki",
+              "tahap": "menganalisis-cara-kerja",
               "format": "teks-panjang",
-              "instruksi": "Perbaiki rancangan kelompokmu berdasarkan data uji, hasil analisis kelompok lain, tanggapan saat presentasi, dan kasus tekanan udara luar di atas. Tuliskan apa yang diubah, alasannya menurut konsep gas ideal, dan, jika sempat diuji ulang, hasilnya."
+              "instruksi": "Jelaskan cara kerja penanda kelompokmu dari saat dicelupkan ke penangas sampai tandanya muncul. Sebutkan besaran yang berubah pada setiap bagian alat dan hukum yang menjelaskannya. Gunakan kasus tekanan udara luar di atas untuk menjelaskan kapan penandamu tidak lagi tepat ukur."
             }
           ],
           "indikatorVariabel": [

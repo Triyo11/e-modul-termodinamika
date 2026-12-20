@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-03-hukum-kedua",
-  "versi": "8.0",
+  "versi": "8.1",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-19",
+  "revisiTerakhir": "2026-12-20",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 3,
   "judul": "Hukum Kedua dan Penerapannya",
@@ -185,6 +185,7 @@
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
+    "20 Des 2026 (keputusan pengguna): tahap refleksi bernama \"Pemaparan dan Peninjauan Konsep\" untuk murid. Kegiatan: memaparkan alat, menganalisis paparan kelompok lain, meninjau dugaan awal, menjelaskan cara kerja alat dengan konsep, dan menulis kesimpulan. Langkah memperbaiki rancangan di tahap refleksi dihapus; langkah rancangan lanjutan diganti menjadi menganalisis cara kerja alat (id dan indikator tetap). Perbaikan rancangan berdasarkan hasil uji tetap ada di langkah menguji prototipe.",
     "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 3 baru 'Hukum Kedua dan Penerapannya' menggabungkan Hukum Kedua, reversibel-ireversibel, dan entropi dari KB 4 lama dengan mesin kalor dan pompa kalor dari KB 5 lama. Orientasi masalah baru: pendingin vaksin di Puskesmas Pembantu Pulau Rangas (rekaan) dengan peragaan mesin Stirling kaleng dua arah (claude/kb3-prototipe-stirling-kaleng.md). Angka skenario dipakai sesuai draf (ruang vaksin 5 °C, udara 32 °C, bocor 10 W atau 5 W, sumber 100 °C atau 150 °C) atas persetujuan pengguna 7 Des 2026.",
     "Kunci: K_C = 278/27 ≈ 10,30. Sumber 100 °C: e_C ≈ 0,182, e_C·K_C ≈ 1,88, kalor minimum ≈ 460 kJ/hari (bocor 10 W) atau 230 kJ (5 W). Sumber 150 °C: e_C ≈ 0,279, e_C·K_C ≈ 2,87, ≈ 301 kJ (10 W) atau 150 kJ (5 W). Mode pendingin mesin Stirling kaleng BELUM diuji; kuis-3-8 ditulis sebagai pengandaian ('Misalkan').",
     "Sumber dicek 7 Des 2026: WHO prequalification glossary (rentang +2 °C sampai +8 °C); Kizuna Des 2025 (lemari vaksin 25 L dengan FPSC; vaksin sering diangkut tanpa pendingin). Rancangan sensor kabin mobil, sensor dan peneduh unit luar AC, serta tabel emisi tidak dipakai lagi. Klaim AC inverter dipertahankan. Kuis 12 soal: kuis-3-1, 3-4, 3-8 baru; sisanya dari kuis-5-2, 5-3, 5-4, 4-4, 5-5, 5-6, 5-7, 5-9, 5-10.",
@@ -1807,7 +1808,7 @@
     },
     {
       "id": "l6",
-      "judul": "Presentasi, perbaikan, dan kesimpulan",
+      "judul": "Pemaparan kapal, peninjauan konsep, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -1830,7 +1831,7 @@
           "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok menunjukkan kapalnya, letak titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
           "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-3-17}).",
           "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
-          "Meminta kelompok memperbaiki rancangannya ({r3-6}) dan murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
+          "Meminta kelompok menjelaskan cara kerja kapalnya sebagai mesin kalor ({r3-6}), lalu murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
           "Menilai setiap kelompok dengan rubrik-3: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (waktu tercepat) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
@@ -1844,7 +1845,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok mempresentasikan kapalnya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki rancanganmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok memaparkan kapalnya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis paparan itu. Setelah itu, tinjau lagi dugaan awalmu, jelaskan cara kerja kapalmu dengan konsep yang sudah kamu pelajari, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -1878,9 +1879,9 @@
           "langkah": [
             {
               "id": "r3-6",
-              "tahap": "memperbaiki",
+              "tahap": "menganalisis-cara-kerja",
               "format": "teks-panjang",
-              "instruksi": "Perbaiki rancangan kapal kelompokmu berdasarkan data uji, hasil analisis kelompok lain, dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Kedua, dan data atau perhitungan pendukungnya. Jelaskan juga mengapa mesin kalor nyata bekerja jauh di bawah batas Carnot."
+              "instruksi": "Jelaskan cara kerja kapal kelompokmu sebagai mesin kalor. Tunjukkan bagian kapal yang berperan sebagai reservoir panas, reservoir dingin, dan zat kerja, lalu jelaskan bagaimana energi dari sumber panas berubah menjadi gerak kapal. Jelaskan juga mengapa energi gerak kapalmu jauh di bawah batas Carnot."
             }
           ],
           "indikatorVariabel": [

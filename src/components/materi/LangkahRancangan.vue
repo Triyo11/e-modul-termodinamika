@@ -14,6 +14,7 @@ const labelTahap: Record<string, string> = {
   "analisis-kelayakan": "Analisis kelayakan",
   menyajikan: "Menyajikan",
   memperbaiki: "Memperbaiki",
+  "menganalisis-cara-kerja": "Menganalisis cara kerja alat",
 };
 
 const kolom = props.langkah.kolom ?? [];

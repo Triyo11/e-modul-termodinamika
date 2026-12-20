@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-02-proses-hukum-pertama",
-  "versi": "8.0",
+  "versi": "8.1",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-19",
+  "revisiTerakhir": "2026-12-20",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 2,
   "judul": "Proses Termodinamika dan Hukum Pertama",
@@ -167,6 +167,7 @@
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
+    "20 Des 2026 (keputusan pengguna): tahap refleksi bernama \"Pemaparan dan Peninjauan Konsep\" untuk murid. Kegiatan: memaparkan alat, menganalisis paparan kelompok lain, meninjau dugaan awal, menjelaskan cara kerja alat dengan konsep, dan menulis kesimpulan. Langkah memperbaiki rancangan di tahap refleksi dihapus; langkah rancangan lanjutan diganti menjadi menganalisis cara kerja alat (id dan indikator tetap). Perbaikan rancangan berdasarkan hasil uji tetap ada di langkah menguji prototipe.",
     "Versi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 2 baru 'Proses Termodinamika dan Hukum Pertama' menggabungkan KB 3 lama (diagram p-V, usaha, empat proses), energi dalam dan kesepakatan tanda dari KB 2 lama l5, serta Hukum Pertama dan klaim energi gratis dari KB 4 lama. Orientasi masalah baru: pompa air bertenaga udara panas (Kelompok Tani Sumber Rejeki, rekaan) dengan peragaan mesin spuit (claude/kb2-prototipe-mesin-spuit.md). Angka skenario dipakai sesuai draf (tandon 200 L setinggi 2 m, 80 °C/30 °C, tabung maks 20 L, sambungan 20 kPa) atas persetujuan pengguna 7 Des 2026; akan diperbarui setelah data uji pengguna ada.",
     "Kunci rancangan dihitung dengan model sederhana isobarik (ΔV = V(T₂/T₁ − 1)), bukan model lengkap di catatan prototipe (ΔV = V(1 − T₁/T₂)). Untuk tabung 20 L, 30 → 80 °C: ΔV ≈ 3,30 L, 61 pemanasan untuk 200 L, W = pΔV ≈ 399 J, Q = 7/2 pΔV ≈ 1,40 kJ, usaha angkat ≈ 65 J (≈ 4,6%). Kalor total untuk 200 L ≈ 3,5 × 121 × 200 J ≈ 84,7 kJ, tidak bergantung pada ukuran tabung.",
     "Fakta mesin udara panas untuk memompa air: Ingenium artifact 1977.0612.001 (dicek 7 Des 2026). Klaim kabut botol soda (KB 3 lama), orientasi tabung udara pemadam, dan rancangan indikator pengisian panas tidak dipakai lagi. Kuis 12 soal: kuis-2-1 baru (BK1), sisanya dari kuis-4-2, 3-3, 4-3, 3-4, 2-5, 3-5, 3-6, 4-6, 3-7, 3-9, 3-10.",
@@ -1829,7 +1830,7 @@
     },
     {
       "id": "l6",
-      "judul": "Presentasi, perbaikan pompa, dan kesimpulan",
+      "judul": "Pemaparan pompa, peninjauan konsep, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -1852,7 +1853,7 @@
           "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan pompanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan siklus yang dialami udara.",
           "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-2-18}).",
           "Membimbing murid meninjau dugaan awal dan menjelaskan aliran energi pada pompanya dengan Hukum Pertama ({refleksi-2}).",
-          "Meminta kelompok memperbaiki rancangannya ({r2-6}) dan murid menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
+          "Meminta kelompok menjelaskan pengaruh keputusan rancangannya pada cara kerja pompa dengan Hukum Pertama dan diagram p-V ({r2-6}), lalu murid menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
           "Menilai setiap kelompok dengan rubrik-2: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (total air terbanyak) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
@@ -1866,7 +1867,7 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok mempresentasikan pompanya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis presentasi itu. Pakai hasil analisis dan tanggapan untuk memperbaiki rancanganmu, meninjau dugaan awal, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Setiap kelompok memaparkan pompanya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis paparan itu. Setelah itu, tinjau lagi dugaan awalmu, jelaskan cara kerja pompamu dengan konsep yang sudah kamu pelajari, lalu tulis dan paparkan kesimpulanmu."
         },
         {
           "tipe": "refleksi",
@@ -1899,9 +1900,9 @@
           "langkah": [
             {
               "id": "r2-6",
-              "tahap": "memperbaiki",
+              "tahap": "menganalisis-cara-kerja",
               "format": "teks-panjang",
-              "instruksi": "Perbaiki rancangan pompa kelompokmu berdasarkan data uji, hasil analisis kelompok lain, dan tanggapan saat presentasi. Tuliskan apa yang diubah, alasannya menurut Hukum Pertama, dan data atau perhitungan pendukungnya."
+              "instruksi": "Pilih dua keputusan rancangan pompa kelompokmu, misalnya volume wadah udara atau suhu penangas. Jelaskan dengan Hukum Pertama dan diagram p-V bagaimana setiap keputusan itu memengaruhi jumlah air yang terangkat. Sertakan data uji atau perhitungan pendukungnya."
             }
           ],
           "indikatorVariabel": [
