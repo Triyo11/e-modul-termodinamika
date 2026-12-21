@@ -298,7 +298,8 @@ export interface BlokRubrik {
   judul: string;
   untuk?: string;
   skala: number[];
-  kriteria: { aspek: string; indikatorVariabel?: string[]; deskriptor: Record<string, string> }[];
+  /** stem: unsur STEM yang dinilai aspek itu (S, T, E, M), mengikuti tahap penilaian autentik Maryani et al. (2024). */
+  kriteria: { aspek: string; indikatorVariabel?: string[]; stem?: string[]; deskriptor: Record<string, string> }[];
   jenisPenilaian?: "formatif" | "autentik";
 }
 

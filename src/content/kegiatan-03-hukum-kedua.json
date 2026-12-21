@@ -198,7 +198,8 @@
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
     "19 Des 2026 (keputusan pengguna), versi 8.0: KB 3 dijadikan tugas PERANCANGAN. Mesin pengangkat beban spuit (variasi massa 100–600 g) diganti KAPAL OTOK-OTOK rancangan murid. Lomba: waktu tercepat menempuh talang air 2 m (tiga percobaan, waktu tercepat yang sah). Sumber panas bebas (keputusan pengguna); Claude menambahkan batasan keselamatan: tanpa bahan bakar mudah menguap (spiritus, bensin, alkohol, gas). Pembuka kendaraan bensin, animasi 4 tak dan 2 tak, dan cuaca panas tetap; tantangan beralih ke otok-otok; tidak ada contoh kapal jadi. l4: prinsip mesin otok-otok (tabel 4 tahap tanpa gambar), penelusuran baru telusur-3-2 (cara kerja dan kalor pembakaran), rumus P = Δm c / t, E = P t, η_C, W_maks, E_k, contoh lilin parafin 43 kJ/g (Hamins dkk., 2005), tabel kriteria/batasan/lomba, bahan, rancangan-3 r3-1..r3-4, lkpd-3-16, data-3-uji (3 percobaan), data-3-hitung (2 baris: suhu air talang dan suhu udara maksimum), rubrik-3. l5: data kelas (daya pemanas, waktu tercepat/rata-rata, kecepatan, energi, η_C, E_k), grafik waktu per kelompok dan kecepatan vs daya pemanas, r3-5 menyajikan. l6: r3-6 memperbaiki. kuis-3-1 dan kuis-3-8 ditulis ulang. Gambar kb3-siklus-mesin-spuit.svg tidak dipakai lagi. Hasil lomba tidak masuk nilai.",
     "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-3-1 + lkpd-3-2. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
-    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c)."
+    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
+    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-3-1 BK3, soal (2) strategi-3-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM)."
   ],
   "pertemuan": [
     {
@@ -738,7 +739,9 @@
       ],
       "indikatorTahap": {
         "bk": [
-          "BK2"
+          "BK2",
+          "BK3",
+          "BK4"
         ],
         "li": [
           "LI1"
@@ -750,6 +753,7 @@
           "Menjelaskan prinsip mesin pendingin dan koefisien performansi.",
           "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan, mesin bensin, atau kapal otok-otok ({tanya-3-1}).",
           "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-3-2}).",
+          "Meminta setiap murid menyusun strategi pemecahan masalah ({strategi-3-1}): konsep yang dipakai dan ramalannya, lalu data penyelidikan yang mendukungnya. Setiap murid menyajikan strateginya secara singkat (sekitar 1 menit) kepada kelompok, lalu kelompok memilih satu strategi beserta alasannya.",
           "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
         ],
         "pertanyaanPemantik": [
@@ -758,7 +762,8 @@
         ],
         "antisipasi": [
           "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
-          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama."
+          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama.",
+          "Strategi murid hanya menyebut nama rumus. Minta murid menuliskan apa yang diramalkan rumus itu untuk alat yang akan dirancang, dan data penyelidikan mana yang mendukungnya."
         ]
       },
       "blok": [
@@ -830,6 +835,34 @@
           "baris": 5,
           "indikatorVariabel": [
             "BK2"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Strategi memecahkan masalah",
+          "isi": "Pertanyaan dan jawaban tadi adalah bekal untuk memecahkan masalah kegiatan ini, yaitu kapal otok-otok yang menempuh talang air sepanjang 2 m secepat mungkin. Susun strategimu sendiri dulu, lalu sajikan secara singkat kepada kelompokmu dan dengarkan strategi temanmu."
+        },
+        {
+          "tipe": "isian",
+          "id": "strategi-3-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Konsep, hukum, atau persamaan mana yang akan kamu pakai untuk memecahkan masalah itu? Apa yang dapat kamu ramalkan dengan konsep tersebut?",
+          "petunjuk": "Tuliskan dengan pola \"Karena ..., maka ...\". Sebutkan nomor persamaannya jika ada.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK3"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "strategi-3-2",
+              "pertanyaan": "Data atau pola apa dari tahap Penyelidikan yang mendukung ramalanmu? Setelah mendengar strategi temanmu, strategi mana yang akan kelompokmu pakai, dan apa alasannya?",
+              "petunjuk": "Sebutkan tabel, grafik, atau hasil simulasi yang kamu pakai sebagai bukti.",
+              "baris": 5,
+              "indikatorVariabel": [
+                "BK4",
+                "BK2"
+              ]
+            }
           ]
         }
       ]
@@ -1367,7 +1400,12 @@
                 "3": "Pengukuran lengkap dan benar, tetapi data belum dipakai untuk memperbaiki rancangan",
                 "2": "Hanya sebagian percobaan atau besaran yang diukur, atau bahan bakar tidak ditimbang",
                 "1": "Data tidak dicatat atau tidak dapat dipakai"
-              }
+              },
+              "stem": [
+                "E",
+                "T",
+                "M"
+              ]
             },
             {
               "aspek": "Penjelasan konsep dan perhitungan",
@@ -1379,7 +1417,12 @@
                 "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih dengan batas Carnot belum dijelaskan",
                 "2": "Reservoir atau aliran energi keliru, atau efisiensi Carnot dihitung dengan suhu Celsius",
                 "1": "Konsep dan perhitungan keliru"
-              }
+              },
+              "stem": [
+                "S",
+                "E",
+                "M"
+              ]
             },
             {
               "aspek": "Penggunaan sumber",
@@ -1392,7 +1435,11 @@
                 "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
                 "2": "Hanya memakai satu atau dua sumber informasi",
                 "1": "Tidak menunjukkan sumber informasi yang dipakai"
-              }
+              },
+              "stem": [
+                "S",
+                "T"
+              ]
             }
           ]
         }
