@@ -1,12 +1,12 @@
 {
   "id": "kegiatan-02-proses-hukum-pertama",
-  "versi": "8.1",
+  "versi": "9.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-20",
+  "revisiTerakhir": "2026-12-21",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 2,
   "judul": "Proses Termodinamika dan Hukum Pertama",
-  "subJudul": "Bagaimana panas dari tungku dapat memompa air ke tandon tanpa listrik?",
+  "subJudul": "Bagaimana udara yang dipanaskan dapat mengangkat pintu jembatan agar perahu bisa lewat?",
   "bab": "Termodinamika",
   "model": "STEM-CTL",
   "fase": "F",
@@ -35,7 +35,7 @@
     },
     {
       "kode": "2.3",
-      "teks": "Menerapkan Hukum Pertama (ΔU = Q − W) untuk merancang, membuat, dan menguji pompa air bertenaga udara panas, serta menganalisis kalor, usaha, dan energi dalam pada setiap proses pemompaan",
+      "teks": "Menerapkan Hukum Pertama (ΔU = Q − W) untuk merancang, membuat, dan menguji pendorong pintu jembatan angkat bertenaga udara panas, serta menganalisis kalor, usaha, dan energi dalam pada proses pengangkatan",
       "kajianTeori": [
         "4.b"
       ]
@@ -57,7 +57,8 @@
     }
   ],
   "fenomena": [
-    "Pompa air bertenaga udara panas untuk kebun (skenario rekaan)",
+    "Jembatan angkat di kampung nelayan (skenario rekaan)",
+    "Jembatan Kota Intan di Jakarta, jembatan jungkit peninggalan VOC",
     "Simulasi partikel gas yang dipanaskan pada tekanan tetap"
   ],
   "simulasiUtama": [
@@ -78,7 +79,7 @@
       },
       {
         "tp": "2.3",
-        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pompa udara panas, udara mula-mula dipanaskan pada volume tetap sampai tekanannya mencapai $p_0 + \\rho g h$, baru kemudian memuai pada tekanan tetap dan mendorong air. Kalor pada tahap volume tetap seluruhnya menaikkan energi dalam tanpa mengangkat air. Pada pemanasan bertekanan tetap, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara, dan bagian yang mengangkat air lebih kecil lagi. Air terpompa setiap proses sebanding dengan volume udara yang ikut dipanaskan."
+        "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pendorong pintu jembatan, beban di atas pengisap menetapkan tekanan udara $p = p_0 + mg/A$. Ketika dipanaskan pada tekanan tetap, udara memuai dan mengangkat beban. Untuk udara, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara. Sebagian usaha itu mendorong udara luar, dan sisanya mengangkat beban. Beban yang makin berat memperkecil volume udara sebelum dipanaskan, sehingga tinggi angkatnya makin kecil; wadah udara yang lebih besar atau suhu yang lebih tinggi mengimbanginya."
       },
       {
         "tp": "2.4",
@@ -89,7 +90,7 @@
         "teks": "Isobarik berlangsung pada tekanan tetap. Isokhorik berlangsung pada volume tetap sehingga W = 0 dan Q = ΔU. Isotermal berlangsung pada suhu tetap sehingga ΔU = 0 dan Q = W. Adiabatik berlangsung tanpa pertukaran kalor sehingga W = −ΔU dan memenuhi pV^γ = konstan (Persamaan 2.6)."
       }
     ],
-    "literasiInformasi": "Cara kerja mesin udara panas dapat ditelusuri dari catatan museum dan laporan penelitian perguruan tinggi. Sumber seperti itu dipilih karena penulis, cara uji, dan datanya dapat diperiksa. Informasi tentang bagian yang dipanaskan, bagian yang didinginkan, dan suhunya menjadi bahan rancangan pompa.",
+    "literasiInformasi": "Cara kerja jembatan angkat dapat ditelusuri dari sumber pemerintah, pengelola cagar budaya, dan media yang menyebut sumbernya. Sumber seperti itu dipilih karena penulis dan buktinya dapat diperiksa. Informasi tentang bagian yang diangkat, tenaga penggeraknya, dan tinggi bukaannya menjadi bahan rancangan pendorong pintu jembatan.",
     "rumusKunci": [
       "2.1",
       "2.2",
@@ -153,17 +154,19 @@
       "arti": "Energi yang berpindah ketika sistem mendorong atau didorong, misalnya saat gas mendorong piston"
     },
     {
-      "istilah": "Katup searah",
-      "arti": "Katup yang hanya membiarkan fluida mengalir ke satu arah"
+      "istilah": "Jembatan angkat",
+      "arti": "Jembatan yang lantainya dapat diangkat atau dibuka agar kapal dapat lewat di bawahnya; jembatan yang berputar pada engsel disebut juga jembatan jungkit"
     }
   ],
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
+    "Good News From Indonesia. (2024, 19 Februari). Sudah ada sejak zaman VOC, ini jembatan tertua yang ada di Jakarta. https://www.goodnewsfromindonesia.id/2024/02/19/sudah-ada-sejak-zaman-voc-ini-jembatan-tertua-yang-ada-di-jakarta",
+    "Good News From Indonesia. (2026, 27 Mei). Jembatan Kota Intan: Jembatan tertua di Indonesia yang sudah ada sejak tahun 1600-an. https://www.goodnewsfromindonesia.id/2026/05/27/jembatan-kota-intan-jembatan-tertua-di-indonesia-yang-sudah-ada-sejak-tahun-1600-an",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
-    "Ingenium. (t.t.). Engine, hot air (Artifact no. 1977.0612.001). Ingenium – Canada's Museums of Science and Innovation. https://collections.ingeniumcanada.org/en/id/1977.0612.001",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
     "Serway, R. A., Vuille, C., & Faughn, J. S. (2009). College physics (8th ed.). Brooks/Cole, Cengage Learning.",
+    "Tower Bridge. (t.t.). How did the Engine Rooms work? City of London Corporation. https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work",
     "Young, H. D., & Freedman, R. A. (2012). Sears and Zemansky's university physics with modern physics (13th ed.). Pearson Addison-Wesley."
   ],
   "catatanPengembang": [
@@ -180,22 +183,23 @@
     "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
     "19 Des 2026 (keputusan pengguna), versi 8.0: KB 2 dijadikan tugas PERANCANGAN. Konteks kebun kelompok tani tetap. Lomba: total air terbanyak ke tandon atas 30 cm dari paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan guru (angka waktu dihitung pengguna dari waktu penangas mencapai 65 °C; belum ditulis di e-modul). Kriteria wajib: ≥ 20 mL per proses. Batasan: tinggi 30 cm sama, penangas ≤ 65 °C dan pendingin air keran, wadah udara muat di penangas yang disediakan, ≤ 5 proses dalam batas waktu, hanya air yang sampai di tandon dihitung. Mekanisme dan bahan bebas (spuit tidak wajib). Peragaan balon dan gambar/penjelasan pompa dua spuit dilepas (tidak memberi petunjuk desain); fenomena pembuka = simulasi partikel-gas tekanan tetap. Variasi tinggi penampung 10–60 cm dihapus. Langkah: r2-1 masalah, r2-2 bertukar pikiran, r2-3 merancang, r2-4 membuat & menguji, r2-5 menyajikan (l5), r2-6 memperbaiki (l6). Data kelas: volume wadah, jumlah proses, total air, rata-rata vs hitungan, bagian kalor; grafik air per proses vs volume wadah dan total air per kelompok. Hasil lomba tidak masuk nilai.",
     "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
-    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-2-1 BK3, soal (2) strategi-2-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM)."
+    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-2-1 BK3, soal (2) strategi-2-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
+    "21 Des 2026 (keputusan pengguna), versi 9.0: tugas rancangan diganti dari pompa air bertenaga udara panas menjadi tenaga pendorong pintu jembatan angkat bertenaga udara panas, dengan spuit wajib sebagai pengangkat. Konteks: kampung nelayan (rekaan) dan Jembatan Kota Intan (fakta, GNFI 2024 dan 2026); Tower Bridge hanya di panduan guru karena sumbernya berbahasa Inggris. Lomba: beban terberat yang terangkat 5 cm (diukur pada ujung pintu jembatan). Model pintu jembatan dan beban disiapkan guru, tetapi e-modul hanya menyebut \"model pintu jembatan di meja uji\" atas permintaan pengguna. Batas suhu penangas 65 °C tidak dipakai lagi (tidak dipilih pengguna). Urutan sintaks baru: konstruktivisme (l1), bertanya (l3, pemantik-2-1 BK2, pemantik-2-2 LI1), inkuiri (l2, l2-hukum1, l2-proses berisi materi usaha dan empat proses dari l5 lama, teks adiabatik dari l3 lama, serta persamaan dan contoh soal tinggi angkat pendorong spuit), pemodelan (l5, demonstrasi botol-selang-spuit tegak: demo-2-1 BK3, demo-2-2 BK2, demo-2-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-2-25, r2-5, lkpd-2-18 BK3, r2-7 memperbaiki, r2-6, refleksi-2, lkpd-2-13, lkpd-2-22), penilaian autentik (l7). Dihapus: tanya-2-1, tanya-2-2, strategi-2-1, strategi-2-2, lembar spesifikasi kelompok tani, contoh dua tahap, tabel empat tahap pemompaan dan contoh 500 mL/30 cm, glosarium katup searah, rujukan Ingenium. Indikator: lkpd-2-24 BK2, r2-5 LI4. Contoh soal kunci: 500 mL, 30 → 60 °C, A = 5,7 cm², beban 2,0 kg → p ≈ 135,4 kPa, V1 ≈ 373 mL, ΔV ≈ 36,9 mL, h ≈ 6,5 cm, W ≈ 5,0 J, mgh ≈ 1,3 J, Q ≈ 17,5 J; beban terberat 5 cm ≈ 4,3 kg. Luas penampang 5,7 cm² dari diameter dalam spuit 50 mL BD 26,96 mm (claude/kb2-prototipe-mesin-spuit.md)."
   ],
   "pertemuan": [
     {
       "ke": 3,
       "tahap": [
         "konstruktivisme",
-        "inkuiri",
         "bertanya",
-        "masyarakat-belajar"
+        "inkuiri",
+        "pemodelan"
       ]
     },
     {
       "ke": 4,
       "tahap": [
-        "pemodelan",
+        "masyarakat-belajar",
         "refleksi",
         "penilaian-autentik"
       ]
@@ -204,7 +208,7 @@
   "layar": [
     {
       "id": "l1",
-      "judul": "Pompa air bertenaga udara panas",
+      "judul": "Pintu jembatan yang diangkat dengan udara panas",
       "tahap": "konstruktivisme",
       "stem": [
         "S"
@@ -220,10 +224,10 @@
       "peranGuru": "Menyajikan masalah kontekstual dan simulasi partikel gas, lalu memancing dugaan awal murid.",
       "panduanGuru": {
         "kegiatan": [
-          "Menegaskan bahwa Kelompok Tani Sumber Rejeki dan permintaannya adalah skenario rekaan, sedangkan pompa air bertenaga udara panas pada masa lalu adalah fakta bersumber (koleksi museum Ingenium).",
-          "Membuka simulasi partikel gas bersama murid. Minta murid memilih \"Tekanan\" di panel \"Jaga tetap\", menaikkan suhu, lalu mengamati wadah yang melebar karena partikel gas mendorong dindingnya. Tidak memperagakan pompa atau alat jadi apa pun, karena bentuk pompa dirancang murid sendiri.",
+          "Menegaskan bahwa kampung nelayan dan permintaannya adalah skenario rekaan, sedangkan Jembatan Kota Intan adalah jembatan jungkit nyata peninggalan VOC (Good News From Indonesia, 2024, 2026). Sebagai pengayaan, guru dapat menceritakan Tower Bridge di London yang sampai 1976 dibuka dengan tenaga uap dan air bertekanan (Tower Bridge, t.t.).",
+          "Membuka simulasi partikel gas bersama murid. Minta murid memilih \"Tekanan\" di panel \"Jaga tetap\", menaikkan suhu, lalu mengamati wadah yang melebar karena partikel gas mendorong dindingnya. Alat dasar baru diperagakan di tahap pemodelan.",
           "Meminta murid mencatat pengamatan ({lkpd-2-1}) dan dugaan awal ({lkpd-2-2}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan lomba: setiap kelompok merancang pompa air bertenaga udara panas sendiri. Air dinaikkan ke tandon atas setinggi 30 cm, paling banyak 5 kali proses pemompaan dalam batas waktu yang guru umumkan. Pemenangnya kelompok dengan total air terbanyak. Bentuk, mekanisme, dan bahan bebas.",
+          "Menyampaikan tantangan lomba: setiap kelompok merancang pendorong pintu jembatan bertenaga udara panas yang memakai spuit sebagai pengangkat. Pintu jembatan harus terangkat 5 cm, dan pemenangnya kelompok yang dapat mengangkat beban terberat.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-2-3}) dan daftar informasi yang dibutuhkan ({lkpd-2-4})."
         ],
         "pertanyaanPemantik": [
@@ -237,18 +241,18 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Kebun tanpa listrik",
-          "isi": "Misalkan Kelompok Tani Sumber Rejeki perlu menaikkan air sungai ke tandon 200 liter setinggi 1 meter untuk menyiram kebun, padahal kebun itu jauh dari listrik dan bahan bakarnya hanya ranting kering untuk tungku. Bisakah panas tungku dipakai untuk memompa air?"
+          "subjudul": "Jembatan di muara sungai",
+          "isi": "Misalkan di sebuah kampung nelayan, jembatan kayu menghubungkan dua tepi muara sungai. Setiap kali perahu nelayan hendak masuk atau keluar, pintu jembatan harus diangkat dengan tali yang ditarik beramai-ramai. Warga ingin pintu jembatan itu dapat diangkat tanpa listrik, cukup dengan panas dari tungku pengasapan ikan di dekat jembatan. Bisakah panas tungku dipakai untuk mengangkat pintu jembatan?"
         },
         {
           "tipe": "teks",
-          "subjudul": "Mesin udara panas",
-          "isi": "Lebih dari seratus tahun lalu, mesin udara panas sudah dipakai untuk memompa air. Udara di dalamnya dipanaskan dari luar hingga memuai dan mendorong piston, lalu didinginkan lagi; perubahan tekanan yang bergantian itulah yang menggerakkan pompa (Ingenium, t.t.)."
+          "subjudul": "Jembatan angkat sungguhan",
+          "isi": "Jembatan yang lantainya dapat diangkat agar kapal lewat bukan hal baru. Jembatan Kota Intan di Kali Besar, Jakarta, dibangun VOC pada 1628. Jembatan ini termasuk jembatan jungkit: lantainya terdiri atas dua bagian yang saling berhadapan dan dapat diangkat agar kapal dagang dapat melintas di bawahnya (Good News From Indonesia, 2024, 2026). Kini jembatan itu tidak lagi dioperasikan dan menjadi cagar budaya."
         },
         {
           "tipe": "teks",
           "subjudul": "Mengamati fenomena",
-          "isi": "Pompa udara panas memanfaatkan gas yang dipanaskan. Tekan **\"Buka simulasi\"** di bawah, lalu amati apa yang dilakukan gas ketika dipanaskan pada tekanan tetap."
+          "isi": "Tenaga pengangkat pintu jembatan di kampung itu akan berasal dari udara yang dipanaskan. Tekan **\"Buka simulasi\"** di bawah, lalu amati apa yang dilakukan gas ketika dipanaskan pada tekanan tetap."
         },
         {
           "tipe": "simulasi",
@@ -277,7 +281,7 @@
           "tipe": "isian",
           "id": "lkpd-2-2",
           "format": "teks-panjang",
-          "pertanyaan": "Apa dugaan awalmu: dari mana energi untuk mendorong dinding wadah berasal? Jika gas itu dipakai mendorong air ke tandon, apakah semua panas dari tungku berubah menjadi energi untuk mengangkat air?",
+          "pertanyaan": "Apa dugaan awalmu: dari mana energi untuk mendorong dinding wadah berasal? Jika gas itu dipakai untuk mengangkat pintu jembatan, apakah semua panas dari tungku berubah menjadi energi untuk mengangkat pintu jembatan?",
           "petunjuk": "Tidak ada jawaban salah di tahap ini.",
           "indikatorVariabel": [
             "BK1"
@@ -285,8 +289,8 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Tantangan untuk kelompokmu: lomba pompa air udara panas",
-          "isi": "Kelompok tani itu ingin melihat pompa air bertenaga udara panas bekerja sebelum membuatnya dalam ukuran besar. Kelompokmu ditantang **merancang pompa sendiri** yang menaikkan air ke **tandon atas setinggi 30 cm** dengan tenaga **udara yang dipanaskan**. Bentuk, mekanisme, dan bahannya **bebas** sesuai kreativitasmu, dari bahan sederhana dan murah. Setiap kelompok boleh menjalankan **paling banyak 5 kali proses pemompaan** dalam batas waktu yang diumumkan gurumu. Pemenangnya kelompok yang **memindahkan air paling banyak** ke tandon atas."
+          "subjudul": "Tantangan untuk kelompokmu: lomba pendorong pintu jembatan",
+          "isi": "Warga kampung ingin melihat dulu model kecilnya bekerja. Kelompokmu ditantang **merancang tenaga pendorong pintu jembatan** yang digerakkan oleh **udara yang dipanaskan** dan memakai **spuit** sebagai pengangkatnya. Pintu jembatan harus terangkat **setinggi 5 cm**. Bentuk, mekanisme, dan bahan lainnya **bebas** sesuai kreativitasmu, dari bahan sederhana dan murah. Pemenangnya kelompok yang pendorongnya dapat mengangkat **beban terberat** setinggi 5 cm."
         },
         {
           "tipe": "isian",
@@ -308,6 +312,69 @@
             "Perkiraan sumbernya"
           ],
           "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "judul": "Pertanyaan pemantik",
+      "tahap": "bertanya",
+      "stem": [
+        "S"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI1"
+        ]
+      },
+      "peranGuru": "Mengajukan pertanyaan pemantik untuk memperdalam pemahaman murid tentang fenomena dan masalah, lalu menanggapi jawaban murid dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Mengajukan ketiga pertanyaan pemantik secara lisan, satu per satu, sambil menunjuk kembali simulasi dan cerita jembatan di tahap sebelumnya.",
+          "Memberi waktu setiap murid menulis jawaban beserta alasannya ({pemantik-2-1}). Jawaban belum dinilai benar atau salah karena akan diperiksa di tahap Penyelidikan.",
+          "Meminta beberapa murid membacakan jawabannya, lalu menanggapinya dengan pertanyaan balik, misalnya \"Apa buktinya?\" atau \"Bagaimana jika sambungannya bocor?\".",
+          "Meminta murid menulis pertanyaan lanjutan dan informasi yang perlu dicari ({pemantik-2-2}), lalu mengumpulkan beberapa pertanyaan sebagai arah penyelidikan."
+        ],
+        "pertanyaanPemantik": [
+          "Pada simulasi tadi, gas yang dipanaskan pada tekanan tetap mendorong dinding wadah. Jika di atas pengisap spuit diletakkan beban yang lebih berat, apakah udara yang dipanaskan masih dapat mendorongnya naik? Apa yang berubah pada udara itu?",
+          "Agar pintu jembatan terangkat lebih tinggi, mana yang lebih berguna: memanaskan udara sampai lebih panas atau memakai wadah udara yang lebih besar?",
+          "Apakah semua panas dari penangas berubah menjadi energi untuk mengangkat pintu jembatan? Jika tidak, ke mana sisanya?"
+        ],
+        "antisipasi": [
+          "Murid menjawab tanpa alasan. Minta murid memakai pola \"Saya berpendapat ..., karena ...\".",
+          "Murid enggan menjawab karena takut salah. Tegaskan bahwa jawaban di tahap ini adalah dugaan yang akan diuji, bukan nilai.",
+          "Murid mengira beban yang lebih berat membuat udara lebih sulit dipanaskan. Jangan dikoreksi dulu; minta murid memeriksanya di tahap Penyelidikan."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Gurumu akan mengajukan beberapa **pertanyaan pemantik** tentang pendorong pintu jembatan bertenaga udara panas. Jawablah dengan pengetahuanmu sekarang dan sertakan alasannya. Jawabanmu belum dinilai benar atau salah; kamu akan memeriksanya lagi di tahap Penyelidikan."
+        },
+        {
+          "tipe": "isian",
+          "id": "pemantik-2-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Jawab pertanyaan pemantik berikut beserta alasannya. a) Pada simulasi tadi, gas yang dipanaskan pada tekanan tetap mendorong dinding wadah. Jika di atas pengisap spuit diletakkan beban yang lebih berat, apakah udara yang dipanaskan masih dapat mendorongnya naik? Apa yang berubah pada udara itu? b) Agar pintu jembatan terangkat lebih tinggi, mana yang lebih berguna: memanaskan udara sampai lebih panas atau memakai wadah udara yang lebih besar? c) Apakah semua panas dari penangas berubah menjadi energi untuk mengangkat pintu jembatan? Jika tidak, ke mana sisanya?",
+          "petunjuk": "Tulis setiap jawaban dengan pola \"Saya berpendapat ..., karena ...\". Alasanmu boleh berasal dari pengalaman sehari-hari, dari KB 1, atau dari simulasi di awal kegiatan.",
+          "baris": 8,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "pemantik-2-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Setelah mendengar jawaban teman-temanmu, pertanyaan apa yang masih ingin kamu ketahui jawabannya? Informasi apa yang perlu kamu cari untuk menjawabnya, dan dari mana kamu dapat memperolehnya?",
+          "petunjuk": "Sumbernya dapat berupa simulasi, buku, atau sumber daring. Pertanyaan ini menjadi arah penyelidikanmu.",
+          "baris": 5,
           "indikatorVariabel": [
             "LI1"
           ]
@@ -337,8 +404,8 @@
           "Menayangkan video fire syringe dan meminta murid membandingkannya dengan pemampatan cepat di simulasi.",
           "Meminta murid mengamati suhu gas saat wadah dimampatkan dan dimuaikan cepat di simulasi ({lkpd-2-7}).",
           "Mencontohkan pemakaian widget diagram p-V mode jelajah, lalu meminta murid menalar usaha pada volume tetap ({lkpd-2-8}).",
-          "Meminta murid menelusuri sendiri cara kerja mesin udara panas untuk memompa air ({telusur-2-1}) dan menilai setiap sumber dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
-          "Meminta murid memadukan isi sumbernya dengan hasil penyelidikan ({lkpd-2-23}). Informasi ini dipakai lagi saat merancang pompa."
+          "Meminta murid menelusuri sendiri cara kerja jembatan angkat ({telusur-2-1}): bagian yang diangkat, tenaga penggeraknya, dan tinggi bukaannya. Setiap sumber dinilai dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
+          "Meminta murid memadukan isi sumbernya dengan hasil penyelidikan ({lkpd-2-23}). Informasi ini dipakai lagi saat merancang pendorong pintu jembatan."
         ],
         "pertanyaanPemantik": [
           "Apa arti luas di bawah lintasan?",
@@ -346,7 +413,7 @@
         ],
         "antisipasi": [
           "Murid membaca sumbu terbalik (V terhadap p). Tunjukkan label sumbu sebelum murid menggambar.",
-          "Murid hanya menemukan halaman toko atau video tanpa penjelasan. Sarankan kata kunci mesin Stirling pompa air, lalu arahkan ke laporan penelitian perguruan tinggi."
+          "Murid hanya menemukan foto atau unggahan wisata. Sarankan kata kunci \"jembatan jungkit\" atau \"jembatan angkat\" ditambah nama jembatannya, lalu arahkan ke situs pemerintah, pengelola cagar budaya, atau media yang menyebut sumbernya."
         ]
       },
       "blok": [
@@ -438,16 +505,16 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Dari simulasi ke mesin yang sebenarnya",
-          "isi": "Wadah di simulasi dan widget belum menunjukkan bagaimana mesin udara panas yang sebenarnya bekerja. Kelompokmu akan merancang pompa seperti itu, jadi kamu perlu tahu bagian mana yang dipanaskan, bagian mana yang didinginkan, dan berapa suhunya."
+          "subjudul": "Dari simulasi ke jembatan yang sebenarnya",
+          "isi": "Wadah di simulasi belum menunjukkan bagaimana pintu jembatan sungguhan diangkat. Kelompokmu akan merancang tenaga pendorongnya, jadi kamu perlu tahu bagian mana yang diangkat, tenaga apa yang menggerakkannya, dan seberapa tinggi bukaannya."
         },
         {
           "tipe": "penelusuran",
           "id": "telusur-2-1",
           "judul": "Ayo berliterasi!",
-          "pengantar": "Cari sendiri di internet cara kerja mesin udara panas yang dipakai untuk memompa air. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
-          "petunjuk": "Mesin seperti ini punya beberapa nama, misalnya mesin Stirling. Laporan penelitian dari perguruan tinggi biasanya memuat suhu dan hasil ujinya. Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
-          "contohKataKunci": "\"mesin udara panas\" pompa air",
+          "pengantar": "Cari sendiri di internet cara kerja jembatan angkat (jembatan jungkit), misalnya Jembatan Kota Intan atau jembatan angkat lain. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "petunjuk": "Jembatan seperti ini punya beberapa nama, misalnya jembatan angkat, jembatan jungkit, atau jembatan buka-tutup. Sumber dari pemerintah, pengelola cagar budaya, atau media yang menyebut sumbernya lebih dapat diperiksa. Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
+          "contohKataKunci": "\"jembatan jungkit\" cara kerja",
           "minSumber": 1,
           "daftarPeriksa": [
             {
@@ -479,7 +546,7 @@
           "tipe": "isian",
           "id": "lkpd-2-23",
           "format": "teks-panjang",
-          "pertanyaan": "Padukan sumber yang kamu temukan dengan hasil penyelidikanmu. a) Bagian mana dari mesin itu yang dipanaskan dan bagian mana yang didinginkan? Tuliskan suhunya jika ada. b) Kapan udara di dalamnya memuai dan kapan menyusut? c) Lintasan mana pada diagram p-V yang mirip dengan proses itu?",
+          "pertanyaan": "Padukan sumber yang kamu temukan dengan hasil penyelidikanmu. a) Bagian mana dari jembatan itu yang diangkat, dan tenaga apa yang mengangkatnya? b) Jika tenaganya berasal dari gas yang dipanaskan, kapan gas itu memuai dan kapan menyusut? c) Lintasan mana pada diagram p-V yang mirip dengan proses itu?",
           "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
           "baris": 6,
           "indikatorVariabel": [
@@ -640,907 +707,42 @@
       ]
     },
     {
-      "id": "l3",
-      "judul": "Pertanyaanmu tentang proses termodinamika dan diagram p-V",
-      "tahap": "bertanya",
+      "id": "l2-proses",
+      "judul": "Usaha dan empat proses termodinamika",
+      "tahap": "inkuiri",
       "stem": [
         "S",
+        "T",
         "M"
       ],
       "indikatorTahap": {
         "bk": [
-          "BK2",
           "BK3",
           "BK4"
         ],
         "li": [
-          "LI1"
+          "LI2"
         ]
       },
-      "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "peranGuru": "Mencontohkan perhitungan W = pΔV dan W = nRT ln(V2/V1), membimbing murid memeriksa hasilnya dengan widget diagram p-V, lalu menerapkannya pada pendorong spuit.",
       "panduanGuru": {
         "kegiatan": [
-          "Menjelaskan proses adiabatik secara singkat.",
-          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang pompa air bertenaga udara panas ({tanya-2-1}).",
-          "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-2-2}).",
-          "Meminta setiap murid menyusun strategi pemecahan masalah ({strategi-2-1}): konsep yang dipakai dan ramalannya, lalu data penyelidikan yang mendukungnya. Setiap murid menyajikan strateginya secara singkat (sekitar 1 menit) kepada kelompok, lalu kelompok memilih satu strategi beserta alasannya.",
-          "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
-        ],
-        "pertanyaanPemantik": [
-          "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
-          "Apa yang ingin kamu ketahui lebih lanjut tentang pompa air bertenaga udara panas?"
-        ],
-        "antisipasi": [
-          "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
-          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama.",
-          "Strategi murid hanya menyebut nama rumus. Minta murid menuliskan apa yang diramalkan rumus itu untuk alat yang akan dirancang, dan data penyelidikan mana yang mendukungnya."
-        ]
-      },
-      "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Proses tanpa pertukaran kalor ($Q = 0$) disebut **proses adiabatik**; proses ini terjadi bila berlangsung sangat cepat atau di dalam sistem yang terisolasi dengan baik. Usaha oleh gas pada proses adiabatik sepenuhnya berasal dari penurunan energi dalamnya.",
-          "subjudul": "Proses adiabatik"
-        },
-        {
-          "tipe": "teks",
-          "isi": "Setelah menyelidiki diagram p-V dan Hukum Pertama, giliranmu bertanya. Pertanyaan yang baik membantu kelompokmu memahami konsep sebelum merancang.",
-          "subjudul": "Giliranmu bertanya"
-        },
-        {
-          "tipe": "isian",
-          "id": "tanya-2-1",
-          "format": "teks-panjang",
-          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu atau tentang pompa air bertenaga udara panas yang belum dapat kamu jawab.",
-          "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "LI1"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "tanya-2-2",
-          "format": "teks-panjang",
-          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Strategi memecahkan masalah",
-          "isi": "Pertanyaan dan jawaban tadi adalah bekal untuk memecahkan masalah kegiatan ini, yaitu pompa air bertenaga udara panas yang menaikkan air ke tandon atas. Susun strategimu sendiri dulu, lalu sajikan secara singkat kepada kelompokmu dan dengarkan strategi temanmu."
-        },
-        {
-          "tipe": "isian",
-          "id": "strategi-2-1",
-          "format": "teks-panjang",
-          "pertanyaan": "Konsep, hukum, atau persamaan mana yang akan kamu pakai untuk memecahkan masalah itu? Apa yang dapat kamu ramalkan dengan konsep tersebut?",
-          "petunjuk": "Tuliskan dengan pola \"Karena ..., maka ...\". Sebutkan nomor persamaannya jika ada.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK3"
-          ],
-          "soalLanjutan": [
-            {
-              "id": "strategi-2-2",
-              "pertanyaan": "Data atau pola apa dari tahap Penyelidikan yang mendukung ramalanmu? Setelah mendengar strategi temanmu, strategi mana yang akan kelompokmu pakai, dan apa alasannya?",
-              "petunjuk": "Sebutkan tabel, grafik, atau hasil simulasi yang kamu pakai sebagai bukti.",
-              "baris": 5,
-              "indikatorVariabel": [
-                "BK4",
-                "BK2"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l4",
-      "judul": "Merancang, membuat, dan menguji pompa air udara panas",
-      "tahap": "masyarakat-belajar",
-      "stem": [
-        "E",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK2"
-        ],
-        "li": [
-          "LI4"
-        ]
-      },
-      "peranGuru": "Memfasilitasi curah pendapat, memeriksa perhitungan dan rancangan, menyediakan bahan, serta mendampingi pembuatan dan pengujian pompa setiap kelompok.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang pompanya sendiri; tidak ada contoh pompa dari guru.",
-          "Membacakan permintaan kelompok tani rekaan dan lembar spesifikasinya, lalu mengerjakan contoh soal dua tahap: tegaskan bahwa udara mulai pada tekanan udara luar, sehingga air baru terdorong setelah tekanannya mencapai $p_0 + \\rho g h$.",
-          "Membahas empat tahap satu proses pemompaan dan contoh soal 500 mL, lalu kriteria, batasan, dan aturan lomba.",
-          "Mengumumkan batas waktu pengujian. Batas waktu ditentukan guru dari uji purwarupa sendiri, yaitu lama penangas mencapai 65 °C dan lama satu proses pemanasan-pendinginan.",
-          "Meminta penelusur informasi membawa hasil penelusurannya ({telusur-2-1}) sebagai bahan curah pendapat ({r2-2}).",
-          "Memeriksa tabel hitung ({data-2-hitung}) dan ramalan kelompok ({lkpd-2-24}) sebelum bahan dibagikan.",
-          "Mendampingi pengujian ({r2-4}, {data-2-uji}): tinggi 30 cm diukur dari permukaan air sumber sampai ujung selang di tandon atas, dan air di tandon atas diukur dengan gelas ukur setiap selesai satu proses.",
-          "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kriteria dapat dicapai dengan bahan yang tersedia dan untuk menentukan batas waktu.",
-          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan wadah panas, selang dan plastik dijauhkan dari api, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
-        ],
-        "pertanyaanPemantik": [
-          "Mengapa air tidak langsung terdorong begitu udara mulai dipanaskan?",
-          "Bagian mana dari rancanganmu yang menentukan banyaknya air terpompa dalam satu proses?",
-          "Ke mana saja kalor dari penangas pergi, dan berapa bagian yang benar-benar mengangkat air?"
-        ],
-        "antisipasi": [
-          "Murid menganggap udara langsung memuai pada tekanan tetap sejak suhu awal. Minta mereka menghitung suhu saat air mulai terdorong.",
-          "Murid memakai tekanan terukur sebagai tekanan gas pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak.",
-          "Air jauh lebih sedikit daripada hitungan. Periksa kebocoran, udara di selang yang tidak terendam, gesekan bagian bergerak, dan arah katup.",
-          "Air tidak terisap kembali saat wadah didinginkan. Periksa arah katup dan kerapatan sambungan; katup akuarium dibuat untuk udara, jadi uji dulu dengan air.",
-          "Kelompok memakai wadah sebesar mungkin. Itu boleh selama muat di penangas, tetapi ingatkan bahwa wadah besar lebih lama panas dan dingin, padahal waktu dibatasi."
-        ]
-      },
-      "blok": [
-        {
-          "tipe": "teks",
-          "subjudul": "Pembagian kelompok dan aturan lomba",
-          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang pompanya sendiri. Bentuk, mekanisme, dan bahannya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Semua kelompok menaikkan air ke **tandon atas setinggi 30 cm**. Pemenang lomba adalah kelompok dengan **total air terbanyak** di tandon atas dari paling banyak 5 proses pemompaan. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Lembar spesifikasi dari kelompok tani (rekaan)",
-          "mobile": "kartu",
-          "kolom": [
-            "Butir",
-            "Nilai"
-          ],
-          "baris": [
-            [
-              "Volume tandon",
-              "200 L"
-            ],
-            [
-              "Tinggi tandon di atas permukaan air sungai",
-              "1,0 m"
-            ],
-            [
-              "Suhu udara di dalam pompa saat dipanaskan tungku",
-              "paling tinggi 80 °C"
-            ],
-            [
-              "Suhu udara di dalam pompa setelah didinginkan air sungai",
-              "30 °C"
-            ],
-            [
-              "Volume wadah udara yang tersedia",
-              "paling besar 20 L"
-            ],
-            [
-              "Tekanan terukur yang masih ditahan sambungan pipa",
-              "paling besar 20 kPa"
-            ],
-            [
-              "Tekanan udara luar",
-              "101 kPa"
-            ]
-          ],
-          "sumber": "data rekaan untuk keperluan pembelajaran"
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: satu kali pemanasan dalam dua tahap",
-          "soal": "Sebagai contoh perhitungan, 10 L udara bersuhu 30 °C dan bertekanan 101 kPa dipanaskan sampai 80 °C untuk mendorong air secara langsung ke tandon setinggi 1,0 m. Pada suhu berapa air mulai terdorong? Berapa liter air terangkat, berapa usaha yang dilakukan udara, dan berapa kalor yang dibutuhkan?",
-          "langkah": [
-            "Tekanan yang dibutuhkan untuk mendorong air: $p = 101 + \\rho g h = 101 + \\dfrac{(1000)(9{,}8)(1{,}0)}{1000} \\approx 110{,}8$ kPa.",
-            "Tahap 1, volume tetap: tekanan naik dari 101 kPa ke 110,8 kPa. Suhunya $T = 303 \\times \\dfrac{110{,}8}{101} \\approx 332$ K, yaitu sekitar 59 °C. Sebelum suhu ini, belum ada air yang terdorong.",
-            "Tahap 2, tekanan tetap 110,8 kPa sampai 353 K: $V_2 = 10 \\times \\dfrac{101}{110{,}8} \\times \\dfrac{353}{303} \\approx 10{,}62$ L, jadi $\\Delta V \\approx 0{,}62$ L. Air yang terangkat sekitar 0,62 L.",
-            "Usaha oleh udara hanya terjadi di tahap 2: $W = p\\,\\Delta V = 110{,}8 \\times 0{,}62 \\approx 69$ J, karena 1 kPa·L = 1 J.",
-            "Kalor tahap 1 (volume tetap, $W = 0$): $Q_1 = \\Delta U = \\tfrac{5}{2} V\\,\\Delta p = \\tfrac{5}{2} \\times 10 \\times 9{,}8 \\approx 245$ J. Kalor tahap 2: $Q_2 = \\tfrac{7}{2} p\\,\\Delta V \\approx 240$ J. Jadi $Q \\approx 485$ J per pemanasan.",
-            "Usaha untuk mengangkat air hanya $\\rho g h\\,\\Delta V = 9{,}8 \\times 0{,}62 \\approx 6{,}1$ J, sekitar 1,3% dari kalor yang diserap."
-          ],
-          "catatan": "Separuh kalor habis di tahap 1 hanya untuk menaikkan tekanan, sebelum ada air yang bergerak. Kalor lainnya menaikkan energi dalam udara, yang dilepas lagi saat udara didinginkan."
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Empat tahap satu proses pemompaan",
-          "isi": "Apa pun bentuk pompamu, udara yang dipanaskan lalu didinginkan mengalami empat tahap pada tabel berikut. Udara kembali ke keadaan awalnya, jadi satu proses pemompaan membentuk **siklus** pada diagram p-V. Usaha bersih satu siklus sama dengan luas yang dikelilingi lintasannya."
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Empat tahap satu proses pemompaan udara panas",
-          "mobile": "kartu",
-          "kolom": [
-            "Tahap",
-            "Yang terjadi"
-          ],
-          "baris": [
-            [
-              "1. Dipanaskan, volume tetap",
-              "Tekanan udara naik, tetapi air belum terdorong sampai tekanannya mencapai p₀ + ρgh."
-            ],
-            [
-              "2. Dipanaskan, tekanan tetap",
-              "Udara memuai dan mendorong air naik ke tandon atas."
-            ],
-            [
-              "3. Didinginkan, volume tetap",
-              "Tekanan udara turun sampai sekitar p₀, sehingga air berhenti terdorong."
-            ],
-            [
-              "4. Didinginkan, tekanan tetap",
-              "Udara menyusut kembali ke volume awal, dan pompa siap untuk proses berikutnya."
-            ]
-          ]
-        },
-        {
-          "tipe": "rumus",
-          "tex": "\\begin{gathered} p_{\\text{atas}} = p_0 + \\rho g h, \\qquad \\Delta V = V_1\\,\\frac{p_0}{p_{\\text{atas}}}\\,\\frac{T_2}{T_1} - V_1 \\\\ W_{\\text{siklus}} = (p_{\\text{atas}} - p_0)\\,\\Delta V = \\rho g h\\,\\Delta V \\end{gathered}",
-          "keterangan": [
-            {
-              "simbol": "W_{\\text{siklus}}",
-              "arti": "usaha bersih udara dalam satu siklus, sama dengan luas siklus pada diagram p-V",
-              "satuan": "J"
-            },
-            {
-              "simbol": "\\Delta V",
-              "arti": "volume air yang terdorong ke tandon dalam satu proses pemompaan",
-              "satuan": "m³"
-            }
-          ]
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: satu proses pemompaan (data ilustratif)",
-          "soal": "Wadah berisi 500 mL udara 30 °C dan 101 kPa dipanaskan sampai 65 °C. Tandon atas 30 cm di atas permukaan air sumber. Pada suhu berapa air mulai terdorong? Berapa air terpompa, usaha bersih, dan kalor per pemanasan?",
-          "langkah": [
-            "Tekanan untuk mendorong air: $p_{\\text{atas}} = 101 + \\dfrac{(1000)(9{,}8)(0{,}30)}{1000} \\approx 103{,}94$ kPa.",
-            "Tahap 1 (volume tetap): $T = 303 \\times \\dfrac{103{,}94}{101} \\approx 311{,}8$ K, yaitu sekitar 38,8 °C. Sebelum suhu ini belum ada air yang keluar.",
-            "Tahap 2 (tekanan tetap): $\\Delta V = 500 \\times \\dfrac{101}{103{,}94} \\times \\dfrac{338}{303} - 500 \\approx 42{,}0$ mL. Itulah air yang terpompa dalam satu proses.",
-            "Usaha bersih satu siklus: $W = \\rho g h\\,\\Delta V = 2{,}94 \\times 0{,}0420 \\approx 0{,}123$ J (kPa × L = J).",
-            "Kalor per pemanasan: $Q = \\tfrac{5}{2}V\\,\\Delta p + \\tfrac{7}{2}p_{\\text{atas}}\\Delta V = \\tfrac{5}{2}(0{,}5)(2{,}94) + \\tfrac{7}{2}(103{,}94)(0{,}0420) \\approx 3{,}7 + 15{,}3 \\approx 19$ J.",
-            "Bagian kalor yang menjadi usaha mengangkat air hanya $0{,}123/19 \\approx 0{,}65\\%$."
-          ],
-          "catatan": "Hitungan ini mengabaikan gesekan bagian yang bergerak, tekanan untuk membuka katup, dan udara di selang yang tidak ikut memanas. Karena itu air yang terpompa pada alat nyata biasanya lebih sedikit. Dari hitungan ini terlihat juga bahwa air terpompa sebanding dengan volume udara yang ikut dipanaskan."
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Kriteria, batasan, dan aturan lomba pompa air udara panas",
-          "mobile": "kartu",
-          "kolom": [
-            "Butir",
-            "Ketentuan"
-          ],
-          "baris": [
-            [
-              "Kriteria wajib",
-              "Setiap proses pemompaan menaikkan paling sedikit 20 mL air ke tandon atas setinggi 30 cm"
-            ],
-            [
-              "Penentu pemenang lomba",
-              "Total air di tandon atas dari paling banyak 5 proses pemompaan, diukur dengan gelas ukur"
-            ],
-            [
-              "Batasan 1",
-              "Tinggi tandon atas 30 cm untuk semua kelompok, diukur dari permukaan air sumber sampai ujung selang di tandon atas"
-            ],
-            [
-              "Batasan 2",
-              "Suhu air penangas paling tinggi 65 °C; pendinginnya air keran"
-            ],
-            [
-              "Batasan 3",
-              "Wadah udara harus muat di penangas yang disediakan; ukuran dan bahannya bebas selama muat"
-            ],
-            [
-              "Batasan 4",
-              "Paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan gurumu"
-            ],
-            [
-              "Batasan 5",
-              "Air yang dihitung hanya air yang sampai di tandon atas"
-            ],
-            [
-              "Kebebasan rancangan",
-              "Bentuk, mekanisme, dan bahan bebas sesuai kreativitas kelompok, asalkan digerakkan oleh udara yang dipanaskan dan didinginkan"
-            ]
-          ],
-          "sumber": "rancangan penulis"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Bahan dan alat yang disediakan",
-          "mobile": "kartu",
-          "kolom": [
-            "Bahan atau alat",
-            "Kegunaan"
-          ],
-          "baris": [
-            [
-              "Pembakar spiritus, kaki tiga, kasa kawat, gelas kimia besar atau panci",
-              "penangas"
-            ],
-            [
-              "Baskom berisi air keran",
-              "pendingin"
-            ],
-            [
-              "Termometer (2 per kelompok)",
-              "mengukur suhu penangas dan air pendingin"
-            ],
-            [
-              "Botol kaca dan botol plastik berbagai ukuran, tutup atau sumbat",
-              "wadah udara dan wadah air"
-            ],
-            [
-              "Spuit berbagai ukuran, balon, kantong plastik",
-              "bagian yang bergerak atau mengembang"
-            ],
-            [
-              "Selang akuarium, sambungan T, katup searah akuarium",
-              "penghubung dan pengatur arah aliran"
-            ],
-            [
-              "Lem tembak atau lem epoksi, plastisin, selotip",
-              "perapat sambungan"
-            ],
-            [
-              "Bak air sumber, gelas plastik sebagai tandon atas, penyangga, mistar",
-              "sumber air dan tandon atas setinggi 30 cm"
-            ],
-            [
-              "Gelas ukur",
-              "mengukur volume wadah dan air terpompa"
-            ],
-            [
-              "Penjepit, sarung tangan, kacamata pelindung",
-              "keselamatan"
-            ]
-          ],
-          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
-        },
-        {
-          "tipe": "tugas-rancangan",
-          "id": "rancangan-2",
-          "judul": "Pompa air bertenaga udara panas",
-          "masalah": "Rancang, buat, dan uji pompa air bertenaga udara panas yang menaikkan air ke tandon atas setinggi 30 cm. Jalankan paling banyak 5 kali proses pemompaan dalam batas waktu yang diumumkan gurumu, lalu bandingkan air terpompa dengan hitunganmu. Gunakan hitungan yang sama untuk memperkirakan pompa skala penuh bagi tandon 200 L setinggi 1 m.",
-          "kriteria": [
-            "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
-            "Suhu saat air mulai terdorong, volume air terpompa, usaha, dan kalor dihitung dengan suhu kelvin dan tekanan mutlak sebelum pengujian",
-            "Setiap proses pemompaan menaikkan paling sedikit 20 mL air ke tandon atas setinggi 30 cm",
-            "Air di tandon atas diukur dengan gelas ukur setiap selesai satu proses",
-            "Satu proses pemompaan digambarkan pada diagram p-V dan usaha bersihnya ditunjukkan sebagai luas siklus",
-            "Selisih hasil uji dan hitungan dijelaskan, termasuk mengapa hanya sebagian kecil kalor menjadi usaha mengangkat air"
-          ],
-          "batasan": [
-            "Pompa digerakkan oleh udara yang dipanaskan dan didinginkan",
-            "Suhu air penangas paling tinggi 65 °C; pendinginnya air keran",
-            "Wadah udara harus muat di penangas yang disediakan",
-            "Paling banyak 5 kali proses pemompaan dalam batas waktu yang diumumkan gurumu",
-            "Perhitungan dasar menganggap udara sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$) dan mengabaikan gesekan, tekanan pembuka katup, serta kalor untuk memanaskan dinding wadah"
-          ],
-          "peranKelompok": [
-            {
-              "peran": "Penjaga suhu",
-              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca termometer, dan memindahkan botol ke baskom pendingin"
-            },
-            {
-              "peran": "Perakit",
-              "tugas": "Menyusun sketsa berlabel, merakit pompa, dan memastikan semua sambungan kedap"
-            },
-            {
-              "peran": "Penghitung dan pencatat",
-              "tugas": "Mengisi tabel hitung, mengukur air di tandon atas setiap proses, dan mengisi tabel uji"
-            },
-            {
-              "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun diagram p-V dan alasan pemilihan gagasan, dan menyajikan hasil kelompok"
-            }
-          ],
-          "langkah": [
-            {
-              "id": "r2-1",
-              "tahap": "menetapkan-masalah",
-              "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah kelompok tani dengan kata-kata kelompokmu. Sebutkan kriteria dan batasan lomba, sistem yang kalian amati, dan empat tahap yang akan dialami udara dalam satu proses pemompaan."
-            },
-            {
-              "id": "r2-2",
-              "tahap": "bertukar-pikiran",
-              "format": "tabel",
-              "instruksi": "Ajukan paling sedikit tiga gagasan pompa yang berbeda. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan air terpompa setiap proses beserta alasannya. Pilih gagasan yang paling mungkin memindahkan air terbanyak dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
-              "kolom": [
-                "Gagasan",
-                "Cara kerja singkat",
-                "Bahan yang dibutuhkan",
-                "Perkiraan air per proses (mL)",
-                "Alasan"
-              ],
-              "jumlahBaris": 4
-            },
-            {
-              "id": "r2-3",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel gagasan terpilih, lalu gambarkan satu proses pemompaan pada diagram p-V dan arsir usaha bersihnya. Ukur volume wadah udara dengan mengisinya penuh air lalu menuangnya ke gelas ukur (keringkan lagi wadahnya). Isi Tabel hitung untuk pompa kelompokmu dan untuk skala penuh. Tuliskan daftar bahan, langkah pembuatan, dan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini beserta sumbernya."
-            },
-            {
-              "id": "r2-4",
-              "tahap": "menguji-prototipe",
-              "format": "teks-panjang",
-              "instruksi": "Buat pompa sesuai rancangan. Panaskan udara di penangas paling tinggi 65 °C, catat suhu saat air mulai keluar, dan tunggu sampai air berhenti keluar. Dinginkan dengan air keran sampai pompa siap lagi. Ukur air di tandon atas dengan gelas ukur. Jalankan paling banyak 5 proses dalam batas waktu yang diumumkan gurumu, lalu isi Tabel uji. Apakah setiap proses menaikkan paling sedikit 20 mL? Jika hasilnya jauh dari hitungan, jelaskan penyebabnya dengan konsep gas ideal dan Hukum Pertama, lalu tuliskan perubahan yang kalian coba."
-            }
-          ],
-          "produk": "Perbandingan gagasan, sketsa berlabel, diagram p-V, tabel hitung pompa kelompok dan skala penuh, pompa yang sudah diuji, dan hasil uji",
-          "rubrik": "rubrik-2",
-          "indikatorVariabel": [
-            "BK2",
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tabel-isian",
-          "id": "data-2-hitung",
-          "judul": "Tabel hitung",
-          "instruksi": "Baris pertama untuk pompa kelompokmu (tinggi tandon atas 30 cm), baris kedua untuk skala penuh (volume udara paling besar 20 L = 20.000 mL, suhu paling tinggi 80 °C, tinggi 100 cm). Kolom hitung memakai dua tahap: udara dipanaskan pada volume tetap sampai tekanannya cukup untuk mendorong air, lalu memuai pada tekanan tetap. Jika suhu pemanasan lebih rendah daripada suhu saat air mulai terdorong, tidak ada air yang terpompa.",
-          "kolom": [
-            {
-              "kunci": "ket",
-              "label": "Keterangan",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "V",
-              "label": "Volume udara",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "t1",
-              "label": "Suhu awal",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "t2",
-              "label": "Suhu pemanasan",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "h",
-              "label": "Tinggi tandon atas",
-              "satuan": "cm",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "p",
-              "label": "Tekanan mutlak saat mendorong air",
-              "satuan": "kPa",
-              "tipe": "hitung",
-              "hitung": "101+0.098*h"
-            },
-            {
-              "kunci": "tm",
-              "label": "Suhu saat air mulai terdorong",
-              "satuan": "°C",
-              "tipe": "hitung",
-              "hitung": "(t1+273)*p/101-273"
-            },
-            {
-              "kunci": "dV",
-              "label": "Air terpompa per proses (ΔV)",
-              "satuan": "mL",
-              "tipe": "hitung",
-              "hitung": "V*(101/p)*((t2+273)/(t1+273))-V"
-            },
-            {
-              "kunci": "tot",
-              "label": "Ramalan total 5 proses",
-              "satuan": "mL",
-              "tipe": "hitung",
-              "hitung": "5*dV"
-            },
-            {
-              "kunci": "W",
-              "label": "Usaha oleh udara (pΔV)",
-              "satuan": "J",
-              "tipe": "hitung",
-              "hitung": "p*dV/1000"
-            },
-            {
-              "kunci": "Q",
-              "label": "Kalor per pemanasan",
-              "satuan": "J",
-              "tipe": "hitung",
-              "hitung": "(2.5*V*(p-101)+3.5*p*dV)/1000"
-            },
-            {
-              "kunci": "Wa",
-              "label": "Usaha mengangkat air (ρghΔV)",
-              "satuan": "J",
-              "tipe": "hitung",
-              "hitung": "0.098*h*dV/1000"
-            },
-            {
-              "kunci": "eta",
-              "label": "Bagian kalor yang mengangkat air",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "Wa/Q*100"
-            },
-            {
-              "kunci": "n",
-              "label": "Jumlah proses untuk 200 L",
-              "satuan": "kali",
-              "tipe": "hitung",
-              "hitung": "200000/dV"
-            }
-          ],
-          "jumlahBaris": 2,
-          "barisAwal": [
-            [
-              "Pompa kelompok",
-              "",
-              "",
-              "",
-              "30"
-            ],
-            [
-              "Skala penuh",
-              "",
-              "",
-              "",
-              "100"
-            ]
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-24",
-          "format": "teks-panjang",
-          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. a) Berapa total air yang akan sampai di tandon atas dalam 5 proses? b) Apakah hasilnya akan sama dengan hitungan, lebih sedikit, atau lebih banyak? Bagian mana dari rancanganmu yang paling memengaruhinya? Berikan alasan untuk setiap ramalan.",
-          "petunjuk": "Pikirkan tekanan yang dibutuhkan untuk mendorong air dan kapan udara mulai memuai. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK3"
-          ]
-        },
-        {
-          "tipe": "tabel-isian",
-          "id": "data-2-uji",
-          "judul": "Tabel uji",
-          "instruksi": "Catat hasil setiap proses pemompaan. Air terpompa menurut hitungan diambil dari baris pertama Tabel hitung. Biarkan baris kosong jika waktu habis sebelum proses itu dijalankan. Jumlahkan air terpompa semua proses sebagai hasil lomba kelompokmu.",
-          "kolom": [
-            {
-              "kunci": "sik",
-              "label": "Proses",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "t1",
-              "label": "Suhu air pendingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "t2",
-              "label": "Suhu penangas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tm",
-              "label": "Suhu saat air mulai keluar",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "vu",
-              "label": "Air terpompa",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "vp",
-              "label": "Air terpompa menurut hitungan",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "s",
-              "label": "Selisih",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "(vu-vp)/vp*100"
-            }
-          ],
-          "jumlahBaris": 5,
-          "barisAwal": [
-            [
-              "1"
-            ],
-            [
-              "2"
-            ],
-            [
-              "3"
-            ],
-            [
-              "4"
-            ],
-            [
-              "5"
-            ]
-          ],
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        },
-        {
-          "tipe": "rubrik",
-          "jenisPenilaian": "autentik",
-          "id": "rubrik-2",
-          "judul": "Rubrik perancangan dan pengujian pompa air udara panas",
-          "untuk": "rancangan-2",
-          "skala": [
-            4,
-            3,
-            2,
-            1
-          ],
-          "kriteria": [
-            {
-              "aspek": "Pengukuran dan data sebagai bukti",
-              "indikatorVariabel": [
-                "BK2"
-              ],
-              "deskriptor": {
-                "4": "Suhu penangas dijaga, setiap proses yang dijalankan diukur lengkap dengan gelas ukur, dan data dipakai untuk membandingkan dengan hitungan serta memperbaiki rancangan",
-                "3": "Pengukuran setiap proses benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
-                "2": "Hanya sebagian proses yang diukur, atau volume air tidak diukur dengan gelas ukur",
-                "1": "Data tidak dicatat atau tidak dapat dipakai"
-              },
-              "stem": [
-                "E",
-                "T",
-                "M"
-              ]
-            },
-            {
-              "aspek": "Penjelasan konsep dan perhitungan",
-              "indikatorVariabel": [
-                "BK3"
-              ],
-              "deskriptor": {
-                "4": "Pemilihan gagasan didukung perbandingan dan alasan; siklus digambarkan dengan benar pada diagram p-V; volume, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama; selisih hasil uji dan hitungan dijelaskan",
-                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih hasil uji belum dijelaskan",
-                "2": "Siklus digambarkan keliru, atau perhitungan memakai suhu Celsius, tekanan terukur sebagai tekanan mutlak, atau tanda Hukum Pertama yang keliru",
-                "1": "Konsep dan perhitungan keliru"
-              },
-              "stem": [
-                "S",
-                "E",
-                "M"
-              ]
-            },
-            {
-              "aspek": "Penggunaan sumber",
-              "indikatorVariabel": [
-                "LI3",
-                "LI4"
-              ],
-              "deskriptor": {
-                "4": "Memadukan hasil uji, persamaan dari buku, spesifikasi kelompok tani, dan sumber hasil penelusuran tentang mesin udara panas secara tepat serta mencantumkan sumbernya lengkap",
-                "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
-                "2": "Hanya memakai satu atau dua sumber informasi",
-                "1": "Tidak menunjukkan sumber informasi yang dipakai"
-              },
-              "stem": [
-                "S",
-                "T"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l5",
-      "judul": "Menghitung usaha dan meringkas empat proses",
-      "tahap": "pemodelan",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK4"
-        ],
-        "li": [
-          "LI3"
-        ]
-      },
-      "peranGuru": "Mencontohkan perhitungan W = pΔV dan W = nRT ln(V2/V1), lalu meminta murid memeriksa hasilnya dengan widget diagram p-V.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-2-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok pemenang, dan bagian kalor yang mengangkat air ({lkpd-2-25}).",
           "Mengerjakan contoh soal isobarik dan isotermal langkah demi langkah sebagai model, termasuk konversi L ke m³.",
           "Meminta murid menghitung usaha isotermal sendiri ({lkpd-2-10}) dan memeriksanya dengan widget.",
-          "Membahas Hukum Pertama pada empat proses dan contoh isobarik, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
-          "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan.",
-          "Mengerjakan contoh pemampatan cepat dan lambat, lalu meminta murid mengumpulkan informasi dari contoh, widget, dan tabel ({lkpd-2-16}), merumuskan pola umumnya ({lkpd-2-21}), serta menyajikan rancangan ({r2-5})."
+          "Menjelaskan proses adiabatik dan Hukum Pertama pada empat proses, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
+          "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan, lalu mengumpulkan informasi ({lkpd-2-16}) dan merumuskan pola umumnya ({lkpd-2-21}).",
+          "Membahas contoh soal pendorong spuit: beban menetapkan tekanan, udara memuai pada tekanan tetap, dan hanya sebagian kecil kalor yang mengangkat beban."
         ],
         "pertanyaanPemantik": [
-          "Mengapa wadah udara yang lebih besar memindahkan air lebih banyak, tetapi bagian kalor yang mengangkat air tetap sangat kecil?",
-          "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?"
+          "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?",
+          "Mengapa beban yang lebih berat membuat pengisap terangkat lebih rendah, padahal udaranya dipanaskan sampai suhu yang sama?"
         ],
         "antisipasi": [
-          "Murid lupa mengubah liter ke m³. Ingatkan bahwa kPa × L = J."
+          "Murid lupa mengubah liter ke m³. Ingatkan bahwa kPa × L = J.",
+          "Murid memakai tekanan terukur pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak, $p_0 + mg/A$."
         ]
       },
       "blok": [
-        {
-          "tipe": "teks",
-          "subjudul": "Data kelas",
-          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat pompa yang berbeda, sehingga data kelas menunjukkan **rancangan mana yang memindahkan air paling banyak** dan **seberapa dekat hasil ukur dengan hitungan**. Bandingkan juga bagian kalor yang benar-benar mengangkat air."
-        },
-        {
-          "tipe": "tabel-isian",
-          "id": "data-2-kelas",
-          "judul": "Tabel data kelas",
-          "instruksi": "Isi data setiap kelompok. Rata-rata air per proses dihitung dari total air dibagi jumlah proses yang dijalankan. Kolom abu-abu dihitung otomatis (tinggi tandon atas 30 cm, tekanan udara luar 101 kPa).",
-          "kolom": [
-            {
-              "kunci": "kel",
-              "label": "Kelompok",
-              "satuan": "",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "cara",
-              "label": "Cara kerja pompa",
-              "satuan": "",
-              "tipe": "teks"
-            },
-            {
-              "kunci": "V",
-              "label": "Volume wadah udara",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "t1",
-              "label": "Suhu air pendingin",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "t2",
-              "label": "Suhu penangas",
-              "satuan": "°C",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "np",
-              "label": "Jumlah proses dijalankan",
-              "satuan": "",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "tot",
-              "label": "Total air di tandon atas",
-              "satuan": "mL",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "vu",
-              "label": "Rata-rata air per proses",
-              "satuan": "mL",
-              "tipe": "hitung",
-              "hitung": "tot/np"
-            },
-            {
-              "kunci": "vh",
-              "label": "Air per proses menurut hitungan",
-              "satuan": "mL",
-              "tipe": "hitung",
-              "hitung": "V*(101/103.94)*((t2+273)/(t1+273))-V"
-            },
-            {
-              "kunci": "Wa",
-              "label": "Usaha mengangkat air per proses",
-              "satuan": "mJ",
-              "tipe": "hitung",
-              "hitung": "2.94*vu"
-            },
-            {
-              "kunci": "Q",
-              "label": "Kalor per pemanasan (hitungan)",
-              "satuan": "J",
-              "tipe": "hitung",
-              "hitung": "(2.5*V*2.94+3.5*103.94*vh)/1000"
-            },
-            {
-              "kunci": "eta",
-              "label": "Bagian kalor yang mengangkat air",
-              "satuan": "%",
-              "tipe": "hitung",
-              "hitung": "Wa/Q/10"
-            }
-          ],
-          "jumlahBaris": 6,
-          "barisAwal": [
-            [
-              "1"
-            ],
-            [
-              "2"
-            ],
-            [
-              "3"
-            ],
-            [
-              "4"
-            ],
-            [
-              "5"
-            ],
-            [
-              "6"
-            ]
-          ]
-        },
-        {
-          "tipe": "grafik-data",
-          "id": "grafik-2-kelas",
-          "sumberData": "data-2-kelas",
-          "sumbuX": "V",
-          "sumbuY": "vu",
-          "seri": [
-            {
-              "kunci": "vu",
-              "label": "hasil ukur"
-            },
-            {
-              "kunci": "vh",
-              "label": "hitungan"
-            }
-          ],
-          "labelX": "volume wadah udara (mL)",
-          "labelY": "air per proses (mL)",
-          "instruksi": "Bagaimana air per proses berubah ketika wadah udara makin besar? Apakah titik hasil ukur selalu di bawah titik hitungan? Kelompok mana yang hasil ukurnya paling dekat dengan hitungan?",
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "grafik-data",
-          "id": "grafik-2-usaha",
-          "sumberData": "data-2-kelas",
-          "sumbuX": "kel",
-          "sumbuY": "tot",
-          "labelX": "kelompok",
-          "labelY": "total air di tandon atas (mL)",
-          "instruksi": "Kelompok mana yang memindahkan air paling banyak? Apakah pemenangnya juga kelompok dengan wadah udara terbesar?"
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-25",
-          "format": "teks-panjang",
-          "pertanyaan": "Dari data kelas: a) Rancangan kelompok mana yang memindahkan air paling banyak, dan keputusan rancangan apa yang membuatnya unggul? b) Bagaimana pengaruh volume wadah udara terhadap air per proses? c) Mengapa hasil ukur berbeda dari hitungan? d) Mengapa bagian kalor yang mengangkat air sangat kecil pada semua pompa?",
-          "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan selisih dengan kebocoran, gesekan, tekanan pembuka katup, udara di selang, atau suhu udara yang belum setimbang. Kaitkan bagian kalor yang kecil dengan tahap volume tetap dan Hukum Pertama.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
         {
           "tipe": "rumus",
           "nomor": "2.3",
@@ -1647,6 +849,11 @@
         },
         {
           "tipe": "teks",
+          "isi": "Proses tanpa pertukaran kalor ($Q = 0$) disebut **proses adiabatik**; proses ini terjadi bila berlangsung sangat cepat atau di dalam sistem yang terisolasi dengan baik. Usaha oleh gas pada proses adiabatik sepenuhnya berasal dari penurunan energi dalamnya.",
+          "subjudul": "Proses adiabatik"
+        },
+        {
+          "tipe": "teks",
           "subjudul": "Hukum Pertama pada empat proses",
           "isi": "Hukum Pertama berlaku pada setiap proses. Pada proses isokhorik, $W = 0$, jadi seluruh kalor menjadi perubahan energi dalam; pada proses isotermal, $\\Delta U = 0$, jadi kalor yang diserap sama dengan usaha. Pada proses **adiabatik**, $Q = 0$, sehingga usaha oleh gas sepenuhnya berasal dari penurunan energi dalam."
         },
@@ -1708,7 +915,7 @@
         },
         {
           "tipe": "teks",
-          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V, dan usaha bersihnya sama dengan luas daerah yang dikelilingi lintasan itu. Setiap proses pemompaan udara panas adalah satu siklus (dipanaskan, didinginkan, dipanaskan lagi); konsep ini dipakai lagi pada mesin kalor di KB 3.",
+          "isi": "**Siklus** adalah lintasan tertutup pada diagram p-V, dan usaha bersihnya sama dengan luas daerah yang dikelilingi lintasan itu. Setiap kali pintu jembatan diangkat lalu diturunkan lagi (udara dipanaskan, lalu didinginkan), udara menjalani satu siklus; konsep ini dipakai lagi pada mesin kalor di KB 3.",
           "subjudul": "Siklus"
         },
         {
@@ -1860,16 +1067,139 @@
           ]
         },
         {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-2",
-          "langkah": [
+          "tipe": "teks",
+          "subjudul": "Menghitung tinggi angkat pendorong spuit",
+          "isi": "Beban di atas pengisap menentukan tekanan udara di dalam wadah. Udara mula-mula **dimampatkan** oleh beban pada suhu tetap, lalu **memuai pada tekanan tetap** ketika dipanaskan dan mengangkat beban. Persamaan berikut merangkum kedua tahap itu."
+        },
+        {
+          "tipe": "rumus",
+          "tex": "\\begin{gathered} p = p_0 + \\frac{mg}{A}, \\qquad V_1 = V_0\\,\\frac{p_0}{p}, \\qquad \\Delta V = V_1\\left(\\frac{T_2}{T_1} - 1\\right), \\qquad h = \\frac{\\Delta V}{A} \\end{gathered}",
+          "keterangan": [
             {
-              "id": "r2-5",
-              "tahap": "menyajikan",
-              "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, diagram p-V satu proses, perhitungan lengkap untuk pompa kelompok dan skala penuh, hasil tabel uji dan total air, letak titik data kelompokmu pada grafik data kelas, dan penjelasan ke mana kalor dari penangas pergi."
+              "simbol": "m",
+              "arti": "massa beban yang ditopang pengisap, termasuk bagian pintu jembatan",
+              "satuan": "kg"
+            },
+            {
+              "simbol": "A",
+              "arti": "luas penampang dalam spuit",
+              "satuan": "m²"
+            },
+            {
+              "simbol": "V_0",
+              "arti": "volume udara sebelum beban dipasang, pada tekanan udara luar",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "V_1",
+              "arti": "volume udara setelah beban dipasang, sebelum dipanaskan",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "h",
+              "arti": "tinggi angkat pengisap",
+              "satuan": "m"
             }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: tinggi angkat dan kalor pada pendorong spuit (data ilustratif)",
+          "soal": "Sebuah wadah berisi 500 mL udara bersuhu 30 °C dan bertekanan 101 kPa disambungkan ke spuit tegak dengan luas penampang dalam 5,7 cm². Di atas pengisap diletakkan beban 2,0 kg. Udara lalu dipanaskan sampai 60 °C. Berapa tinggi beban terangkat, berapa usaha oleh udara, dan berapa kalor yang diserap udara?",
+          "langkah": [
+            "Tekanan udara setelah beban dipasang: $p = 101 + \\dfrac{(2{,}0)(9{,}8)}{5{,}7 \\times 10^{-4}} \\times 10^{-3} \\approx 101 + 34{,}4 = 135{,}4$ kPa.",
+            "Beban memampatkan udara pada suhu tetap: $V_1 = 500 \\times \\dfrac{101}{135{,}4} \\approx 373$ mL.",
+            "Pemanasan pada tekanan tetap sampai 333 K: $\\Delta V = 373 \\times \\left(\\dfrac{333}{303} - 1\\right) \\approx 36{,}9$ mL, sehingga $h = \\dfrac{36{,}9}{5{,}7} \\approx 6{,}5$ cm. Pintu terangkat lebih dari 5 cm.",
+            "Usaha oleh udara: $W = p\\,\\Delta V = 135{,}4 \\times 0{,}0369 \\approx 5{,}0$ J (kPa × L = J). Bagian yang mengangkat beban hanya $mgh = (2{,}0)(9{,}8)(0{,}065) \\approx 1{,}3$ J; sisanya, sekitar 3,7 J, dipakai mendorong udara luar.",
+            "Untuk udara, $\\Delta U = \\tfrac{5}{2}p\\,\\Delta V \\approx 12{,}5$ J dan $Q = \\Delta U + W = \\tfrac{7}{2}p\\,\\Delta V \\approx 17{,}5$ J. Bagian kalor yang mengangkat beban sekitar $1{,}3/17{,}5 \\approx 7\\%$.",
+            "Beban terberat yang masih terangkat 5 cm: $V_1$ paling kecil $= \\dfrac{hA}{T_2/T_1 - 1} = \\dfrac{28{,}5}{0{,}099} \\approx 288$ mL, sehingga $p = 500 \\times \\dfrac{101}{288} \\approx 175$ kPa dan $m = \\dfrac{(175 - 101) \\times 10^{3} \\times 5{,}7 \\times 10^{-4}}{9{,}8} \\approx 4{,}3$ kg."
           ],
+          "catatan": "Hitungan ini mengabaikan gesekan pengisap, kebocoran, dan udara di selang yang tidak ikut memanas, sehingga alat nyata biasanya mengangkat lebih rendah. Dengan wadah 250 mL dan suhu yang sama, udara hanya memuai sekitar 25 mL; tanpa beban pun pengisap belum naik 5 cm. Jika pendorong mendorong pintu jembatan lewat tuas, gaya dan tinggi angkat berubah menurut letak titik dorongnya."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "judul": "Demonstrasi alat dasar: botol, selang, dan spuit",
+      "tahap": "pemodelan",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2",
+          "BK3"
+        ],
+        "li": [
+          "LI3"
+        ]
+      },
+      "peranGuru": "Mendemonstrasikan konsep dasar alat yang dapat dikembangkan murid menjadi pendorong pintu jembatan, tanpa menunjukkan rancangan pendorong yang sudah jadi.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menyiapkan botol kaca kering bersumbat (sekitar 250 mL), selang akuarium, spuit plastik 50 mL yang berdiri tegak pada penyangga, penangas air dengan termometer, dan baskom air dingin. Pastikan semua sambungan kedap.",
+          "Mendorong pengisap ke bawah pada suhu ruang, memasang selang, lalu merendam botol di air hangat sampai pengisap tampak naik. Setelah itu, memindahkan botol ke air dingin sampai pengisap turun lagi. Ulangi sekali lagi agar murid sempat mengamati.",
+          "Meminta murid mencatat pengamatan dan menjelaskannya dengan proses isobarik dan Hukum Pertama ({demo-2-1}).",
+          "Menegaskan bahwa alat dasar ini belum menjadi pendorong pintu jembatan: belum ada beban, dan tinggi naiknya belum tentu cukup. Meminta murid mengusulkan pengembangannya beserta alasan ({demo-2-2}).",
+          "Meminta murid memadukan informasi dari contoh soal, sumber penelusuran tentang jembatan angkat, dan demonstrasi ({demo-2-3}) sebagai bekal merancang pada pertemuan berikutnya."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa pengisap tidak langsung naik saat botol mulai direndam?",
+          "Besaran apa yang tetap selama pengisap naik tanpa beban: tekanan, volume, atau suhu?",
+          "Apa yang akan terjadi pada tinggi naiknya pengisap jika di atasnya diberi beban?"
+        ],
+        "antisipasi": [
+          "Pengisap tidak naik karena gesekan. Pakai spuit yang pengisapnya mudah bergerak, atau beri sedikit pelumas silikon.",
+          "Murid mengira udara di dalam botol bertambah banyak. Tegaskan bahwa jumlah udara tetap; yang berubah adalah suhu dan volumenya.",
+          "Murid menganggap alat dasar ini sudah menjadi rancangan akhir. Ingatkan bahwa pintu jembatan harus terangkat 5 cm sambil menopang beban."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Alat dasar",
+          "isi": "Gurumu akan memperagakan **alat dasar**: botol kaca berisi udara disambungkan dengan selang ke spuit yang berdiri tegak, lalu botol direndam di air hangat dan setelah itu di air dingin. Alat ini **belum menjadi pendorong pintu jembatan** karena belum menopang beban dan tinggi naiknya belum diatur. Amati peragaannya, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb2-peragaan-botol-spuit.svg",
+          "alt": "Botol kaca berisi udara ditutup sumbat dan direndam dalam wadah air yang dipanaskan. Selang dari sumbat tersambung ke ujung bawah spuit yang berdiri tegak pada penyangga; pengisap spuit tanpa beban terdorong naik. Di samping ada baskom air dingin.",
+          "rasio": "480/330",
+          "caption": "Alat dasar yang diperagakan guru: botol, selang, dan spuit tegak.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "isian",
+          "id": "demo-2-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Amati peragaan alat dasar. a) Apa yang terjadi pada pengisap ketika botol direndam di air hangat, lalu ketika dipindah ke air dingin? b) Proses apa yang dialami udara selama pengisap naik tanpa beban? Gambarkan lintasannya pada diagram p-V dengan kata-kata. c) Tentukan tanda $Q$, $W$, dan $\\Delta U$ udara selama pengisap naik, lalu jelaskan dengan Hukum Pertama.",
+          "petunjuk": "Sebutkan nomor persamaan yang kamu pakai.",
+          "baris": 7,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "demo-2-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Alat dasar ini belum dapat mengangkat pintu jembatan setinggi 5 cm sambil menopang beban. a) Bagian apa yang perlu ditambahkan atau diubah agar pengisap dapat mendorong pintu jembatan? b) Keputusan apa yang perlu diambil agar pintu tetap terangkat 5 cm walaupun bebannya berat, misalnya ukuran wadah udara, suhu penangas, atau ukuran spuit? Berikan alasan untuk setiap usulanmu.",
+          "petunjuk": "Usulanmu adalah gagasan awal. Pada pertemuan berikutnya, gagasan ini kamu bandingkan dengan gagasan teman sekelompok.",
+          "baris": 7,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "demo-2-3",
+          "format": "teks-panjang",
+          "pertanyaan": "Padukan informasi dari contoh soal di tahap Penyelidikan, sumber tentang jembatan angkat yang kamu telusuri, dan demonstrasi tadi. Berapa volume udara paling kecil yang kamu perlukan agar pintu jembatan terangkat 5 cm dengan beban yang kamu targetkan? Sebutkan sumber setiap informasi yang kamu pakai.",
+          "petunjuk": "Pakai persamaan tinggi angkat pendorong spuit. Tuliskan nilai yang kamu anggap, misalnya luas penampang spuit dan suhu penangas.",
+          "baris": 6,
           "indikatorVariabel": [
             "LI3"
           ]
@@ -1877,8 +1207,476 @@
       ]
     },
     {
+      "id": "l4",
+      "judul": "Merancang, membuat, dan menguji pendorong pintu jembatan",
+      "tahap": "masyarakat-belajar",
+      "stem": [
+        "S",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI4"
+        ]
+      },
+      "peranGuru": "Memfasilitasi curah pendapat, memeriksa perhitungan dan rancangan, menyediakan bahan, serta mendampingi pembuatan dan pengujian pendorong setiap kelompok.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok mengembangkan pendorongnya sendiri dari alat dasar yang diperagakan pada pertemuan sebelumnya; guru tidak menunjukkan rancangan pendorong yang sudah jadi.",
+          "Membahas kriteria, batasan, dan aturan lomba. Ingatkan contoh soal di tahap Penyelidikan: beban yang makin berat memperkecil tinggi angkat, sehingga ukuran wadah udara dan suhu penangas menentukan beban terberat.",
+          "Meminta kelompok mengajukan paling sedikit tiga gagasan dan membandingkan perkiraan beban terberatnya ({r2-2}) sebelum memilih satu dan membuat rancangan rinci ({r2-3}).",
+          "Memeriksa tabel hitung ({data-2-hitung}) dan ramalan kelompok ({lkpd-2-24}) sebelum bahan dibagikan.",
+          "Mendampingi pengujian ({r2-4}, {data-2-uji}) pada model pintu jembatan di meja uji. Tinggi 5 cm diukur pada ujung pintu jembatan dengan mistar. Beban ditambah sedikit demi sedikit; di antara dua percobaan, wadah udara didinginkan dulu sampai pintu turun kembali.",
+          "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan wadah panas, selang dan plastik dijauhkan dari api, beban tidak dipasang di atas tangan, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa pintu jembatan terangkat lebih rendah ketika bebannya ditambah, padahal suhu penangasnya sama?",
+          "Bagian mana dari rancanganmu yang paling menentukan beban terberat yang masih terangkat 5 cm?",
+          "Ke mana saja kalor dari penangas pergi, dan berapa bagian yang benar-benar mengangkat beban?"
+        ],
+        "antisipasi": [
+          "Murid memakai tekanan terukur sebagai tekanan gas pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak.",
+          "Pintu terangkat jauh lebih rendah daripada hitungan. Periksa kebocoran sambungan, gesekan pengisap, udara di selang yang tidak terendam, dan suhu udara yang belum setimbang dengan penangas.",
+          "Sambungan lepas atau pengisap tertekan keluar dari spuit pada beban berat. Minta kelompok memperkuat sambungan dan dudukan spuit, lalu mengulang dari beban yang lebih ringan.",
+          "Kelompok memakai wadah sebesar mungkin. Itu boleh selama muat di penangas, tetapi ingatkan bahwa wadah besar lebih lama panas dan dingin, padahal waktu dibatasi."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Pembagian kelompok dan aturan lomba",
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok mengembangkan pendorong pintu jembatannya sendiri dari alat dasar yang diperagakan gurumu pada pertemuan sebelumnya. Penggeraknya wajib **udara yang dipanaskan**, dan pengangkatnya wajib **spuit**. Bentuk, mekanisme, dan bahan lainnya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Pendorong kalian diuji pada model pintu jembatan di meja uji. Pemenang lomba adalah kelompok yang dapat mengangkat **beban terberat setinggi 5 cm**. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Kriteria, batasan, dan aturan lomba pendorong pintu jembatan",
+          "mobile": "kartu",
+          "kolom": [
+            "Butir",
+            "Ketentuan"
+          ],
+          "baris": [
+            [
+              "Kriteria wajib",
+              "Ujung pintu jembatan terangkat paling sedikit 5 cm dalam satu kali pemanasan"
+            ],
+            [
+              "Penentu pemenang lomba",
+              "Beban terberat yang masih terangkat 5 cm"
+            ],
+            [
+              "Batasan 1",
+              "Penggeraknya udara yang dipanaskan; tidak boleh didorong tangan, pegas, atau baterai"
+            ],
+            [
+              "Batasan 2",
+              "Spuit wajib dipakai sebagai pengangkat; jumlah dan ukurannya bebas"
+            ],
+            [
+              "Batasan 3",
+              "Wadah udara harus muat di penangas yang disediakan"
+            ],
+            [
+              "Batasan 4",
+              "Beban ditambah sedikit demi sedikit; sebelum percobaan berikutnya, wadah udara didinginkan sampai pintu jembatan turun kembali"
+            ],
+            [
+              "Batasan 5",
+              "Semua percobaan selesai dalam batas waktu yang diumumkan gurumu"
+            ],
+            [
+              "Kebebasan rancangan",
+              "Bentuk, mekanisme (misalnya tuas atau beberapa spuit), dan bahan bebas sesuai kreativitas kelompok"
+            ]
+          ],
+          "sumber": "rancangan penulis"
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Bahan dan alat yang disediakan",
+          "mobile": "kartu",
+          "kolom": [
+            "Bahan atau alat",
+            "Kegunaan"
+          ],
+          "baris": [
+            [
+              "Pembakar spiritus, kaki tiga, kasa kawat, gelas kimia besar atau panci",
+              "penangas"
+            ],
+            [
+              "Baskom berisi air keran",
+              "pendingin"
+            ],
+            [
+              "Termometer",
+              "mengukur suhu penangas dan air pendingin"
+            ],
+            [
+              "Botol kaca dan botol plastik berbagai ukuran, sumbat atau tutup",
+              "wadah udara"
+            ],
+            [
+              "Spuit berbagai ukuran",
+              "pengangkat"
+            ],
+            [
+              "Selang akuarium dan sambungan",
+              "penghubung wadah udara dan spuit"
+            ],
+            [
+              "Lem tembak atau lem epoksi, plastisin, selotip",
+              "perapat sambungan"
+            ],
+            [
+              "Kayu, stik es krim, karton tebal, kawat, karet",
+              "dudukan spuit dan penghubung ke pintu jembatan"
+            ],
+            [
+              "Mistar dan gelas ukur",
+              "mengukur tinggi angkat dan volume wadah udara"
+            ],
+            [
+              "Penjepit, sarung tangan, kacamata pelindung",
+              "keselamatan"
+            ]
+          ],
+          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+        },
+        {
+          "tipe": "tugas-rancangan",
+          "id": "rancangan-2",
+          "judul": "Pendorong pintu jembatan bertenaga udara panas",
+          "masalah": "Rancang, buat, dan uji tenaga pendorong pintu jembatan yang digerakkan udara yang dipanaskan dan memakai spuit sebagai pengangkat. Ujung pintu jembatan harus terangkat paling sedikit 5 cm. Tambah beban sedikit demi sedikit untuk menemukan beban terberat yang masih terangkat 5 cm, lalu bandingkan dengan hitunganmu.",
+          "kriteria": [
+            "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
+            "Tekanan udara, tinggi angkat, usaha, dan kalor dihitung dengan suhu kelvin dan tekanan mutlak sebelum pengujian",
+            "Ujung pintu jembatan terangkat paling sedikit 5 cm dalam satu kali pemanasan",
+            "Tinggi angkat diukur dengan mistar pada setiap percobaan, dan beban setiap percobaan dicatat",
+            "Proses yang dialami udara digambarkan pada diagram p-V",
+            "Selisih hasil uji dan hitungan dijelaskan, termasuk mengapa hanya sebagian kecil kalor menjadi usaha mengangkat beban"
+          ],
+          "batasan": [
+            "Pendorong digerakkan oleh udara yang dipanaskan dan memakai spuit sebagai pengangkat",
+            "Wadah udara harus muat di penangas yang disediakan",
+            "Semua percobaan selesai dalam batas waktu yang diumumkan gurumu",
+            "Perhitungan dasar menganggap udara sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$) dan mengabaikan gesekan pengisap, kebocoran, serta udara di selang yang tidak ikut memanas"
+          ],
+          "peranKelompok": [
+            {
+              "peran": "Penjaga suhu",
+              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca termometer, dan memindahkan wadah udara ke baskom pendingin"
+            },
+            {
+              "peran": "Perakit",
+              "tugas": "Menyusun sketsa berlabel, merakit pendorong, dan memastikan semua sambungan kedap"
+            },
+            {
+              "peran": "Penghitung dan pencatat",
+              "tugas": "Mengisi tabel hitung, mengukur tinggi angkat setiap percobaan, dan mengisi tabel uji"
+            },
+            {
+              "peran": "Penelusur dan penyaji",
+              "tugas": "Memilih informasi dari hasil penelusuran, menyusun diagram p-V dan alasan pemilihan gagasan, dan menyajikan hasil kelompok"
+            }
+          ],
+          "langkah": [
+            {
+              "id": "r2-1",
+              "tahap": "menetapkan-masalah",
+              "format": "teks-panjang",
+              "instruksi": "Tuliskan masalah warga kampung dengan kata-kata kelompokmu. Sebutkan kriteria dan batasan lomba, sistem yang kalian amati, dan proses yang akan dialami udara ketika beban dipasang, ketika dipanaskan, dan ketika didinginkan."
+            },
+            {
+              "id": "r2-2",
+              "tahap": "bertukar-pikiran",
+              "format": "tabel",
+              "instruksi": "Ajukan paling sedikit tiga gagasan pendorong yang berbeda. Gagasan awalmu di tahap Demonstrasi Alat dapat menjadi salah satunya. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan beban terberatnya beserta alasannya. Pilih gagasan yang paling mungkin mengangkat beban terberat dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
+              "kolom": [
+                "Gagasan",
+                "Cara kerja singkat",
+                "Bahan yang dibutuhkan",
+                "Perkiraan beban terberat (g)",
+                "Alasan"
+              ],
+              "jumlahBaris": 4
+            },
+            {
+              "id": "r2-3",
+              "tahap": "merancang",
+              "format": "unggah-atau-teks",
+              "instruksi": "Buat sketsa berlabel gagasan terpilih, termasuk cara pengisap mendorong pintu jembatan, lalu gambarkan proses yang dialami udara pada diagram p-V. Ukur volume wadah udara dengan mengisinya penuh air lalu menuangnya ke gelas ukur (keringkan lagi wadahnya), dan ukur diameter dalam spuit untuk menghitung luas penampangnya. Isi Tabel hitung. Tuliskan daftar bahan, langkah pembuatan, dan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini beserta sumbernya."
+            },
+            {
+              "id": "r2-4",
+              "tahap": "menguji-prototipe",
+              "format": "teks-panjang",
+              "instruksi": "Buat pendorong sesuai rancangan dan pasang pada model pintu jembatan di meja uji. Mulai dari beban ringan. Panaskan wadah udara, catat suhu penangas, lalu ukur tinggi ujung pintu jembatan dengan mistar. Dinginkan wadah udara sampai pintu turun kembali, tambah beban, lalu ulangi. Isi Tabel uji. Apakah pintu selalu terangkat paling sedikit 5 cm? Jika hasilnya jauh dari hitungan, jelaskan penyebabnya dengan konsep gas ideal dan Hukum Pertama, lalu tuliskan perubahan yang kalian coba."
+            }
+          ],
+          "produk": "Perbandingan gagasan, sketsa berlabel, diagram p-V, tabel hitung, pendorong yang sudah diuji, dan hasil uji",
+          "rubrik": "rubrik-2",
+          "indikatorVariabel": [
+            "BK2",
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-2-hitung",
+          "judul": "Tabel hitung",
+          "instruksi": "Isi satu baris untuk setiap beban yang ingin kalian periksa. Volume udara diukur pada tekanan udara luar (101 kPa) sebelum beban dipasang. Kolom abu-abu dihitung otomatis dengan persamaan tinggi angkat pendorong spuit. Jika tinggi angkat kurang dari 5 cm, beban itu belum memenuhi kriteria wajib.",
+          "kolom": [
+            {
+              "kunci": "V",
+              "label": "Volume udara",
+              "satuan": "mL",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "t1",
+              "label": "Suhu awal",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "t2",
+              "label": "Suhu penangas",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "A",
+              "label": "Luas penampang spuit",
+              "satuan": "cm²",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "m",
+              "label": "Massa beban",
+              "satuan": "kg",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "p",
+              "label": "Tekanan mutlak udara",
+              "satuan": "kPa",
+              "tipe": "hitung",
+              "hitung": "101+98*m/A"
+            },
+            {
+              "kunci": "dV",
+              "label": "Pemuaian udara (ΔV)",
+              "satuan": "mL",
+              "tipe": "hitung",
+              "hitung": "V*(101/p)*((t2+273)/(t1+273)-1)"
+            },
+            {
+              "kunci": "h",
+              "label": "Tinggi angkat",
+              "satuan": "cm",
+              "tipe": "hitung",
+              "hitung": "dV/A"
+            },
+            {
+              "kunci": "W",
+              "label": "Usaha oleh udara (pΔV)",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "p*dV/1000"
+            },
+            {
+              "kunci": "Wa",
+              "label": "Usaha mengangkat beban (mgh)",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "m*9.8*h/100"
+            },
+            {
+              "kunci": "Q",
+              "label": "Kalor yang diserap udara",
+              "satuan": "J",
+              "tipe": "hitung",
+              "hitung": "3.5*W"
+            },
+            {
+              "kunci": "eta",
+              "label": "Bagian kalor yang mengangkat beban",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "Wa/Q*100"
+            },
+            {
+              "kunci": "mx",
+              "label": "Beban terberat yang terangkat 5 cm",
+              "satuan": "kg",
+              "tipe": "hitung",
+              "hitung": "(A/98)*(101*V*((t2+273)/(t1+273)-1)/(5*A)-101)"
+            }
+          ],
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-24",
+          "format": "teks-panjang",
+          "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. a) Berapa beban terberat yang akan terangkat 5 cm oleh pendorong kalian? b) Apakah hasilnya akan sama dengan hitungan, lebih ringan, atau lebih berat? Bagian mana dari rancanganmu yang paling memengaruhinya? Berikan alasan untuk setiap ramalan.",
+          "petunjuk": "Pikirkan gesekan pengisap, kebocoran sambungan, udara di selang yang tidak ikut memanas, dan cara pengisap mendorong pintu jembatan. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pemaparan dan Peninjauan Konsep.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-2-uji",
+          "judul": "Tabel uji",
+          "instruksi": "Catat setiap percobaan, mulai dari beban teringan. Tinggi angkat menurut hitungan diambil dari Tabel hitung untuk beban yang sama. Biarkan baris kosong jika waktu habis. Beban terberat yang masih terangkat 5 cm adalah hasil lomba kelompokmu.",
+          "kolom": [
+            {
+              "kunci": "no",
+              "label": "Percobaan",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "m",
+              "label": "Massa beban",
+              "satuan": "g",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "t2",
+              "label": "Suhu penangas",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "hu",
+              "label": "Tinggi angkat terukur",
+              "satuan": "cm",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "hp",
+              "label": "Tinggi angkat menurut hitungan",
+              "satuan": "cm",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "s",
+              "label": "Selisih",
+              "satuan": "%",
+              "tipe": "hitung",
+              "hitung": "(hu-hp)/hp*100"
+            },
+            {
+              "kunci": "ok",
+              "label": "Terangkat 5 cm? (ya/tidak)",
+              "satuan": "",
+              "tipe": "teks"
+            }
+          ],
+          "jumlahBaris": 5,
+          "barisAwal": [
+            [
+              "1"
+            ],
+            [
+              "2"
+            ],
+            [
+              "3"
+            ],
+            [
+              "4"
+            ],
+            [
+              "5"
+            ]
+          ],
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "rubrik",
+          "jenisPenilaian": "autentik",
+          "id": "rubrik-2",
+          "judul": "Rubrik perancangan dan pengujian pendorong pintu jembatan",
+          "untuk": "rancangan-2",
+          "skala": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "kriteria": [
+            {
+              "aspek": "Pengukuran dan data sebagai bukti",
+              "indikatorVariabel": [
+                "BK2"
+              ],
+              "deskriptor": {
+                "4": "Suhu penangas dijaga, setiap percobaan diukur lengkap dengan mistar dan beban dicatat, dan data dipakai untuk membandingkan dengan hitungan serta memperbaiki rancangan",
+                "3": "Pengukuran setiap percobaan benar dan lengkap, tetapi data belum dipakai untuk membandingkan dengan hitungan",
+                "2": "Hanya sebagian percobaan yang diukur, atau tinggi angkat tidak diukur dengan mistar",
+                "1": "Data tidak dicatat atau tidak dapat dipakai"
+              },
+              "stem": [
+                "E",
+                "T",
+                "M"
+              ]
+            },
+            {
+              "aspek": "Penjelasan konsep dan perhitungan",
+              "indikatorVariabel": [
+                "BK3"
+              ],
+              "deskriptor": {
+                "4": "Pemilihan gagasan didukung perbandingan dan alasan; proses yang dialami udara digambarkan dengan benar pada diagram p-V; tekanan, tinggi angkat, usaha, perubahan energi dalam, dan kalor dihitung dengan suhu kelvin, tekanan mutlak, dan Hukum Pertama; selisih hasil uji dan hitungan dijelaskan",
+                "3": "Penjelasan dan perhitungan tepat, tetapi ada satu kesalahan kecil atau selisih hasil uji belum dijelaskan",
+                "2": "Proses digambarkan keliru, atau perhitungan memakai suhu Celsius, tekanan terukur sebagai tekanan mutlak, atau tanda Hukum Pertama yang keliru",
+                "1": "Konsep dan perhitungan keliru"
+              },
+              "stem": [
+                "S",
+                "E",
+                "M"
+              ]
+            },
+            {
+              "aspek": "Penggunaan sumber",
+              "indikatorVariabel": [
+                "LI3",
+                "LI4"
+              ],
+              "deskriptor": {
+                "4": "Memadukan hasil uji, persamaan dari buku, contoh soal, dan sumber hasil penelusuran tentang jembatan angkat secara tepat serta mencantumkan sumbernya lengkap",
+                "3": "Memadukan sumber-sumber tersebut, tetapi pencantuman sumber belum lengkap",
+                "2": "Hanya memakai satu atau dua sumber informasi",
+                "1": "Tidak menunjukkan sumber informasi yang dipakai"
+              },
+              "stem": [
+                "S",
+                "T"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "l6",
-      "judul": "Pemaparan pompa, peninjauan konsep, dan kesimpulan",
+      "judul": "Pemaparan pendorong, perbaikan rancangan, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -1898,48 +1696,194 @@
       "peranGuru": "Memfasilitasi presentasi dan umpan balik antarkelompok.",
       "panduanGuru": {
         "kegiatan": [
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan pompanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan siklus yang dialami udara.",
-          "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-2-18}).",
-          "Membimbing murid meninjau dugaan awal dan menjelaskan aliran energi pada pompanya dengan Hukum Pertama ({refleksi-2}).",
-          "Meminta kelompok menjelaskan pengaruh keputusan rancangannya pada cara kerja pompa dengan Hukum Pertama dan diagram p-V ({r2-6}), lalu murid menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
-          "Menilai setiap kelompok dengan rubrik-2: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (total air terbanyak) secara terpisah dari nilai."
+          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-2-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok pemenang, dan bagian kalor yang mengangkat beban ({lkpd-2-25}).",
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok) ({r2-5}). Setiap kelompok memperagakan pendorongnya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan proses yang dialami udara.",
+          "Meminta setiap kelompok menganalisis paparan satu kelompok lain dan memberi umpan balik ({lkpd-2-18}).",
+          "Memberi waktu kelompok memperbaiki rancangan, lalu menguji ulang jika waktu cukup ({r2-7}).",
+          "Meminta kelompok menjelaskan pengaruh keputusan rancangannya dengan Hukum Pertama dan diagram p-V ({r2-6}), membimbing murid meninjau dugaan awal ({refleksi-2}), lalu menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
+          "Menilai setiap kelompok dengan rubrik-2. Mengumumkan pemenang lomba (beban terberat yang terangkat 5 cm) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
-          "Mengapa pompa yang memindahkan air paling banyak pun hanya memakai sebagian kecil kalor untuk mengangkat air?",
-          "Ke mana perginya energi dalam udara saat udara didinginkan?"
+          "Mengapa pendorong yang mengangkat beban paling berat pun hanya memakai sebagian kecil kalor untuk mengangkat beban?",
+          "Ke mana perginya energi dalam udara saat udara didinginkan dan pintu jembatan turun kembali?"
         ],
         "antisipasi": [
-          "Murid menyimpulkan bahwa energi hilang. Tegaskan bahwa energi tidak hilang, tetapi berpindah ke air pendingin dan lingkungan sebagai kalor."
+          "Murid menyimpulkan bahwa energi hilang. Tegaskan bahwa energi tidak hilang, tetapi berpindah ke air pendingin dan lingkungan sebagai kalor.",
+          "Data satu kelompok jauh dari pola. Ajak kelas mencari penyebabnya (bocor, gesekan, tuas, suhu penangas tidak dicatat) sebelum memutuskan data itu dipakai atau tidak."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Setiap kelompok memaparkan pompanya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis paparan itu. Setelah itu, tinjau lagi dugaan awalmu, jelaskan cara kerja pompamu dengan konsep yang sudah kamu pelajari, lalu tulis dan paparkan kesimpulanmu."
+          "isi": "Kumpulkan dulu data keenam kelompok. Setelah itu, setiap kelompok memaparkan pendorongnya, hasil uji, dan letak titik datanya pada grafik data kelas, lalu menerima umpan balik dari kelompok lain. Perbaiki rancanganmu bila perlu. Terakhir, tinjau lagi dugaan awalmu dan tulis kesimpulanmu."
         },
         {
-          "tipe": "refleksi",
-          "id": "refleksi-2",
-          "tinjauUlang": "lkpd-2-2",
-          "pengantar": "Ini dugaan awalmu tentang sumber energi untuk mendorong dinding wadah dan mengangkat air.",
-          "pertanyaan": [
-            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari penangas pergi pada pompa kelompokmu. Mengapa hanya sebagian kecil yang menjadi usaha untuk mengangkat air?"
+          "tipe": "teks",
+          "subjudul": "Data kelas",
+          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat pendorong yang berbeda, sehingga data kelas menunjukkan **rancangan mana yang mengangkat beban paling berat** dan **seberapa dekat hasil ukur dengan hitungan**."
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-2-kelas",
+          "judul": "Tabel data kelas",
+          "instruksi": "Isi data setiap kelompok. Beban terberat terukur adalah beban terberat yang masih terangkat 5 cm saat diuji. Kolom abu-abu dihitung otomatis (suhu awal 30 °C, tekanan udara luar 101 kPa).",
+          "kolom": [
+            {
+              "kunci": "kel",
+              "label": "Kelompok",
+              "satuan": "",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "cara",
+              "label": "Cara kerja pendorong",
+              "satuan": "",
+              "tipe": "teks"
+            },
+            {
+              "kunci": "V",
+              "label": "Volume wadah udara",
+              "satuan": "mL",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "t2",
+              "label": "Suhu penangas",
+              "satuan": "°C",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "A",
+              "label": "Luas penampang spuit",
+              "satuan": "cm²",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "mu",
+              "label": "Beban terberat terukur",
+              "satuan": "kg",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "mh",
+              "label": "Beban terberat menurut hitungan",
+              "satuan": "kg",
+              "tipe": "hitung",
+              "hitung": "(A/98)*(101*V*((t2+273)/303-1)/(5*A)-101)"
+            },
+            {
+              "kunci": "s",
+              "label": "Selisih (terukur − hitungan)",
+              "satuan": "kg",
+              "tipe": "hitung",
+              "hitung": "mu-mh"
+            }
+          ],
+          "jumlahBaris": 6,
+          "barisAwal": [
+            [
+              "1"
+            ],
+            [
+              "2"
+            ],
+            [
+              "3"
+            ],
+            [
+              "4"
+            ],
+            [
+              "5"
+            ],
+            [
+              "6"
+            ]
+          ]
+        },
+        {
+          "tipe": "grafik-data",
+          "id": "grafik-2-kelas",
+          "sumberData": "data-2-kelas",
+          "sumbuX": "V",
+          "sumbuY": "mu",
+          "seri": [
+            {
+              "kunci": "mu",
+              "label": "terukur"
+            },
+            {
+              "kunci": "mh",
+              "label": "hitungan"
+            }
+          ],
+          "labelX": "volume wadah udara (mL)",
+          "labelY": "beban terberat (kg)",
+          "instruksi": "Bagaimana beban terberat berubah ketika wadah udara makin besar? Apakah titik terukur selalu di bawah titik hitungan? Kelompok mana yang hasil ukurnya paling dekat dengan hitungan?",
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "grafik-data",
+          "id": "grafik-2-usaha",
+          "sumberData": "data-2-kelas",
+          "sumbuX": "kel",
+          "sumbuY": "mu",
+          "labelX": "kelompok",
+          "labelY": "beban terberat terukur (kg)",
+          "instruksi": "Kelompok mana yang mengangkat beban paling berat? Apakah pemenangnya juga kelompok dengan wadah udara terbesar?"
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-2-25",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari data kelas: a) Rancangan kelompok mana yang mengangkat beban paling berat, dan keputusan rancangan apa yang membuatnya unggul? b) Bagaimana pengaruh volume wadah udara dan suhu penangas terhadap beban terberat? c) Mengapa hasil ukur berbeda dari hitungan? d) Mengapa bagian kalor yang mengangkat beban kecil pada semua pendorong?",
+          "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan selisih dengan kebocoran, gesekan pengisap, udara di selang, tuas, atau suhu udara yang belum setimbang. Kaitkan bagian kalor yang kecil dengan Hukum Pertama dan usaha untuk mendorong udara luar.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-2",
+          "langkah": [
+            {
+              "id": "r2-5",
+              "tahap": "menyajikan",
+              "format": "unggah-atau-teks",
+              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, diagram p-V proses yang dialami udara, perhitungan lengkap, hasil tabel uji dan beban terberat, letak titik data kelompokmu pada grafik data kelas, dan penjelasan ke mana kalor dari penangas pergi."
+            }
           ],
           "indikatorVariabel": [
-            "BK3"
+            "LI4"
           ]
         },
         {
           "tipe": "isian",
           "id": "lkpd-2-18",
           "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Bagaimana cara kerja pompanya, berapa total air dan jumlah prosesnya, dan seberapa dekat dengan hitungan? b) Keputusan rancangan apa yang membuat pompanya lebih unggul atau kalah dari pompa kelompokmu? c) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? d) Tuliskan satu saran perbaikan.",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Bagaimana cara kerja pendorongnya, berapa beban terberat yang terangkat 5 cm, dan seberapa dekat dengan hitungan? b) Keputusan rancangan apa yang membuat pendorongnya lebih unggul atau kalah dari pendorong kelompokmu? c) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? d) Tuliskan satu saran perbaikan.",
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
-            "BK2",
             "BK3"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-2",
+          "langkah": [
+            {
+              "id": "r2-7",
+              "tahap": "memperbaiki",
+              "format": "teks-panjang",
+              "instruksi": "Perhatikan umpan balik dari kelompok lain dan letak titik datamu pada grafik data kelas. Tuliskan bagian rancangan yang kalian perbaiki agar beban terberatnya bertambah atau lebih dekat dengan hitungan, alasannya, dan hasil uji ulangnya jika waktu cukup. Jika tidak ada yang perlu diperbaiki, jelaskan alasannya dengan data."
+            }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         },
         {
@@ -1950,12 +1894,25 @@
               "id": "r2-6",
               "tahap": "menganalisis-cara-kerja",
               "format": "teks-panjang",
-              "instruksi": "Pilih dua keputusan rancangan pompa kelompokmu, misalnya volume wadah udara atau suhu penangas. Jelaskan dengan Hukum Pertama dan diagram p-V bagaimana setiap keputusan itu memengaruhi jumlah air yang terangkat. Sertakan data uji atau perhitungan pendukungnya."
+              "instruksi": "Pilih dua keputusan rancangan pendorong kelompokmu, misalnya volume wadah udara atau suhu penangas. Jelaskan dengan Hukum Pertama dan diagram p-V bagaimana setiap keputusan itu memengaruhi beban terberat yang terangkat 5 cm. Sertakan data uji atau perhitungan pendukungnya."
             }
           ],
           "indikatorVariabel": [
             "BK3",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "refleksi",
+          "id": "refleksi-2",
+          "tinjauUlang": "lkpd-2-2",
+          "pengantar": "Ini dugaan awalmu tentang sumber energi untuk mendorong dinding wadah dan mengangkat pintu jembatan.",
+          "pertanyaan": [
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari penangas pergi pada pendorong kelompokmu. Mengapa hanya sebagian kecil yang menjadi usaha untuk mengangkat beban?"
+          ],
+          "indikatorVariabel": [
+            "BK3"
           ]
         },
         {
@@ -1972,7 +1929,7 @@
           "tipe": "isian",
           "id": "lkpd-2-22",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah di awal kegiatan. Jelaskan proses yang dialami udara di dalam pompa rancanganmu selama satu kali pemanasan dan pendinginan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah warga kampung di awal kegiatan. Jelaskan pendorong yang kamu sarankan untuk pintu jembatan sungguhan, proses yang dialami udara selama pintu diangkat dan diturunkan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
           "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
@@ -2005,7 +1962,7 @@
       "panduanGuru": {
         "kegiatan": [
           "Meminta murid mengerjakan kuis formatif dan membaca pembahasannya.",
-          "Menilai student e-worksheet dan rancangan dan prototipe pompa kelompok penyaji dengan rubrik.",
+          "Menilai student e-worksheet serta rancangan dan pendorong kelompok dengan rubrik.",
           "Memberi umpan balik tertulis singkat pada setiap aspek rubrik."
         ],
         "pertanyaanPemantik": [],
@@ -2016,33 +1973,33 @@
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta pengujian dan penjelasan pompa kelompokmu dengan rubrik dari tahap Perancangan Solusi."
+          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta pengujian dan penjelasan pendorong pintu jembatan kelompokmu dengan rubrik dari tahap Perancangan Solusi."
         },
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-2-1",
-          "pertanyaan": "Dalam skenario pompa air bertenaga udara panas, rumusan masalah yang paling dapat diselidiki adalah ...",
+          "pertanyaan": "Dalam skenario pendorong pintu jembatan bertenaga udara panas, rumusan masalah yang paling dapat diselidiki adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Apakah pompa udara panas itu bagus untuk kebun?"
+              "teks": "Apakah jembatan angkat itu bagus untuk kampung nelayan?"
             },
             {
               "id": "b",
-              "teks": "Mengapa kelompok tani tidak memakai pompa listrik?"
+              "teks": "Mengapa warga tidak memakai mesin listrik?"
             },
             {
               "id": "c",
-              "teks": "Bagaimana pengaruh suhu pemanasan terhadap volume air yang terangkat setiap pemanasan jika tekanan dijaga tetap?"
+              "teks": "Bagaimana pengaruh massa beban terhadap tinggi angkat pengisap jika volume udara dan suhu penangas dijaga tetap?"
             },
             {
               "id": "d",
-              "teks": "Siapa yang pertama kali membuat mesin udara panas?"
+              "teks": "Siapa yang pertama kali membuat jembatan angkat?"
             }
           ],
           "kunci": "c",
-          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (suhu pemanasan), variabel yang diamati (volume air terangkat), dan variabel yang dijaga tetap (tekanan). Pilihan lain tidak dapat dijawab dengan percobaan atau tidak berkaitan dengan konsep fisika.",
+          "pembahasan": "Rumusan masalah yang dapat diselidiki menyebut variabel yang diubah (massa beban), variabel yang diamati (tinggi angkat), dan variabel yang dijaga tetap (volume udara dan suhu penangas). Pilihan lain tidak dapat dijawab dengan percobaan atau tidak berkaitan dengan konsep fisika.",
           "indikatorVariabel": [
             "BK1"
           ]
@@ -2254,19 +2211,19 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-2-9",
-          "pertanyaan": "Kelompokmu mencari sumber tentang suhu kerja mesin Stirling untuk memompa air. Sumber yang paling layak dipilih adalah ...",
+          "pertanyaan": "Kelompokmu mencari sumber tentang cara kerja jembatan angkat di Indonesia. Sumber yang paling layak dipilih adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Halaman penjualan yang menyebut mesinnya paling hemat"
+              "teks": "Iklan agen wisata yang menyebut jembatan itu paling indah"
             },
             {
               "id": "b",
-              "teks": "Video peragaan mesin tanpa keterangan pembuat dan ukuran"
+              "teks": "Video jembatan tanpa keterangan pembuat dan tempat"
             },
             {
               "id": "c",
-              "teks": "Laporan penelitian perguruan tinggi yang memuat cara uji, suhu, dan volume air yang terpompa"
+              "teks": "Halaman lembaga pelestarian cagar budaya atau artikel yang menyebut sumber datanya"
             },
             {
               "id": "d",
@@ -2274,7 +2231,7 @@
             }
           ],
           "kunci": "c",
-          "pembahasan": "Laporan penelitian menyebut penulis, cara uji, dan datanya, sehingga dapat diperiksa dan dipakai untuk merancang. Sumber lain tidak memuat data suhu atau dibuat untuk menjual.",
+          "pembahasan": "Halaman lembaga pelestarian cagar budaya dan artikel yang menyebut sumbernya memuat penulis dan bukti yang dapat diperiksa. Sumber lain tidak menyebut asal informasinya atau dibuat untuk menarik pengunjung.",
           "indikatorVariabel": [
             "LI2"
           ]
