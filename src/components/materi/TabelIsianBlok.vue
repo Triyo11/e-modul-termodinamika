@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { renderTeksCampuran } from "@/lib/mathText";
 import { computed } from "vue";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import { barisDenganAwal, formatAngka, isiAwal, nilaiBaris, type BarisTabel } from "@/lib/tabelIsian";
@@ -32,7 +33,7 @@ function label(k: KolomTabelIsian) {
 <template>
   <div class="flex flex-col gap-2 rounded-xl border border-ink-200 p-4">
     <p v-if="blok.judul" class="font-judul font-semibold text-ink-800">{{ blok.judul }}</p>
-    <p v-if="blok.instruksi" class="text-sm text-ink-600">{{ blok.instruksi }}</p>
+    <p v-if="blok.instruksi" class="text-sm text-ink-600" v-html="renderTeksCampuran(blok.instruksi)"></p>
 
     <div class="overflow-x-auto">
       <table class="w-full border-collapse text-left text-sm">

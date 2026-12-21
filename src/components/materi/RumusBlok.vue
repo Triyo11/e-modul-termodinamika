@@ -18,7 +18,7 @@ const keterangan = computed(
 </script>
 
 <template>
-  <div :id="blok.nomor ? jangkarPersamaan(blok.nomor) : undefined" class="scroll-mt-28 rounded-xl border border-ink-200 bg-surface p-4">
+  <div :id="blok.id ?? (blok.nomor ? jangkarPersamaan(blok.nomor) : undefined)" class="scroll-mt-28 rounded-xl border border-ink-200 bg-surface p-4">
     <div class="relative flex items-start gap-3">
       <span
         v-if="blok.nomor"

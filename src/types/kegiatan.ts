@@ -143,6 +143,8 @@ export interface BlokSimulasi {
 
 export interface BlokRumus {
   tipe: "rumus";
+  /** Jangkar tautan dalam untuk rumus tanpa nomor, mis. [teks](#rumus-perubahan-tekanan-volume). */
+  id?: string;
   nomor?: string;
   tex: string;
   keterangan?: KeteranganSimbol[];

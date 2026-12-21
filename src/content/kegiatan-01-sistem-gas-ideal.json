@@ -80,50 +80,6 @@
     "Simulasi partikel gas (widget e-modul)",
     "Simulasi energi termal (widget e-modul)"
   ],
-  "catatanPengembang": [
-    "20 Des 2026 (keputusan pengguna): tahap refleksi bernama \"Pemaparan dan Peninjauan Konsep\" untuk murid. Kegiatan: memaparkan alat, menganalisis paparan kelompok lain, meninjau dugaan awal, menjelaskan cara kerja alat dengan konsep, dan menulis kesimpulan. Langkah memperbaiki rancangan di tahap refleksi dihapus; langkah rancangan lanjutan diganti menjadi menganalisis cara kerja alat (id dan indikator tetap). Perbaikan rancangan berdasarkan hasil uji tetap ada di langkah menguji prototipe.",
-    "alokasiWaktu dibiarkan null sampai jumlah JP KB 1 dari ATP guru mitra tersedia.",
-    "Revisi 3.0 (22 Nov 2026): tugas rekayasa diganti dari panduan tekanan ban menjadi rancangan katup pengaman kotak kedap udara (keputusan pengguna 22 Nov 2026). Luaran tetap rancangan di atas kertas, bukan produk fisik.",
-    "Revisi 3.0: label STEM memakai E (Engineering/Rekayasa) agar sama dengan Tabel 2.3 Bab II. LayarSection.vue perlu menambah E pada labelStem.",
-    "Revisi 3.0: setiap layar punya panduanGuru (kegiatan, pertanyaanPemantik, antisipasi). Field ini belum dibaca aplikasi.",
-    "Revisi 3.0: kode LI mengikuti indikator 20 Nov 2026 (LI1 menganalisis kebutuhan informasi, LI2 menentukan strategi penelusuran, LI3 mengevaluasi informasi dan sumbernya, LI4 mengintegrasikan informasi dari berbagai sumber, LI5 menggunakan informasi untuk memecahkan masalah).",
-    "Revisi 3.0: blok simulasi memakai format tanpa PhET { tipe, widget, judul, instruksi }. Butuh SimulasiBlok.vue versi 4 Nov 2026 malam.",
-    "Revisi 3.0: tabel data-1-uji-katup memakai barisAwal pada kolom angka yang dirujuk kolom hitung. Butuh perbaikan nilaiBaris agar isi barisAwal ikut dihitung.",
-    "Persamaan e-modul diberi nomor 1.1 sampai 1.11. Padanannya di Bab II: (1.1)=(2.3), (1.2)=(2.1), (1.3)=(2.2), (1.4)=(2.6), (1.7)=(2.4), (1.8)=(2.5), (1.9)=(2.7), (1.10)=(2.8), (1.11)=persamaan van der Waals. Sejak versi 4.2, Persamaan 1.5 adalah tekanan hidrostatis Δp = ρgΔh (prasyarat dari Bab 4 Fluida buku Kemendikbudristek, hlm. 92) dan 1.6 adalah Δh = 2x; keduanya belum ada di kajian teori Bab II.",
-    "Angka pada lembar spesifikasi klien dan contoh soal adalah data ilustratif.",
-    "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
-    "Revisi 4.0 (29 Nov 2026): orientasi masalah dan tugas rekayasa diganti menjadi indikator tekanan untuk kontainer kaleng aerosol (keputusan pengguna 29 Nov 2026; rincian di claude/orientasi-masalah-kb1-5.md). Alasan fisika: kontainer tidak kedap udara sehingga sensor tekanan dipasang pada tabung acuan tertutup; tekanan kaleng (V dan n tetap) hanya dapat diturunkan lewat suhu. Perhitungan katup v3 (Persamaan 1.5–1.6, tabel alternatif, tabel uji) dipakai ulang sebagai saklar tekanan berpemberat.",
-    "Revisi 4.0: spesifikasi klien (27 °C, 101 kPa, menyala ≤ 45 °C, tidak menyala < 40 °C) adalah data ilustratif. Ruang solusi: Δp picu 4,4–6,1 kPa; contoh d 1,0 cm memerlukan beban 35–48 g. Data kontainer (cokelat ≈ 50 °C, putih ≈ 38 °C pada luar ≈ 25 °C) dari TIS-GDV; tabel isobutana dihitung dari persamaan Antoine NIST.",
-    "Revisi 4.0: lkpd-1-15 diganti (pengaruh tekanan udara luar 95 kPa terhadap indikator, jawaban 27 °C); kuis-1-8 baru (membuang udara kontainer tidak menurunkan tekanan kaleng).",
-    "Revisi 4.1 (29 Nov 2026, keputusan pengguna): fenomena ban dihapus dari tahap konstruktivisme; orientasi hanya kaleng aerosol. Ban tetap dipakai di klaim nitrogen (l4) dan contoh tekanan terukur (l5) karena berdiri sendiri. Skenario perusahaan pengiriman ditulis sebagai rekaan (\"Bayangkan\", \"Misalkan\", \"perusahaan rekaan\"); fakta nyata (label 50 °C, data suhu kontainer TIS-GDV, data isobutana NIST) tetap ditulis sebagai fakta. lkpd-1-5 dan kuis-1-1 dialihkan dari ban ke wadah tertutup/kaleng.",
-    "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-indikator-selang-u.svg, sejak v4.2) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
-    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6.",
-    "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain.",
-    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2).",
-    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
-    "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-1-boyle, data-1-charles, data-1-gaylussac, data-1-avogadro). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
-    "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-1-9 LI2 strategi penelusuran, kuis-1-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah.",
-    "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar.",
-    "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'.",
-    "Revisi 4.3 (7 Des 2026, permintaan pengguna): peragaan prototipe guru (botol tertutup + selang-U + lampu, dipanaskan rendaman air dengan pembakar spiritus) ditambahkan ke orientasi masalah l1: teks pengantar, gambar kb1-peragaan-alarm-suhu.svg, isian pengamatan lkpd-1-16 (BK1), dan langkah panduan guru. Tantangan l1 kini meminta murid mengembangkan rancangan dari alat peragaan. Prosedur lengkap: dokumen Claude 'Prosedur Percobaan KB 1: Indikator Suhu Tabung Acuan dengan Selang-U'.",
-    "7 Des 2026 (contoh tata letak buku pelajaran, permintaan pengguna): teks pembahasan diberi subjudul dan istilah penting bertanda **tebal**; tiga ilustrasi penulis ditambahkan (kb1-molekul-1cm3, kb1-suhu-gerak-molekul, kb1-variabel-kontrol). Paragraf baru 'Suhu dan gerak molekul' merangkum Persamaan 1.1 (energi kinetik translasi rata-rata sebanding suhu mutlak). Di layar lebar, paragraf dan media yang bersebelahan tampil dua kolom zig-zag. Revisi 7 Des: cetak tebal hanya untuk istilah penting atau kata kunci (teori kinetik gas, tekanan, suhu mutlak, energi kinetik translasi rata-rata, variabel bebas, variabel kontrol, variabel terikat).",
-    "Revisi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 1 menjadi 'Sistem Termodinamika dan Gas Ideal'. Layar baru di tahap penyelidikan: 'Suhu dan kesetimbangan termal' (dari KB 4 lama l2: simulasi energi termal, data-4-setimbang menjadi data-1-setimbang, lkpd-4-4 menjadi lkpd-1-17, ditambah lkpd-1-18 tentang alat peragaan) dan 'Sistem, lingkungan, dan sifat sistem' (dari KB 2 lama l2 dan l5: tabel jenis sistem, lkpd-2-5 menjadi lkpd-1-19, contoh membagi sistem, data-2-bagi menjadi data-1-bagi, lkpd-2-8/2-9 menjadi lkpd-1-21/1-22 tanpa butir energi dalam, ditambah lkpd-1-20 tentang sumbat dilonggarkan). TP baru 1.1 (Hukum Ke-Nol), 1.2 (jenis sistem), 1.3 (intensif/ekstensif); TP lama 1.1–1.4 menjadi 1.4–1.7. Kuis 12 soal: kuis-1-1..1-7, 1-9, 1-10 ditambah kuis-1-11 (dari kuis-4-5), 1-12 (dari 2-3), 1-13 (dari 2-4); kuis-1-8 dilepas. Semua tahap diberi subjudul dan istilah tebal; ilustrasi baru kb1-hukum-ke-nol dan kb1-jenis-sistem.",
-    "14 Des 2026 (keputusan pengguna): rangkaian lampu (dua kawat, baterai, resistor, LED) dikeluarkan dari peragaan tahap pengenalan masalah agar tahap itu hanya memuat unsur S dan tidak memberikan solusi sebelum tahap perancangan. Gambar kb1-peragaan-alarm-suhu.svg diganti kb1-peragaan-botol-selang-u.svg (keadaan awal, tanpa lampu dan tanpa label naik/turun). Teks pengantar, lkpd-1-16, teks tantangan, dan panduan guru l1 disesuaikan; rangkaian lampu tetap ada di tahap masyarakat belajar (l5). Panduan guru l1 juga dikoreksi: video yang ditayangkan adalah berita kaleng pengharum ruangan di Bogor, bukan kaleng hairspray di mobil. Lanjutan 14 Des 2026 (pengguna): alat peragaan hanya untuk memperagakan hubungan tekanan, volume, dan suhu, bukan petunjuk rancangan; penyebutan lampu dihapus dari panduan guru l1, dan saran memperagakan prototipe berlampu di panduan guru l5 dihapus.",
-    "14 Des 2026 (keputusan pengguna): perancangan solusi KB 1 dibuat terbuka agar murid bebas merancang. Tugas rancangan menjadi 'tanda peringatan suhu' yang bentuknya ditentukan kelompok, dengan syarat cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Dihapus: ilustrasi kb1-indikator-selang-u.svg, teks cara kerja indikator selang-U, Persamaan 1.5 (Δp = ρgΔh) dan 1.6 (Δh = 2x), baris air garam dan lengan selang-U di lembar spesifikasi, serta glosarium 'Indikator tekanan selang-U' dan 'Tabung acuan'. Persamaan 1.7–1.11 dinomori ulang menjadi 1.5–1.9. Tabel data-1-katup dan data-1-uji-katup diganti data-1-alternatif dan data-1-uji-rancangan (kolom tekanan untuk V tetap dan perbandingan volume untuk p tetap). Kriteria, batasan, langkah r1-1 s.d. r1-5, rubrik-1, contoh di l6, lkpd-1-14, lkpd-1-15, refleksi-1, lkpd-1-11, kuis-1-7, panduan guru l5–l7, dan rangkuman TP 1.6 disesuaikan. Teks TP 1.6 diubah menjadi 'merancang tanda peringatan suhu untuk muatan kaleng aerosol' (disetujui pengguna); dokumen tesis perlu disesuaikan.",
-    "14 Des 2026 (keputusan pengguna): tujuan perancangan solusi adalah pemahaman konsep, bukan kreativitas. Setiap KB memakai 3 variasi rancangan yang sudah ditentukan (cara kerja berbeda) untuk 3 kelompok penyaji, masing-masing dianalisis 2 kelompok penganalisis (9 kelompok per kelas). Luaran: rancangan, perhitungan, dan prototipe yang diuji. KB 1: A selang-U berkawat (isokhorik, Δp = ρgΔh, Δh = 2x; kawat 20,3–28,1 cm), B tetes cairan di selang mendatar (isobarik, ΔV = V₁(T₂/T₁ − 1) = A x; botol 50 mL, selang 4 mm: 17,2–23,9 cm), C katup berpemberat (isokhorik sampai ambang, Δp A = m g; lubang 3 mm: 3,2–4,4 g). Blok bertanda 'variasi' ditampilkan lewat blok pilih-variasi (variasi-1). Rubrik-1: rancangan bekerja (BK2), penjelasan konsep dan perhitungan (BK3), penggunaan sumber (LI4, LI5). Lembar penganalisis: lkpd-1-20 (hitung mandiri) dan lkpd-1-21 (analisis presentasi). Tugas menjaga kaleng tetap aman tetap ada.",
-    "14 Des 2026 (permintaan pengguna): tugas LI2 di layar l3 dirombak karena tidak ada kebutuhan nyata untuk menelusuri. Kebutuhan kini lahir dari celah simulasi: wadah simulasi hanya berisi gas, sedangkan isi kaleng aerosol tidak tertulis di label. lkpd-1-12 = rencana penelusuran isi kaleng (dokumen LDK/SDS, kata kunci, Bagian 3 dan 2); tautan diganti dua LDK WD-40 berbahasa Indonesia (Aerosol: CO2 2–3%; Specialist Degreaser: LPG 20–30%; keduanya P410+P412 batas 50 °C); lkpd-1-23 (BK3, LI4) membandingkan komposisi dan menjembatani ke teks propelan dan tabel isobutana di l6. lkpd-1-6 dikode ulang BK3 saja. Tautan buku Fisika XI dan Wikipedia Hukum-hukum gas dipindah ke l6 setelah teks Hukum-hukum gas.",
-    "15 Des 2026 (keputusan pengguna): Student e-Worksheet yang melatih BK dan LI sekaligus dipisah agar setiap worksheet melatih satu keterampilan dan berlabel satu pita. lkpd-1-23/24 (LI4) + lkpd-1-25/26 (BK3); lkpd-1-8 dikode BK2 saja, lkpd-1-9 (LI3) + lkpd-1-27 (BK2); lkpd-1-13 (LI3) + lkpd-1-28 (BK2); lkpd-1-10 (LI4) + lkpd-1-29 (BK4); lkpd-1-14 (LI4) + lkpd-1-30 (BK4); lkpd-1-11 (BK5) + lkpd-1-31 (LI5, wajib sumber). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!; indikatornya tetap di rubrik. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
-    "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. Penelusuran mandiri (telusur-1-1) menjadi alur bawaan, tautan lembar data keselamatan dan isian versi 1 dihapus. Konteks ban pada Hukum Gay-Lussac, contoh soal, kuis-1-2, kuis-1-6, dan glosarium diganti kaleng semprot; angka contoh soal adalah data ilustratif. Id ganda diperbaiki: lkpd-1-20 dan lkpd-1-21 milik kelompok penganalisis menjadi lkpd-1-32 dan lkpd-1-33.",
-    "Revisi 7.0 (17 Des 2026, keputusan pengguna; rincian di claude/tiga-produk-mingguan-keputusan.md): masalah kaleng aerosol diganti rumah kaca melon yang terlalu panas; tugas rekayasa diganti produk fisik pembuka ventilasi otomatis mini (botol udara kering di penangas → botol air bersumbat dua lubang → gelas gantung di tuas → tali ke jendela rumah kaca mini). Botol udara dipisah dari air agar uap air tidak ikut mendorong (koreksi Claude atas rancangan satu botol). Variasi A/B/C dan pembagian penyaji/penganalisis dihapus; 6 kelompok merakit prototipe sama dengan suhu penangas 40, 45, 50, 55, 60, 65 °C (dijaga dengan pembakar spiritus di lab). Ramalan ΔV = V_b(1 − T0/T) diturunkan dari n dan p tetap (udara yang pindah kembali ke suhu kamar); rumus ini tidak bernomor dan belum ada di kajian teori Bab II. Data kelas dibandingkan sebagai ΔV/V_b terhadap 1 − T0/T (kemiringan 1). Tabel isobutana diganti tabel tekanan uap jenuh air (LibreTexts). Video ledakan kaleng dan gambar kontainer/label aerosol dilepas; gambar baru kb1-rumah-kaca.svg dan kb1-pembuka-ventilasi.svg (ilustrasi penulis). Prototipe BELUM diuji; angka contoh (500 mL, 30 → 50 °C, ≈ 31 mL) adalah ramalan. alokasiWaktu = 225 menit (5 JP × 45 menit, pola 2 + 3).",
-    "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
-    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
-    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan.",
-    "20 Des 2026 (permintaan pengguna): di tahap Pengenalan Masalah, tantangan lomba disampaikan sebelum murid membuka simulasi. Dugaan awal (lkpd-1-1) dan rumusan pertanyaan (lkpd-1-2) digabung dalam satu kotak worksheet BK lewat soalLanjutan; id lkpd-1-2 dan jawabannya tetap.",
-    "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-1-17 + lkpd-1-18; lkpd-1-19 + lkpd-1-20; lkpd-1-4 + lkpd-1-5. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
-    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
-    "21 Des 2026 (permintaan pengguna): penelusuran batas suhu mesin tetas (telusur-1-1, lkpd-1-24, lkpd-1-26) dipindah dari akhir layar l3 ke layar baru l2-telusur di awal tahap Penyelidikan, sebelum Suhu dan termometer. Panduan guru ikut dipindah.",
-    "21 Des 2026 (permintaan pengguna): penjelasan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro ditambahkan di akhir layar l3 (Penyelidikan), setelah Percobaan A–D, beserta tabel ringkasan (Radjawane dkk., 2022, hlm. 177–181). Rumus Gay-Lussac dipindah dari l5; rumus Boyle, Charles, Avogadro di l6 dihapus (diganti rujukan). Penomoran baru: 1.1 Ek, 1.2 Boyle, 1.3 Charles, 1.4 Gay-Lussac, 1.5 Avogadro, 1.6 pV = nRT, 1.7 pV = NkT, 1.8 gabungan, 1.9 van der Waals."
-  ],
   "pertemuan": [
     {
       "ke": 1,
@@ -987,7 +943,8 @@
           "Mencontohkan cara memakai panel Jaga tetap pada simulasi partikel gas, lalu membagi kelompok untuk Percobaan A sampai D.",
           "Berkeliling memeriksa bahwa setiap kelompok hanya mengubah satu besaran dan menahan besaran lain tetap.",
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
-          "Merangkum keempat percobaan menjadi Hukum Boyle, Charles, Gay-Lussac, dan Avogadro (Persamaan 1.2–1.5). Tunjukkan kolom $p \\times V$, $V/T$, $p/T$, dan $V/N$ yang hampir tetap, lalu jelaskan setiap hukum dengan model partikel."
+          "Merangkum keempat percobaan menjadi Hukum Boyle, Charles, Gay-Lussac, dan Avogadro (Persamaan 1.2–1.5). Tunjukkan kolom $p \\times V$, $V/T$, $p/T$, dan $V/N$ yang hampir tetap, lalu jelaskan setiap hukum dengan model partikel.",
+          "Memadukan ketiga hukum menjadi persamaan umum gas (Persamaan 1.6), menegaskan pemakaian kelvin dan tekanan mutlak, lalu membahas contoh soal perubahan tekanan dan volume pada 38 °C dan 41 °C sebagai bekal merancang penanda."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?"
@@ -1301,6 +1258,109 @@
             ]
           ],
           "sumber": "diadaptasi dari Radjawane dkk. (2022, hlm. 177–181)"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Untuk gas bermassa tetap, Hukum Boyle, Charles, dan Gay-Lussac dapat dipadukan menjadi satu persamaan yang disebut **persamaan umum gas**.",
+          "subjudul": "Persamaan umum gas"
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "1.6",
+          "tex": "\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}",
+          "keterangan": [
+            {
+              "simbol": "p_1, p_2",
+              "arti": "tekanan mutlak awal dan akhir",
+              "satuan": "Pa"
+            },
+            {
+              "simbol": "V_1, V_2",
+              "arti": "volume awal dan akhir",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "T_1, T_2",
+              "arti": "suhu mutlak awal dan akhir",
+              "satuan": "K"
+            }
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "ingat",
+          "judul": "Mengapa harus kelvin?",
+          "isi": "Grafik V terhadap suhu Celsius memotong sumbu suhu di sekitar −273 °C. Suhu ini disebut nol mutlak. Hukum-hukum gas hanya berlaku sebagai perbandingan jika suhu dinyatakan dalam kelvin."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "hati-hati",
+          "judul": "Alat ukur tekanan menunjukkan tekanan terukur",
+          "isi": "Alat ukur pada wadah gas menunjukkan selisih tekanan di dalam wadah terhadap tekanan udara luar. Semua hukum gas memerlukan tekanan mutlak: tekanan terukur ditambah tekanan udara luar."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Menghitung perubahan tekanan dan volume",
+          "isi": "Persamaan 1.4 dan 1.3 dapat ditulis ulang untuk menghitung **kenaikan tekanan** udara (volume wadah dijaga tetap) atau **pemuaian** udara (tekanan dijaga tetap), dari suhu saat wadah ditutup ($T_0$) sampai suhu tertentu ($T$). Persamaan ini akan kamu pakai saat merancang penanda panas berlebih untuk mesin tetas."
+        },
+        {
+          "tipe": "rumus",
+          "tex": "\\Delta p = p_0\\left(\\frac{T}{T_0} - 1\\right), \\qquad \\Delta V = V_0\\left(\\frac{T}{T_0} - 1\\right)",
+          "keterangan": [
+            {
+              "simbol": "\\Delta p",
+              "arti": "kenaikan tekanan udara jika volumenya dijaga tetap",
+              "satuan": "Pa"
+            },
+            {
+              "simbol": "\\Delta V",
+              "arti": "pemuaian udara jika tekanannya dijaga tetap",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "p_0, V_0",
+              "arti": "tekanan dan volume udara saat wadah ditutup",
+              "satuan": "Pa, m³"
+            },
+            {
+              "simbol": "T_0, T",
+              "arti": "suhu mutlak saat wadah ditutup dan suhu mutlak saat penanda harus aktif",
+              "satuan": "K"
+            }
+          ],
+          "id": "rumus-perubahan-tekanan-volume"
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: seberapa besar perubahan yang harus dikenali penandamu?",
+          "soal": "Wadah berisi 500 mL udara ditutup pada suhu kamar 30 °C dan tekanan 101 kPa. Berapa kenaikan tekanan (jika volume tetap) dan pemuaian (jika tekanan tetap) pada 38 °C dan pada 41 °C?",
+          "langkah": [
+            "Ubah ke kelvin: $T_0 = 303$ K, $T = 311$ K (38 °C) dan $T = 314$ K (41 °C).",
+            "Pada 38 °C: $\\Delta p = 101\\left(\\dfrac{311}{303} - 1\\right) \\approx 2{,}67$ kPa dan $\\Delta V = 500\\left(\\dfrac{311}{303} - 1\\right) \\approx 13{,}2$ mL.",
+            "Pada 41 °C: $\\Delta p \\approx 3{,}67$ kPa dan $\\Delta V \\approx 18{,}2$ mL.",
+            "Jadi penandamu harus **tetap diam** sampai sekitar 2,67 kPa (atau 13,2 mL) dan **sudah aktif** sebelum sekitar 3,67 kPa (atau 18,2 mL). Selisihnya hanya sekitar 1 kPa atau 5 mL, kira-kira 0,33 kPa atau 1,65 mL untuk setiap 1 °C."
+          ],
+          "catatan": "Jika suhu ditulis dalam Celsius, $\\Delta p = 101 \\times (38/30 - 1) \\approx 26{,}9$ kPa, sekitar sepuluh kali terlalu besar. Wadah yang lebih besar memberi pemuaian yang lebih besar untuk kenaikan suhu yang sama, tetapi kenaikan tekanannya tidak bergantung pada ukuran wadah."
+        },
+        {
+          "tipe": "tautan-sumber",
+          "judul": "Baca lebih lanjut tentang hukum-hukum gas",
+          "daftar": [
+            {
+              "judul": "Fisika untuk SMA/MA Kelas XI",
+              "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (2022)",
+              "url": "https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
+              "kegunaan": "Buku teks resmi. Pilih Baca Online atau Unduh PDF, lalu buka Bab 7, subbab Hukum-Hukum tentang Gas, hlm. 177–181",
+              "bahasa": "Indonesia"
+            },
+            {
+              "judul": "Hukum-hukum gas",
+              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 31 Oktober 2026)",
+              "url": "https://id.wikipedia.org/wiki/Hukum-hukum_gas",
+              "kegunaan": "Ringkasan Hukum Boyle, Charles, Gay-Lussac, Avogadro, dan hukum gas gabungan beserta persamaannya",
+              "bahasa": "Indonesia"
+            }
+          ]
         }
       ]
     },
@@ -1323,7 +1383,7 @@
       "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
       "panduanGuru": {
         "kegiatan": [
-          "Menghubungkan pola data dengan Persamaan 1.6 dan 1.7.",
+          "Menghubungkan pola data dengan Persamaan 1.7 dan 1.8.",
           "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang penanda panas berlebih untuk mesin tetas ({tanya-1-1}).",
           "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-1-2}).",
           "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
@@ -1345,7 +1405,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.6",
+          "nomor": "1.7",
           "tex": "pV = nRT",
           "keterangan": [
             {
@@ -1377,7 +1437,7 @@
         },
         {
           "tipe": "rumus",
-          "nomor": "1.7",
+          "nomor": "1.8",
           "tex": "pV = NkT",
           "keterangan": [
             {
@@ -1435,7 +1495,7 @@
       "panduanGuru": {
         "kegiatan": [
           "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang penandanya sendiri; tidak ada contoh alat dari guru.",
-          "Membahas kriteria dan batasan lomba (pemenang ditentukan oleh ketepatan ukur; bentuk dan bahan bebas), lalu contoh soal: selisih antara 38 °C dan 41 °C hanya sekitar 1 kPa atau sekitar 5 mL untuk 500 mL udara. Tegaskan pemakaian tekanan mutlak dan suhu kelvin.",
+          "Membahas kriteria dan batasan lomba (pemenang ditentukan oleh ketepatan ukur; bentuk dan bahan bebas). Ingatkan contoh soal di tahap Penyelidikan: selisih antara 38 °C dan 41 °C hanya sekitar 1 kPa atau sekitar 5 mL untuk 500 mL udara.",
           "Meminta kelompok mengajukan paling sedikit tiga gagasan dan membandingkan perkiraan ketepatan ukurnya ({r1-2}) sebelum memilih satu dan membuat rancangan rinci ({r1-3}).",
           "Memeriksa tabel hitung ({data-1-hitung}) dan ramalan kelompok ({lkpd-1-32}) sebelum bahan dibagikan.",
           "Mengajarkan cara menguji: tahan penangas pada 38 °C selama 3 menit, lalu naikkan perlahan sekitar 1 °C per menit sambil diaduk dan catat suhu saat penanda aktif ({r1-4}, {data-1-uji}). Ulangi tiga kali setelah penanda kembali ke keadaan awal.",
@@ -1455,55 +1515,6 @@
         ]
       },
       "blok": [
-        {
-          "tipe": "callout",
-          "gaya": "hati-hati",
-          "judul": "Alat ukur tekanan menunjukkan tekanan terukur",
-          "isi": "Alat ukur pada wadah gas menunjukkan selisih tekanan di dalam wadah terhadap tekanan udara luar. Persamaan 1.4 dan 1.6 memerlukan tekanan mutlak: tekanan terukur ditambah tekanan udara luar."
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Alat bantu hitung untuk rancanganmu",
-          "isi": "Rancanganmu boleh memanfaatkan **kenaikan tekanan** udara (volume wadah dijaga tetap) atau **pemuaian** udara (tekanan dijaga tetap). Persamaan berikut membantumu menghitung besar perubahan itu dari suhu saat wadah ditutup ($T_0$) sampai suhu aktif penanda ($T$). Mengubah perubahan tekanan atau volume itu menjadi bunyi, cahaya, atau gerakan adalah bagian rancanganmu sendiri. Konsep tekanan dari materi fluida boleh kamu pakai."
-        },
-        {
-          "tipe": "rumus",
-          "tex": "\\Delta p = p_0\\left(\\frac{T}{T_0} - 1\\right), \\qquad \\Delta V = V_0\\left(\\frac{T}{T_0} - 1\\right)",
-          "keterangan": [
-            {
-              "simbol": "\\Delta p",
-              "arti": "kenaikan tekanan udara jika volumenya dijaga tetap",
-              "satuan": "Pa"
-            },
-            {
-              "simbol": "\\Delta V",
-              "arti": "pemuaian udara jika tekanannya dijaga tetap",
-              "satuan": "m³"
-            },
-            {
-              "simbol": "p_0, V_0",
-              "arti": "tekanan dan volume udara saat wadah ditutup",
-              "satuan": "Pa, m³"
-            },
-            {
-              "simbol": "T_0, T",
-              "arti": "suhu mutlak saat wadah ditutup dan suhu mutlak saat penanda harus aktif",
-              "satuan": "K"
-            }
-          ]
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: seberapa besar perubahan yang harus dikenali penandamu?",
-          "soal": "Wadah berisi 500 mL udara ditutup pada suhu kamar 30 °C dan tekanan 101 kPa. Berapa kenaikan tekanan (jika volume tetap) dan pemuaian (jika tekanan tetap) pada 38 °C dan pada 41 °C?",
-          "langkah": [
-            "Ubah ke kelvin: $T_0 = 303$ K, $T = 311$ K (38 °C) dan $T = 314$ K (41 °C).",
-            "Pada 38 °C: $\\Delta p = 101\\left(\\dfrac{311}{303} - 1\\right) \\approx 2{,}67$ kPa dan $\\Delta V = 500\\left(\\dfrac{311}{303} - 1\\right) \\approx 13{,}2$ mL.",
-            "Pada 41 °C: $\\Delta p \\approx 3{,}67$ kPa dan $\\Delta V \\approx 18{,}2$ mL.",
-            "Jadi penandamu harus **tetap diam** sampai sekitar 2,67 kPa (atau 13,2 mL) dan **sudah aktif** sebelum sekitar 3,67 kPa (atau 18,2 mL). Selisihnya hanya sekitar 1 kPa atau 5 mL, kira-kira 0,33 kPa atau 1,65 mL untuk setiap 1 °C."
-          ],
-          "catatan": "Jika suhu ditulis dalam Celsius, $\\Delta p = 101 \\times (38/30 - 1) \\approx 26{,}9$ kPa, sekitar sepuluh kali terlalu besar. Wadah yang lebih besar memberi pemuaian yang lebih besar untuk kenaikan suhu yang sama, tetapi kenaikan tekanannya tidak bergantung pada ukuran wadah."
-        },
         {
           "tipe": "teks",
           "subjudul": "Pembagian kelompok dan aturan lomba",
@@ -1678,7 +1689,7 @@
           "tipe": "tabel-isian",
           "id": "data-1-hitung",
           "judul": "Tabel hitung",
-          "instruksi": "Isi suhu saat wadah ditutup, volume udara di dalam wadah, dan suhu aktif rancangan kelompokmu di baris ketiga. Kolom lain dihitung otomatis (tekanan udara luar 101 kPa). Baris pertama dan kedua menunjukkan batas kriteria wajib.",
+          "instruksi": "Isi suhu saat wadah ditutup, volume udara di dalam wadah, dan suhu aktif rancangan kelompokmu di baris ketiga. Kolom lain dihitung otomatis dengan [rumus perubahan tekanan dan volume](#rumus-perubahan-tekanan-volume) dari tahap Penyelidikan (tekanan udara luar 101 kPa). Baris pertama dan kedua menunjukkan batas kriteria wajib.",
           "kolom": [
             {
               "kunci": "ket",
@@ -1875,7 +1886,7 @@
         "kegiatan": [
           "Mengumpulkan data keenam kelompok di papan tulis, lalu meminta setiap murid menyalinnya ke Tabel data kelas ({data-1-kelas}).",
           "Memodelkan cara membaca grafik data kelas: titik yang memenuhi kriteria berada di antara garis 38 °C dan 41 °C, dan jarak titik terukur dari titik rancangan menunjukkan ketepatan ukur ({grafik-1-kelas}, {lkpd-1-34}).",
-          "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti ({lkpd-1-10}) dan menuliskan pola umumnya ({lkpd-1-29}).",
+          "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti ({lkpd-1-10}) dan memeriksa apakah datanya mengikuti hukum gas ({lkpd-1-29}).",
           "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas uap air di dalam wadah yang basah.",
           "Meminta murid menjelaskan bagaimana data kelas, simulasi, buku, dan sumber penelusuran tentang suhu inkubasi dipadukan ({lkpd-1-14}) dan bagian data simulasi mana yang tetap dapat dipakai ({lkpd-1-30}), lalu menyiapkan sajian kelompok ({r1-5})."
         ],
@@ -2061,52 +2072,11 @@
           "tipe": "isian",
           "id": "lkpd-1-29",
           "format": "teks-panjang",
-          "pertanyaan": "Dari bukti yang kamu kumpulkan, tuliskan pola umum hubungan antarbesaran gas untuk setiap percobaan. Gunakan kalimat seperti \"jika ... dijaga tetap, maka semakin besar ..., semakin ... \".",
+          "pertanyaan": "Dari bukti yang kamu kumpulkan, periksa apakah data setiap percobaan mengikuti hukum gas yang sesuai (Persamaan 1.2–1.5). Tuliskan pola umumnya dengan kalimat seperti \"jika ... dijaga tetap, maka semakin besar ..., semakin ...\", lalu sebutkan data yang paling menyimpang dari pola dan kemungkinan penyebabnya.",
           "baris": 5,
           "indikatorVariabel": [
             "BK4"
           ]
-        },
-        {
-          "tipe": "teks",
-          "isi": "Pola yang kamu tuliskan sesuai dengan hukum-hukum gas di tahap Penyelidikan: Hukum Boyle (Persamaan 1.2), Hukum Charles (Persamaan 1.3), Hukum Gay-Lussac (Persamaan 1.4), dan Hukum Avogadro (Persamaan 1.5). Setiap hukum menjaga dua besaran tetap dan menghubungkan dua besaran lainnya.",
-          "subjudul": "Hukum-hukum gas"
-        },
-        {
-          "tipe": "tautan-sumber",
-          "judul": "Sumber tertulis tentang hukum-hukum gas",
-          "daftar": [
-            {
-              "judul": "Fisika untuk SMA/MA Kelas XI",
-              "penerbit": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (2022)",
-              "url": "https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
-              "kegunaan": "Buku teks resmi. Pilih Baca Online atau Unduh PDF, lalu buka Bab 7, subbab Hukum-Hukum tentang Gas, hlm. 177–181",
-              "bahasa": "Indonesia"
-            },
-            {
-              "judul": "Hukum-hukum gas",
-              "penerbit": "Wikipedia bahasa Indonesia (diperbarui 31 Oktober 2026)",
-              "url": "https://id.wikipedia.org/wiki/Hukum-hukum_gas",
-              "kegunaan": "Ringkasan Hukum Boyle, Charles, Gay-Lussac, Avogadro, dan hukum gas gabungan beserta persamaannya",
-              "bahasa": "Indonesia"
-            }
-          ]
-        },
-        {
-          "tipe": "teks",
-          "isi": "Untuk gas bermassa tetap, Hukum Boyle, Charles, dan Gay-Lussac dapat dipadukan menjadi satu persamaan.",
-          "subjudul": "Persamaan umum gas"
-        },
-        {
-          "tipe": "rumus",
-          "nomor": "1.8",
-          "tex": "\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}"
-        },
-        {
-          "tipe": "callout",
-          "gaya": "ingat",
-          "judul": "Mengapa harus kelvin?",
-          "isi": "Grafik V terhadap suhu Celsius memotong sumbu suhu di sekitar −273 °C. Suhu ini disebut nol mutlak. Hukum-hukum gas hanya berlaku sebagai perbandingan jika suhu dinyatakan dalam kelvin."
         },
         {
           "tipe": "teks",
@@ -2549,7 +2519,7 @@
             }
           ],
           "kunci": "b",
-          "pembahasan": "Persamaan 1.6 berlaku untuk semua gas yang berperilaku ideal. Pada volume dan jumlah mol tetap, tekanan mutlak sebanding dengan suhu mutlak, apa pun jenis gasnya.",
+          "pembahasan": "Persamaan 1.7 berlaku untuk semua gas yang berperilaku ideal. Pada volume dan jumlah mol tetap, tekanan mutlak sebanding dengan suhu mutlak, apa pun jenis gasnya.",
           "indikatorVariabel": [
             "BK2"
           ]
@@ -2782,11 +2752,11 @@
       },
       {
         "tp": "1.5",
-        "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.8)."
+        "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.6)."
       },
       {
         "tp": "1.6",
-        "teks": "Persamaan pV = nRT (Persamaan 1.6) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Udara yang memanas di dalam wadah tertutup mengalami kenaikan tekanan jika volumenya tetap (Persamaan 1.4) atau memuai jika tekanannya tetap. Untuk 500 mL udara yang ditutup pada 30 °C, perbedaan antara 38 °C dan 41 °C hanya sekitar 1 kPa atau 5 mL, sehingga penanda yang tepat ukur harus mengubah perubahan kecil itu menjadi tanda yang jelas."
+        "teks": "Persamaan pV = nRT (Persamaan 1.7) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Udara yang memanas di dalam wadah tertutup mengalami kenaikan tekanan jika volumenya tetap (Persamaan 1.4) atau memuai jika tekanannya tetap. Untuk 500 mL udara yang ditutup pada 30 °C, perbedaan antara 38 °C dan 41 °C hanya sekitar 1 kPa atau 5 mL, sehingga penanda yang tepat ukur harus mengubah perubahan kecil itu menjadi tanda yang jelas."
       },
       {
         "tp": "1.7",
@@ -2875,6 +2845,51 @@
       "istilah": "Batasan rancangan",
       "arti": "Keterbatasan yang tidak boleh dilanggar, misalnya ukuran dan bahan yang tersedia"
     }
+  ],
+  "catatanPengembang": [
+    "20 Des 2026 (keputusan pengguna): tahap refleksi bernama \"Pemaparan dan Peninjauan Konsep\" untuk murid. Kegiatan: memaparkan alat, menganalisis paparan kelompok lain, meninjau dugaan awal, menjelaskan cara kerja alat dengan konsep, dan menulis kesimpulan. Langkah memperbaiki rancangan di tahap refleksi dihapus; langkah rancangan lanjutan diganti menjadi menganalisis cara kerja alat (id dan indikator tetap). Perbaikan rancangan berdasarkan hasil uji tetap ada di langkah menguji prototipe.",
+    "alokasiWaktu dibiarkan null sampai jumlah JP KB 1 dari ATP guru mitra tersedia.",
+    "Revisi 3.0 (22 Nov 2026): tugas rekayasa diganti dari panduan tekanan ban menjadi rancangan katup pengaman kotak kedap udara (keputusan pengguna 22 Nov 2026). Luaran tetap rancangan di atas kertas, bukan produk fisik.",
+    "Revisi 3.0: label STEM memakai E (Engineering/Rekayasa) agar sama dengan Tabel 2.3 Bab II. LayarSection.vue perlu menambah E pada labelStem.",
+    "Revisi 3.0: setiap layar punya panduanGuru (kegiatan, pertanyaanPemantik, antisipasi). Field ini belum dibaca aplikasi.",
+    "Revisi 3.0: kode LI mengikuti indikator 20 Nov 2026 (LI1 menganalisis kebutuhan informasi, LI2 menentukan strategi penelusuran, LI3 mengevaluasi informasi dan sumbernya, LI4 mengintegrasikan informasi dari berbagai sumber, LI5 menggunakan informasi untuk memecahkan masalah).",
+    "Revisi 3.0: blok simulasi memakai format tanpa PhET { tipe, widget, judul, instruksi }. Butuh SimulasiBlok.vue versi 4 Nov 2026 malam.",
+    "Revisi 3.0: tabel data-1-uji-katup memakai barisAwal pada kolom angka yang dirujuk kolom hitung. Butuh perbaikan nilaiBaris agar isi barisAwal ikut dihitung.",
+    "Persamaan e-modul diberi nomor 1.1 sampai 1.11. Padanannya di Bab II: (1.1)=(2.3), (1.2)=(2.1), (1.3)=(2.2), (1.4)=(2.6), (1.7)=(2.4), (1.8)=(2.5), (1.9)=(2.7), (1.10)=(2.8), (1.11)=persamaan van der Waals. Sejak versi 4.2, Persamaan 1.5 adalah tekanan hidrostatis Δp = ρgΔh (prasyarat dari Bab 4 Fluida buku Kemendikbudristek, hlm. 92) dan 1.6 adalah Δh = 2x; keduanya belum ada di kajian teori Bab II.",
+    "Angka pada lembar spesifikasi klien dan contoh soal adalah data ilustratif.",
+    "Rubrik rancangan dipindah dari tahap Penilaian Autentik ke tahap Masyarakat Belajar, tepat setelah tugas rancangan, agar murid melihat kriteria sejak merancang (27 Nov 2026).",
+    "Revisi 4.0 (29 Nov 2026): orientasi masalah dan tugas rekayasa diganti menjadi indikator tekanan untuk kontainer kaleng aerosol (keputusan pengguna 29 Nov 2026; rincian di claude/orientasi-masalah-kb1-5.md). Alasan fisika: kontainer tidak kedap udara sehingga sensor tekanan dipasang pada tabung acuan tertutup; tekanan kaleng (V dan n tetap) hanya dapat diturunkan lewat suhu. Perhitungan katup v3 (Persamaan 1.5–1.6, tabel alternatif, tabel uji) dipakai ulang sebagai saklar tekanan berpemberat.",
+    "Revisi 4.0: spesifikasi klien (27 °C, 101 kPa, menyala ≤ 45 °C, tidak menyala < 40 °C) adalah data ilustratif. Ruang solusi: Δp picu 4,4–6,1 kPa; contoh d 1,0 cm memerlukan beban 35–48 g. Data kontainer (cokelat ≈ 50 °C, putih ≈ 38 °C pada luar ≈ 25 °C) dari TIS-GDV; tabel isobutana dihitung dari persamaan Antoine NIST.",
+    "Revisi 4.0: lkpd-1-15 diganti (pengaruh tekanan udara luar 95 kPa terhadap indikator, jawaban 27 °C); kuis-1-8 baru (membuang udara kontainer tidak menurunkan tekanan kaleng).",
+    "Revisi 4.1 (29 Nov 2026, keputusan pengguna): fenomena ban dihapus dari tahap konstruktivisme; orientasi hanya kaleng aerosol. Ban tetap dipakai di klaim nitrogen (l4) dan contoh tekanan terukur (l5) karena berdiri sendiri. Skenario perusahaan pengiriman ditulis sebagai rekaan (\"Bayangkan\", \"Misalkan\", \"perusahaan rekaan\"); fakta nyata (label 50 °C, data suhu kontainer TIS-GDV, data isobutana NIST) tetap ditulis sebagai fakta. lkpd-1-5 dan kuis-1-1 dialihkan dari ban ke wadah tertutup/kaleng.",
+    "Gambar l1 (kb1-kontainer-aerosol.svg) dan l5 (kb1-indikator-selang-u.svg, sejak v4.2) adalah ilustrasi penulis. Foto kb1-tekanan-ban-jalan-tol.webp tidak dipakai lagi di KB 1, berkasnya tetap disimpan.",
+    "Tahap refleksi dirapikan 29 Nov 2026 (keputusan pengguna): materi baru dipindah ke tahap pemodelan agar tahap refleksi hanya berisi presentasi, peninjauan dugaan awal, perbaikan rancangan, dan pemaparan kesimpulan, sesuai Tabel 2.3. KB 1: teks gas nyata, tabel gas ideal vs gas nyata, rumus, teks dan tabel isobutana dipindah dari l7 ke l6.",
+    "29 Nov 2026: video fenomena YouTube gWmGNPRAMzU (kaleng hairspray di mobil panas, Vancouver, Mei 2017) ditambahkan di l1. Kanal unggahan belum terverifikasi; peristiwa diberitakan KGW dan media lain.",
+    "30 Nov 2026 (keputusan pengguna): tahap bertanya diubah menjadi kegiatan murid mengajukan pertanyaan (nama untuk murid: Pengajuan Pertanyaan), mengikuti modul ajar STEM-CTL yang dirujuk pengguna. Uji klaim beserta sumber, isian, dan panduan gurunya dipindah ke layar baru di awal tahap masyarakat belajar (indikator LI3, BK2). Tahap bertanya kini memuat isian tanya-1-1 dan tanya-1-2 (BK2).",
+    "1 Des 2026 (atas saran dosen pembimbing, disetujui pengguna): tugas yang belum berkode diberi indikatorVariabel agar penanda indikator di mode guru lengkap. Tabel uji rancangan = BK2 (data sebagai bukti kelayakan rancangan); tabel hitung rancangan dari persamaan = LI5; tabel yang memadukan beberapa sumber = LI4; grafik dan tabel untuk menemukan pola = BK4; soal menerapkan hukum atau konvensi pada satu kasus = BK3 (di luar sasaran tahap pemodelan, dipilih karena sesuai jenis penalarannya); tabel pengamatan di tahap penyelidikan = LI2, mengikuti tabel data KB 1. Rubrik tidak diberi kode di tingkat blok karena setiap aspeknya sudah berkode. Langkah rancangan lanjutan: menyajikan rancangan (tahap pemodelan) = LI4 karena memadukan sketsa, perhitungan, data uji, dan sumber; memperbaiki rancangan (tahap refleksi) = BK5 dan LI5.",
+    "1 Des 2026 (disetujui pengguna): kode LI2 dilepas dari tabel data di tahap penyelidikan (data-1-boyle, data-1-charles, data-1-gaylussac, data-1-avogadro). Tabel data hanya alat mencatat; indikator dilatih oleh tugas sesudahnya. Arti LI2 sejak revisi 20 Nov adalah menentukan strategi penelusuran informasi, sehingga mencatat data simulasi atau pengamatan tidak termasuk LI2.",
+    "1 Des 2026 (disetujui pengguna): kuis tahap penilaian autentik ditambah dua soal LI (kuis-1-9 LI2 strategi penelusuran, kuis-1-10 LI4 memadukan informasi), sehingga menjadi 10 soal. Soal BK yang ada tidak diubah.",
+    "1 Des 2026 (permintaan pengguna): teks pengantar \"Guru memberi umpan balik kepada semua kelompok ... melewati jalan pegunungan\" di tahap refleksi (l7) dihapus. Soal lkpd-1-15 dan petunjuknya sudah memuat keadaan jalan pegunungan (95 kPa) dan cara indikator menyala; panduan guru tetap meminta guru memberi umpan balik tentang perubahan tekanan udara luar.",
+    "Revisi 4.2 (7 Des 2026, keputusan pengguna 6 Des 2026): indikator berpemberat (piston, lubang, beban) diganti indikator tabung acuan + selang-U berisi air garam + dua kawat + lampu, sama dengan prototipe peragaan guru (claude/kb1-prototipe-alarm-suhu.md). Spesifikasi rekaan: air garam 1.100 kg/m³, lengan ≤ 80 cm. Ruang solusi: x ≈ 20,3–28,1 cm untuk nyala 40–45 °C. Persamaan 1.5 = ρgΔh, 1.6 = Δh = 2x. Contoh l6 dan kuis-1-7 dihitung ulang. Gambar l5 diganti kb1-indikator-selang-u.svg. Ditambah bingkai perubahan iklim di l1 (Asariotis dkk., 2024: pada pemanasan 2 °C, pelabuhan tropis/subtropis mengalami panas ekstrem periode ulang 100 tahun setiap 1–5 tahun) agar sesuai CP 'menganalisis dampak perubahan iklim'.",
+    "Revisi 4.3 (7 Des 2026, permintaan pengguna): peragaan prototipe guru (botol tertutup + selang-U + lampu, dipanaskan rendaman air dengan pembakar spiritus) ditambahkan ke orientasi masalah l1: teks pengantar, gambar kb1-peragaan-alarm-suhu.svg, isian pengamatan lkpd-1-16 (BK1), dan langkah panduan guru. Tantangan l1 kini meminta murid mengembangkan rancangan dari alat peragaan. Prosedur lengkap: dokumen Claude 'Prosedur Percobaan KB 1: Indikator Suhu Tabung Acuan dengan Selang-U'.",
+    "7 Des 2026 (contoh tata letak buku pelajaran, permintaan pengguna): teks pembahasan diberi subjudul dan istilah penting bertanda **tebal**; tiga ilustrasi penulis ditambahkan (kb1-molekul-1cm3, kb1-suhu-gerak-molekul, kb1-variabel-kontrol). Paragraf baru 'Suhu dan gerak molekul' merangkum Persamaan 1.1 (energi kinetik translasi rata-rata sebanding suhu mutlak). Di layar lebar, paragraf dan media yang bersebelahan tampil dua kolom zig-zag. Revisi 7 Des: cetak tebal hanya untuk istilah penting atau kata kunci (teori kinetik gas, tekanan, suhu mutlak, energi kinetik translasi rata-rata, variabel bebas, variabel kontrol, variabel terikat).",
+    "Revisi 5.0 (7 Des 2026, keputusan pengguna: e-modul menjadi 3 KB sesuai peta konsep). KB 1 menjadi 'Sistem Termodinamika dan Gas Ideal'. Layar baru di tahap penyelidikan: 'Suhu dan kesetimbangan termal' (dari KB 4 lama l2: simulasi energi termal, data-4-setimbang menjadi data-1-setimbang, lkpd-4-4 menjadi lkpd-1-17, ditambah lkpd-1-18 tentang alat peragaan) dan 'Sistem, lingkungan, dan sifat sistem' (dari KB 2 lama l2 dan l5: tabel jenis sistem, lkpd-2-5 menjadi lkpd-1-19, contoh membagi sistem, data-2-bagi menjadi data-1-bagi, lkpd-2-8/2-9 menjadi lkpd-1-21/1-22 tanpa butir energi dalam, ditambah lkpd-1-20 tentang sumbat dilonggarkan). TP baru 1.1 (Hukum Ke-Nol), 1.2 (jenis sistem), 1.3 (intensif/ekstensif); TP lama 1.1–1.4 menjadi 1.4–1.7. Kuis 12 soal: kuis-1-1..1-7, 1-9, 1-10 ditambah kuis-1-11 (dari kuis-4-5), 1-12 (dari 2-3), 1-13 (dari 2-4); kuis-1-8 dilepas. Semua tahap diberi subjudul dan istilah tebal; ilustrasi baru kb1-hukum-ke-nol dan kb1-jenis-sistem.",
+    "14 Des 2026 (keputusan pengguna): rangkaian lampu (dua kawat, baterai, resistor, LED) dikeluarkan dari peragaan tahap pengenalan masalah agar tahap itu hanya memuat unsur S dan tidak memberikan solusi sebelum tahap perancangan. Gambar kb1-peragaan-alarm-suhu.svg diganti kb1-peragaan-botol-selang-u.svg (keadaan awal, tanpa lampu dan tanpa label naik/turun). Teks pengantar, lkpd-1-16, teks tantangan, dan panduan guru l1 disesuaikan; rangkaian lampu tetap ada di tahap masyarakat belajar (l5). Panduan guru l1 juga dikoreksi: video yang ditayangkan adalah berita kaleng pengharum ruangan di Bogor, bukan kaleng hairspray di mobil. Lanjutan 14 Des 2026 (pengguna): alat peragaan hanya untuk memperagakan hubungan tekanan, volume, dan suhu, bukan petunjuk rancangan; penyebutan lampu dihapus dari panduan guru l1, dan saran memperagakan prototipe berlampu di panduan guru l5 dihapus.",
+    "14 Des 2026 (keputusan pengguna): perancangan solusi KB 1 dibuat terbuka agar murid bebas merancang. Tugas rancangan menjadi 'tanda peringatan suhu' yang bentuknya ditentukan kelompok, dengan syarat cara kerjanya memanfaatkan perubahan tekanan atau volume gas. Dihapus: ilustrasi kb1-indikator-selang-u.svg, teks cara kerja indikator selang-U, Persamaan 1.5 (Δp = ρgΔh) dan 1.6 (Δh = 2x), baris air garam dan lengan selang-U di lembar spesifikasi, serta glosarium 'Indikator tekanan selang-U' dan 'Tabung acuan'. Persamaan 1.7–1.11 dinomori ulang menjadi 1.5–1.9. Tabel data-1-katup dan data-1-uji-katup diganti data-1-alternatif dan data-1-uji-rancangan (kolom tekanan untuk V tetap dan perbandingan volume untuk p tetap). Kriteria, batasan, langkah r1-1 s.d. r1-5, rubrik-1, contoh di l6, lkpd-1-14, lkpd-1-15, refleksi-1, lkpd-1-11, kuis-1-7, panduan guru l5–l7, dan rangkuman TP 1.6 disesuaikan. Teks TP 1.6 diubah menjadi 'merancang tanda peringatan suhu untuk muatan kaleng aerosol' (disetujui pengguna); dokumen tesis perlu disesuaikan.",
+    "14 Des 2026 (keputusan pengguna): tujuan perancangan solusi adalah pemahaman konsep, bukan kreativitas. Setiap KB memakai 3 variasi rancangan yang sudah ditentukan (cara kerja berbeda) untuk 3 kelompok penyaji, masing-masing dianalisis 2 kelompok penganalisis (9 kelompok per kelas). Luaran: rancangan, perhitungan, dan prototipe yang diuji. KB 1: A selang-U berkawat (isokhorik, Δp = ρgΔh, Δh = 2x; kawat 20,3–28,1 cm), B tetes cairan di selang mendatar (isobarik, ΔV = V₁(T₂/T₁ − 1) = A x; botol 50 mL, selang 4 mm: 17,2–23,9 cm), C katup berpemberat (isokhorik sampai ambang, Δp A = m g; lubang 3 mm: 3,2–4,4 g). Blok bertanda 'variasi' ditampilkan lewat blok pilih-variasi (variasi-1). Rubrik-1: rancangan bekerja (BK2), penjelasan konsep dan perhitungan (BK3), penggunaan sumber (LI4, LI5). Lembar penganalisis: lkpd-1-20 (hitung mandiri) dan lkpd-1-21 (analisis presentasi). Tugas menjaga kaleng tetap aman tetap ada.",
+    "14 Des 2026 (permintaan pengguna): tugas LI2 di layar l3 dirombak karena tidak ada kebutuhan nyata untuk menelusuri. Kebutuhan kini lahir dari celah simulasi: wadah simulasi hanya berisi gas, sedangkan isi kaleng aerosol tidak tertulis di label. lkpd-1-12 = rencana penelusuran isi kaleng (dokumen LDK/SDS, kata kunci, Bagian 3 dan 2); tautan diganti dua LDK WD-40 berbahasa Indonesia (Aerosol: CO2 2–3%; Specialist Degreaser: LPG 20–30%; keduanya P410+P412 batas 50 °C); lkpd-1-23 (BK3, LI4) membandingkan komposisi dan menjembatani ke teks propelan dan tabel isobutana di l6. lkpd-1-6 dikode ulang BK3 saja. Tautan buku Fisika XI dan Wikipedia Hukum-hukum gas dipindah ke l6 setelah teks Hukum-hukum gas.",
+    "15 Des 2026 (keputusan pengguna): Student e-Worksheet yang melatih BK dan LI sekaligus dipisah agar setiap worksheet melatih satu keterampilan dan berlabel satu pita. lkpd-1-23/24 (LI4) + lkpd-1-25/26 (BK3); lkpd-1-8 dikode BK2 saja, lkpd-1-9 (LI3) + lkpd-1-27 (BK2); lkpd-1-13 (LI3) + lkpd-1-28 (BK2); lkpd-1-10 (LI4) + lkpd-1-29 (BK4); lkpd-1-14 (LI4) + lkpd-1-30 (BK4); lkpd-1-11 (BK5) + lkpd-1-31 (LI5, wajib sumber). Tugas rancangan dan lanjutannya tidak dipisah dan diberi pita Ayo merancang!; indikatornya tetap di rubrik. Porsi BK/LI di dokumen tesis perlu dihitung ulang.",
+    "15 Des 2026 (keputusan pengguna, revisi 6.0): indikator menjadi 4 BK dan 4 LI. BK5 dihapus (kuis dan refleksi menjadi BK3, kesimpulan akhir menjadi BK4); LI3 lama dilebur ke LI2; LI4 lama menjadi LI3; LI5 lama menjadi LI4. Kode pada catatan sebelum revisi ini memakai penomoran lama. Layar uji klaim (l4-klaim) dan tugas menilai unggahan media sosial dihapus. Penelusuran mandiri (telusur-1-1) menjadi alur bawaan, tautan lembar data keselamatan dan isian versi 1 dihapus. Konteks ban pada Hukum Gay-Lussac, contoh soal, kuis-1-2, kuis-1-6, dan glosarium diganti kaleng semprot; angka contoh soal adalah data ilustratif. Id ganda diperbaiki: lkpd-1-20 dan lkpd-1-21 milik kelompok penganalisis menjadi lkpd-1-32 dan lkpd-1-33.",
+    "Revisi 7.0 (17 Des 2026, keputusan pengguna; rincian di claude/tiga-produk-mingguan-keputusan.md): masalah kaleng aerosol diganti rumah kaca melon yang terlalu panas; tugas rekayasa diganti produk fisik pembuka ventilasi otomatis mini (botol udara kering di penangas → botol air bersumbat dua lubang → gelas gantung di tuas → tali ke jendela rumah kaca mini). Botol udara dipisah dari air agar uap air tidak ikut mendorong (koreksi Claude atas rancangan satu botol). Variasi A/B/C dan pembagian penyaji/penganalisis dihapus; 6 kelompok merakit prototipe sama dengan suhu penangas 40, 45, 50, 55, 60, 65 °C (dijaga dengan pembakar spiritus di lab). Ramalan ΔV = V_b(1 − T0/T) diturunkan dari n dan p tetap (udara yang pindah kembali ke suhu kamar); rumus ini tidak bernomor dan belum ada di kajian teori Bab II. Data kelas dibandingkan sebagai ΔV/V_b terhadap 1 − T0/T (kemiringan 1). Tabel isobutana diganti tabel tekanan uap jenuh air (LibreTexts). Video ledakan kaleng dan gambar kontainer/label aerosol dilepas; gambar baru kb1-rumah-kaca.svg dan kb1-pembuka-ventilasi.svg (ilustrasi penulis). Prototipe BELUM diuji; angka contoh (500 mL, 30 → 50 °C, ≈ 31 mL) adalah ramalan. alokasiWaktu = 225 menit (5 JP × 45 menit, pola 2 + 3).",
+    "18 Des 2026 (keputusan pengguna), versi 8.0: produk KB 1 diganti dari pembuka ventilasi otomatis mini menjadi alarm suhu selang-U berkawat. Konteks kembali ke kontainer kaleng aerosol dan video berita kaleng pengharum ruangan di dekat kompor (isi l1, l3, l4, kuis 1-1, 1-2, 1-6, 1-7, 1-9, 1-10, lkpd-1-15, dan rangkuman diambil dari versi 6.0). Variabel: bahan botol kaca dan plastik; semua kelompok menguji kedua bahan pada penangas 45 °C (bukan variabel antarkelompok). Data baru: data-1-waktu + grafik-1-waktu (Δh per menit, dua seri), data-1-uji, data-1-kelas + grafik-1-kelas (perbandingan Δh ukur/hitung per bahan, garis acuan 1). Rumus baru tanpa nomor (Δp = p0(T/T0 − 1) = ρgΔh). Komponen GrafikDataBlok ditambah opsi seri, hubungkanTitik, dan garisAcuanY. Air garam ± 1 sendok teh per 500 mL dianggap 1.000 kg/m³ (tanpa neraca). Prototipe BELUM diuji: besar pengaruh bahan plastik, waktu sampai stabil, dan apakah buzzer berbunyi dengan air garam encer belum diketahui. Angka contoh pengolahan data adalah rekaan.",
+    "19 Des 2026 (keputusan pengguna): Student e-Worksheet dicetak menjadi PDF per pertemuan (halaman /cetak). Pembagian tahap per pertemuan di 'pertemuan' mengikuti usulan modul ajar 19 Des. Tugas rancangan beserta tabel dan grafik di tahap masyarakat belajar dicetak sebagai PDF kelompok per KB.",
+    "19 Des 2026 (keputusan pengguna), versi 9.0: KB 1 dijadikan tugas PERANCANGAN (Panduan STEM: kriteria, batasan, ≥ 3 gagasan, purwarupa, uji, desain ulang). Konteks: mesin tetas telur Bu Sari (rekaan) menggantikan kontainer kaleng aerosol; video, gambar kontainer/label, dan peragaan botol + selang-U dilepas; fenomena pembuka = simulasi partikel gas (salinan widget l3, lkpd-1-16). Lomba: tidak aktif pada 38 °C, sudah aktif pada 41 °C; pemenang ditentukan HANYA oleh tepat ukur (tidak masuk nilai). Sederhana dan kreatif = kebebasan rancangan agar murid tidak terbebani biaya, tidak dinilai. Bentuk tanda dan mekanisme bebas; batasan: pengindera memakai udara dalam wadah tertutup. Langkah rancangan: r1-1 masalah, r1-2 bertukar pikiran (tabel matriks gagasan, tahap baru \"bertukar-pikiran\"), r1-3 rancangan rinci, r1-4 membuat & menguji, r1-5 menyajikan (l6), r1-6 memperbaiki (l7). Tabel hitung umum (Δp dan ΔV), tabel uji 3 kali, data kelas suhu aktif terukur vs rancangan dengan garis acuan 38 & 41 °C (GrafikDataBlok kini menerima beberapa garis acuan). Penelusuran: suhu inkubasi telur. Propelan isobutana dihapus. Rujukan guru: UNAIR (37–38 °C optimal, 42–44 °C mematikan), Missouri Extension (105 °F 30 menit), Kentucky ASC-195. Prototipe guru dirakit tetapi tidak ditunjukkan.",
+    "20 Des 2026 (permintaan pengguna): di tahap Pengenalan Masalah, tantangan lomba disampaikan sebelum murid membuka simulasi. Dugaan awal (lkpd-1-1) dan rumusan pertanyaan (lkpd-1-2) digabung dalam satu kotak worksheet BK lewat soalLanjutan; id lkpd-1-2 dan jawabannya tetap.",
+    "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-1-17 + lkpd-1-18; lkpd-1-19 + lkpd-1-20; lkpd-1-4 + lkpd-1-5. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
+    "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
+    "21 Des 2026 (permintaan pengguna): penelusuran batas suhu mesin tetas (telusur-1-1, lkpd-1-24, lkpd-1-26) dipindah dari akhir layar l3 ke layar baru l2-telusur di awal tahap Penyelidikan, sebelum Suhu dan termometer. Panduan guru ikut dipindah.",
+    "21 Des 2026 (permintaan pengguna): penjelasan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro ditambahkan di akhir layar l3 (Penyelidikan), setelah Percobaan A–D, beserta tabel ringkasan (Radjawane dkk., 2022, hlm. 177–181). Rumus Gay-Lussac dipindah dari l5; rumus Boyle, Charles, Avogadro di l6 dihapus (diganti rujukan). Penomoran baru: 1.1 Ek, 1.2 Boyle, 1.3 Charles, 1.4 Gay-Lussac, 1.5 Avogadro, 1.6 pV = nRT, 1.7 pV = NkT, 1.8 gabungan, 1.9 van der Waals.",
+    "21 Des 2026 (permintaan pengguna): semua materi KB 1 dikumpulkan di tahap Penyelidikan (l3): empat hukum gas, persamaan umum gas (1.6), callout kelvin, callout tekanan mutlak, rumus perubahan tekanan dan volume (jangkar rumus-perubahan-tekanan-volume) dan contoh 38/41 °C, tautan sumber hukum gas. Perancangan Solusi (l5) langsung dibuka dengan pembagian kelompok; Pengolahan Data (l6) tanpa paragraf/rumus hukum gas; lkpd-1-29 menjadi memeriksa data terhadap hukum gas. Penomoran: 1.6 persamaan umum gas, 1.7 pV = nRT, 1.8 pV = NkT, 1.9 van der Waals."
   ],
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
