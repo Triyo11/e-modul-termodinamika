@@ -1,6 +1,6 @@
 {
   "id": "kegiatan-03-hukum-kedua",
-  "versi": "9.0",
+  "versi": "9.1",
   "skema": "stem-ctl-2.0",
   "revisiTerakhir": "2026-12-21",
   "statusValidasi": "draf-sebelum-validasi-ahli",
@@ -48,7 +48,7 @@
     },
     {
       "kode": "3.5",
-      "teks": "Merancang, membuat, dan menguji kapal otok-otok sebagai mesin kalor sederhana, lalu memperkirakan daya pemanas, energi yang terbuang, dan batas efisiensi Carnot, serta menganalisis pengaruh suhu reservoir dingin yang makin tinggi akibat perubahan iklim",
+      "teks": "Merancang, membuat, dan menguji kapal otok-otok sebagai mesin kalor sederhana, lalu memperkirakan daya pemanas, energi yang terbuang, dan batas efisiensi Carnot, serta menganalisis pengaruh suhu reservoir dingin terhadap efisiensi mesin",
       "kajianTeori": [
         "5.a"
       ]
@@ -61,8 +61,7 @@
   ],
   "simulasiUtama": [
     "Widget siklus Carnot (buatan sendiri)",
-    "Simulasi difusi gas (widget e-modul)",
-    "Simulasi efek rumah kaca (widget e-modul)"
+    "Simulasi difusi gas (widget e-modul)"
   ],
   "rangkuman": {
     "judul": "Rangkuman KB 3: Hukum Kedua dan Penerapannya",
@@ -86,10 +85,10 @@
       },
       {
         "tp": "3.5",
-        "teks": "Mesin bensin dan kapal otok-otok adalah mesin kalor: keduanya menyerap kalor dari sumber panas, membuang sebagian ke reservoir dingin, dan hanya sebagian kecil menjadi usaha. Itulah sebabnya hanya sekitar 12–30% energi bensin yang menggerakkan kendaraan. Pada kapal otok-otok, uap harus mengembun di bagian yang didinginkan air agar siklus berulang; energi gerak kapal hanya bagian yang sangat kecil dari energi bahan bakarnya, jauh di bawah batas Carnot. Udara dan air yang makin panas akibat perubahan iklim menurunkan efisiensi Carnot mesin yang membuang kalor ke lingkungan."
+        "teks": "Mesin bensin dan kapal otok-otok adalah mesin kalor: keduanya menyerap kalor dari sumber panas, membuang sebagian ke reservoir dingin, dan hanya sebagian kecil menjadi usaha. Itulah sebabnya hanya sekitar 12–30% energi bensin yang menggerakkan kendaraan. Pada kapal otok-otok, uap harus mengembun di bagian yang didinginkan air agar siklus berulang; energi gerak kapal hanya bagian yang sangat kecil dari energi bahan bakarnya, jauh di bawah batas Carnot. Makin tinggi suhu reservoir dingin, misalnya udara atau air pada siang yang terik, makin rendah efisiensi Carnot mesin yang membuang kalor ke lingkungan."
       }
     ],
-    "literasiInformasi": "Suhu udara untuk rancangan diambil dari data pengamatan BMKG yang menyebut tempat dan tanggal pengukuran. BMKG juga menegaskan bahwa Indonesia mengalami cuaca panas terik, bukan gelombang panas. Angka suhu hanya bermakna jika sumber dan keadaan pengukurannya diketahui.",
+    "literasiInformasi": "Suhu udara untuk rancangan diambil dari data pengamatan BMKG yang menyebut tempat dan tanggal pengukuran. Angka suhu hanya bermakna jika sumber dan keadaan pengukurannya diketahui.",
     "rumusKunci": [
       "3.1",
       "3.2",
@@ -145,10 +144,6 @@
       "arti": "Besaran yang menunjukkan arah proses alami; entropi sistem tertutup tidak pernah berkurang"
     },
     {
-      "istilah": "Faktor emisi",
-      "arti": "Banyaknya gas rumah kaca yang dilepaskan untuk setiap satuan energi listrik yang dihasilkan"
-    },
-    {
       "istilah": "Mesin empat langkah",
       "arti": "Mesin yang menyelesaikan satu siklus dalam empat gerakan piston (isap, kompresi, usaha, buang) atau dua putaran poros engkol"
     },
@@ -167,13 +162,9 @@
   ],
   "referensi": [
     "Adi, G. N. (2013, 4 Februari). Traditional 'pasar sekaten' toys endure. The Jakarta Post. https://www.thejakartapost.com/news/2013/02/04/traditional-pasar-sekaten-toys-endure",
-    "Azizah, K. N. (2024, 4 Mei). Negara tetangga 'terpanggang' gelombang panas, Indonesia aman? Ini kata BMKG. detikHealth. https://health.detik.com/berita-detikhealth/d-7324061/negara-tetangga-terpanggang-gelombang-panas-indonesia-aman-ini-kata-bmkg",
-    "Badan Meteorologi, Klimatologi, dan Geofisika. (2025, 6 Mei). BMKG: 2024 jadi tahun terpanas sepanjang sejarah, perubahan iklim kian membahayakan kesehatan publik. https://www.bmkg.go.id/siaran-pers/bmkg-2024-jadi-tahun-terpanas-sepanjang-sejarah-perubahan-iklim-kian-membahayakan-kesehatan-publik",
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
     "Halliday, D., Resnick, R., & Walker, J. (2014). Fundamentals of physics (10th ed.). John Wiley & Sons.",
     "Hamins, A., Bundy, M., & Dillon, S. E. (2005). Characterization of candle flames. Journal of Fire Protection Engineering, 15(4), 265–285. https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=101159",
-    "Kementerian Kesehatan Republik Indonesia. (2023, 25 April). Berikut tips menghadapi cuaca panas tak biasa. https://www.kemkes.go.id/id/berikut-tips-menghadapi-cuaca-panas-tak-biasa",
-    "Pristiandaru, D. L. (2024, 7 Mei). BMKG ungkap penyebab cuaca panas di RI, bukan \"heatwave\". Kompas.com. https://lestari.kompas.com/read/2024/05/07/090000086/bmkg-ungkap-penyebab-cuaca-panas-di-ri-bukan-heatwave-",
     "Radjawane, M. M., Tinambunan, A., & Jono, S. (2022). Fisika untuk SMA/MA kelas XI. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://buku.kemendikdasmen.go.id/katalog/fisika-untuk-smama-kelas-xi",
     "Ramadhan, B. (2015, 20 Agustus). Kapal othok-othok, mainan tradisional dengan semangat maritim. Good News From Indonesia. https://ceritakawan.goodnewsfromindonesia.id/opini/kapal-othok-othok-mainan-tradisional-dengan-semangat-maritim",
     "Sang, D., Jones, G., Chadha, G., & Woodside, R. (2014). Cambridge International AS and A Level physics coursebook (2nd ed.). Cambridge University Press.",
@@ -200,7 +191,8 @@
     "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-3-1 + lkpd-3-2. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
     "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
     "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-3-1 BK3, soal (2) strategi-3-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
-    "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 9.0: konstruktivisme (l1), bertanya (l3, pemantik-3-1 BK2, pemantik-3-2 LI1), inkuiri (l2; l2-mesin ditambah mesin pendingin dan Persamaan 3.2-3.3 dari l3 lama; l2-batas berisi batas Carnot, koefisien performansi, neraca energi Bumi, dan entropi dari l5 lama; l2-kapal berisi telusur-3-2, rumus energi kapal, dan contoh lilin dari l4 lama), pemodelan (l5, demonstrasi berupa empat animasi SVG per fase kb3-otok-1..4 tanpa badan kapal, atas pilihan pengguna, lalu prinsip mesin dan tabel satu siklus; demo-3-1 BK3, demo-3-2 BK2, demo-3-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-3-24, r3-5, lkpd-3-17 BK3, r3-7 memperbaiki, r3-6, refleksi-3, lkpd-3-13, lkpd-3-22), penilaian autentik (l7). Pertemuan 5 = konstruktivisme sampai pemodelan; pertemuan 6 = masyarakat belajar sampai penilaian autentik. Dihapus: tanya-3-1, tanya-3-2, strategi-3-1, strategi-3-2. Indikator: lkpd-3-16 BK2, r3-5 LI4. Kata kunci contoh telusur-3-2 diganti ke bahasa Indonesia."
+    "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 9.0: konstruktivisme (l1), bertanya (l3, pemantik-3-1 BK2, pemantik-3-2 LI1), inkuiri (l2; l2-mesin ditambah mesin pendingin dan Persamaan 3.2-3.3 dari l3 lama; l2-batas berisi batas Carnot, koefisien performansi, neraca energi Bumi, dan entropi dari l5 lama; l2-kapal berisi telusur-3-2, rumus energi kapal, dan contoh lilin dari l4 lama), pemodelan (l5, demonstrasi berupa empat animasi SVG per fase kb3-otok-1..4 tanpa badan kapal, atas pilihan pengguna, lalu prinsip mesin dan tabel satu siklus; demo-3-1 BK3, demo-3-2 BK2, demo-3-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-3-24, r3-5, lkpd-3-17 BK3, r3-7 memperbaiki, r3-6, refleksi-3, lkpd-3-13, lkpd-3-22), penilaian autentik (l7). Pertemuan 5 = konstruktivisme sampai pemodelan; pertemuan 6 = masyarakat belajar sampai penilaian autentik. Dihapus: tanya-3-1, tanya-3-2, strategi-3-1, strategi-3-2. Indikator: lkpd-3-16 BK2, r3-5 LI4. Kata kunci contoh telusur-3-2 diganti ke bahasa Indonesia.",
+    "21 Des 2026 (keputusan pengguna), versi 9.1: konteks perubahan iklim dihapus untuk membatasi fokus materi. Dilepas: blok \"Cuaca yang makin panas\" (BMKG 2024 terpanas) di l1; blok neraca energi Bumi, simulasi efek rumah kaca, dan lkpd-3-10 di l2-batas; tautan Kemenkes cuaca panas; glosarium faktor emisi; empat referensi terkait. Pemantik-3-1 (c), refleksi-3 butir 3, TP 3.5, dan rangkuman 3.5 memakai suhu reservoir dingin pada siang terik tanpa menyebut perubahan iklim. Kuis-3-10 (LI4) diganti dari emisi CO2 AC menjadi biaya listrik AC. Penelusuran suhu udara maksimum (telusur-3-1, lkpd-3-23) dan kuis-3-9 tetap."
   ],
   "pertemuan": [
     {
@@ -342,11 +334,6 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Cuaca yang makin panas",
-          "isi": "BMKG mencatat **2024 sebagai tahun terpanas** dalam data pengamatannya, dengan suhu rata-rata nasional 27,52 °C, dan suhu di Indonesia terus naik sejak 1981 (BMKG, 2025). Pada 2–3 Mei 2024, suhu maksimum harian di Indonesia tercatat 34 sampai 35,6 °C (detikHealth, 2024). Meski begitu, BMKG menegaskan bahwa yang terjadi di Indonesia adalah **cuaca panas terik**, bukan gelombang panas (Kompas.com, 2024)."
-        },
-        {
-          "tipe": "teks",
           "subjudul": "Tantangan untuk kelompokmu: lomba kapal otok-otok",
           "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi mesin kalor sederhana dapat kalian rancang sendiri. Salah satunya **kapal otok-otok**, mainan tradisional yang setiap tahun dijual di Pasar Sekaten (Adi, 2013) dan bergerak hanya dengan nyala api kecil yang memanaskan air di dalam ketelnya (Ramadhan, 2015). Kelompokmu ditantang **merancang dan membuat kapal otok-otok sendiri**. Bentuk kapal, bahan, dan sumber panasnya **bebas** sesuai kreativitasmu. Kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal yang **menempuh lintasan dengan waktu tercepat**."
         },
@@ -402,7 +389,7 @@
         "pertanyaanPemantik": [
           "Pada animasi mesin bensin, gas yang masih panas dibuang lewat knalpot. Mengapa gas itu tidak dipakai lagi saja agar tidak ada energi yang terbuang?",
           "Kapal otok-otok yang kamu kenal bergerak hanya dengan nyala lilin kecil. Apakah kapal itu tetap bergerak jika diletakkan di air yang hampir mendidih?",
-          "Ketika udara makin panas karena perubahan iklim, apakah mesin kalor dan AC bekerja lebih baik atau lebih buruk?"
+          "Pada siang yang terik, apakah mesin kalor dan AC bekerja lebih baik atau lebih buruk daripada pada malam yang sejuk?"
         ],
         "antisipasi": [
           "Murid menjawab tanpa alasan. Minta murid memakai pola \"Saya berpendapat ..., karena ...\".",
@@ -419,7 +406,7 @@
           "tipe": "isian",
           "id": "pemantik-3-1",
           "format": "teks-panjang",
-          "pertanyaan": "Jawab pertanyaan pemantik berikut beserta alasannya. a) Pada animasi mesin bensin, gas yang masih panas dibuang lewat knalpot. Mengapa gas itu tidak dipakai lagi saja agar tidak ada energi yang terbuang? b) Kapal otok-otok yang kamu kenal bergerak hanya dengan nyala lilin kecil. Apakah kapal itu tetap bergerak jika diletakkan di air yang hampir mendidih? c) Ketika udara makin panas karena perubahan iklim, apakah mesin kalor dan AC bekerja lebih baik atau lebih buruk?",
+          "pertanyaan": "Jawab pertanyaan pemantik berikut beserta alasannya. a) Pada animasi mesin bensin, gas yang masih panas dibuang lewat knalpot. Mengapa gas itu tidak dipakai lagi saja agar tidak ada energi yang terbuang? b) Kapal otok-otok yang kamu kenal bergerak hanya dengan nyala lilin kecil. Apakah kapal itu tetap bergerak jika diletakkan di air yang hampir mendidih? c) Pada siang yang terik, apakah mesin kalor dan AC bekerja lebih baik atau lebih buruk daripada pada malam yang sejuk?",
           "petunjuk": "Tulis setiap jawaban dengan pola \"Saya berpendapat ..., karena ...\". Alasanmu boleh berasal dari pengalaman sehari-hari, dari KB 1 dan KB 2, atau dari animasi di awal kegiatan.",
           "baris": 8,
           "indikatorVariabel": [
@@ -727,13 +714,6 @@
               "bahasa": "Indonesia"
             },
             {
-              "judul": "Berikut Tips Menghadapi Cuaca Panas Tak Biasa",
-              "penerbit": "Kementerian Kesehatan RI (25 April 2023)",
-              "url": "https://www.kemkes.go.id/id/berikut-tips-menghadapi-cuaca-panas-tak-biasa",
-              "kegunaan": "Tips kesehatan dan gejala yang perlu diwaspadai saat cuaca panas",
-              "bahasa": "Indonesia"
-            },
-            {
               "judul": "Where the Energy Goes: Gasoline Vehicles",
               "penerbit": "U.S. Department of Energy & U.S. Environmental Protection Agency (FuelEconomy.gov)",
               "url": "https://www.fueleconomy.gov/feg/atv.shtml",
@@ -840,7 +820,7 @@
     },
     {
       "id": "l2-batas",
-      "judul": "Batas Carnot, koefisien performansi, entropi, dan neraca energi Bumi",
+      "judul": "Batas Carnot, koefisien performansi, dan entropi",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -861,7 +841,6 @@
         "kegiatan": [
           "Mengerjakan contoh mesin kalor dan contoh batas teoretis AC sebagai model.",
           "Meminta murid menghitung K_C untuk suhu luar 40 °C dan mencatat nilai K_C yang diperoleh ({lkpd-3-9}), lalu merumuskan pola umumnya ({lkpd-3-20}).",
-          "Menjalankan simulasi neraca energi Bumi bersama murid dan membahas jawaban murid ({lkpd-3-10}).",
           "Menjelaskan entropi (Persamaan 3.6) dengan contoh aliran kalor, lalu meminta murid mengisi tabel entropi, mengumpulkan hasilnya ({lkpd-3-12}), dan merumuskan pola umumnya ({lkpd-3-21})."
         ],
         "pertanyaanPemantik": [
@@ -947,35 +926,6 @@
           "baris": 5,
           "indikatorVariabel": [
             "BK4"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Neraca energi Bumi dan perubahan iklim",
-          "isi": "Makin panas udara, makin berat kerja mesin pendingin. Pemanasan global sendiri terjadi karena neraca energi Bumi berubah, dan simulasi berikut membantumu memandang Bumi sebagai sebuah sistem."
-        },
-        {
-          "tipe": "simulasi",
-          "widget": "efek-rumah-kaca",
-          "judul": "Neraca energi Bumi",
-          "instruksi": [
-            "Ketuk Nyalakan sinar Matahari.",
-            "Pilih Zaman es dan tunggu sampai suhu permukaan stabil. Catat suhunya.",
-            "Pilih Masa kini dan tunggu sampai stabil lagi. Catat suhunya.",
-            "Geser slider Atur konsentrasi sendiri ke arah Banyak. Amati neraca energi dan suhu permukaan sampai stabil kembali."
-          ],
-          "lembarKerja": [
-            "lkpd-3-10"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-10",
-          "format": "teks-panjang",
-          "pertanyaan": "Pandang Bumi sebagai sistem. Saat konsentrasi gas rumah kaca dinaikkan, bagaimana perbandingan energi yang masuk dan energi yang keluar sesaat setelahnya? Apa akibatnya bagi energi dalam dan suhu permukaan Bumi? Gunakan gagasan Hukum Pertama.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI3"
           ]
         },
         {
@@ -1849,7 +1799,7 @@
           "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok) ({r3-5}). Setiap kelompok menunjukkan kapalnya, letak titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
           "Meminta setiap kelompok menganalisis paparan satu kelompok lain dan memberi umpan balik ({lkpd-3-17}).",
           "Memberi waktu kelompok memperbaiki kapalnya, lalu menguji ulang jika waktu cukup ({r3-7}).",
-          "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
+          "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan pengaruh suhu reservoir dingin terhadap efisiensi ({refleksi-3}).",
           "Meminta kelompok menjelaskan cara kerja kapalnya sebagai mesin kalor ({r3-6}), lalu murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
           "Menilai setiap kelompok dengan rubrik-3: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (waktu tercepat) secara terpisah dari nilai."
         ],
@@ -2086,7 +2036,7 @@
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan kapal otok-otok kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
-            "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot mesin yang membuang kalor ke udara?"
+            "Menurut tabel hitungmu, apa akibat suhu udara yang makin tinggi, misalnya pada siang yang terik, bagi efisiensi Carnot mesin yang membuang kalor ke udara?"
           ],
           "indikatorVariabel": [
             "BK3"
@@ -2417,27 +2367,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-10",
-          "pertanyaan": "Sebuah AC memakai energi listrik 0,8 kWh setiap jam dan dinyalakan 8 jam sehari selama 30 hari. Faktor emisi listrik dianggap 0,8 kg CO₂/kWh (angka ilustratif). Perkiraan emisi dari pemakaian AC tersebut adalah ...",
+          "pertanyaan": "Sebuah AC memakai energi listrik 0,8 kWh setiap jam dan dinyalakan 8 jam sehari selama 30 hari. Tarif listrik dianggap Rp1.500 per kWh (angka ilustratif). Perkiraan biaya listrik AC tersebut selama 30 hari adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "6,4 kg CO₂"
+              "teks": "Rp9.600"
             },
             {
               "id": "b",
-              "teks": "19,2 kg CO₂"
+              "teks": "Rp36.000"
             },
             {
               "id": "c",
-              "teks": "153,6 kg CO₂"
+              "teks": "Rp288.000"
             },
             {
               "id": "d",
-              "teks": "192 kg CO₂"
+              "teks": "Rp1.200"
             }
           ],
           "kunci": "c",
-          "pembahasan": "Energi total = 0,8 × 8 × 30 = 192 kWh. Emisi = 192 × 0,8 = 153,6 kg CO₂. Pilihan d adalah energi totalnya (kWh), belum dikalikan faktor emisi.",
+          "pembahasan": "Energi total = 0,8 × 8 × 30 = 192 kWh. Biaya = 192 × Rp1.500 = Rp288.000. Pilihan a adalah biaya satu hari, pilihan b belum memperhitungkan 8 jam per hari, dan pilihan d adalah biaya satu jam.",
           "indikatorVariabel": [
             "LI4"
           ]
