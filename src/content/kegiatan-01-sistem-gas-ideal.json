@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-01",
-  "versi": "9.1",
+  "versi": "10.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-20",
+  "revisiTerakhir": "2026-12-21",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 1,
   "judul": "Sistem Termodinamika dan Gas Ideal",
@@ -85,15 +85,15 @@
       "ke": 1,
       "tahap": [
         "konstruktivisme",
-        "inkuiri"
+        "bertanya",
+        "inkuiri",
+        "pemodelan"
       ]
     },
     {
       "ke": 2,
       "tahap": [
-        "bertanya",
         "masyarakat-belajar",
-        "pemodelan",
         "refleksi",
         "penilaian-autentik"
       ]
@@ -121,7 +121,7 @@
           "Menegaskan bahwa cerita Bu Sari adalah skenario rekaan untuk belajar. Batas suhu telur akan dicari murid sendiri di tahap Penyelidikan. Rujukan guru: suhu optimal 37–38 °C dan 42–44 °C bersifat mematikan bagi embrio (Universitas Airlangga, t.t.); 105 °F (40,6 °C) selama 30 menit sangat merugikan embrio (University of Missouri Extension, t.t.).",
           "Menyampaikan tantangan lomba: penanda panas berlebih berbasis udara tertutup yang tidak aktif pada 38 °C dan sudah aktif pada 41 °C. Pemenang lomba ditentukan oleh ketepatan ukur. Tegaskan bahwa bentuk dan bahan penanda bebas: murid tidak perlu membeli bahan mahal, cukup bahan sederhana dari sekitar, asalkan penandanya tepat ukur.",
           "Membuka simulasi partikel gas bersama murid. Minta murid menjaga volume tetap lalu menaikkan suhu, kemudian menjaga tekanan tetap lalu menaikkan suhu. Belum perlu menjelaskan penyebabnya; minta murid mencatat pengamatan di {lkpd-1-16}.",
-          "Tidak memperagakan alat jadi apa pun. Bentuk penanda suhu sepenuhnya dirancang murid di tahap Perancangan Solusi.",
+          "Belum memperagakan alat apa pun di tahap ini. Alat dasar (balon di mulut botol) baru diperagakan di tahap pemodelan, dan bentuk penanda dirancang murid sendiri di tahap Perancangan Solusi.",
           "Meminta murid menulis dugaan awal di {lkpd-1-1} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
           "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel (soal (2) di {lkpd-1-1}), lalu mendaftar informasi yang dibutuhkan ({lkpd-1-3})."
         ],
@@ -214,6 +214,69 @@
             "Informasi"
           ],
           "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "judul": "Pertanyaan pemantik",
+      "tahap": "bertanya",
+      "stem": [
+        "S"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI1"
+        ]
+      },
+      "peranGuru": "Mengajukan pertanyaan pemantik untuk memperdalam pemahaman murid tentang fenomena dan masalah, lalu menanggapi jawaban murid dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Mengajukan ketiga pertanyaan pemantik secara lisan, satu per satu, sambil menunjuk kembali simulasi dan cerita Bu Sari di tahap sebelumnya.",
+          "Memberi waktu setiap murid menulis jawaban beserta alasannya ({pemantik-1-1}). Jawaban belum dinilai benar atau salah karena akan diperiksa di tahap Penyelidikan.",
+          "Meminta beberapa murid membacakan jawabannya, lalu menanggapinya dengan pertanyaan balik, misalnya \"Apa buktinya?\" atau \"Bagaimana jika wadahnya bocor?\".",
+          "Meminta murid menulis pertanyaan lanjutan dan informasi yang perlu dicari ({pemantik-1-2}), lalu mengumpulkan beberapa pertanyaan sebagai arah penyelidikan."
+        ],
+        "pertanyaanPemantik": [
+          "Pada simulasi tadi, tekanan udara naik ketika suhu dinaikkan dan volume dijaga tetap. Jika wadahnya dapat memuai, misalnya botol plastik tipis atau balon, apakah tekanannya tetap naik sebesar itu?",
+          "Selisih 38 °C dan 41 °C hanya 3 °C. Apakah perubahan udara di dalam wadah tertutup sebesar itu cukup untuk dijadikan tanda?",
+          "Penanda harus merasakan suhu di sekitar telur, bukan suhu lampu pemanas. Di mana penanda sebaiknya diletakkan?"
+        ],
+        "antisipasi": [
+          "Murid menjawab tanpa alasan. Minta murid memakai pola \"Saya berpendapat ..., karena ...\".",
+          "Murid enggan menjawab karena takut salah. Tegaskan bahwa jawaban di tahap ini adalah dugaan yang akan diuji, bukan nilai.",
+          "Pertanyaan lanjutan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Gurumu akan mengajukan beberapa **pertanyaan pemantik** tentang penanda panas berlebih untuk mesin tetas Bu Sari. Jawablah dengan pengetahuanmu sekarang dan sertakan alasannya. Jawabanmu belum dinilai benar atau salah; kamu akan memeriksanya lagi di tahap Penyelidikan."
+        },
+        {
+          "tipe": "isian",
+          "id": "pemantik-1-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Jawab pertanyaan pemantik berikut beserta alasannya. a) Pada simulasi tadi, tekanan udara naik ketika suhu dinaikkan dan volume dijaga tetap. Jika wadahnya dapat memuai, misalnya botol plastik tipis atau balon, apakah tekanannya tetap naik sebesar itu? b) Selisih 38 °C dan 41 °C hanya 3 °C. Apakah perubahan udara di dalam wadah tertutup sebesar itu cukup untuk dijadikan tanda? c) Penanda harus merasakan suhu di sekitar telur, bukan suhu lampu pemanas. Di mana penanda sebaiknya diletakkan?",
+          "petunjuk": "Tulis setiap jawaban dengan pola \"Saya berpendapat ..., karena ...\". Alasanmu boleh berasal dari pengalaman sehari-hari atau dari simulasi di awal kegiatan.",
+          "baris": 8,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "pemantik-1-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Setelah mendengar jawaban teman-temanmu, pertanyaan apa yang masih ingin kamu ketahui jawabannya? Informasi apa yang perlu kamu cari untuk menjawabnya, dan dari mana kamu dapat memperolehnya?",
+          "petunjuk": "Sumbernya dapat berupa simulasi, buku, atau sumber daring. Pertanyaan ini menjadi arah penyelidikanmu.",
+          "baris": 5,
           "indikatorVariabel": [
             "LI1"
           ]
@@ -944,7 +1007,8 @@
           "Berkeliling memeriksa bahwa setiap kelompok hanya mengubah satu besaran dan menahan besaran lain tetap.",
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
           "Merangkum keempat percobaan menjadi Hukum Boyle, Charles, Gay-Lussac, dan Avogadro (Persamaan 1.2–1.5). Tunjukkan kolom $p \\times V$, $V/T$, $p/T$, dan $V/N$ yang hampir tetap, lalu jelaskan setiap hukum dengan model partikel.",
-          "Memadukan ketiga hukum menjadi persamaan umum gas (Persamaan 1.6), menegaskan pemakaian kelvin dan tekanan mutlak, lalu membahas contoh soal perubahan tekanan dan volume pada 38 °C dan 41 °C sebagai bekal merancang penanda."
+          "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti dan memeriksa apakah datanya mengikuti hukum gas ({lkpd-1-10}).",
+          "Memadukan ketiga hukum menjadi persamaan umum gas (Persamaan 1.6) dan hukum gas ideal (Persamaan 1.7 dan 1.8), menegaskan pemakaian kelvin dan tekanan mutlak, lalu membahas contoh soal perubahan tekanan dan volume pada 38 °C dan 41 °C sebagai bekal merancang penanda."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?"
@@ -1260,6 +1324,68 @@
           "sumber": "diadaptasi dari Radjawane dkk. (2022, hlm. 177–181)"
         },
         {
+          "tipe": "grafik-data",
+          "id": "grafik-1-boyle",
+          "sumberData": "data-1-boyle",
+          "sumbuX": "invV",
+          "sumbuY": "p",
+          "labelX": "1/V (1/m)",
+          "labelY": "p (kPa)",
+          "garisTren": "linear-melalui-nol",
+          "instruksi": "Amati grafik p terhadap 1/V dari data Percobaan A. Apakah titik-titiknya membentuk garis lurus yang melalui titik nol?",
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "grafik-data",
+          "id": "grafik-1-charles",
+          "sumberData": "data-1-charles",
+          "sumbuX": "T",
+          "sumbuY": "V",
+          "labelX": "T (K)",
+          "labelY": "V (m)",
+          "garisTren": "linear-melalui-nol",
+          "instruksi": "Amati grafik V terhadap T dari data Percobaan B. Ke mana garisnya mengarah jika diperpanjang ke suhu yang sangat rendah?",
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "grafik-data",
+          "id": "grafik-1-gaylussac",
+          "sumberData": "data-1-gaylussac",
+          "sumbuX": "T",
+          "sumbuY": "p",
+          "labelX": "T (K)",
+          "labelY": "p (kPa)",
+          "garisTren": "linear-melalui-nol",
+          "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Bandingkan dengan yang kamu amati di simulasi pada awal kegiatan.",
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-10",
+          "format": "teks-panjang",
+          "pertanyaan": "Kumpulkan bukti dari keempat percobaan. Untuk setiap percobaan, sebutkan besaran yang dijaga tetap dan data dari tabel atau grafikmu yang menunjukkan hubungan dua besaran lainnya.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "BK4"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "lkpd-1-29",
+              "pertanyaan": "Dari bukti yang kamu kumpulkan, periksa apakah data setiap percobaan mengikuti hukum gas yang sesuai (Persamaan 1.2–1.5). Tuliskan pola umumnya dengan kalimat seperti \"jika ... dijaga tetap, maka semakin besar ..., semakin ...\", lalu sebutkan data yang paling menyimpang dari pola dan kemungkinan penyebabnya.",
+              "baris": 5,
+              "indikatorVariabel": [
+                "BK4"
+              ]
+            }
+          ]
+        },
+        {
           "tipe": "teks",
           "isi": "Untuk gas bermassa tetap, Hukum Boyle, Charles, dan Gay-Lussac dapat dipadukan menjadi satu persamaan yang disebut **persamaan umum gas**.",
           "subjudul": "Persamaan umum gas"
@@ -1283,6 +1409,60 @@
               "simbol": "T_1, T_2",
               "arti": "suhu mutlak awal dan akhir",
               "satuan": "K"
+            }
+          ]
+        },
+        {
+          "tipe": "teks",
+          "isi": "Persamaan umum gas berlaku untuk gas bermassa tetap. Jika jumlah zat ikut diperhitungkan (Hukum Avogadro), keempat hukum dari percobaanmu dapat dirangkum dalam satu persamaan keadaan, yaitu **hukum gas ideal**.",
+          "subjudul": "Hukum gas ideal"
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "1.7",
+          "tex": "pV = nRT",
+          "keterangan": [
+            {
+              "simbol": "p",
+              "arti": "tekanan mutlak",
+              "satuan": "Pa"
+            },
+            {
+              "simbol": "V",
+              "arti": "volume gas",
+              "satuan": "m³"
+            },
+            {
+              "simbol": "n",
+              "arti": "jumlah mol gas",
+              "satuan": "mol"
+            },
+            {
+              "simbol": "R",
+              "arti": "tetapan gas umum, $8{,}314$",
+              "satuan": "J/(mol·K)"
+            },
+            {
+              "simbol": "T",
+              "arti": "suhu mutlak",
+              "satuan": "K"
+            }
+          ]
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "1.8",
+          "tex": "pV = NkT",
+          "keterangan": [
+            {
+              "simbol": "N",
+              "arti": "jumlah molekul gas",
+              "satuan": "-"
+            },
+            {
+              "simbol": "k",
+              "arti": "tetapan Boltzmann, $k = R/N_A$",
+              "satuan": "J/K"
             }
           ]
         },
@@ -1365,144 +1545,213 @@
       ]
     },
     {
-      "id": "l4",
-      "judul": "Ayo Bertanya!",
-      "tahap": "bertanya",
+      "id": "l3-nyata",
+      "judul": "Gas ideal dan gas nyata",
+      "tahap": "inkuiri",
       "stem": [
-        "S",
-        "M"
+        "S"
       ],
       "indikatorTahap": {
         "bk": [
-          "BK2",
-          "BK3",
-          "BK4"
+          "BK3"
         ],
         "li": [
-          "LI1"
+          "LI2"
         ]
       },
-      "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "peranGuru": "Menjelaskan batas berlakunya model gas ideal.",
       "panduanGuru": {
         "kegiatan": [
-          "Menghubungkan pola data dengan Persamaan 1.7 dan 1.8.",
-          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan atau tentang penanda panas berlebih untuk mesin tetas ({tanya-1-1}).",
-          "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-1-2}).",
-          "Meminta setiap murid menyusun strategi pemecahan masalah ({strategi-1-1}): konsep yang dipakai dan ramalannya, lalu data penyelidikan yang mendukungnya. Setiap murid menyajikan strateginya secara singkat (sekitar 1 menit) kepada kelompok, lalu kelompok memilih satu strategi beserta alasannya.",
-          "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
+          "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata serta Persamaan 1.9.",
+          "Membahas uap air di dalam wadah yang basah dengan tabel tekanan uap jenuh, sebagai bekal merancang penanda."
         ],
         "pertanyaanPemantik": [
-          "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
-          "Apa yang ingin kamu ketahui lebih lanjut sebelum merancang penanda panas berlebih?"
+          "Mengapa wadah udara penanda harus kering?"
         ],
         "antisipasi": [
-          "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
-          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama.",
-          "Strategi murid hanya menyebut nama rumus. Minta murid menuliskan apa yang diramalkan rumus itu untuk alat yang akan dirancang, dan data penyelidikan mana yang mendukungnya."
+          "Murid mengira persamaan van der Waals harus dipakai dalam perhitungan rancangan. Tegaskan bahwa udara kering pada suhu 30–45 °C dan tekanan sekitar 1 atm cukup dihitung dengan model gas ideal."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "isi": "Hubungan yang kamu temukan dari data percobaan di simulasi interaktif dapat dirangkum dalam satu persamaan keadaan, yaitu **hukum gas ideal**.",
+          "isi": "**Gas nyata** tidak selalu berperilaku seperti model gas ideal. Pada tekanan tinggi atau suhu rendah, perilakunya menyimpang dari hukum gas ideal, dan penyimpangan makin besar ketika gas mendekati titik pencairannya.",
           "subjudul": ""
         },
         {
+          "tipe": "tabel",
+          "judul": "Perbedaan gas ideal dan gas nyata",
+          "mobile": "kartu",
+          "kolom": [
+            "Aspek",
+            "Gas ideal",
+            "Gas nyata"
+          ],
+          "baris": [
+            [
+              "Volume molekul",
+              "Diabaikan terhadap volume wadah",
+              "Diperhitungkan (koreksi $nb$)"
+            ],
+            [
+              "Gaya antarmolekul",
+              "Tidak ada, kecuali saat tumbukan",
+              "Ada gaya tarik (koreksi $an^2/V^2$)"
+            ],
+            [
+              "Energi potensial molekul",
+              "Nol",
+              "Tidak dapat diabaikan pada tekanan tinggi"
+            ],
+            [
+              "Persamaan keadaan",
+              "$pV = nRT$",
+              "Persamaan van der Waals"
+            ],
+            [
+              "Kondisi berlaku",
+              "Tekanan rendah, suhu tinggi",
+              "Berlaku juga di dekat titik cair"
+            ]
+          ],
+          "sumber": "diadaptasi dari Young dan Freedman (2012, hlm. 595–597) dan Sang et al. (2014, hlm. 353)"
+        },
+        {
           "tipe": "rumus",
-          "nomor": "1.7",
-          "tex": "pV = nRT",
+          "nomor": "1.9",
+          "tex": "\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT",
           "keterangan": [
             {
-              "simbol": "p",
-              "arti": "tekanan mutlak",
-              "satuan": "Pa"
+              "simbol": "a",
+              "arti": "tetapan empiris gaya tarik antarmolekul",
+              "satuan": "J·m³/mol²"
             },
             {
-              "simbol": "V",
-              "arti": "volume gas",
-              "satuan": "m³"
-            },
-            {
-              "simbol": "n",
-              "arti": "jumlah mol gas",
-              "satuan": "mol"
-            },
-            {
-              "simbol": "R",
-              "arti": "tetapan gas umum, $8{,}314$",
-              "satuan": "J/(mol·K)"
-            },
-            {
-              "simbol": "T",
-              "arti": "suhu mutlak",
-              "satuan": "K"
+              "simbol": "b",
+              "arti": "tetapan empiris volume satu mol molekul",
+              "satuan": "m³/mol"
             }
           ]
         },
         {
-          "tipe": "rumus",
-          "nomor": "1.8",
-          "tex": "pV = NkT",
-          "keterangan": [
-            {
-              "simbol": "N",
-              "arti": "jumlah molekul gas",
-              "satuan": "-"
-            },
-            {
-              "simbol": "k",
-              "arti": "tetapan Boltzmann, $k = R/N_A$",
-              "satuan": "J/K"
-            }
-          ]
+          "tipe": "teks",
+          "subjudul": "Mengapa wadah udara harus kering?",
+          "isi": "Udara kering di dalam wadah berperilaku seperti gas ideal pada suhu 30–45 °C dan tekanan sekitar 1 atm. Lain halnya jika di dalam wadah masih ada air. Air itu ikut menguap ketika dipanaskan, sehingga **jumlah molekul gas di dalam wadah bertambah** dan penanda dapat aktif lebih awal daripada hitungan. Uap air adalah contoh gas yang dekat dengan titik cairnya: banyaknya uap yang dapat ditampung udara ditentukan oleh **tekanan uap jenuh**, yang naik jauh lebih cepat daripada ramalan Hukum Gay-Lussac."
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Tekanan uap jenuh air dan ramalan Hukum Gay-Lussac",
+          "mobile": "kartu",
+          "kolom": [
+            "Suhu",
+            "Tekanan uap jenuh air",
+            "Ramalan Persamaan 1.4 dari keadaan 30 °C"
+          ],
+          "baris": [
+            [
+              "30 °C",
+              "4,25 kPa",
+              "4,25 kPa"
+            ],
+            [
+              "40 °C",
+              "7,38 kPa",
+              "4,39 kPa"
+            ],
+            [
+              "50 °C",
+              "12,34 kPa",
+              "4,53 kPa"
+            ]
+          ],
+          "sumber": "Tekanan uap jenuh dari LibreTexts (t.t.); kolom ramalan dihitung penulis dengan Persamaan 1.4"
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "judul": "Demonstrasi alat dasar: balon di mulut botol",
+      "tahap": "pemodelan",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2",
+          "BK3"
+        ],
+        "li": [
+          "LI3"
+        ]
+      },
+      "peranGuru": "Mendemonstrasikan konsep dasar alat yang dapat dikembangkan murid menjadi penanda panas berlebih, tanpa menunjukkan rancangan penanda yang sudah jadi.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menyiapkan botol kaca kosong yang kering (sekitar 500 mL), balon karet yang sudah diregangkan beberapa kali, wadah air hangat (sekitar 45–50 °C) dengan termometer, dan baskom air dingin.",
+          "Memasang balon pada mulut botol pada suhu ruang, lalu merendam botol di air hangat sampai balon tampak mengembang. Setelah itu, memindahkan botol ke air dingin sampai balon mengempis lagi. Ulangi sekali lagi agar murid sempat mengamati.",
+          "Meminta murid mencatat pengamatan dan menjelaskannya dengan hukum gas dan Hukum Ke-Nol ({demo-1-1}).",
+          "Menegaskan bahwa alat dasar ini belum menjadi penanda: belum ada tanda, dan belum diatur agar aktif pada suhu tertentu. Meminta murid mengusulkan pengembangannya beserta alasan ({demo-1-2}).",
+          "Meminta murid memadukan informasi dari simulasi, contoh soal, sumber penelusuran tentang suhu inkubasi, dan demonstrasi ({demo-1-3}) sebagai bekal merancang pada pertemuan berikutnya."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa balon tidak langsung mengembang saat botol mulai direndam?",
+          "Besaran apa yang berubah pada udara di dalam botol: tekanannya, volumenya, atau keduanya?",
+          "Bagaimana gerakan balon dapat diubah menjadi tanda yang terlihat atau terdengar?"
+        ],
+        "antisipasi": [
+          "Balon terlalu tebal sehingga hampir tidak mengembang. Pakai balon tipis yang sudah diregangkan, atau pakai air yang lebih hangat.",
+          "Murid mengira udara di dalam botol bertambah banyak. Tegaskan bahwa jumlah udara tetap; yang berubah adalah suhu, tekanan, dan volumenya.",
+          "Murid menganggap alat dasar ini sudah menjadi rancangan akhir. Ingatkan kriteria wajib (tidak aktif pada 38 °C, sudah aktif pada 41 °C) yang menuntut cara mengatur suhu aktif."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Alat dasar",
+          "isi": "Gurumu akan memperagakan **alat dasar**: balon karet dipasang di mulut botol kaca berisi udara, lalu botol direndam di air hangat dan setelah itu di air dingin. Alat ini **belum menjadi penanda** karena belum memberi tanda dan belum diatur agar aktif pada suhu tertentu. Amati peragaannya, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-peragaan-botol-balon.svg",
+          "alt": "Botol kaca berisi udara dengan balon kempis terpasang di mulutnya, dipegang penjepit dan direndam dalam wadah air yang dipanaskan; termometer dicelupkan di air. Di samping ada baskom berisi air dingin.",
+          "rasio": "480/330",
+          "caption": "Alat dasar yang diperagakan guru: balon di mulut botol kaca.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "isian",
-          "id": "tanya-1-1",
+          "id": "demo-1-1",
           "format": "teks-panjang",
-          "pertanyaan": "Tuliskan satu pertanyaan tentang hasil penyelidikanmu atau tentang penanda panas berlebih untuk mesin tetas yang belum dapat kamu jawab.",
-          "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
-          "baris": 4,
+          "pertanyaan": "Amati peragaan alat dasar. a) Apa yang terjadi pada balon ketika botol direndam di air hangat, lalu ketika dipindah ke air dingin? b) Jelaskan dengan hukum gas mengapa balon mengembang: besaran apa yang naik, dan besaran apa yang tetap? c) Mengapa balon tidak langsung mengembang saat botol mulai direndam? Kaitkan dengan Hukum Ke-Nol.",
+          "petunjuk": "Sebutkan nomor persamaan yang kamu pakai.",
+          "baris": 7,
           "indikatorVariabel": [
-            "LI1"
+            "BK3"
           ]
         },
         {
           "tipe": "isian",
-          "id": "tanya-1-2",
+          "id": "demo-1-2",
           "format": "teks-panjang",
-          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Lalu jawab dengan konsep atau data dari hasil penyelidikan tadi. Tuliskan pertanyaan itu beserta jawaban yang menurutmu benar.",
-          "baris": 5,
+          "pertanyaan": "Alat dasar ini belum memenuhi kriteria penanda Bu Sari, yaitu tidak aktif pada 38 °C dan sudah aktif pada 41 °C. a) Bagian apa yang perlu ditambahkan agar gerakan balon atau udara menghasilkan tanda yang jelas? b) Bagian apa yang perlu diatur agar tanda muncul di antara 38 °C dan 41 °C? Berikan alasan untuk setiap usulanmu.",
+          "petunjuk": "Usulanmu adalah gagasan awal. Pada pertemuan berikutnya, gagasan ini kamu bandingkan dengan gagasan teman sekelompok.",
+          "baris": 7,
           "indikatorVariabel": [
             "BK2"
           ]
         },
         {
-          "tipe": "teks",
-          "subjudul": "Strategi memecahkan masalah",
-          "isi": "Pertanyaan dan jawaban tadi adalah bekal untuk memecahkan masalah kegiatan ini, yaitu penanda panas berlebih untuk mesin tetas Bu Sari (tidak aktif pada 38 °C dan sudah aktif pada 41 °C). Susun strategimu sendiri dulu, lalu sajikan secara singkat kepada kelompokmu dan dengarkan strategi temanmu."
-        },
-        {
           "tipe": "isian",
-          "id": "strategi-1-1",
+          "id": "demo-1-3",
           "format": "teks-panjang",
-          "pertanyaan": "Konsep, hukum, atau persamaan mana yang akan kamu pakai untuk memecahkan masalah itu? Apa yang dapat kamu ramalkan dengan konsep tersebut?",
-          "petunjuk": "Tuliskan dengan pola \"Karena ..., maka ...\". Sebutkan nomor persamaannya jika ada.",
-          "baris": 4,
+          "pertanyaan": "Padukan informasi dari simulasi, contoh soal di tahap Penyelidikan, sumber tentang suhu inkubasi telur, dan demonstrasi tadi. Berapa besar perubahan tekanan atau volume udara yang harus dikenali penandamu antara 38 °C dan 41 °C? Sebutkan sumber setiap informasi yang kamu pakai.",
+          "petunjuk": "Angka tekanan di simulasi bersifat ilustratif, jadi yang dipakai dari simulasi adalah polanya. Besar perubahannya dihitung dengan persamaan.",
+          "baris": 6,
           "indikatorVariabel": [
-            "BK3"
-          ],
-          "soalLanjutan": [
-            {
-              "id": "strategi-1-2",
-              "pertanyaan": "Data atau pola apa dari tahap Penyelidikan yang mendukung ramalanmu? Setelah mendengar strategi temanmu, strategi mana yang akan kelompokmu pakai, dan apa alasannya?",
-              "petunjuk": "Sebutkan tabel, grafik, atau hasil simulasi yang kamu pakai sebagai bukti.",
-              "baris": 5,
-              "indikatorVariabel": [
-                "BK4",
-                "BK2"
-              ]
-            }
+            "LI3"
           ]
         }
       ]
@@ -1512,6 +1761,7 @@
       "judul": "Merancang, membuat, dan menguji penanda panas berlebih",
       "tahap": "masyarakat-belajar",
       "stem": [
+        "S",
         "E",
         "M"
       ],
@@ -1526,7 +1776,7 @@
       "peranGuru": "Memfasilitasi curah pendapat, memeriksa perhitungan dan rancangan, menyediakan bahan, serta mendampingi pembuatan dan pengujian penanda setiap kelompok.",
       "panduanGuru": {
         "kegiatan": [
-          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang penandanya sendiri; tidak ada contoh alat dari guru.",
+          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok mengembangkan penandanya sendiri dari alat dasar yang diperagakan pada pertemuan sebelumnya; guru tidak menunjukkan rancangan penanda yang sudah jadi.",
           "Membahas kriteria dan batasan lomba (pemenang ditentukan oleh ketepatan ukur; bentuk dan bahan bebas). Ingatkan contoh soal di tahap Penyelidikan: selisih antara 38 °C dan 41 °C hanya sekitar 1 kPa atau sekitar 5 mL untuk 500 mL udara.",
           "Meminta kelompok mengajukan paling sedikit tiga gagasan dan membandingkan perkiraan ketepatan ukurnya ({r1-2}) sebelum memilih satu dan membuat rancangan rinci ({r1-3}).",
           "Memeriksa tabel hitung ({data-1-hitung}) dan ramalan kelompok ({lkpd-1-32}) sebelum bahan dibagikan.",
@@ -1550,7 +1800,7 @@
         {
           "tipe": "teks",
           "subjudul": "Pembagian kelompok dan aturan lomba",
-          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang penandanya sendiri. Bentuk tanda, mekanisme, dan bahannya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Rancangan dilombakan hanya dengan satu ukuran: **tepat ukur** (lihat tabel). Hasil lomba tidak menentukan nilaimu. Nilaimu ditentukan oleh rubrik, yaitu pengujian dan data, penjelasan konsep, dan penggunaan informasi."
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok mengembangkan penandanya sendiri dari alat dasar yang diperagakan gurumu pada pertemuan sebelumnya. Bentuk tanda, mekanisme, dan bahannya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Rancangan dilombakan hanya dengan satu ukuran: **tepat ukur** (lihat tabel). Hasil lomba tidak menentukan nilaimu. Nilaimu ditentukan oleh rubrik, yaitu pengujian dan data, penjelasan konsep, dan penggunaan informasi."
         },
         {
           "tipe": "tabel",
@@ -1687,7 +1937,7 @@
               "id": "r1-2",
               "tahap": "bertukar-pikiran",
               "format": "tabel",
-              "instruksi": "Ajukan paling sedikit tiga gagasan penanda yang berbeda. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan ketepatan ukurnya (1–3) beserta alasannya. Pilih gagasan yang paling mungkin tepat ukur dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
+              "instruksi": "Ajukan paling sedikit tiga gagasan penanda yang berbeda. Gagasan awalmu di tahap Demonstrasi Alat dapat menjadi salah satunya. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan ketepatan ukurnya (1–3) beserta alasannya. Pilih gagasan yang paling mungkin tepat ukur dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
               "kolom": [
                 "Gagasan",
                 "Cara kerja singkat",
@@ -1792,10 +2042,10 @@
           "id": "lkpd-1-32",
           "format": "teks-panjang",
           "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. Apakah penandamu akan aktif tepat pada suhu aktif rancangan, lebih rendah, atau lebih tinggi? Berikan alasannya dengan konsep gas ideal dan kesetimbangan termal.",
-          "petunjuk": "Pikirkan bagian udara yang mungkin tidak ikut terendam penangas, gesekan bagian yang bergerak, dan laju pemanasan. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
+          "petunjuk": "Pikirkan bagian udara yang mungkin tidak ikut terendam penangas, gesekan bagian yang bergerak, dan laju pemanasan. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pemaparan dan Peninjauan Konsep.",
           "baris": 5,
           "indikatorVariabel": [
-            "BK3"
+            "BK2"
           ]
         },
         {
@@ -1910,9 +2160,9 @@
       ]
     },
     {
-      "id": "l6",
-      "judul": "Dari data menjadi hukum gas, dan batas berlakunya",
-      "tahap": "pemodelan",
+      "id": "l7",
+      "judul": "Pemaparan penanda, perbaikan rancangan, dan kesimpulan",
+      "tahap": "refleksi",
       "stem": [
         "S",
         "T",
@@ -1921,32 +2171,40 @@
       ],
       "indikatorTahap": {
         "bk": [
+          "BK3",
           "BK4"
         ],
         "li": [
-          "LI3"
+          "LI4"
         ]
       },
-      "peranGuru": "Mencontohkan langkah analisis data dan pemeriksaan kriteria rancangan dengan persamaan gas ideal.",
+      "peranGuru": "Memfasilitasi presentasi keenam kelompok, memberi pertanyaan refleksi dan umpan balik.",
       "panduanGuru": {
         "kegiatan": [
           "Mengumpulkan data keenam kelompok di papan tulis, lalu meminta setiap murid menyalinnya ke Tabel data kelas ({data-1-kelas}).",
-          "Memodelkan cara membaca grafik data kelas: titik yang memenuhi kriteria berada di antara garis 38 °C dan 41 °C, dan jarak titik terukur dari titik rancangan menunjukkan ketepatan ukur ({grafik-1-kelas}, {lkpd-1-34}).",
-          "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti ({lkpd-1-10}) dan memeriksa apakah datanya mengikuti hukum gas ({lkpd-1-29}).",
-          "Menjelaskan batas berlakunya model gas ideal dengan tabel perbedaan gas ideal dan gas nyata, lalu membahas uap air di dalam wadah yang basah.",
-          "Meminta murid menjelaskan bagaimana data kelas, simulasi, buku, dan sumber penelusuran tentang suhu inkubasi dipadukan ({lkpd-1-14}) dan bagian data simulasi mana yang tetap dapat dipakai ({lkpd-1-30}), lalu menyiapkan sajian kelompok ({r1-5})."
+          "Memodelkan cara membaca grafik data kelas: titik yang memenuhi kriteria berada di antara garis 38 °C dan 41 °C, dan jarak titik terukur dari titik rancangan menunjukkan ketepatan ukur ({grafik-1-kelas}, {lkpd-1-34}). Bahas contoh pengolahan data: kriteria wajib harus terpenuhi pada setiap uji, bukan hanya pada rata-rata.",
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok) ({r1-5}). Setiap kelompok memperagakan penandanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan konsep yang bekerja.",
+          "Meminta setiap kelompok menganalisis paparan satu kelompok lain dan memberi umpan balik ({lkpd-1-33}).",
+          "Memberi waktu kelompok memperbaiki rancangan, terutama bila kriteria wajib belum terpenuhi pada setiap uji, lalu menguji ulang jika waktu cukup ({r1-7}).",
+          "Memberi umpan balik tentang pengaruh tekanan udara luar pada penanda berbasis udara tertutup ({lkpd-1-15}), lalu meminta kelompok menjelaskan cara kerja penandanya dengan hukum gas dan Hukum Ke-Nol ({r1-6}).",
+          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
+          "Menilai setiap kelompok dengan rubrik-1. Mengumumkan pemenang lomba, yaitu kelompok yang lolos ketiga uji dengan selisih suhu aktif terkecil, secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
           "Mengapa suhu aktif terukur cenderung berbeda dari suhu aktif rancangan?",
-          "Ke mana garis V terhadap T mengarah jika diperpanjang?",
-          "Mengapa wadah udara harus kering?"
+          "Apakah penanda kelompokmu tetap aktif pada suhu yang sama jika tekanan udara luar berubah setelah wadah ditutup?"
         ],
         "antisipasi": [
           "Murid menilai rancangan hanya dari rata-rata. Tegaskan bahwa kriteria wajib harus terpenuhi pada setiap uji.",
-          "Data satu kelompok jauh dari pola. Ajak kelas mencari penyebabnya (bocor, laju pemanasan terlalu cepat, wadah basah, suhu tutup tidak dicatat) sebelum memutuskan data itu dipakai atau tidak."
+          "Data satu kelompok jauh dari pola. Ajak kelas mencari penyebabnya (bocor, laju pemanasan terlalu cepat, wadah basah, suhu tutup tidak dicatat) sebelum memutuskan data itu dipakai atau tidak.",
+          "Murid mengira tekanan udara luar tidak berpengaruh. Tunjukkan bahwa penanda membandingkan udara di dalam wadah dengan tekanan udara luar saat itu, sedangkan keadaan udara di dalam wadah ditentukan saat wadah ditutup."
         ]
       },
       "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Kumpulkan dulu data keenam kelompok. Setelah itu, setiap kelompok memaparkan penandanya, hasil ketiga uji, dan letak titik datanya pada grafik data kelas, lalu menerima umpan balik dari kelompok lain. Perbaiki rancanganmu bila perlu. Terakhir, tinjau lagi dugaan awalmu dan tulis kesimpulanmu."
+        },
         {
           "tipe": "teks",
           "subjudul": "Data kelas",
@@ -2063,161 +2321,6 @@
           ]
         },
         {
-          "tipe": "grafik-data",
-          "id": "grafik-1-boyle",
-          "sumberData": "data-1-boyle",
-          "sumbuX": "invV",
-          "sumbuY": "p",
-          "labelX": "1/V (1/m)",
-          "labelY": "p (kPa)",
-          "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik p terhadap 1/V dari data Percobaan A. Apakah titik-titiknya membentuk garis lurus yang melalui titik nol?",
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "grafik-data",
-          "id": "grafik-1-charles",
-          "sumberData": "data-1-charles",
-          "sumbuX": "T",
-          "sumbuY": "V",
-          "labelX": "T (K)",
-          "labelY": "V (m)",
-          "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik V terhadap T dari data Percobaan B. Ke mana garisnya mengarah jika diperpanjang ke suhu yang sangat rendah?",
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "grafik-data",
-          "id": "grafik-1-gaylussac",
-          "sumberData": "data-1-gaylussac",
-          "sumbuX": "T",
-          "sumbuY": "p",
-          "labelX": "T (K)",
-          "labelY": "p (kPa)",
-          "garisTren": "linear-melalui-nol",
-          "instruksi": "Amati grafik p terhadap T dari data Percobaan C. Bandingkan dengan yang kamu amati di simulasi pada awal kegiatan.",
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-10",
-          "format": "teks-panjang",
-          "pertanyaan": "Kumpulkan bukti dari keempat percobaan. Untuk setiap percobaan, sebutkan besaran yang dijaga tetap dan data dari tabel atau grafikmu yang menunjukkan hubungan dua besaran lainnya.",
-          "baris": 6,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-29",
-          "format": "teks-panjang",
-          "pertanyaan": "Dari bukti yang kamu kumpulkan, periksa apakah data setiap percobaan mengikuti hukum gas yang sesuai (Persamaan 1.2–1.5). Tuliskan pola umumnya dengan kalimat seperti \"jika ... dijaga tetap, maka semakin besar ..., semakin ...\", lalu sebutkan data yang paling menyimpang dari pola dan kemungkinan penyebabnya.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "isi": "**Gas nyata** tidak selalu berperilaku seperti model gas ideal. Pada tekanan tinggi atau suhu rendah, perilakunya menyimpang dari hukum gas ideal, dan penyimpangan makin besar ketika gas mendekati titik pencairannya.",
-          "subjudul": "Gas ideal dan gas nyata"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Perbedaan gas ideal dan gas nyata",
-          "mobile": "kartu",
-          "kolom": [
-            "Aspek",
-            "Gas ideal",
-            "Gas nyata"
-          ],
-          "baris": [
-            [
-              "Volume molekul",
-              "Diabaikan terhadap volume wadah",
-              "Diperhitungkan (koreksi $nb$)"
-            ],
-            [
-              "Gaya antarmolekul",
-              "Tidak ada, kecuali saat tumbukan",
-              "Ada gaya tarik (koreksi $an^2/V^2$)"
-            ],
-            [
-              "Energi potensial molekul",
-              "Nol",
-              "Tidak dapat diabaikan pada tekanan tinggi"
-            ],
-            [
-              "Persamaan keadaan",
-              "$pV = nRT$",
-              "Persamaan van der Waals"
-            ],
-            [
-              "Kondisi berlaku",
-              "Tekanan rendah, suhu tinggi",
-              "Berlaku juga di dekat titik cair"
-            ]
-          ],
-          "sumber": "diadaptasi dari Young dan Freedman (2012, hlm. 595–597) dan Sang et al. (2014, hlm. 353)"
-        },
-        {
-          "tipe": "rumus",
-          "nomor": "1.9",
-          "tex": "\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT",
-          "keterangan": [
-            {
-              "simbol": "a",
-              "arti": "tetapan empiris gaya tarik antarmolekul",
-              "satuan": "J·m³/mol²"
-            },
-            {
-              "simbol": "b",
-              "arti": "tetapan empiris volume satu mol molekul",
-              "satuan": "m³/mol"
-            }
-          ]
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Mengapa wadah udara harus kering?",
-          "isi": "Udara kering di dalam wadah berperilaku seperti gas ideal pada suhu 30–45 °C dan tekanan sekitar 1 atm. Lain halnya jika di dalam wadah masih ada air. Air itu ikut menguap ketika dipanaskan, sehingga **jumlah molekul gas di dalam wadah bertambah** dan penanda dapat aktif lebih awal daripada hitungan. Uap air adalah contoh gas yang dekat dengan titik cairnya: banyaknya uap yang dapat ditampung udara ditentukan oleh **tekanan uap jenuh**, yang naik jauh lebih cepat daripada ramalan Hukum Gay-Lussac."
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Tekanan uap jenuh air dan ramalan Hukum Gay-Lussac",
-          "mobile": "kartu",
-          "kolom": [
-            "Suhu",
-            "Tekanan uap jenuh air",
-            "Ramalan Persamaan 1.4 dari keadaan 30 °C"
-          ],
-          "baris": [
-            [
-              "30 °C",
-              "4,25 kPa",
-              "4,25 kPa"
-            ],
-            [
-              "40 °C",
-              "7,38 kPa",
-              "4,39 kPa"
-            ],
-            [
-              "50 °C",
-              "12,34 kPa",
-              "4,53 kPa"
-            ]
-          ],
-          "sumber": "Tekanan uap jenuh dari LibreTexts (t.t.); kolom ramalan dihitung penulis dengan Persamaan 1.4"
-        },
-        {
           "tipe": "contoh",
           "judul": "Contoh pengolahan data: menilai hasil uji satu kelompok (data ilustratif)",
           "soal": "Misalkan sebuah kelompok merancang penandanya aktif pada 40 °C. Pada uji 38 °C penanda tidak aktif. Saat penangas dinaikkan, penanda aktif pada 40,8 °C, 41,2 °C, dan 40,6 °C. Apakah rancangan ini memenuhi kriteria wajib, dan apa yang perlu diperbaiki?",
@@ -2231,26 +2334,6 @@
           "catatan": "Angka di contoh ini rekaan, bukan hasil uji. Data kelasmu yang menentukan apakah penanda cenderung terlambat atau terlalu cepat."
         },
         {
-          "tipe": "isian",
-          "id": "lkpd-1-14",
-          "format": "teks-panjang",
-          "pertanyaan": "Kesimpulanmu tentang penanda panas berlebih memadukan beberapa sumber informasi, yaitu data kelas, data simulasi, persamaan dari buku, dan sumber hasil penelusuran tentang suhu inkubasi telur. Jelaskan peran setiap sumber.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-30",
-          "format": "teks-panjang",
-          "pertanyaan": "Tekanan di simulasi bersifat ilustratif. Bagian mana dari data simulasi yang tetap dapat dipakai untuk rancanganmu? Jelaskan pola yang tetap berlaku walaupun angkanya ilustratif.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
           "tipe": "tugas-rancangan-lanjutan",
           "tugas": "rancangan-1",
           "langkah": [
@@ -2262,65 +2345,33 @@
             }
           ],
           "indikatorVariabel": [
-            "LI3"
+            "LI4"
           ]
-        }
-      ]
-    },
-    {
-      "id": "l7",
-      "judul": "Pemaparan penanda, peninjauan konsep, dan kesimpulan",
-      "tahap": "refleksi",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK3",
-          "BK4"
-        ],
-        "li": [
-          "LI4"
-        ]
-      },
-      "peranGuru": "Memfasilitasi presentasi keenam kelompok, memberi pertanyaan refleksi dan umpan balik.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan penandanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan konsep yang bekerja.",
-          "Meminta setiap kelompok menganalisis data satu kelompok lain ({lkpd-1-33}) dan mengajukan pertanyaannya.",
-          "Memberi umpan balik tentang pengaruh tekanan udara luar pada penanda berbasis udara tertutup ({lkpd-1-15}).",
-          "Meminta kelompok menjelaskan cara kerja penandanya dengan hukum gas dan Hukum Ke-Nol, termasuk batas ketepatannya saat tekanan udara luar berubah ({r1-6}).",
-          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
-          "Menilai setiap kelompok dengan rubrik-1. Mengumumkan pemenang lomba, yaitu kelompok yang lolos ketiga uji dengan selisih suhu aktif terkecil, secara terpisah dari nilai."
-        ],
-        "pertanyaanPemantik": [
-          "Apakah penanda kelompokmu tetap aktif pada suhu yang sama jika tekanan udara luar berubah setelah wadah ditutup?"
-        ],
-        "antisipasi": [
-          "Murid mengira tekanan udara luar tidak berpengaruh. Tunjukkan bahwa penanda membandingkan udara di dalam wadah dengan tekanan udara luar saat itu, sedangkan keadaan udara di dalam wadah ditentukan saat wadah ditutup."
-        ]
-      },
-      "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Setiap kelompok memaparkan penandanya, hasil ketiga uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis paparan itu. Setelah itu, tinjau lagi dugaan awalmu, jelaskan cara kerja penandamu dengan konsep yang sudah kamu pelajari, lalu tulis dan paparkan kesimpulanmu."
         },
         {
-          "tipe": "refleksi",
-          "id": "refleksi-1",
-          "tinjauUlang": "lkpd-1-1",
-          "pengantar": "Ini dugaan awalmu di awal kegiatan.",
-          "pertanyaan": [
-            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Keputusan rancangan apa yang paling menentukan ketepatan ukur penandamu? Jelaskan dengan hukum gas yang bekerja pada rancanganmu.",
-            "Mengapa penanda aktif beberapa saat setelah suhu penangas melewati suhu aktif rancangan? Kaitkan dengan Hukum Ke-Nol.",
-            "Jika wadah udaramu basah, apakah penanda akan aktif lebih awal atau lebih lambat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata."
-          ],
+          "tipe": "isian",
+          "id": "lkpd-1-33",
+          "format": "teks-panjang",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Besaran apa yang dimanfaatkan dan bagaimana tandanya muncul? b) Seberapa tepat penandanya: apakah kriteria wajib terpenuhi pada ketiga uji, dan berapa selisih suhu aktif terukur terhadap rancangan? c) Apakah penjelasan konsepnya tepat? d) Tuliskan satu saran perbaikan.",
+          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
+          "baris": 8,
           "indikatorVariabel": [
             "BK3"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-1",
+          "langkah": [
+            {
+              "id": "r1-7",
+              "tahap": "memperbaiki",
+              "format": "teks-panjang",
+              "instruksi": "Perhatikan umpan balik dari kelompok lain dan letak titik datamu pada grafik data kelas. Jika kriteria wajib belum terpenuhi pada setiap uji, tuliskan bagian rancangan yang kalian perbaiki, alasannya, dan hasil uji ulangnya. Jika sudah terpenuhi, tuliskan perbaikan yang dapat membuat penanda kalian lebih tepat ukur."
+            }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         },
         {
@@ -2338,18 +2389,6 @@
           ]
         },
         {
-          "tipe": "isian",
-          "id": "lkpd-1-33",
-          "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Besaran apa yang dimanfaatkan dan bagaimana tandanya muncul? b) Seberapa tepat penandanya: apakah kriteria wajib terpenuhi pada ketiga uji, dan berapa selisih suhu aktif terukur terhadap rancangan? c) Apakah penjelasan konsepnya tepat? d) Tuliskan satu saran perbaikan.",
-          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
-          "baris": 8,
-          "indikatorVariabel": [
-            "BK2",
-            "BK3"
-          ]
-        },
-        {
           "tipe": "tugas-rancangan-lanjutan",
           "tugas": "rancangan-1",
           "langkah": [
@@ -2363,6 +2402,21 @@
           "indikatorVariabel": [
             "BK3",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "refleksi",
+          "id": "refleksi-1",
+          "tinjauUlang": "lkpd-1-1",
+          "pengantar": "Ini dugaan awalmu di awal kegiatan.",
+          "pertanyaan": [
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Keputusan rancangan apa yang paling menentukan ketepatan ukur penandamu? Jelaskan dengan hukum gas yang bekerja pada rancanganmu.",
+            "Mengapa penanda aktif beberapa saat setelah suhu penangas melewati suhu aktif rancangan? Kaitkan dengan Hukum Ke-Nol.",
+            "Jika wadah udaramu basah, apakah penanda akan aktif lebih awal atau lebih lambat? Jelaskan dengan tabel perbedaan gas ideal dan gas nyata."
+          ],
+          "indikatorVariabel": [
+            "BK3"
           ]
         },
         {
@@ -2936,7 +2990,8 @@
     "21 Des 2026 (permintaan pengguna): penelusuran batas suhu mesin tetas (telusur-1-1, lkpd-1-24, lkpd-1-26) dipindah dari akhir layar l3 ke layar baru l2-telusur di awal tahap Penyelidikan, sebelum Suhu dan termometer. Panduan guru ikut dipindah.",
     "21 Des 2026 (permintaan pengguna): penjelasan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro ditambahkan di akhir layar l3 (Penyelidikan), setelah Percobaan A–D, beserta tabel ringkasan (Radjawane dkk., 2022, hlm. 177–181). Rumus Gay-Lussac dipindah dari l5; rumus Boyle, Charles, Avogadro di l6 dihapus (diganti rujukan). Penomoran baru: 1.1 Ek, 1.2 Boyle, 1.3 Charles, 1.4 Gay-Lussac, 1.5 Avogadro, 1.6 pV = nRT, 1.7 pV = NkT, 1.8 gabungan, 1.9 van der Waals.",
     "21 Des 2026 (permintaan pengguna): semua materi KB 1 dikumpulkan di tahap Penyelidikan (l3): empat hukum gas, persamaan umum gas (1.6), callout kelvin, callout tekanan mutlak, rumus perubahan tekanan dan volume (jangkar rumus-perubahan-tekanan-volume) dan contoh 38/41 °C, tautan sumber hukum gas. Perancangan Solusi (l5) langsung dibuka dengan pembagian kelompok; Pengolahan Data (l6) tanpa paragraf/rumus hukum gas; lkpd-1-29 menjadi memeriksa data terhadap hukum gas. Penomoran: 1.6 persamaan umum gas, 1.7 pV = nRT, 1.8 pV = NkT, 1.9 van der Waals.",
-    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-1-1 BK3, soal (2) strategi-1-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM)."
+    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-1-1 BK3, soal (2) strategi-1-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
+    "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 10.0: layar disusun menjadi konstruktivisme (l1), bertanya (l4, pertanyaan pemantik guru: pemantik-1-1 BK2, pemantik-1-2 LI1), inkuiri (l2-telusur, l2-setimbang, l2-sistem, l2, l3, l3-nyata), pemodelan (l6, demonstrasi alat dasar balon di mulut botol: demo-1-1 BK3, demo-1-2 BK2, demo-1-3 LI3), masyarakat belajar (l5), refleksi (l7), penilaian autentik (l8). Pertemuan 1 = konstruktivisme sampai pemodelan; pertemuan 2 = masyarakat belajar sampai penilaian autentik. Pindahan: grafik Percobaan A-C dan lkpd-1-10 (kini BK4, soal (2) lkpd-1-29) ke l3; Persamaan 1.7 dan 1.8 dari l4 ke l3; gas ideal-gas nyata dan tekanan uap jenuh ke l3-nyata; data kelas, grafik kelas, lkpd-1-34, contoh pengolahan, dan r1-5 ke refleksi. Baru: r1-7 memperbaiki (refleksi). Dihapus: tanya-1-1, tanya-1-2, strategi-1-1, strategi-1-2 (diganti pertanyaan pemantik dan demo-1-2), lkpd-1-14 (tumpang tindih dengan lkpd-1-31), lkpd-1-30 (isinya masuk petunjuk demo-1-3). Indikator disesuaikan dengan Tabel 2.12 proposal revisi 27: lkpd-1-32 BK2, lkpd-1-33 BK3, r1-5 LI4. Keputusan 19 Des \"tanpa alat peragaan\" digantikan keputusan 21 Des (guru memperagakan alat dasar pada tahap pemodelan)."
   ],
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",

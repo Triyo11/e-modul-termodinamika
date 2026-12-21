@@ -5,10 +5,10 @@ import { labelTahap, penjelasTahap } from "@/lib/tahap";
 
 const urutanTahap = [
   "konstruktivisme",
-  "inkuiri",
   "bertanya",
-  "masyarakat-belajar",
+  "inkuiri",
   "pemodelan",
+  "masyarakat-belajar",
   "refleksi",
   "penilaian-autentik",
 ];
@@ -73,7 +73,7 @@ const daftarTahap = urutanTahap.map((id) => ({ id, nama: labelTahap[id], penjela
           </li>
           <li>
             Pada tabel data, kolom tertentu dihitung otomatis setelah kamu mengisi angkanya. Hasilnya dapat tampil
-            sebagai grafik di tahap Pengolahan Data.
+            sebagai grafik, misalnya grafik data kelas di tahap Pemaparan dan Peninjauan Konsep.
           </li>
           <li>
             Langkah rancangan dikerjakan bersama kelompok. Jika hasil kelompok berupa gambar atau berkas, tempel tautan

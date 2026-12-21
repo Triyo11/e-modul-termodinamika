@@ -1,7 +1,8 @@
 import type { Kegiatan, Layar } from "@/types/kegiatan";
 
 /**
- * Nama tahap yang tampil ke murid (bahasa murid, keputusan pengguna 29 Nov 2026).
+ * Nama tahap yang tampil ke murid (bahasa murid, keputusan pengguna 29 Nov 2026;
+ * bertanya dan pemodelan diganti 21 Des 2026 mengikuti isi tahap yang baru).
  * Nama sintaks STEM-CTL tetap dipakai di tesis dan panduan guru: lihat namaSintaks.
  */
 export const labelTahap: Record<string, string> = {
@@ -11,9 +12,9 @@ export const labelTahap: Record<string, string> = {
   latihan: "Latihan",
   konstruktivisme: "Pengenalan Masalah",
   inkuiri: "Penyelidikan",
-  bertanya: "Pengajuan Pertanyaan",
+  bertanya: "Pertanyaan Pemantik",
   "masyarakat-belajar": "Perancangan Solusi",
-  pemodelan: "Pengolahan Data",
+  pemodelan: "Demonstrasi Alat",
   refleksi: "Pemaparan dan Peninjauan Konsep",
   "penilaian-autentik": "Evaluasi Pemahaman",
 };
@@ -33,10 +34,10 @@ export const namaSintaks: Record<string, string> = {
 export const penjelasTahap: Record<string, string> = {
   konstruktivisme: "Amati kejadiannya, tulis dugaanmu, lalu rumuskan pertanyaan dan informasi yang kamu butuhkan.",
   inkuiri: "Coba simulasi, kumpulkan data, dan cari sumber terpercaya untuk menguji dugaanmu.",
-  bertanya: "Ajukan pertanyaan tentang hasil penyelidikanmu, lalu jawab pertanyaan temanmu dengan konsep atau data.",
-  "masyarakat-belajar": "Bersama kelompokmu, tetapkan masalah, rancang solusi, dan periksa kelayakannya.",
-  pemodelan: "Ikuti contoh analisis, olah datamu menjadi grafik, lalu sajikan rancangan kelompokmu.",
-  refleksi: "Paparkan alat rancanganmu, tinjau lagi dugaan awalmu, jelaskan cara kerja alatmu dengan konsep termodinamika, lalu tulis kesimpulanmu.",
+  bertanya: "Jawab pertanyaan pemantik dari gurumu beserta alasannya, lalu tulis pertanyaan lanjutan dan informasi yang perlu kamu cari.",
+  "masyarakat-belajar": "Bersama kelompokmu, tetapkan masalah, bandingkan gagasan, lalu rancang, rakit, dan uji alatmu.",
+  pemodelan: "Amati alat dasar yang diperagakan gurumu, jelaskan prinsip kerjanya, lalu usulkan cara mengembangkannya.",
+  refleksi: "Olah data kelas, paparkan alat rancanganmu, terima umpan balik, perbaiki rancangan bila perlu, lalu tinjau dugaan awalmu dan tulis kesimpulanmu.",
   "penilaian-autentik": "Kerjakan kuis dan kumpulkan hasil kerjamu untuk dinilai guru.",
 };
 
