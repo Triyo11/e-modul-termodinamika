@@ -1,8 +1,8 @@
 {
   "id": "kegiatan-03-hukum-kedua",
-  "versi": "8.1",
+  "versi": "9.0",
   "skema": "stem-ctl-2.0",
-  "revisiTerakhir": "2026-12-20",
+  "revisiTerakhir": "2026-12-21",
   "statusValidasi": "draf-sebelum-validasi-ahli",
   "kb": 3,
   "judul": "Hukum Kedua dan Penerapannya",
@@ -199,22 +199,23 @@
     "19 Des 2026 (keputusan pengguna), versi 8.0: KB 3 dijadikan tugas PERANCANGAN. Mesin pengangkat beban spuit (variasi massa 100–600 g) diganti KAPAL OTOK-OTOK rancangan murid. Lomba: waktu tercepat menempuh talang air 2 m (tiga percobaan, waktu tercepat yang sah). Sumber panas bebas (keputusan pengguna); Claude menambahkan batasan keselamatan: tanpa bahan bakar mudah menguap (spiritus, bensin, alkohol, gas). Pembuka kendaraan bensin, animasi 4 tak dan 2 tak, dan cuaca panas tetap; tantangan beralih ke otok-otok; tidak ada contoh kapal jadi. l4: prinsip mesin otok-otok (tabel 4 tahap tanpa gambar), penelusuran baru telusur-3-2 (cara kerja dan kalor pembakaran), rumus P = Δm c / t, E = P t, η_C, W_maks, E_k, contoh lilin parafin 43 kJ/g (Hamins dkk., 2005), tabel kriteria/batasan/lomba, bahan, rancangan-3 r3-1..r3-4, lkpd-3-16, data-3-uji (3 percobaan), data-3-hitung (2 baris: suhu air talang dan suhu udara maksimum), rubrik-3. l5: data kelas (daya pemanas, waktu tercepat/rata-rata, kecepatan, energi, η_C, E_k), grafik waktu per kelompok dan kecepatan vs daya pemanas, r3-5 menyajikan. l6: r3-6 memperbaiki. kuis-3-1 dan kuis-3-8 ditulis ulang. Gambar kb3-siklus-mesin-spuit.svg tidak dipakai lagi. Hasil lomba tidak masuk nilai.",
     "20 Des 2026 (permintaan pengguna): worksheet isian berurutan yang melatih variabel yang sama digabung dalam satu kotak lewat soalLanjutan: lkpd-3-1 + lkpd-3-2. Id soal kedua dan jawabannya tetap. Worksheet di panel simulasi tidak digabung.",
     "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
-    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-3-1 BK3, soal (2) strategi-3-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM)."
+    "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-3-1 BK3, soal (2) strategi-3-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
+    "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 9.0: konstruktivisme (l1), bertanya (l3, pemantik-3-1 BK2, pemantik-3-2 LI1), inkuiri (l2; l2-mesin ditambah mesin pendingin dan Persamaan 3.2-3.3 dari l3 lama; l2-batas berisi batas Carnot, koefisien performansi, neraca energi Bumi, dan entropi dari l5 lama; l2-kapal berisi telusur-3-2, rumus energi kapal, dan contoh lilin dari l4 lama), pemodelan (l5, demonstrasi berupa empat animasi SVG per fase kb3-otok-1..4 tanpa badan kapal, atas pilihan pengguna, lalu prinsip mesin dan tabel satu siklus; demo-3-1 BK3, demo-3-2 BK2, demo-3-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-3-24, r3-5, lkpd-3-17 BK3, r3-7 memperbaiki, r3-6, refleksi-3, lkpd-3-13, lkpd-3-22), penilaian autentik (l7). Pertemuan 5 = konstruktivisme sampai pemodelan; pertemuan 6 = masyarakat belajar sampai penilaian autentik. Dihapus: tanya-3-1, tanya-3-2, strategi-3-1, strategi-3-2. Indikator: lkpd-3-16 BK2, r3-5 LI4. Kata kunci contoh telusur-3-2 diganti ke bahasa Indonesia."
   ],
   "pertemuan": [
     {
       "ke": 5,
       "tahap": [
         "konstruktivisme",
-        "inkuiri",
         "bertanya",
-        "masyarakat-belajar"
+        "inkuiri",
+        "pemodelan"
       ]
     },
     {
       "ke": 6,
       "tahap": [
-        "pemodelan",
+        "masyarakat-belajar",
         "refleksi",
         "penilaian-autentik"
       ]
@@ -243,7 +244,7 @@
           "Menayangkan keempat animasi mesin empat langkah satu per satu. Pada setiap langkah, minta murid menyebut posisi katup, arah gerak piston, dan apa yang terjadi pada gas. Tunjukkan bahwa katup dibuka oleh nok pada poros nok dan ditutup oleh pegas katup.",
           "Menayangkan kedua animasi mesin dua langkah dan meminta murid membandingkannya dengan mesin empat langkah: mesin dua langkah tidak memakai katup dan poros nok; lubang di dinding silinder dibuka-tutup oleh piston.",
           "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal (soal (2) di {lkpd-3-1}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan lomba: setiap kelompok merancang kapal otok-otok sendiri, lalu dilombakan menempuh talang air sepanjang 2 m secepat mungkin. Tidak menunjukkan kapal otok-otok jadi atau gambarnya, karena bentuk kapal dirancang murid sendiri. Animasi mesin bensin hanya menunjukkan bahwa mesin kalor bekerja dalam siklus dan membuang kalor, bukan contoh produk.",
+          "Menyampaikan tantangan lomba: setiap kelompok merancang kapal otok-otok sendiri, lalu dilombakan menempuh talang air sepanjang 2 m secepat mungkin. Tidak menunjukkan kapal otok-otok jadi atau gambarnya, karena bentuk kapal dirancang murid sendiri. Prinsip mesinnya baru diperagakan dengan animasi di tahap pemodelan.",
           "Membimbing murid merumuskan pertanyaan masalah ({lkpd-3-3}) dan daftar informasi yang dibutuhkan ({lkpd-3-4})."
         ],
         "pertanyaanPemantik": [
@@ -369,6 +370,69 @@
             "Perkiraan sumbernya"
           ],
           "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "LI1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "judul": "Pertanyaan pemantik",
+      "tahap": "bertanya",
+      "stem": [
+        "S"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI1"
+        ]
+      },
+      "peranGuru": "Mengajukan pertanyaan pemantik untuk memperdalam pemahaman murid tentang fenomena dan masalah, lalu menanggapi jawaban murid dengan pertanyaan balik, bukan langsung dengan jawaban.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Mengajukan ketiga pertanyaan pemantik secara lisan, satu per satu, sambil menunjuk kembali animasi mesin bensin, data energi kendaraan, dan tantangan kapal otok-otok di tahap sebelumnya.",
+          "Memberi waktu setiap murid menulis jawaban beserta alasannya ({pemantik-3-1}). Jawaban belum dinilai benar atau salah karena akan diperiksa di tahap Penyelidikan.",
+          "Meminta beberapa murid membacakan jawabannya, lalu menanggapinya dengan pertanyaan balik, misalnya \"Apa buktinya?\" atau \"Bagaimana jika airnya sama panas dengan ketelnya?\".",
+          "Meminta murid menulis pertanyaan lanjutan dan informasi yang perlu dicari ({pemantik-3-2}), lalu mengumpulkan beberapa pertanyaan sebagai arah penyelidikan."
+        ],
+        "pertanyaanPemantik": [
+          "Pada animasi mesin bensin, gas yang masih panas dibuang lewat knalpot. Mengapa gas itu tidak dipakai lagi saja agar tidak ada energi yang terbuang?",
+          "Kapal otok-otok yang kamu kenal bergerak hanya dengan nyala lilin kecil. Apakah kapal itu tetap bergerak jika diletakkan di air yang hampir mendidih?",
+          "Ketika udara makin panas karena perubahan iklim, apakah mesin kalor dan AC bekerja lebih baik atau lebih buruk?"
+        ],
+        "antisipasi": [
+          "Murid menjawab tanpa alasan. Minta murid memakai pola \"Saya berpendapat ..., karena ...\".",
+          "Murid enggan menjawab karena takut salah. Tegaskan bahwa jawaban di tahap ini adalah dugaan yang akan diuji, bukan nilai.",
+          "Murid menganggap air panas justru membantu kapal karena ketel lebih cepat panas. Jangan dikoreksi dulu; minta murid memeriksanya dengan Hukum Kedua di tahap Penyelidikan."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Gurumu akan mengajukan beberapa **pertanyaan pemantik** tentang energi bensin yang terbuang dan kapal otok-otok. Jawablah dengan pengetahuanmu sekarang dan sertakan alasannya. Jawabanmu belum dinilai benar atau salah; kamu akan memeriksanya lagi di tahap Penyelidikan."
+        },
+        {
+          "tipe": "isian",
+          "id": "pemantik-3-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Jawab pertanyaan pemantik berikut beserta alasannya. a) Pada animasi mesin bensin, gas yang masih panas dibuang lewat knalpot. Mengapa gas itu tidak dipakai lagi saja agar tidak ada energi yang terbuang? b) Kapal otok-otok yang kamu kenal bergerak hanya dengan nyala lilin kecil. Apakah kapal itu tetap bergerak jika diletakkan di air yang hampir mendidih? c) Ketika udara makin panas karena perubahan iklim, apakah mesin kalor dan AC bekerja lebih baik atau lebih buruk?",
+          "petunjuk": "Tulis setiap jawaban dengan pola \"Saya berpendapat ..., karena ...\". Alasanmu boleh berasal dari pengalaman sehari-hari, dari KB 1 dan KB 2, atau dari animasi di awal kegiatan.",
+          "baris": 8,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "pemantik-3-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Setelah mendengar jawaban teman-temanmu, pertanyaan apa yang masih ingin kamu ketahui jawabannya? Informasi apa yang perlu kamu cari untuk menjawabnya, dan dari mana kamu dapat memperolehnya?",
+          "petunjuk": "Sumbernya dapat berupa simulasi, buku, atau sumber daring. Pertanyaan ini menjadi arah penyelidikanmu.",
+          "baris": 5,
           "indikatorVariabel": [
             "LI1"
           ]
@@ -530,7 +594,8 @@
           "Meminta murid menurunkan batas efisiensi dari rumusan Kelvin-Planck ({lkpd-3-7}).",
           "Mencontohkan widget siklus Carnot, lalu meminta murid mencatat data efisiensi untuk beberapa pasangan suhu.",
           "Meminta murid menelusuri sendiri suhu udara maksimum di daerahnya ({telusur-3-1}) dan menilai setiap sumber dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
-          "Meminta murid memadukan suhu itu dengan data widget ({lkpd-3-23}). Suhu yang ditemukan dipakai lagi di tabel hitung rancangan."
+          "Meminta murid memadukan suhu itu dengan data widget ({lkpd-3-23}). Suhu yang ditemukan dipakai lagi di tabel hitung rancangan.",
+          "Menjelaskan prinsip mesin pendingin dan pompa kalor serta koefisien performansinya (Persamaan 3.2 dan 3.3)."
         ],
         "pertanyaanPemantik": [
           "Mengapa Q_C tidak mungkin nol?",
@@ -726,47 +791,7 @@
           "indikatorVariabel": [
             "LI3"
           ]
-        }
-      ]
-    },
-    {
-      "id": "l3",
-      "judul": "Pertanyaanmu tentang mesin kalor dan mesin pendingin",
-      "tahap": "bertanya",
-      "stem": [
-        "S",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK2",
-          "BK3",
-          "BK4"
-        ],
-        "li": [
-          "LI1"
-        ]
-      },
-      "peranGuru": "Mendorong murid mengajukan pertanyaan, lalu menanggapinya dengan pertanyaan balik, bukan langsung dengan jawaban.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Menjelaskan prinsip mesin pendingin dan koefisien performansi.",
-          "Meminta setiap murid menulis dua pertanyaan tentang hasil penyelidikan, mesin bensin, atau kapal otok-otok ({tanya-3-1}).",
-          "Meminta murid bertukar pertanyaan dalam kelompok, lalu menjawab satu pertanyaan teman dengan konsep atau data ({tanya-3-2}).",
-          "Meminta setiap murid menyusun strategi pemecahan masalah ({strategi-3-1}): konsep yang dipakai dan ramalannya, lalu data penyelidikan yang mendukungnya. Setiap murid menyajikan strateginya secara singkat (sekitar 1 menit) kepada kelompok, lalu kelompok memilih satu strategi beserta alasannya.",
-          "Mengumpulkan beberapa pertanyaan yang belum terjawab, lalu membahasnya bersama atau menjadikannya bahan penelusuran pada tahap berikutnya."
-        ],
-        "pertanyaanPemantik": [
-          "Bagian mana dari hasil penyelidikanmu yang masih membingungkan?",
-          "Apa yang ingin kamu ketahui lebih lanjut tentang mesin bensin atau kapal otok-otok?"
-        ],
-        "antisipasi": [
-          "Pertanyaan murid hanya meminta definisi. Arahkan ke pertanyaan mengapa, bagaimana, atau apa yang terjadi jika, yang menghubungkan dua besaran.",
-          "Murid enggan bertanya. Minta setiap murid menulis dulu sebelum berbicara, lalu bacakan beberapa pertanyaan tanpa menyebut nama.",
-          "Strategi murid hanya menyebut nama rumus. Minta murid menuliskan apa yang diramalkan rumus itu untuk alat yang akan dirancang, dan data penyelidikan mana yang mendukungnya."
-        ]
-      },
-      "blok": [
+        },
         {
           "tipe": "teks",
           "isi": "**Mesin pendingin** dan **pompa kalor** bekerja kebalikan dari mesin kalor: dengan bantuan usaha, keduanya memindahkan kalor dari tempat bersuhu rendah ke tempat bersuhu tinggi. Kinerjanya dinyatakan dengan **koefisien performansi**.",
@@ -810,146 +835,281 @@
               "satuan": "J"
             }
           ]
-        },
-        {
-          "tipe": "teks",
-          "isi": "Setelah menyelidiki Hukum Kedua, mesin kalor, dan mesin pendingin, giliranmu bertanya. Pertanyaan yang baik membantu kelompokmu memahami konsep sebelum merancang.",
-          "subjudul": "Giliranmu bertanya"
-        },
-        {
-          "tipe": "isian",
-          "id": "tanya-3-1",
-          "format": "teks-panjang",
-          "pertanyaan": "Tuliskan dua pertanyaan tentang hasil penyelidikanmu, tentang mesin bensin, atau tentang kapal otok-otok yang belum dapat kamu jawab.",
-          "petunjuk": "Awali dengan kata mengapa, bagaimana, atau apa yang terjadi jika. Hindari pertanyaan yang jawabannya hanya ya atau tidak.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "LI1"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "tanya-3-2",
-          "format": "teks-panjang",
-          "pertanyaan": "Tukarkan pertanyaanmu dengan teman sekelompok. Pilih satu pertanyaan temanmu, lalu jawab dengan konsep atau data dari tahap Penyelidikan. Tuliskan pertanyaan itu beserta jawabanmu.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK2"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Strategi memecahkan masalah",
-          "isi": "Pertanyaan dan jawaban tadi adalah bekal untuk memecahkan masalah kegiatan ini, yaitu kapal otok-otok yang menempuh talang air sepanjang 2 m secepat mungkin. Susun strategimu sendiri dulu, lalu sajikan secara singkat kepada kelompokmu dan dengarkan strategi temanmu."
-        },
-        {
-          "tipe": "isian",
-          "id": "strategi-3-1",
-          "format": "teks-panjang",
-          "pertanyaan": "Konsep, hukum, atau persamaan mana yang akan kamu pakai untuk memecahkan masalah itu? Apa yang dapat kamu ramalkan dengan konsep tersebut?",
-          "petunjuk": "Tuliskan dengan pola \"Karena ..., maka ...\". Sebutkan nomor persamaannya jika ada.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK3"
-          ],
-          "soalLanjutan": [
-            {
-              "id": "strategi-3-2",
-              "pertanyaan": "Data atau pola apa dari tahap Penyelidikan yang mendukung ramalanmu? Setelah mendengar strategi temanmu, strategi mana yang akan kelompokmu pakai, dan apa alasannya?",
-              "petunjuk": "Sebutkan tabel, grafik, atau hasil simulasi yang kamu pakai sebagai bukti.",
-              "baris": 5,
-              "indikatorVariabel": [
-                "BK4",
-                "BK2"
-              ]
-            }
-          ]
         }
       ]
     },
     {
-      "id": "l4",
-      "judul": "Merancang, membuat, dan menguji kapal otok-otok",
-      "tahap": "masyarakat-belajar",
+      "id": "l2-batas",
+      "judul": "Batas Carnot, koefisien performansi, entropi, dan neraca energi Bumi",
+      "tahap": "inkuiri",
       "stem": [
-        "E",
+        "S",
+        "T",
         "M"
       ],
       "indikatorTahap": {
         "bk": [
-          "BK2"
+          "BK3",
+          "BK4"
         ],
         "li": [
-          "LI4"
+          "LI2"
         ]
       },
-      "peranGuru": "Memfasilitasi curah pendapat, memeriksa rancangan dan perhitungan, menyediakan bahan, mengawasi keselamatan, serta memimpin lomba kapal otok-otok.",
+      "peranGuru": "Membimbing murid menghitung batas Carnot, menemukan pola koefisien performansi, dan mengaitkan arah proses dengan entropi serta neraca energi Bumi.",
       "panduanGuru": {
         "kegiatan": [
-          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok merancang kapalnya sendiri; tidak ada contoh kapal jadi dari guru.",
-          "Menjelaskan prinsip mesin kapal otok-otok dengan tabel satu siklus, lalu contoh soal energi lilin. Tegaskan bahwa suhu dalam kelvin dan bahwa uap harus mengembun agar siklus berulang.",
-          "Meminta penelusur informasi mencari cara kerja kapal otok-otok dan kalor pembakaran bahan bakar kelompoknya ({telusur-3-2}), serta memasukkan suhu udara hasil penelusuran sebelumnya ({telusur-3-1}) ke baris kedua tabel hitung.",
-          "Membahas kriteria, batasan, dan aturan lomba, lalu meminta kelompok membandingkan paling sedikit tiga gagasan ({r3-2}) sebelum merancang rinci ({r3-3}).",
-          "Memeriksa rancangan dan ramalan kelompok ({lkpd-3-16}) sebelum bahan dibagikan.",
-          "Memimpin lomba: talang 2 m berisi air, garis mulai dan garis akhir ditandai, setiap kelompok tiga kali percobaan ({r3-4}, {data-3-uji}). Mencatat waktu tercepat dari percobaan yang sah.",
-          "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kapal dapat dibuat dengan bahan yang tersedia.",
-          "Mengawasi keselamatan: kacamata pelindung dan sarung tangan saat memotong kaleng, api hanya dinyalakan di dekat talang berisi air, bahan bakar mudah menguap dilarang, wadah air pemadam disiapkan, dan api tidak ditinggalkan menyala."
+          "Mengerjakan contoh mesin kalor dan contoh batas teoretis AC sebagai model.",
+          "Meminta murid menghitung K_C untuk suhu luar 40 °C dan mencatat nilai K_C yang diperoleh ({lkpd-3-9}), lalu merumuskan pola umumnya ({lkpd-3-20}).",
+          "Menjalankan simulasi neraca energi Bumi bersama murid dan membahas jawaban murid ({lkpd-3-10}).",
+          "Menjelaskan entropi (Persamaan 3.6) dengan contoh aliran kalor, lalu meminta murid mengisi tabel entropi, mengumpulkan hasilnya ({lkpd-3-12}), dan merumuskan pola umumnya ({lkpd-3-21})."
         ],
         "pertanyaanPemantik": [
-          "Pada kapal otok-otok, apa reservoir panasnya, apa reservoir dinginnya, dan apa zat kerjanya?",
-          "Mengapa kapal berhenti berdenyut jika uap di pipa tidak dapat mengembun?",
-          "Berapa bagian energi bahan bakar yang benar-benar menjadi energi gerak kapal?"
+          "Mengapa AC makin boros ketika udara luar makin panas?",
+          "Mengapa kalor tidak pernah mengalir dengan sendirinya dari benda dingin ke benda panas?"
         ],
         "antisipasi": [
-          "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot. Ingatkan bahwa suhu harus dalam kelvin.",
-          "Kapal tidak bergerak. Periksa kebocoran ketel, apakah pipa dan ketel sudah terisi air, dan apakah ujung pipa terendam.",
-          "Kapal hanya bergetar di tempat. Arahkan murid ke prinsip semburan keluar yang searah dan isapan dari segala arah, lalu bandingkan arah dan panjang pipanya.",
-          "Bahan bakar yang terbakar terlalu sedikit untuk terbaca timbangan. Minta murid menimbang sebelum dan sesudah seluruh pengujian, bukan per percobaan."
+          "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot atau koefisien performansi. Ingatkan bahwa suhu harus dalam kelvin."
         ]
       },
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Pembagian kelompok dan aturan lomba",
-          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok merancang kapal otok-otoknya sendiri. Bentuk kapal, bahan, dan sumber panasnya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Semua kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal dengan **waktu tempuh tercepat**. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
+          "subjudul": "Batas Carnot",
+          "isi": "Batas efisiensi yang kamu temukan di widget dapat dihitung langsung dari suhu kedua reservoir."
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "3.4",
+          "tex": "e_C = 1 - \\frac{T_C}{T_H}",
+          "keterangan": [
+            {
+              "simbol": "e_C",
+              "arti": "efisiensi mesin Carnot",
+              "satuan": "-"
+            },
+            {
+              "simbol": "T_H, T_C",
+              "arti": "suhu mutlak reservoir tinggi dan reservoir rendah",
+              "satuan": "K"
+            }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: mesin kalor",
+          "soal": "Sebuah mesin menyerap kalor 2000 J dan melakukan usaha 500 J dalam satu siklus. Mesin bekerja di antara reservoir 600 K dan 300 K. Hitung efisiensi mesin, kalor yang dibuang, dan efisiensi Carnot.",
+          "langkah": [
+            "Efisiensi mesin (Persamaan 3.1): $e = \\dfrac{500}{2000} = 0{,}25$ atau 25%.",
+            "Kalor yang dibuang: $Q_C = Q_H - W = 2000 - 500 = 1500$ J.",
+            "Efisiensi Carnot (Persamaan 3.4): $e_C = 1 - \\dfrac{300}{600} = 0{,}50$ atau 50%.",
+            "Efisiensi mesin nyata lebih kecil daripada efisiensi Carnot pada suhu yang sama."
+          ]
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "3.5",
+          "tex": "K_C = \\frac{T_C}{T_H - T_C}",
+          "keterangan": [
+            {
+              "simbol": "K_C",
+              "arti": "koefisien performansi mesin pendingin Carnot",
+              "satuan": "-"
+            }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: batas teoretis AC",
+          "soal": "Sebuah AC menjaga ruangan pada 24 °C. Hitung koefisien performansi Carnot ketika suhu luar 32 °C dan ketika suhu luar 35 °C.",
+          "langkah": [
+            "Ubah ke kelvin: $T_C = 297$ K; $T_H = 305$ K atau $308$ K.",
+            "Suhu luar 32 °C: $K_C = \\dfrac{297}{305 - 297} = \\dfrac{297}{8} \\approx 37$.",
+            "Suhu luar 35 °C: $K_C = \\dfrac{297}{308 - 297} = \\dfrac{297}{11} = 27$."
+          ],
+          "catatan": "Nilai ini adalah batas teoretis. Koefisien performansi AC nyata jauh lebih kecil."
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-9",
+          "format": "teks-panjang",
+          "pertanyaan": "Gunakan widget dan contoh soal. Hitung juga $K_C$ untuk suhu luar 40 °C. Catat nilai $K_C$ yang kamu peroleh untuk setiap suhu luar, beserta asalnya (widget, contoh soal, atau hitunganmu sendiri).",
+          "baris": 5,
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-20",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari data itu, rumuskan pola umum hubungan koefisien performansi dengan selisih suhu kedua reservoir. Apa artinya bagi AC ketika udara makin panas? Bandingkan dengan pengaruh udara yang makin panas terhadap efisiensi Carnot sebuah mesin kalor.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "teks",
-          "subjudul": "Prinsip mesin kapal otok-otok",
-          "isi": "Mesin kapal otok-otok tidak memiliki bagian yang bergerak. Di dalamnya ada **ketel** kecil berisi air yang tersambung ke **pipa** yang ujungnya terendam di air. Mesin ini bekerja dalam siklus yang berulang beberapa kali setiap detik, seperti pada tabel berikut. Air keluar dari pipa sebagai semburan yang searah, tetapi terisap kembali dari segala arah, sehingga rata-rata gayanya mendorong kapal ke depan."
+          "subjudul": "Neraca energi Bumi dan perubahan iklim",
+          "isi": "Makin panas udara, makin berat kerja mesin pendingin. Pemanasan global sendiri terjadi karena neraca energi Bumi berubah, dan simulasi berikut membantumu memandang Bumi sebagai sebuah sistem."
         },
         {
-          "tipe": "tabel",
-          "judul": "Satu siklus mesin kapal otok-otok",
-          "mobile": "kartu",
+          "tipe": "simulasi",
+          "widget": "efek-rumah-kaca",
+          "judul": "Neraca energi Bumi",
+          "instruksi": [
+            "Ketuk Nyalakan sinar Matahari.",
+            "Pilih Zaman es dan tunggu sampai suhu permukaan stabil. Catat suhunya.",
+            "Pilih Masa kini dan tunggu sampai stabil lagi. Catat suhunya.",
+            "Geser slider Atur konsentrasi sendiri ke arah Banyak. Amati neraca energi dan suhu permukaan sampai stabil kembali."
+          ],
+          "lembarKerja": [
+            "lkpd-3-10"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-10",
+          "format": "teks-panjang",
+          "pertanyaan": "Pandang Bumi sebagai sistem. Saat konsentrasi gas rumah kaca dinaikkan, bagaimana perbandingan energi yang masuk dan energi yang keluar sesaat setelahnya? Apa akibatnya bagi energi dalam dan suhu permukaan Bumi? Gunakan gagasan Hukum Pertama.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "teks",
+          "isi": "Hukum Pertama tidak menjelaskan arah proses; arah proses alami dijelaskan dengan **entropi**. Perubahan entropi didefinisikan sebagai kalor yang dipindahkan secara reversibel dibagi suhu mutlak.",
+          "subjudul": "Entropi"
+        },
+        {
+          "tipe": "rumus",
+          "nomor": "3.6",
+          "tex": "\\Delta S = \\frac{Q}{T}",
+          "keterangan": [
+            {
+              "simbol": "\\Delta S",
+              "arti": "perubahan entropi",
+              "satuan": "J/K"
+            },
+            {
+              "simbol": "Q",
+              "arti": "kalor yang dipindahkan secara reversibel",
+              "satuan": "J"
+            },
+            {
+              "simbol": "T",
+              "arti": "suhu mutlak",
+              "satuan": "K"
+            }
+          ]
+        },
+        {
+          "tipe": "contoh",
+          "judul": "Contoh soal: entropi aliran kalor",
+          "soal": "Kalor sebesar 1000 J mengalir dari reservoir bersuhu 400 K ke reservoir bersuhu 300 K. Suhu kedua reservoir dianggap tidak berubah. Hitung perubahan entropi total.",
+          "langkah": [
+            "Reservoir panas kehilangan kalor: $\\Delta S_1 = \\dfrac{-1000}{400} = -2{,}50$ J/K.",
+            "Reservoir dingin menerima kalor: $\\Delta S_2 = \\dfrac{+1000}{300} = +3{,}33$ J/K.",
+            "Perubahan entropi total: $\\Delta S = -2{,}50 + 3{,}33 = +0{,}83$ J/K."
+          ],
+          "catatan": "Jika kalor yang sama dianggap mengalir dari 300 K ke 400 K, perubahan entropi totalnya menjadi −0,83 J/K."
+        },
+        {
+          "tipe": "tabel-isian",
+          "id": "data-3-entropi",
+          "judul": "Hitung sendiri: entropi total untuk beberapa aliran kalor",
+          "instruksi": "Isilah suhu reservoir untuk tiga kasus pilihanmu dengan Q = 500 J. Kolom terakhir dihitung otomatis.",
           "kolom": [
-            "Tahap",
-            "Yang terjadi",
-            "Kaitan dengan mesin kalor"
+            {
+              "kunci": "Q",
+              "label": "Kalor yang mengalir",
+              "satuan": "J",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "Tasal",
+              "label": "Suhu reservoir asal",
+              "satuan": "K",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "Ttuju",
+              "label": "Suhu reservoir tujuan",
+              "satuan": "K",
+              "tipe": "angka"
+            },
+            {
+              "kunci": "dS",
+              "label": "ΔS total",
+              "satuan": "J/K",
+              "tipe": "hitung",
+              "hitung": "Q/Ttuju-Q/Tasal"
+            }
           ],
-          "baris": [
-            [
-              "1. Dipanaskan",
-              "Api memanaskan ketel, sebagian air menguap, dan tekanan di dalam ketel naik.",
-              "Menyerap kalor Q_H dari reservoir panas"
-            ],
-            [
-              "2. Mendorong",
-              "Uap memuai dan mendorong air keluar dari pipa.",
-              "Melakukan usaha W"
-            ],
-            [
-              "3. Mengembun",
-              "Uap sampai di bagian pipa yang dingin karena bersentuhan dengan air di luar, lalu mengembun; tekanan turun.",
-              "Membuang kalor Q_C ke reservoir dingin"
-            ],
-            [
-              "4. Mengisap",
-              "Air dari luar terisap kembali ke pipa, dan siklus berulang.",
-              "Zat kerja kembali ke keadaan awal"
-            ]
-          ],
-          "sumber": "disusun dari Wikipedia (t.t.) dan University of Maryland Physics Lecture Demonstration Facility (t.t.)"
+          "jumlahBaris": 3,
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-12",
+          "format": "teks-panjang",
+          "pertanyaan": "Kumpulkan hasil dari contoh soal dan tabelmu. Untuk setiap baris, tuliskan arah aliran kalornya dan apakah entropi total bertambah, tetap, atau berkurang.",
+          "baris": 5,
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "lkpd-3-21",
+          "format": "teks-panjang",
+          "pertanyaan": "Dari hasil itu, rumuskan pola umum: kapan entropi total bertambah, kapan tetap, dan kapan berkurang? Hubungkan dengan arah aliran kalor yang terjadi di alam.",
+          "baris": 4,
+          "indikatorVariabel": [
+            "BK4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-kapal",
+      "judul": "Energi pada kapal otok-otok",
+      "tahap": "inkuiri",
+      "stem": [
+        "S",
+        "T",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing penelusuran mandiri tentang kapal otok-otok dan kalor pembakaran, lalu mencontohkan perhitungan energi kapal.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Meminta murid menelusuri sendiri cara kerja kapal otok-otok dan kalor pembakaran bahan bakar yang akan dipakai ({telusur-3-2}), lalu menilai setiap sumber dengan daftar periksa.",
+          "Membahas contoh soal energi lilin: daya pemanas, energi bahan bakar, batas Carnot, dan energi gerak kapal. Tegaskan bahwa suhu dalam kelvin."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa energi gerak kapal jauh lebih kecil daripada batas usaha menurut Carnot?"
+        ],
+        "antisipasi": [
+          "Murid hanya menemukan halaman penjual mainan. Sarankan laman fisika universitas, artikel ilmiah, atau media yang menyebut sumbernya."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Energi pada kapal otok-otok",
+          "isi": "Kapal otok-otok yang akan kamu rancang juga sebuah mesin kalor. Cari dulu cara kerjanya dan kalor pembakaran bahan bakar yang akan kamu pakai, lalu pelajari cara menghitung energinya."
         },
         {
           "tipe": "penelusuran",
@@ -957,7 +1117,7 @@
           "judul": "Ayo berliterasi!",
           "pengantar": "Cari sendiri di internet cara kerja kapal otok-otok dan kalor pembakaran bahan bakar yang akan kalian pakai (misalnya lilin parafin atau minyak goreng). Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
           "petunjuk": "Pikirkan siapa yang paling tahu: laman fisika universitas, artikel ilmiah, atau penjual mainan? Kalor pembakaran biasanya ditulis dalam kJ/g atau MJ/kg. Catat sumbernya untuk dipakai di Tabel hitung.",
-          "contohKataKunci": "\"pop-pop boat\" heat engine",
+          "contohKataKunci": "\"kapal otok-otok\" cara kerja",
           "minSumber": 2,
           "daftarPeriksa": [
             {
@@ -1043,6 +1203,224 @@
             "Energi gerak kapal jauh lebih kecil daripada batas Carnot, apalagi daripada energi lilin. Sebagian besar energi lilin terbuang sebagai kalor ke udara dan ke air."
           ],
           "catatan": "Energi gerak bukan satu-satunya usaha kapal; sebagian usaha habis melawan hambatan air. Walaupun begitu, perbandingan ini menunjukkan bahwa mesin kalor nyata bekerja jauh di bawah batas Carnot."
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "judul": "Demonstrasi alat dasar: siklus mesin otok-otok",
+      "tahap": "pemodelan",
+      "stem": [
+        "S",
+        "T",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2",
+          "BK3"
+        ],
+        "li": [
+          "LI3"
+        ]
+      },
+      "peranGuru": "Mendemonstrasikan prinsip mesin otok-otok dengan animasi ketel dan pipa per fase, tanpa menunjukkan bentuk kapal jadi.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menayangkan keempat animasi satu per satu. Pada setiap fase, minta murid menyebut apa yang terjadi pada air dan uap, serta apakah kalor masuk, usaha dilakukan, atau kalor keluar.",
+          "Menegaskan bahwa animasi diperlambat dan hanya menampilkan satu pipa; kapal otok-otok umumnya memakai dua pipa, dan mesin sungguhan berdenyut beberapa kali setiap detik.",
+          "Meminta murid menjelaskan siklus dengan konsep mesin kalor dan rumusan Kelvin-Planck ({demo-3-1}).",
+          "Menegaskan bahwa animasi hanya menunjukkan mesinnya, bukan kapalnya. Meminta murid mengusulkan pengembangannya beserta alasan ({demo-3-2}).",
+          "Meminta murid memadukan informasi dari animasi, contoh soal energi lilin, sumber penelusuran, dan suhu udara di daerahnya ({demo-3-3}) sebagai bekal merancang pada pertemuan berikutnya."
+        ],
+        "pertanyaanPemantik": [
+          "Pada fase mana kalor masuk, dan pada fase mana kalor keluar?",
+          "Apa yang terjadi pada siklus ini jika air di sekitar pipa sama panasnya dengan uap?",
+          "Mengapa air keluar ke satu arah, tetapi masuk dari segala arah?"
+        ],
+        "antisipasi": [
+          "Murid mengira kapal maju karena uap menyembur terus-menerus seperti roket. Tunjukkan fase mengembun dan mengisap: yang keluar dari pipa adalah air, bergantian dengan air yang terisap masuk.",
+          "Murid mengira air di ketel habis menguap. Tegaskan bahwa uap mengembun kembali, sehingga air yang sama dipakai berulang-ulang sebagai zat kerja."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Alat dasar",
+          "isi": "Kamu tentu sudah pernah melihat kapal otok-otok, tetapi apa yang terjadi di dalam ketel dan pipanya tidak terlihat. Gurumu akan menayangkan **animasi mesinnya per fase**. Animasi ini hanya menampilkan **ketel dan pipa**, tanpa badan kapal, karena bentuk kapalnya akan kamu rancang sendiri. Amati setiap fase, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Prinsip mesin kapal otok-otok",
+          "isi": "Mesin kapal otok-otok tidak memiliki bagian yang bergerak. Di dalamnya ada **ketel** kecil berisi air yang tersambung ke **pipa** yang ujungnya terendam di air. Mesin ini bekerja dalam siklus yang berulang beberapa kali setiap detik, seperti pada keempat animasi dan tabel berikut. Air keluar dari pipa sebagai semburan yang searah, tetapi terisap kembali dari segala arah, sehingga rata-rata gayanya mendorong kapal ke depan."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Fase 1: dipanaskan",
+          "isi": "Api memanaskan ketel. Sebagian air di dalamnya menguap sehingga tekanan di dalam ketel naik. Pada fase ini mesin menyerap kalor $Q_H$ **dari reservoir panas**, yaitu nyala api."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-otok-1-dipanaskan.svg",
+          "alt": "Animasi fase dipanaskan: nyala lilin memanaskan ketel, air di ketel menguap dan bergelembung, tekanan naik, dan kalor Q_H masuk dari reservoir panas.",
+          "rasio": "480/360",
+          "caption": "Fase 1: dipanaskan. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Fase 2: mendorong",
+          "isi": "Uap bertekanan tinggi memuai dan mendorong kolom air di pipa sampai air menyembur keluar dari ujung pipa. Pada fase ini uap **melakukan usaha** $W$."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-otok-2-mendorong.svg",
+          "alt": "Animasi fase mendorong: uap memuai dan mendorong kolom air keluar dari ujung pipa; uap melakukan usaha W.",
+          "rasio": "480/360",
+          "caption": "Fase 2: mendorong. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Fase 3: mengembun",
+          "isi": "Uap sampai di bagian pipa yang terendam air di sekitar kapal. Bagian itu dingin, sehingga uap mengembun dan tekanan turun. Pada fase ini mesin membuang kalor $Q_C$ **ke reservoir dingin**."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-otok-3-mengembun.svg",
+          "alt": "Animasi fase mengembun: uap sampai di bagian pipa yang terendam air dingin lalu mengembun; kalor Q_C dibuang ke air di sekitar kapal dan tekanan turun.",
+          "rasio": "480/360",
+          "caption": "Fase 3: mengembun. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Fase 4: mengisap",
+          "isi": "Karena tekanan di dalam turun, air dari sekitar ujung pipa terisap masuk dari segala arah dan mengisi pipa lagi. **Zat kerja kembali ke keadaan awal**, lalu siklus berulang."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb3-otok-4-mengisap.svg",
+          "alt": "Animasi fase mengisap: air dari sekitar ujung pipa terisap masuk dari beberapa arah, kolom air naik lagi, dan siklus berulang.",
+          "rasio": "480/360",
+          "caption": "Fase 4: mengisap. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Satu siklus mesin kapal otok-otok",
+          "mobile": "kartu",
+          "kolom": [
+            "Tahap",
+            "Yang terjadi",
+            "Kaitan dengan mesin kalor"
+          ],
+          "baris": [
+            [
+              "1. Dipanaskan",
+              "Api memanaskan ketel, sebagian air menguap, dan tekanan di dalam ketel naik.",
+              "Menyerap kalor $Q_H$ dari reservoir panas"
+            ],
+            [
+              "2. Mendorong",
+              "Uap memuai dan mendorong air keluar dari pipa.",
+              "Melakukan usaha $W$"
+            ],
+            [
+              "3. Mengembun",
+              "Uap sampai di bagian pipa yang dingin karena bersentuhan dengan air di luar, lalu mengembun; tekanan turun.",
+              "Membuang kalor $Q_C$ ke reservoir dingin"
+            ],
+            [
+              "4. Mengisap",
+              "Air dari luar terisap kembali ke pipa, dan siklus berulang.",
+              "Zat kerja kembali ke keadaan awal"
+            ]
+          ],
+          "sumber": "disusun dari Wikipedia (t.t.) dan University of Maryland Physics Lecture Demonstration Facility (t.t.)"
+        },
+        {
+          "tipe": "isian",
+          "id": "demo-3-1",
+          "format": "teks-panjang",
+          "pertanyaan": "Amati keempat animasi. a) Pada fase mana uap menyerap kalor, melakukan usaha, dan membuang kalor? b) Tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada mesin ini. c) Jelaskan dengan rumusan Kelvin-Planck mengapa uap harus mengembun agar mesin terus berdenyut.",
+          "petunjuk": "Gunakan istilah $Q_H$, $W$, dan $Q_C$ seperti pada animasi.",
+          "baris": 7,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "demo-3-2",
+          "format": "teks-panjang",
+          "pertanyaan": "Animasi hanya menunjukkan ketel dan pipa. a) Bagian apa yang perlu ditambahkan agar mesin ini menjadi kapal yang dapat menempuh talang 2 m? b) Keputusan apa yang menurutmu paling menentukan kecepatan kapal, misalnya ukuran ketel, panjang pipa, besar nyala api, atau bentuk lambung? Berikan alasan untuk setiap usulanmu.",
+          "petunjuk": "Usulanmu adalah gagasan awal. Pada pertemuan berikutnya, gagasan ini kamu bandingkan dengan gagasan teman sekelompok.",
+          "baris": 7,
+          "indikatorVariabel": [
+            "BK2"
+          ]
+        },
+        {
+          "tipe": "isian",
+          "id": "demo-3-3",
+          "format": "teks-panjang",
+          "pertanyaan": "Padukan informasi dari animasi, contoh soal energi lilin, sumber hasil penelusuranmu tentang kapal otok-otok dan kalor pembakaran, serta suhu udara di daerahmu. Bahan bakar apa yang akan kamu pakai, berapa kalor pembakarannya, dan berapa efisiensi Carnot paling besar untuk kapalmu? Sebutkan sumber setiap informasi yang kamu pakai.",
+          "petunjuk": "Suhu uap di ketel dianggap 100 °C. Suhu reservoir dingin adalah suhu air di sekitar kapal.",
+          "baris": 6,
+          "indikatorVariabel": [
+            "LI3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "judul": "Merancang, membuat, dan menguji kapal otok-otok",
+      "tahap": "masyarakat-belajar",
+      "stem": [
+        "S",
+        "E",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK2"
+        ],
+        "li": [
+          "LI4"
+        ]
+      },
+      "peranGuru": "Memfasilitasi curah pendapat, memeriksa rancangan dan perhitungan, menyediakan bahan, mengawasi keselamatan, serta memimpin lomba kapal otok-otok.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok mengembangkan kapalnya sendiri dari prinsip mesin yang diperagakan dengan animasi pada pertemuan sebelumnya; tidak ada contoh kapal jadi dari guru.",
+          "Mengingatkan prinsip mesin otok-otok dan contoh soal energi lilin dari pertemuan sebelumnya. Tegaskan bahwa suhu dalam kelvin dan bahwa uap harus mengembun agar siklus berulang.",
+          "Meminta kelompok memasukkan kalor pembakaran hasil penelusuran ({telusur-3-2}) dan suhu udara hasil penelusuran ({telusur-3-1}) ke tabel hitung.",
+          "Membahas kriteria, batasan, dan aturan lomba, lalu meminta kelompok membandingkan paling sedikit tiga gagasan ({r3-2}) sebelum merancang rinci ({r3-3}).",
+          "Memeriksa rancangan dan ramalan kelompok ({lkpd-3-16}) sebelum bahan dibagikan.",
+          "Memimpin lomba: talang 2 m berisi air, garis mulai dan garis akhir ditandai, setiap kelompok tiga kali percobaan ({r3-4}, {data-3-uji}). Mencatat waktu tercepat dari percobaan yang sah.",
+          "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kapal dapat dibuat dengan bahan yang tersedia.",
+          "Mengawasi keselamatan: kacamata pelindung dan sarung tangan saat memotong kaleng, api hanya dinyalakan di dekat talang berisi air, bahan bakar mudah menguap dilarang, wadah air pemadam disiapkan, dan api tidak ditinggalkan menyala."
+        ],
+        "pertanyaanPemantik": [
+          "Pada kapal otok-otok, apa reservoir panasnya, apa reservoir dinginnya, dan apa zat kerjanya?",
+          "Mengapa kapal berhenti berdenyut jika uap di pipa tidak dapat mengembun?",
+          "Berapa bagian energi bahan bakar yang benar-benar menjadi energi gerak kapal?"
+        ],
+        "antisipasi": [
+          "Murid memasukkan suhu Celsius ke rumus efisiensi Carnot. Ingatkan bahwa suhu harus dalam kelvin.",
+          "Kapal tidak bergerak. Periksa kebocoran ketel, apakah pipa dan ketel sudah terisi air, dan apakah ujung pipa terendam.",
+          "Kapal hanya bergetar di tempat. Arahkan murid ke prinsip semburan keluar yang searah dan isapan dari segala arah, lalu bandingkan arah dan panjang pipanya.",
+          "Bahan bakar yang terbakar terlalu sedikit untuk terbaca timbangan. Minta murid menimbang sebelum dan sesudah seluruh pengujian, bukan per percobaan."
+        ]
+      },
+      "blok": [
+        {
+          "tipe": "teks",
+          "subjudul": "Pembagian kelompok dan aturan lomba",
+          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok mengembangkan kapal otok-otoknya sendiri dari prinsip mesin yang diperagakan dengan animasi pada pertemuan sebelumnya. Bentuk kapal, bahan, dan sumber panasnya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Semua kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal dengan **waktu tempuh tercepat**. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
         },
         {
           "tipe": "tabel",
@@ -1179,7 +1557,7 @@
               "id": "r3-2",
               "tahap": "bertukar-pikiran",
               "format": "tabel",
-              "instruksi": "Ajukan paling sedikit tiga gagasan kapal yang berbeda. Untuk setiap gagasan, tuliskan bentuk ketel, pipa, lambung, dan sumber panasnya, bahan yang dibutuhkan, dan perkiraan kecepatannya beserta alasannya. Pilih gagasan yang paling mungkin tercepat dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
+              "instruksi": "Ajukan paling sedikit tiga gagasan kapal yang berbeda. Gagasan awalmu di tahap Demonstrasi Alat dapat menjadi salah satunya. Untuk setiap gagasan, tuliskan bentuk ketel, pipa, lambung, dan sumber panasnya, bahan yang dibutuhkan, dan perkiraan kecepatannya beserta alasannya. Pilih gagasan yang paling mungkin tercepat dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
               "kolom": [
                 "Gagasan",
                 "Ketel, pipa, lambung, dan sumber panas",
@@ -1214,10 +1592,10 @@
           "id": "lkpd-3-16",
           "format": "teks-panjang",
           "pertanyaan": "Sebelum menguji, tuliskan ramalan kelompokmu. a) Berapa detik kapalmu akan menempuh talang 2 m? b) Bagian mana dari rancanganmu yang paling menentukan kecepatannya? c) Menurutmu, berapa bagian energi bahan bakar yang akan menjadi energi gerak kapal: besar, sedang, atau sangat kecil? Berikan alasan untuk setiap ramalan.",
-          "petunjuk": "Pikirkan cara uap mengembun di pipa dan peran air di sekitar kapal sebagai reservoir dingin. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pengolahan Data.",
+          "petunjuk": "Pikirkan cara uap mengembun di pipa dan peran air di sekitar kapal sebagai reservoir dingin. Ramalan ini kamu periksa lagi dengan data kelas di tahap Pemaparan dan Peninjauan Konsep.",
           "baris": 5,
           "indikatorVariabel": [
-            "BK3"
+            "BK2"
           ]
         },
         {
@@ -1446,9 +1824,9 @@
       ]
     },
     {
-      "id": "l5",
-      "judul": "Efisiensi, koefisien performansi, entropi, dan neraca energi Bumi",
-      "tahap": "pemodelan",
+      "id": "l6",
+      "judul": "Pemaparan kapal, perbaikan rancangan, dan kesimpulan",
+      "tahap": "refleksi",
       "stem": [
         "S",
         "T",
@@ -1457,32 +1835,37 @@
       ],
       "indikatorTahap": {
         "bk": [
+          "BK3",
           "BK4"
         ],
         "li": [
-          "LI3"
+          "LI4"
         ]
       },
-      "peranGuru": "Membimbing murid mengolah data kelas, menghitung batas Carnot, menemukan pola koefisien performansi, dan mengaitkan arah proses dengan entropi serta neraca energi Bumi.",
+      "peranGuru": "Memfasilitasi presentasi dan memberi umpan balik.",
       "panduanGuru": {
         "kegiatan": [
           "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-3-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok tercepat, dan perbandingan energi gerak dengan batas Carnot ({lkpd-3-24}).",
-          "Mengerjakan contoh mesin kalor dan contoh batas teoretis AC sebagai model.",
-          "Meminta murid menghitung K_C untuk suhu luar 40 °C dan mencatat nilai K_C yang diperoleh ({lkpd-3-9}), lalu merumuskan pola umumnya ({lkpd-3-20}).",
-          "Meminta murid mengamati simulasi efek rumah kaca dan menganalisis neraca energi Bumi ({lkpd-3-10}), lalu mengaitkan pemanasan global dengan kinerja mesin pendingin.",
-          "Mengerjakan contoh entropi aliran kalor, lalu meminta murid mengisi tabel entropi dan mengumpulkan hasilnya ({lkpd-3-12}), lalu merumuskan pola umumnya ({lkpd-3-21}).",
-          "Meminta setiap kelompok menyajikan hasilnya ({r3-5})."
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok) ({r3-5}). Setiap kelompok menunjukkan kapalnya, letak titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
+          "Meminta setiap kelompok menganalisis paparan satu kelompok lain dan memberi umpan balik ({lkpd-3-17}).",
+          "Memberi waktu kelompok memperbaiki kapalnya, lalu menguji ulang jika waktu cukup ({r3-7}).",
+          "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
+          "Meminta kelompok menjelaskan cara kerja kapalnya sebagai mesin kalor ({r3-6}), lalu murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
+          "Menilai setiap kelompok dengan rubrik-3: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (waktu tercepat) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
-          "Mengapa kapal tercepat pun hanya mengubah sebagian sangat kecil energi bahan bakarnya menjadi gerak?",
-          "Apa yang terjadi pada koefisien performansi ketika selisih suhu makin besar?",
-          "Mengapa entropi total selalu bertambah pada aliran kalor spontan?"
+          "Mengapa mesin nyata tidak mencapai batas Carnot?",
+          "Bagaimana suhu udara yang makin panas memengaruhi mesin yang membuang kalor ke udara?"
         ],
         "antisipasi": [
-          "Murid mengira K_C adalah koefisien performansi mesin sebenarnya. Tegaskan bahwa nilai itu batas teoretis."
+          "Murid menganggap batas Carnot dapat dicapai dengan mesin yang lebih baik. Tegaskan bahwa batas itu berlaku untuk mesin apa pun di antara dua suhu yang sama."
         ]
       },
       "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Kumpulkan dulu data keenam kelompok. Setelah itu, setiap kelompok memaparkan kapalnya, hasil uji, dan letak titik datanya pada grafik data kelas, lalu menerima umpan balik dari kelompok lain. Perbaiki rancanganmu bila perlu. Terakhir, tinjau lagi dugaan awalmu dan tulis kesimpulanmu."
+        },
         {
           "tipe": "teks",
           "subjudul": "Data kelas",
@@ -1639,206 +2022,6 @@
           ]
         },
         {
-          "tipe": "teks",
-          "subjudul": "Batas Carnot",
-          "isi": "Batas efisiensi yang kamu temukan di widget dapat dihitung langsung dari suhu kedua reservoir."
-        },
-        {
-          "tipe": "rumus",
-          "nomor": "3.4",
-          "tex": "e_C = 1 - \\frac{T_C}{T_H}",
-          "keterangan": [
-            {
-              "simbol": "e_C",
-              "arti": "efisiensi mesin Carnot",
-              "satuan": "-"
-            },
-            {
-              "simbol": "T_H, T_C",
-              "arti": "suhu mutlak reservoir tinggi dan reservoir rendah",
-              "satuan": "K"
-            }
-          ]
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: mesin kalor",
-          "soal": "Sebuah mesin menyerap kalor 2000 J dan melakukan usaha 500 J dalam satu siklus. Mesin bekerja di antara reservoir 600 K dan 300 K. Hitung efisiensi mesin, kalor yang dibuang, dan efisiensi Carnot.",
-          "langkah": [
-            "Efisiensi mesin (Persamaan 3.1): $e = \\dfrac{500}{2000} = 0{,}25$ atau 25%.",
-            "Kalor yang dibuang: $Q_C = Q_H - W = 2000 - 500 = 1500$ J.",
-            "Efisiensi Carnot (Persamaan 3.4): $e_C = 1 - \\dfrac{300}{600} = 0{,}50$ atau 50%.",
-            "Efisiensi mesin nyata lebih kecil daripada efisiensi Carnot pada suhu yang sama."
-          ]
-        },
-        {
-          "tipe": "rumus",
-          "nomor": "3.5",
-          "tex": "K_C = \\frac{T_C}{T_H - T_C}",
-          "keterangan": [
-            {
-              "simbol": "K_C",
-              "arti": "koefisien performansi mesin pendingin Carnot",
-              "satuan": "-"
-            }
-          ]
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: batas teoretis AC",
-          "soal": "Sebuah AC menjaga ruangan pada 24 °C. Hitung koefisien performansi Carnot ketika suhu luar 32 °C dan ketika suhu luar 35 °C.",
-          "langkah": [
-            "Ubah ke kelvin: $T_C = 297$ K; $T_H = 305$ K atau $308$ K.",
-            "Suhu luar 32 °C: $K_C = \\dfrac{297}{305 - 297} = \\dfrac{297}{8} \\approx 37$.",
-            "Suhu luar 35 °C: $K_C = \\dfrac{297}{308 - 297} = \\dfrac{297}{11} = 27$."
-          ],
-          "catatan": "Nilai ini adalah batas teoretis. Koefisien performansi AC nyata jauh lebih kecil."
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-9",
-          "format": "teks-panjang",
-          "pertanyaan": "Gunakan widget dan contoh soal. Hitung juga $K_C$ untuk suhu luar 40 °C. Catat nilai $K_C$ yang kamu peroleh untuk setiap suhu luar, beserta asalnya (widget, contoh soal, atau hitunganmu sendiri).",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-20",
-          "format": "teks-panjang",
-          "pertanyaan": "Dari data itu, rumuskan pola umum hubungan koefisien performansi dengan selisih suhu kedua reservoir. Apa artinya bagi AC ketika udara makin panas? Bandingkan dengan pengaruh udara yang makin panas terhadap efisiensi Carnot sebuah mesin kalor.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Neraca energi Bumi dan perubahan iklim",
-          "isi": "Makin panas udara, makin berat kerja mesin pendingin. Pemanasan global sendiri terjadi karena neraca energi Bumi berubah, dan simulasi berikut membantumu memandang Bumi sebagai sebuah sistem."
-        },
-        {
-          "tipe": "simulasi",
-          "widget": "efek-rumah-kaca",
-          "judul": "Neraca energi Bumi",
-          "instruksi": [
-            "Ketuk Nyalakan sinar Matahari.",
-            "Pilih Zaman es dan tunggu sampai suhu permukaan stabil. Catat suhunya.",
-            "Pilih Masa kini dan tunggu sampai stabil lagi. Catat suhunya.",
-            "Geser slider Atur konsentrasi sendiri ke arah Banyak. Amati neraca energi dan suhu permukaan sampai stabil kembali."
-          ],
-          "lembarKerja": [
-            "lkpd-3-10"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-10",
-          "format": "teks-panjang",
-          "pertanyaan": "Pandang Bumi sebagai sistem. Saat konsentrasi gas rumah kaca dinaikkan, bagaimana perbandingan energi yang masuk dan energi yang keluar sesaat setelahnya? Apa akibatnya bagi energi dalam dan suhu permukaan Bumi? Gunakan gagasan Hukum Pertama.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "teks",
-          "isi": "Hukum Pertama tidak menjelaskan arah proses; arah proses alami dijelaskan dengan **entropi**. Perubahan entropi didefinisikan sebagai kalor yang dipindahkan secara reversibel dibagi suhu mutlak.",
-          "subjudul": "Entropi"
-        },
-        {
-          "tipe": "rumus",
-          "nomor": "3.6",
-          "tex": "\\Delta S = \\frac{Q}{T}",
-          "keterangan": [
-            {
-              "simbol": "\\Delta S",
-              "arti": "perubahan entropi",
-              "satuan": "J/K"
-            },
-            {
-              "simbol": "Q",
-              "arti": "kalor yang dipindahkan secara reversibel",
-              "satuan": "J"
-            },
-            {
-              "simbol": "T",
-              "arti": "suhu mutlak",
-              "satuan": "K"
-            }
-          ]
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh soal: entropi aliran kalor",
-          "soal": "Kalor sebesar 1000 J mengalir dari reservoir bersuhu 400 K ke reservoir bersuhu 300 K. Suhu kedua reservoir dianggap tidak berubah. Hitung perubahan entropi total.",
-          "langkah": [
-            "Reservoir panas kehilangan kalor: $\\Delta S_1 = \\dfrac{-1000}{400} = -2{,}50$ J/K.",
-            "Reservoir dingin menerima kalor: $\\Delta S_2 = \\dfrac{+1000}{300} = +3{,}33$ J/K.",
-            "Perubahan entropi total: $\\Delta S = -2{,}50 + 3{,}33 = +0{,}83$ J/K."
-          ],
-          "catatan": "Jika kalor yang sama dianggap mengalir dari 300 K ke 400 K, perubahan entropi totalnya menjadi −0,83 J/K."
-        },
-        {
-          "tipe": "tabel-isian",
-          "id": "data-3-entropi",
-          "judul": "Hitung sendiri: entropi total untuk beberapa aliran kalor",
-          "instruksi": "Isilah suhu reservoir untuk tiga kasus pilihanmu dengan Q = 500 J. Kolom terakhir dihitung otomatis.",
-          "kolom": [
-            {
-              "kunci": "Q",
-              "label": "Kalor yang mengalir",
-              "satuan": "J",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "Tasal",
-              "label": "Suhu reservoir asal",
-              "satuan": "K",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "Ttuju",
-              "label": "Suhu reservoir tujuan",
-              "satuan": "K",
-              "tipe": "angka"
-            },
-            {
-              "kunci": "dS",
-              "label": "ΔS total",
-              "satuan": "J/K",
-              "tipe": "hitung",
-              "hitung": "Q/Ttuju-Q/Tasal"
-            }
-          ],
-          "jumlahBaris": 3,
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-12",
-          "format": "teks-panjang",
-          "pertanyaan": "Kumpulkan hasil dari contoh soal dan tabelmu. Untuk setiap baris, tuliskan arah aliran kalornya dan apakah entropi total bertambah, tetap, atau berkurang.",
-          "baris": 5,
-          "indikatorVariabel": [
-            "LI3"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-3-21",
-          "format": "teks-panjang",
-          "pertanyaan": "Dari hasil itu, rumuskan pola umum: kapan entropi total bertambah, kapan tetap, dan kapan berkurang? Hubungkan dengan arah aliran kalor yang terjadi di alam.",
-          "baris": 4,
-          "indikatorVariabel": [
-            "BK4"
-          ]
-        },
-        {
           "tipe": "tugas-rancangan-lanjutan",
           "tugas": "rancangan-3",
           "langkah": [
@@ -1850,64 +2033,7 @@
             }
           ],
           "indikatorVariabel": [
-            "LI3"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l6",
-      "judul": "Pemaparan kapal, peninjauan konsep, dan kesimpulan",
-      "tahap": "refleksi",
-      "stem": [
-        "S",
-        "T",
-        "E",
-        "M"
-      ],
-      "indikatorTahap": {
-        "bk": [
-          "BK3",
-          "BK4"
-        ],
-        "li": [
-          "LI4"
-        ]
-      },
-      "peranGuru": "Memfasilitasi presentasi dan memberi umpan balik.",
-      "panduanGuru": {
-        "kegiatan": [
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok menunjukkan kapalnya, letak titik datanya pada grafik kelas, dan menjelaskan reservoir serta aliran energinya.",
-          "Meminta setiap kelompok menganalisis presentasi satu kelompok lain ({lkpd-3-17}).",
-          "Membimbing murid menjawab pertanyaan refleksi tentang Hukum Kedua, mesin bensin, mesin pendingin, dan perubahan iklim ({refleksi-3}).",
-          "Meminta kelompok menjelaskan cara kerja kapalnya sebagai mesin kalor ({r3-6}), lalu murid menulis kesimpulan ({lkpd-3-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-3-22}).",
-          "Menilai setiap kelompok dengan rubrik-3: pengujian dan data, penjelasan konsep, dan penggunaan sumber. Mengumumkan pemenang lomba (waktu tercepat) secara terpisah dari nilai."
-        ],
-        "pertanyaanPemantik": [
-          "Mengapa mesin nyata tidak mencapai batas Carnot?",
-          "Bagaimana suhu udara yang makin panas memengaruhi mesin yang membuang kalor ke udara?"
-        ],
-        "antisipasi": [
-          "Murid menganggap batas Carnot dapat dicapai dengan mesin yang lebih baik. Tegaskan bahwa batas itu berlaku untuk mesin apa pun di antara dua suhu yang sama."
-        ]
-      },
-      "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Setiap kelompok memaparkan kapalnya, hasil uji, dan letak titik datanya pada grafik data kelas. Kelompok lain menganalisis paparan itu. Setelah itu, tinjau lagi dugaan awalmu, jelaskan cara kerja kapalmu dengan konsep yang sudah kamu pelajari, lalu tulis dan paparkan kesimpulanmu."
-        },
-        {
-          "tipe": "refleksi",
-          "id": "refleksi-3",
-          "tinjauUlang": "lkpd-3-2",
-          "pengantar": "Ini dugaan awalmu tentang energi bensin yang terbuang sebagai panas.",
-          "pertanyaan": [
-            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
-            "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan kapal otok-otok kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
-            "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot mesin yang membuang kalor ke udara?"
-          ],
-          "indikatorVariabel": [
-            "BK3"
+            "LI4"
           ]
         },
         {
@@ -1918,8 +2044,22 @@
           "petunjuk": "Tuliskan jawaban untuk keempat butir.",
           "baris": 8,
           "indikatorVariabel": [
-            "BK2",
             "BK3"
+          ]
+        },
+        {
+          "tipe": "tugas-rancangan-lanjutan",
+          "tugas": "rancangan-3",
+          "langkah": [
+            {
+              "id": "r3-7",
+              "tahap": "memperbaiki",
+              "format": "teks-panjang",
+              "instruksi": "Perhatikan umpan balik dari kelompok lain dan letak titik datamu pada grafik data kelas. Tuliskan bagian kapal yang kalian perbaiki agar lebih cepat atau lebih konsisten, alasannya, dan hasil uji ulangnya jika waktu cukup. Jika tidak ada yang perlu diperbaiki, jelaskan alasannya dengan data."
+            }
+          ],
+          "indikatorVariabel": [
+            "LI4"
           ]
         },
         {
@@ -1936,6 +2076,20 @@
           "indikatorVariabel": [
             "BK3",
             "LI4"
+          ]
+        },
+        {
+          "tipe": "refleksi",
+          "id": "refleksi-3",
+          "tinjauUlang": "lkpd-3-2",
+          "pengantar": "Ini dugaan awalmu tentang energi bensin yang terbuang sebagai panas.",
+          "pertanyaan": [
+            "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
+            "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan kapal otok-otok kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",
+            "Menurut tabel hitungmu, apa akibat udara yang makin panas karena perubahan iklim bagi efisiensi Carnot mesin yang membuang kalor ke udara?"
+          ],
+          "indikatorVariabel": [
+            "BK3"
           ]
         },
         {

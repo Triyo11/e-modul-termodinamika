@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">3. Mengembun pada mesin kapal otok-otok</title>
+<desc id="d">Animasi penampang ketel dan pipa mesin otok-otok tanpa badan kapal. Fase mengembun: uap sampai di bagian pipa yang terendam air dingin, lalu mengembun menjadi titik air. Kalor Q_C dibuang ke air di sekitar kapal, dan tekanan di dalam ketel turun.</desc>
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FDBA8C"/></marker>
+<marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FDE68A"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#93C5FD"/></marker>
+<marker id="mh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86EFAC"/></marker>
+<radialGradient id="api"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".55" stop-color="#FDBA8C"/><stop offset="1" stop-color="#F87171" stop-opacity=".1"/></radialGradient>
+</defs>
+<rect width="480" height="360" fill="#161616"/>
+<text x="240" y="28" fill="#FFF8EC" font-size="15" font-weight="700" text-anchor="middle">3. Mengembun</text>
+<text x="240" y="47" fill="#BDB8AF" font-size="12" text-anchor="middle">uap mengembun di pipa yang dingin: kalor Q<tspan font-size="9" dy="3">C</tspan><tspan dy="-3"> keluar, tekanan turun</tspan></text>
+<circle cx="213" cy="64" r="5" fill="#FDBA8C" opacity="0.25"/><circle cx="231" cy="64" r="5" fill="#FDE68A" opacity="0.25"/><circle cx="249" cy="64" r="5" fill="#93C5FD" opacity="1"/><circle cx="267" cy="64" r="5" fill="#86EFAC" opacity="0.25"/>
+<rect x="0" y="250" width="480" height="110" fill="#1E3A5F"/>
+<path d="M0,250 q20,-5 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#93C5FD" stroke-width="1.5" opacity=".7"/>
+<text x="24" y="346" fill="#93C5FD" font-size="12">reservoir dingin: air di sekitar kapal</text>
+<rect x="112" y="196" width="26" height="44" rx="3" fill="#E5E0D6"/>
+<line x1="125" y1="196" x2="125" y2="188" stroke="#5E5E5E" stroke-width="2"/>
+<ellipse cx="125" cy="176" rx="9" ry="15" fill="url(#api)"><animate attributeName="ry" dur="0.6s" repeatCount="indefinite" values="15;17;14;15"/></ellipse>
+<text x="60" y="214" fill="#FDBA8C" font-size="12" text-anchor="middle">reservoir</text>
+<text x="60" y="229" fill="#FDBA8C" font-size="12" text-anchor="middle">panas: api</text>
+<rect x="80" y="112" width="110" height="44" rx="6" fill="#101014" stroke="#FFF8EC" stroke-width="2.5"/>
+<text x="135" y="104" fill="#BDB8AF" font-size="12" text-anchor="middle">ketel</text>
+<rect x="83" y="115" width="104" height="38" rx="4" fill="#E5E7EB" opacity="0.75"><animate attributeName="opacity" dur="2.5s" repeatCount="indefinite" keyTimes="0;0.8;1" values="0.75;0.15;0.15"/></rect>
+<rect x="83" y="145" width="104" height="8" fill="#60A5FA" opacity=".8"><animate attributeName="y" dur="2.5s" repeatCount="indefinite" keyTimes="0;0.8;1" values="145;145;145"/><animate attributeName="height" dur="2.5s" repeatCount="indefinite" keyTimes="0;0.8;1" values="8;8;8"/></rect>
+<path d="M190,140 L250,140 L380,290" fill="none" stroke="#FFF8EC" stroke-width="14" stroke-linejoin="round"/>
+<path d="M190,140 L250,140 L380,290" fill="none" stroke="#2A2A2E" stroke-width="9" stroke-linejoin="round"/>
+<path d="M190,140 L250,140 L380,290" fill="none" stroke="#E5E7EB" stroke-width="9" stroke-linejoin="round" opacity=".55"/>
+<path d="M380,290 L250,140 L190,140" fill="none" stroke="#60A5FA" stroke-width="9" stroke-linejoin="round" stroke-dasharray="25 400"><animate attributeName="stroke-dasharray" dur="2.5s" repeatCount="indefinite" keyTimes="0;0.8;1" values="25 400;25 400;25 400"/></path>
+<text x="345" y="192" fill="#BDB8AF" font-size="12">pipa</text>
+<g fill="#E5E7EB" opacity="0"><animate attributeName="opacity" dur="2.5s" repeatCount="indefinite" keyTimes="0;0.8;1" values="0;1;1"/><circle cx="351" cy="258" r="2"/><circle cx="357" cy="266" r="2"/><circle cx="346" cy="252" r="2"/></g>
+<line x1="370" y1="256" x2="400" y2="240" stroke="#93C5FD" stroke-width="3" marker-end="url(#mb)"/>
+<line x1="345" y1="262" x2="330" y2="290" stroke="#93C5FD" stroke-width="3" marker-end="url(#mb)"/>
+<text x="404" y="238" fill="#93C5FD" font-size="15" font-weight="700">Q<tspan font-size="11" dy="4">C</tspan></text>
+<text x="384" y="226" fill="#BDB8AF" font-size="11">uap mengembun</text>
+<text x="135" y="132" fill="#93C5FD" font-size="12" font-weight="700" text-anchor="middle" stroke="#101014" stroke-width="3" paint-order="stroke">p turun</text>
+</svg>
