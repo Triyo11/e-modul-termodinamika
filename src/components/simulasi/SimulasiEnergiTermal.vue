@@ -312,7 +312,7 @@ function langkah(waktu: number) {
   versi.value++;
 }
 
-function ulangi() {
+function aturUlang() {
   susunan = susunanAwal();
   for (const id of URUTAN) suhu[id] = SUHU_AWAL;
   pemanas.value = [0, 0];
@@ -705,7 +705,7 @@ onBeforeUnmount(() => {
               class="rounded-md tombol-retro tombol-retro-kecil tombol-retro-netral px-2 py-0.5"
               @click="pemanas[i] = 0"
             >
-              Matikan
+              Off
             </button>
             <span>Panaskan</span>
           </span>
@@ -733,10 +733,10 @@ onBeforeUnmount(() => {
           :class="cepat ? 'bg-accent-1' : 'tombol-retro-netral'"
           @click="cepat = !cepat"
         >
-          {{ cepat ? "Cepat ×4" : "Normal" }}
+          {{ cepat ? "Kecepatan ×4" : "Kecepatan normal" }}
         </button>
-        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium" @click="ulangi">
-          Ulangi
+        <button type="button" class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium" @click="aturUlang">
+          Atur Ulang
         </button>
       </div>
     </div>
