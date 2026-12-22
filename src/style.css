@@ -49,10 +49,10 @@
   --color-netral-garis: #FAFAFA;                    /* garis tepi dan bayangan kartu (putih) */
   /* Warna peran memakai hue yang tidak dipakai unsur lain (pastel pink, lavender, mint, kuning,
      biru, peach sudah dipakai kotak isi, label BK/LI, dan menu Beranda). */
-  --color-peran-topik: #F0ABFC;      /* fuchsia: judul topik "Termodinamika" */
-  --color-peran-submateri: #BEF264;  /* lime: sub materi (cabang peta konsep dan kartu KB) */
-  --color-peran-konsep: #FCA5A5;     /* koral: konsep di peta konsep */
-  --color-peran-subkonsep: #5EEAD4;  /* teal: sub konsep di peta konsep */
+  --color-peran-topik: #F4989C;      /* fuchsia: judul topik "Termodinamika" */
+  --color-peran-submateri: #CAF498;  /* lime: sub materi (cabang peta konsep dan kartu KB) */
+  --color-peran-konsep: #98F4F0;     /* koral: konsep di peta konsep */
+  --color-peran-subkonsep: #C298F4;  /* teal: sub konsep di peta konsep */
   --color-peran-tahap: #67E8F9;      /* sian: judul dan nama tahap */
   --color-peran-label: #FAFAFA;      /* putih: label bagian halaman */
   --color-label-li: #A5B4FC;         /* indigo: label literasi informasi (biru dipakai kotak simulasi) */

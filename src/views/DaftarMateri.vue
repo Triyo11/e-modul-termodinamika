@@ -1,24 +1,12 @@
 <script setup lang="ts">
-import { ref } from "vue";
 import { useRouter } from "vue-router";
 import { PhArrowLeft, PhArrowRight } from "@phosphor-icons/vue";
-import { cariKegiatanKb, daftarKegiatan } from "@/content";
+import { daftarKegiatan } from "@/content";
 import PetaKonsep from "@/components/PetaKonsep.vue";
 import GambarZoom from "@/components/micro/GambarZoom.vue";
 
 // Kunci yang sama dengan yang ditulis Materi.vue saat sebuah KB dibuka.
-const KUNCI_KB_TERAKHIR = "materi:kb-terakhir";
 const router = useRouter();
-
-function bacaKbTerakhir(): number | null {
-  try {
-    const n = Number(localStorage.getItem(KUNCI_KB_TERAKHIR));
-    return cariKegiatanKb(n) ? n : null;
-  } catch {
-    return null;
-  }
-}
-const kbTerakhir = ref(bacaKbTerakhir());
 
 // Semua kartu KB berwarna sub materi yang sama; urutan KB ditunjukkan oleh angka (keputusan 7 Des 2026).
 
@@ -80,13 +68,6 @@ function buka(kb: number | undefined) {
                 </span>
                 <span class="flex flex-1 flex-col gap-0.5">
                   <span class="font-judul text-lg font-extrabold leading-snug tracking-tight">{{ k.judul }}</span>
-                  <span class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium">
-                    <span v-if="k.alokasiWaktu" class="opacity-80">{{ k.alokasiWaktu }} menit</span>
-                    <span
-                      v-if="k.kb === kbTerakhir"
-                      class="rounded-full border-2 border-teks-gelap bg-netral-garis px-2 text-xs font-bold"
-                    >Terakhir dibaca</span>
-                  </span>
                 </span>
                 <PhArrowRight :size="22" weight="bold" class="shrink-0" />
               </button>
