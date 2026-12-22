@@ -1742,7 +1742,7 @@
     },
     {
       "id": "l6",
-      "judul": "Demonstrasi alat dasar: balon di mulut botol",
+      "judul": "",
       "tahap": "pemodelan",
       "stem": [
         "S",
@@ -1782,8 +1782,8 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Alat dasar",
-          "isi": "Gurumu akan memperagakan **alat dasar**: balon karet dipasang di mulut botol kaca berisi udara, lalu botol direndam di air hangat dan setelah itu di air dingin. Alat ini **belum menjadi penanda** karena belum memberi tanda dan belum diatur agar aktif pada suhu tertentu. Amati peragaannya, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
+          "subjudul": "Demonstrasi konsep dasar",
+          "isi": "Sebuah balon karet dipasang di mulut botol kaca berisi udara, lalu botol direndam di air hangat dan setelah itu di air dingin. Amati peragaannya, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
         },
         {
           "tipe": "gambar",
@@ -1830,7 +1830,7 @@
     },
     {
       "id": "l5",
-      "judul": "Merancang, membuat, dan menguji penanda panas berlebih",
+      "judul": "",
       "tahap": "masyarakat-belajar",
       "stem": [
         "S",
@@ -1871,12 +1871,12 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Pembagian kelompok dan aturan lomba",
-          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok mengembangkan penandanya sendiri dari alat dasar yang diperagakan gurumu pada pertemuan sebelumnya. Bentuk tanda, mekanisme, dan bahannya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Rancangan dilombakan hanya dengan satu ukuran: **tepat ukur** (lihat tabel). Hasil lomba tidak menentukan nilaimu. Nilaimu ditentukan oleh rubrik, yaitu pengujian dan data, penjelasan konsep, dan penggunaan informasi."
+          "subjudul": "Ayo berkompetisi!",
+          "isi": ""
         },
         {
           "tipe": "tabel",
-          "judul": "Kriteria dan batasan lomba penanda panas berlebih",
+          "judul": "Kriteria dan batasan",
           "mobile": "kartu",
           "kolom": [
             "Butir",
