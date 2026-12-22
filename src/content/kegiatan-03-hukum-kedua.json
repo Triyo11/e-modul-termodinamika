@@ -1350,9 +1350,9 @@
           "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok mengembangkan kapalnya sendiri dari prinsip mesin yang diperagakan dengan animasi pada pertemuan sebelumnya; tidak ada contoh kapal jadi dari guru.",
           "Mengingatkan prinsip mesin otok-otok dan contoh soal energi lilin dari pertemuan sebelumnya. Tegaskan bahwa suhu dalam kelvin dan bahwa uap harus mengembun agar siklus berulang.",
           "Meminta kelompok memasukkan kalor pembakaran hasil penelusuran ({telusur-3-2}) dan suhu udara hasil penelusuran ({telusur-3-1}) ke tabel hitung.",
-          "Membahas kriteria, batasan, dan aturan lomba, lalu meminta kelompok membandingkan paling sedikit tiga gagasan ({r3-2}) sebelum merancang rinci ({r3-3}).",
+          "Membahas kriteria, batasan, dan aturan lomba, lalu meminta kelompok membandingkan paling sedikit tiga gagasan sebelum merancang rinci.",
           "Memeriksa rancangan dan ramalan kelompok ({lkpd-3-16}) sebelum bahan dibagikan.",
-          "Memimpin lomba: talang 2 m berisi air, garis mulai dan garis akhir ditandai, setiap kelompok tiga kali percobaan ({r3-4}, {data-3-uji}). Mencatat waktu tercepat dari percobaan yang sah.",
+          "Memimpin lomba: talang 2 m berisi air, garis mulai dan garis akhir ditandai, setiap kelompok tiga kali percobaan ({data-3-uji}). Mencatat waktu tercepat dari percobaan yang sah.",
           "Menyimpan purwarupa uji milik guru dan tidak menunjukkannya kepada murid. Purwarupa itu hanya untuk memastikan kapal dapat dibuat dengan bahan yang tersedia.",
           "Mengawasi keselamatan: kacamata pelindung dan sarung tangan saat memotong kaleng, api hanya dinyalakan di dekat talang berisi air, bahan bakar mudah menguap dilarang, wadah air pemadam disiapkan, dan api tidak ditinggalkan menyala."
         ],
@@ -1436,40 +1436,7 @@
             ],
             "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
           },
-          "langkah": [
-            {
-              "id": "r3-1",
-              "tahap": "menetapkan-masalah",
-              "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah dengan kata-kata kelompokmu. Sebutkan kriteria dan batasan lomba, lalu tunjukkan reservoir panas, reservoir dingin, dan zat kerja pada kapal otok-otok. Jelaskan dengan rumusan Kelvin-Planck mengapa uap harus mengembun agar mesin terus berdenyut."
-            },
-            {
-              "id": "r3-2",
-              "tahap": "bertukar-pikiran",
-              "format": "tabel",
-              "instruksi": "Ajukan paling sedikit tiga gagasan kapal yang berbeda. Gagasan awalmu di tahap Demonstrasi Alat dapat menjadi salah satunya. Untuk setiap gagasan, tuliskan bentuk ketel, pipa, lambung, dan sumber panasnya, bahan yang dibutuhkan, dan perkiraan kecepatannya beserta alasannya. Pilih gagasan yang paling mungkin tercepat dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
-              "kolom": [
-                "Gagasan",
-                "Ketel, pipa, lambung, dan sumber panas",
-                "Bahan yang dibutuhkan",
-                "Perkiraan kecepatan (cepat/sedang/lambat)",
-                "Alasan"
-              ],
-              "jumlahBaris": 4
-            },
-            {
-              "id": "r3-3",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel gagasan terpilih dan diagram aliran energi kapal (Q_H, W, dan Q_C). Tuliskan daftar bahan, langkah pembuatan, dan cara keselamatannya. Tuliskan informasi dari hasil penelusuranmu tentang cara kerja kapal otok-otok dan kalor pembakaran bahan bakar yang kalian pakai, beserta sumbernya."
-            },
-            {
-              "id": "r3-4",
-              "tahap": "menguji-prototipe",
-              "format": "teks-panjang",
-              "instruksi": "Buat kapal sesuai rancangan. Timbang bahan bakar sebelum api dinyalakan, ukur suhu air talang, lalu jalankan tiga percobaan di talang 2 m dan catat waktunya di Tabel uji. Catat lama api menyala selama seluruh pengujian, padamkan api, lalu timbang lagi bahan bakarnya dan isi Tabel hitung. Jika kapal tidak bergerak atau lambat, tuliskan penyebabnya menurut konsep mesin kalor dan perubahan yang kalian coba."
-            }
-          ],
+          "langkah": [],
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",

@@ -1228,9 +1228,9 @@
         "kegiatan": [
           "Membentuk 6 kelompok (6 murid per kelompok). Setiap kelompok mengembangkan pendorongnya sendiri dari alat dasar yang diperagakan pada pertemuan sebelumnya; guru tidak menunjukkan rancangan pendorong yang sudah jadi.",
           "Membahas kriteria, batasan, dan aturan lomba. Ingatkan contoh soal di tahap Penyelidikan: beban yang makin berat memperkecil tinggi angkat, sehingga ukuran wadah udara dan suhu penangas menentukan beban terberat.",
-          "Meminta kelompok mengajukan paling sedikit tiga gagasan dan membandingkan perkiraan beban terberatnya ({r2-2}) sebelum memilih satu dan membuat rancangan rinci ({r2-3}).",
+          "Meminta kelompok mengajukan paling sedikit tiga gagasan dan membandingkan perkiraan beban terberatnya sebelum memilih satu dan membuat rancangan rinci.",
           "Memeriksa tabel hitung ({data-2-hitung}) dan ramalan kelompok ({lkpd-2-24}) sebelum bahan dibagikan.",
-          "Mendampingi pengujian ({r2-4}, {data-2-uji}) pada model pintu jembatan di meja uji. Tinggi 5 cm diukur pada ujung pintu jembatan dengan mistar. Beban ditambah sedikit demi sedikit; di antara dua percobaan, wadah udara didinginkan dulu sampai pintu turun kembali.",
+          "Mendampingi pengujian ({data-2-uji}) pada model pintu jembatan di meja uji. Tinggi 5 cm diukur pada ujung pintu jembatan dengan mistar. Beban ditambah sedikit demi sedikit; di antara dua percobaan, wadah udara didinginkan dulu sampai pintu turun kembali.",
           "Mengawasi keselamatan: kacamata pelindung, penjepit atau sarung tangan saat memindahkan wadah panas, selang dan plastik dijauhkan dari api, beban tidak dipasang di atas tangan, dan pembakar tidak ditinggalkan menyala tanpa penjaga."
         ],
         "pertanyaanPemantik": [
@@ -1319,40 +1319,7 @@
             ],
             "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
           },
-          "langkah": [
-            {
-              "id": "r2-1",
-              "tahap": "menetapkan-masalah",
-              "format": "teks-panjang",
-              "instruksi": "Tuliskan masalah warga kampung dengan kata-kata kelompokmu. Sebutkan kriteria dan batasan lomba, sistem yang kalian amati, dan proses yang akan dialami udara ketika beban dipasang, ketika dipanaskan, dan ketika didinginkan."
-            },
-            {
-              "id": "r2-2",
-              "tahap": "bertukar-pikiran",
-              "format": "tabel",
-              "instruksi": "Ajukan paling sedikit tiga gagasan pendorong yang berbeda. Gagasan awalmu di tahap Demonstrasi Alat dapat menjadi salah satunya. Untuk setiap gagasan, tuliskan cara kerjanya secara singkat, bahan yang dibutuhkan, dan perkiraan beban terberatnya beserta alasannya. Pilih gagasan yang paling mungkin mengangkat beban terberat dengan bahan yang mudah kalian dapat, lalu tuliskan pilihan dan alasannya di bawah tabel.",
-              "kolom": [
-                "Gagasan",
-                "Cara kerja singkat",
-                "Bahan yang dibutuhkan",
-                "Perkiraan beban terberat (g)",
-                "Alasan"
-              ],
-              "jumlahBaris": 4
-            },
-            {
-              "id": "r2-3",
-              "tahap": "merancang",
-              "format": "unggah-atau-teks",
-              "instruksi": "Buat sketsa berlabel gagasan terpilih, termasuk cara pengisap mendorong pintu jembatan, lalu gambarkan proses yang dialami udara pada diagram p-V. Ukur volume wadah udara dengan mengisinya penuh air lalu menuangnya ke gelas ukur (keringkan lagi wadahnya), dan ukur diameter dalam spuit untuk menghitung luas penampangnya. Isi Tabel hitung. Tuliskan daftar bahan, langkah pembuatan, dan satu informasi dari sumber hasil penelusuranmu yang dipakai dalam rancangan ini beserta sumbernya."
-            },
-            {
-              "id": "r2-4",
-              "tahap": "menguji-prototipe",
-              "format": "teks-panjang",
-              "instruksi": "Buat pendorong sesuai rancangan dan pasang pada model pintu jembatan di meja uji. Mulai dari beban ringan. Panaskan wadah udara, catat suhu penangas, lalu ukur tinggi ujung pintu jembatan dengan mistar. Dinginkan wadah udara sampai pintu turun kembali, tambah beban, lalu ulangi. Isi Tabel uji. Apakah pintu selalu terangkat paling sedikit 5 cm? Jika hasilnya jauh dari hitungan, jelaskan penyebabnya dengan konsep gas ideal dan Hukum Pertama, lalu tuliskan perubahan yang kalian coba."
-            }
-          ],
+          "langkah": [],
           "rubrik": "rubrik-2",
           "indikatorVariabel": [
             "BK2",

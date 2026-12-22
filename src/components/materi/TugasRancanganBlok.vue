@@ -40,7 +40,7 @@ defineProps<{ blok: BlokTugasRancangan; kegiatanId: string }>();
       <TabelBlok :blok="{ ...blok.alatBahan, judul: '' }" :kegiatan-id="kegiatanId" />
     </div>
 
-    <div class="flex flex-col gap-4 rounded-lg border border-ink-200 bg-surface p-3">
+    <div v-if="blok.langkah.length" class="flex flex-col gap-4 rounded-lg border border-ink-200 bg-surface p-3">
       <LangkahRancangan
         v-for="l in blok.langkah"
         :key="l.id"
