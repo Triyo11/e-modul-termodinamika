@@ -310,15 +310,15 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Berapa suhu yang aman bagi telur?",
+          "subjudul": "Berapa suhu yang aman bagi telur ayam?",
           "kotakBaru": true,
-          "isi": "Kriteria lomba memakai angka 38 °C dan 41 °C. Sebelum merancang, kamu perlu tahu dari mana angka seperti itu berasal: berapa suhu yang dianjurkan untuk menetaskan telur ayam, dan pada suhu berapa embrio di dalam telur mulai terancam?"
+          "isi": "Di ketentuan perancangan tadi alat baru aktif ketik suhu menunjukkan 41 °C. Sebelum merancang, kamu perlu menguji dari mana angka tersebut berasal. Berapa suhu yang dianjurkan untuk menetaskan telur ayam dan pada suhu berapa telur ayam bisa gagal menetas?"
         },
         {
           "tipe": "penelusuran",
           "id": "telusur-1-1",
           "judul": "Ayo berliterasi!",
-          "pengantar": "Cari sendiri di internet suhu yang dianjurkan untuk menetaskan telur ayam dan suhu yang membahayakan embrionya. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
+          "pengantar": "Cari sendiri di internet suhu yang dianjurkan untuk menetaskan telur ayam dan suhu yang bisa menyebabkan gagal menetas. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
           "petunjuk": "Pikirkan siapa yang paling tahu: peneliti peternakan, penyuluh pertanian, atau penjual mesin tetas? Jika hasil pertama kurang cocok, ubah kata kunci lalu cari lagi.",
           "contohKataKunci": "\"suhu inkubasi\" telur ayam",
           "minSumber": 1,
@@ -352,7 +352,7 @@
           "tipe": "isian",
           "id": "lkpd-1-24",
           "format": "teks-panjang",
-          "pertanyaan": "Berdasarkan sumber yang kamu temukan: a) Berapa suhu yang dianjurkan untuk menetaskan telur ayam? b) Pada suhu berapa embrio mulai terancam atau mati? c) Apakah kriteria lomba (tidak aktif pada 38 °C, sudah aktif pada 41 °C) sesuai dengan sumbermu?",
+          "pertanyaan": "Berdasarkan sumber yang kamu temukan: a) Berapa suhu yang dianjurkan untuk menetaskan telur ayam? b) Pada suhu berapa telur ayam mulai terancam gagal menetas? c) Apakah kriteria lomba (sudah aktif pada 41 °C) sesuai dengan sumber informasi yang kamu dapat?",
           "petunjuk": "Sebutkan sumber yang kamu pakai untuk setiap jawaban.",
           "baris": 5,
           "indikatorVariabel": [
@@ -363,7 +363,7 @@
           "tipe": "isian",
           "id": "lkpd-1-26",
           "format": "teks-panjang",
-          "pertanyaan": "Sumber yang berbeda dapat menyebut angka yang sedikit berbeda. Bandingkan angka dari sumber-sumbermu. Mengapa angkanya bisa berbeda? Angka mana yang akan kamu pakai sebagai suhu aktif rancanganmu, dan apa alasannya?",
+          "pertanyaan": "Sumber informasi yang berbeda dapat menyebut angka yang sedikit berbeda. Bandingkan angka dari sumber-sumbermu. Jika angkanya berbeda, mengapa angkanya bisa berbeda? Angka mana yang akan kamu pakai sebagai suhu aktif rancanganmu, dan apa alasannya?",
           "petunjuk": "Perhatikan jenis unggas, cara pengukuran, dan satuan suhu (°C atau °F) di setiap sumber.",
           "baris": 4,
           "indikatorVariabel": [
@@ -388,7 +388,7 @@
     },
     {
       "id": "l2-setimbang",
-      "judul": "Suhu dan kesetimbangan termal",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -436,7 +436,7 @@
         {
           "tipe": "simulasi",
           "widget": "energi-termal",
-          "judul": "Suhu dan kesetimbangan termal",
+          "judul": "Transfer energi",
           "sematkan": true,
           "instruksi": [
             "Pindahkan balok besi ke atas salah satu pemanas, lalu panaskan.",
@@ -540,7 +540,7 @@
     },
     {
       "id": "l2-sistem",
-      "judul": "Sistem, lingkungan, dan sifat sistem",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -820,7 +820,7 @@
     },
     {
       "id": "l2",
-      "judul": "Model partikel gas ideal",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -1553,7 +1553,7 @@
     },
     {
       "id": "l3-nyata",
-      "judul": "Gas ideal dan gas nyata",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S"
