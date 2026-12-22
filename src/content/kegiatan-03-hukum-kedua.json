@@ -1376,10 +1376,10 @@
         },
         {
           "tipe": "tabel",
-          "judul": "Kriteria, batasan, dan aturan lomba kapal otok-otok",
+          "judul": "Kriteria lomba kapal otok-otok",
           "mobile": "kartu",
           "kolom": [
-            "Butir",
+            "Kriteria",
             "Ketentuan"
           ],
           "baris": [
@@ -1390,7 +1390,19 @@
             [
               "Penentu pemenang lomba",
               "Waktu tercepat dari tiga kali percobaan yang sah; waktu diukur sejak kapal dilepas di garis mulai sampai haluannya melewati garis akhir"
-            ],
+            ]
+          ],
+          "sumber": "rancangan penulis"
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Batasan rancangan kapal otok-otok",
+          "mobile": "kartu",
+          "kolom": [
+            "Batasan",
+            "Ketentuan"
+          ],
+          "baris": [
             [
               "Batasan 1",
               "Kapal hanya digerakkan oleh mesin kalor yang memanaskan air di dalam ketel; tidak boleh didorong, ditiup, atau memakai baterai, karet, maupun balon"
