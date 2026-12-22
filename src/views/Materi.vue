@@ -389,7 +389,7 @@ const tujuan = computed(() =>
       <nav aria-label="Tahap sebelumnya dan berikutnya" class="grid grid-cols-2 gap-3">
         <button
           type="button"
-          class="tombol-brutal col-start-1 flex flex-col items-start gap-0.5 rounded-lg bg-pastel-mint px-5 py-3 text-left"
+          class="tombol-brutal col-start-1 flex flex-col items-start gap-0.5 rounded-lg bg-brand px-5 py-3 text-left"
           @click="bukaTahap(tahapSebelumnya?.id ?? null)"
         >
           <span class="flex items-center gap-1 text-xs font-semibold">
@@ -403,7 +403,7 @@ const tujuan = computed(() =>
         <button
           v-if="tahapBerikutnya"
           type="button"
-          class="col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-brand px-5 py-3 text-right"
+          class="tombol-brutal col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-pastel-mint px-5 py-3 text-right"
           @click="bukaTahap(tahapBerikutnya.id)"
         >
           <span class="flex items-center gap-1 text-xs font-semibold">
