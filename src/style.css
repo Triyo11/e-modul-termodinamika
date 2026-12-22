@@ -809,6 +809,24 @@ code {
 
 
 /* Istilah penting (**istilah** di konten): tebal dan magenta agar mudah ditemukan saat belajar. */
+/* Butir pertanyaan worksheet a), b), c) ditampilkan ke bawah */
+.butir-soal {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.butir-soal > li {
+  display: flex;
+  gap: 0.4rem;
+}
+.butir-soal-label {
+  flex: none;
+  min-width: 1.4em;
+}
+
 .istilah {
   font-weight: 700;
   color: var(--color-peran-istilah);

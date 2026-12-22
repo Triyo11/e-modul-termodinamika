@@ -187,7 +187,7 @@
           "tipe": "isian",
           "id": "lkpd-1-16",
           "format": "teks-panjang",
-          "pertanyaan": "(1) Apa yang terjadi pada tekanan ketika volume dijaga tetap dan suhu dinaikkan? (2) Apa yang terjadi pada volume ketika tekanan dijaga tetap dan suhu dinaikkan? (3) Apakah jumlah partikel berubah?",
+          "pertanyaan": "a) Apa yang terjadi pada tekanan ketika volume dijaga tetap dan suhu dinaikkan? b) Apa yang terjadi pada volume ketika tekanan dijaga tetap dan suhu dinaikkan? c) Apakah jumlah partikel berubah?",
           "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
           "baris": 5,
           "indikatorVariabel": [

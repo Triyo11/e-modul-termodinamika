@@ -50,3 +50,33 @@ export function renderTexInline(tex: string): string {
 export function jangkarPersamaan(nomor: string): string {
   return `persamaan-${nomor.replace(/\./g, "-")}`;
 }
+
+/**
+ * Merender pertanyaan worksheet. Bila pertanyaan memuat butir berurutan
+ * "a) … b) … c) …", butir itu ditampilkan sebagai daftar ke bawah;
+ * kalimat sebelum butir a) tetap menjadi pengantar di atasnya.
+ */
+export function renderPertanyaan(teks: string): string {
+  const butir: string[] = [];
+  let sisa = teks;
+  let pengantar = "";
+  for (let i = 0; i < 26; i++) {
+    const huruf = String.fromCharCode(97 + i);
+    const pola = new RegExp(`(^|\\s)${huruf}\\)\\s`);
+    const m = pola.exec(sisa);
+    if (!m) break;
+    const awal = m.index + m[1].length;
+    if (i === 0) pengantar = sisa.slice(0, awal).trim();
+    else butir.push(sisa.slice(0, awal).trim());
+    sisa = sisa.slice(awal + 2).trim();
+  }
+  if (butir.length === 0) return renderTeksCampuran(teks);
+  butir.push(sisa);
+  const daftar = butir
+    .map(
+      (b, i) =>
+        `<li><span class="butir-soal-label">${String.fromCharCode(97 + i)})</span><span>${renderTeksCampuran(b)}</span></li>`,
+    )
+    .join("");
+  return `${pengantar ? renderTeksCampuran(pengantar) : ""}<ol class="butir-soal">${daftar}</ol>`;
+}
