@@ -1876,7 +1876,7 @@
         },
         {
           "tipe": "tabel",
-          "judul": "Kriteria dan batasan",
+          "judul": "",
           "mobile": "kartu",
           "kolom": [
             "Kriteria",
@@ -1894,17 +1894,12 @@
             [
               "Kriteria wajib 3",
               "Tanda yang muncul jelas terlihat atau terdengar, dan penanda dapat dipakai ulang setelah didinginkan"
-            ],
-            [
-              "Penentu pemenang lomba: tepat ukur",
-              "Ketiga uji memenuhi kriteria wajib 1 dan 2, dan rata-rata suhu aktif terukur paling dekat dengan suhu aktif rancangan kelompok"
             ]
-          ],
-          "sumber": "rancangan penulis"
+          ]
         },
         {
           "tipe": "tabel",
-          "judul": "Batasan rancangan penanda panas berlebih",
+          "judul": "",
           "mobile": "kartu",
           "kolom": [
             "Batasan",
@@ -1926,20 +1921,15 @@
             [
               "Batasan 4",
               "Dibuat dan diuji dalam waktu yang tersedia di kelas"
-            ],
-            [
-              "Kebebasan rancangan",
-              "Bentuk tanda, mekanisme, dan bahan bebas sesuai kreativitas kelompok; tidak dinilai dan tidak dilombakan"
             ]
-          ],
-          "sumber": "rancangan penulis"
+          ]
         },
         {
           "tipe": "tabel",
-          "judul": "Bahan dan alat yang disediakan",
+          "judul": "",
           "mobile": "kartu",
           "kolom": [
-            "Bahan atau alat",
+            "Alat dan Bahan",
             "Kegunaan"
           ],
           "baris": [
@@ -1971,8 +1961,7 @@
               "Penjepit, sarung tangan, kacamata pelindung",
               "keselamatan"
             ]
-          ],
-          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+          ]
         },
         {
           "tipe": "tugas-rancangan",
