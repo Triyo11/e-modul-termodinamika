@@ -294,6 +294,8 @@
       "id": "l2-telusur",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
+      "judulBagian": "Suhu dan Hukum Ke-Nol",
       "stem": [
         "S",
         "T"
@@ -390,6 +392,7 @@
       "id": "l2-setimbang",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
       "stem": [
         "S",
         "T"
@@ -543,6 +546,8 @@
       "id": "l2-sistem",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 2,
+      "judulBagian": "Sistem dan teori kinetik gas",
       "stem": [
         "S",
         "M"
@@ -821,6 +826,7 @@
       "id": "l2",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 2,
       "stem": [
         "S",
         "T"
@@ -994,6 +1000,8 @@
       "id": "l3",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 3,
+      "judulBagian": "Hukum-hukum gas",
       "stem": [
         "S",
         "T"
@@ -1558,6 +1566,7 @@
       "id": "l3-nyata",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 3,
       "stem": [
         "S"
       ],
