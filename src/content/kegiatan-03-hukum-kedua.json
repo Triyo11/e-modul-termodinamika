@@ -1370,128 +1370,72 @@
       },
       "blok": [
         {
-          "tipe": "teks",
-          "subjudul": "Pembagian kelompok dan aturan lomba",
-          "isi": "Kelas dibagi menjadi **6 kelompok**, dan setiap kelompok mengembangkan kapal otok-otoknya sendiri dari prinsip mesin yang diperagakan dengan animasi pada pertemuan sebelumnya. Bentuk kapal, bahan, dan sumber panasnya **bebas**; pakailah bahan sederhana dan murah dari daftar atau dari sekitarmu. Semua kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal dengan **waktu tempuh tercepat**. Hasil lomba tidak menentukan nilaimu; nilaimu ditentukan oleh rubrik."
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Kriteria lomba kapal otok-otok",
-          "mobile": "kartu",
-          "kolom": [
-            "Kriteria",
-            "Ketentuan"
-          ],
-          "baris": [
-            [
-              "Kriteria wajib",
-              "Kapal menempuh talang 2 m dengan mesinnya sendiri tanpa disentuh, tanpa tenggelam, dan api tetap menyala"
-            ],
-            [
-              "Penentu pemenang lomba",
-              "Waktu tercepat dari tiga kali percobaan yang sah; waktu diukur sejak kapal dilepas di garis mulai sampai haluannya melewati garis akhir"
-            ]
-          ],
-          "sumber": "rancangan penulis"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Batasan rancangan kapal otok-otok",
-          "mobile": "kartu",
-          "kolom": [
-            "Batasan",
-            "Ketentuan"
-          ],
-          "baris": [
-            [
-              "Batasan 1",
-              "Kapal hanya digerakkan oleh mesin kalor yang memanaskan air di dalam ketel; tidak boleh didorong, ditiup, atau memakai baterai, karet, maupun balon"
-            ],
-            [
-              "Batasan 2",
-              "Sumber panas bebas, asalkan berupa nyala api kecil dari bahan bakar yang tidak mudah menguap; spiritus, bensin, alkohol, dan gas tidak boleh dipakai"
-            ],
-            [
-              "Batasan 3",
-              "Kapal harus muat di talang yang disediakan"
-            ],
-            [
-              "Batasan 4",
-              "Setelah api dinyalakan, kapal boleh ditahan di garis mulai sampai mesinnya mulai berdenyut"
-            ],
-            [
-              "Kebebasan rancangan",
-              "Bentuk kapal, bahan, ukuran ketel dan pipa, serta jenis sumber panas bebas sesuai kreativitas kelompok"
-            ]
-          ],
-          "sumber": "rancangan penulis"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Bahan dan alat yang disediakan",
-          "mobile": "kartu",
-          "kolom": [
-            "Bahan atau alat",
-            "Kegunaan"
-          ],
-          "baris": [
-            [
-              "Kaleng minuman bekas, lempeng aluminium atau seng tipis",
-              "bahan ketel"
-            ],
-            [
-              "Pipa logam kecil (tembaga atau aluminium), sedotan logam",
-              "pipa"
-            ],
-            [
-              "Gabus, styrofoam, kayu tipis, botol plastik bekas",
-              "lambung kapal"
-            ],
-            [
-              "Lem epoksi, plastisin, kawat, selotip aluminium",
-              "perapat dan pengikat"
-            ],
-            [
-              "Lilin kecil, sumbu, minyak goreng, wadah kecil, korek api",
-              "sumber panas"
-            ],
-            [
-              "Gunting, tang, amplas, spuit kecil",
-              "membentuk bahan dan mengisi air ke pipa"
-            ],
-            [
-              "Talang air 2 m berisi air, penanda garis mulai dan garis akhir",
-              "lintasan lomba"
-            ],
-            [
-              "Stopwatch, termometer, timbangan digital (0,1 g atau lebih teliti)",
-              "mengukur waktu, suhu air, dan massa bahan bakar"
-            ],
-            [
-              "Sarung tangan, kacamata pelindung, wadah air pemadam",
-              "keselamatan"
-            ]
-          ],
-          "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
-        },
-        {
           "tipe": "tugas-rancangan",
           "id": "rancangan-3",
           "judul": "Kapal otok-otok tercepat",
-          "masalah": "Rancang, buat, dan uji kapal otok-otok yang menempuh talang air sepanjang 2 m secepat mungkin. Ukur daya pemanasnya, lalu bandingkan energi bahan bakar, batas usaha menurut Carnot, dan energi gerak kapalmu.",
+          "masalah": "Rancang, buat, dan uji kapal otok-otok yang menempuh talang air sepanjang 2 m secepat mungkin. Ukur daya pemanasnya, lalu bandingkan energi bahan bakar, batas usaha menurut Carnot, dan energi gerak kapalmu. Bentuk kapal, bahan, ukuran ketel dan pipa, serta jenis sumber panasnya bebas. Pemenang lomba adalah kapal dengan waktu tercepat dari tiga kali percobaan yang sah, diukur sejak kapal dilepas di garis mulai sampai haluannya melewati garis akhir.",
           "kriteria": [
+            "Kriteria wajib: kapal menempuh talang 2 m dengan mesinnya sendiri tanpa disentuh, tanpa tenggelam, dan api tetap menyala, pada tiga kali percobaan, dan waktunya dicatat",
             "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
-            "Reservoir panas, reservoir dingin, zat kerja, Q_H, W, dan Q_C kapal ditunjukkan pada diagram aliran energi",
-            "Kapal menempuh talang 2 m dengan mesinnya sendiri pada tiga kali percobaan, dan waktunya dicatat",
+            "Reservoir panas, reservoir dingin, zat kerja, $Q_H$, $W$, dan $Q_C$ kapal ditunjukkan pada diagram aliran energi",
             "Daya pemanas, energi bahan bakar, efisiensi Carnot, dan energi gerak kapal dihitung dengan suhu kelvin",
             "Selisih antara energi gerak kapal, batas Carnot, dan energi bahan bakar dijelaskan dengan Hukum Kedua"
           ],
           "batasan": [
-            "Kapal hanya digerakkan oleh mesin kalor yang memanaskan air di dalam ketel",
-            "Sumber panas berupa nyala api kecil dari bahan bakar yang tidak mudah menguap",
-            "Kapal muat di talang 2 m yang disediakan",
+            "Kapal hanya digerakkan oleh mesin kalor yang memanaskan air di dalam ketel; tidak boleh didorong, ditiup, atau memakai baterai, karet, maupun balon",
+            "Sumber panas berupa nyala api kecil dari bahan bakar yang tidak mudah menguap; spiritus, bensin, alkohol, dan gas tidak boleh dipakai",
+            "Kapal harus muat di talang 2 m yang disediakan",
+            "Setelah api dinyalakan, kapal boleh ditahan di garis mulai sampai mesinnya mulai berdenyut",
             "Suhu uap di ketel dianggap 100 °C (373 K) pada perhitungan efisiensi Carnot"
           ],
+          "alatBahan": {
+            "tipe": "tabel",
+            "judul": "",
+            "mobile": "kartu",
+            "kolom": [
+              "Alat dan bahan",
+              "Kegunaan"
+            ],
+            "baris": [
+              [
+                "Kaleng minuman bekas, lempeng aluminium atau seng tipis",
+                "bahan ketel"
+              ],
+              [
+                "Pipa logam kecil (tembaga atau aluminium), sedotan logam",
+                "pipa"
+              ],
+              [
+                "Gabus, styrofoam, kayu tipis, botol plastik bekas",
+                "lambung kapal"
+              ],
+              [
+                "Lem epoksi, plastisin, kawat, selotip aluminium",
+                "perapat dan pengikat"
+              ],
+              [
+                "Lilin kecil, sumbu, minyak goreng, wadah kecil, korek api",
+                "sumber panas"
+              ],
+              [
+                "Gunting, tang, amplas, spuit kecil",
+                "membentuk bahan dan mengisi air ke pipa"
+              ],
+              [
+                "Talang air 2 m berisi air, penanda garis mulai dan garis akhir",
+                "lintasan lomba"
+              ],
+              [
+                "Stopwatch, termometer, timbangan digital (0,1 g atau lebih teliti)",
+                "mengukur waktu, suhu air, dan massa bahan bakar"
+              ],
+              [
+                "Sarung tangan, kacamata pelindung, wadah air pemadam",
+                "keselamatan"
+              ]
+            ],
+            "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+          },
           "peranKelompok": [
             {
               "peran": "Penjaga api dan keselamatan",
