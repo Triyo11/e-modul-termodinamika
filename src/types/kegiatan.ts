@@ -411,6 +411,10 @@ export interface Layar {
   peran?: string;
   /** Skema stem-ctl-2.0 */
   tahap?: string;
+  /** Tahap yang panjang dapat dibagi menjadi beberapa bagian (halaman) bernomor 1, 2, 3, ... */
+  bagian?: number;
+  /** Judul bagian; cukup ditulis pada layar pertama bagian itu. */
+  judulBagian?: string;
   stem?: string[];
   indikatorTahap?: { bk?: string[]; li?: string[] };
   peranGuru?: string;

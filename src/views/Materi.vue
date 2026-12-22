@@ -8,6 +8,7 @@ import JalurTahap from "@/components/materi/JalurTahap.vue";
 import PanelSimulasi from "@/components/materi/PanelSimulasi.vue";
 import { jangkarPersamaan, renderTeksCampuran } from "@/lib/mathText";
 import { cariKegiatanKb, daftarKegiatan } from "@/content";
+import type { Layar } from "@/types/kegiatan";
 import { kegiatanKey } from "@/lib/tabelIsian";
 import { hitungNomorWorksheet, nomorWorksheetKey } from "@/lib/worksheet";
 import { versiDariQuery } from "@/lib/versi";
@@ -50,6 +51,38 @@ const tahapAktif = computed(() => daftarTahap.value[indeksTahap.value]);
 const tahapSebelumnya = computed(() => (indeksTahap.value > 0 ? daftarTahap.value[indeksTahap.value - 1] : undefined));
 const tahapBerikutnya = computed(() => daftarTahap.value[indeksTahap.value + 1]);
 
+// ---------- Bagian dalam satu tahap ----------
+// Tahap yang panjang dibagi menjadi beberapa bagian (layar.bagian = 1, 2, 3, ...), satu halaman per bagian.
+// Bagian aktif dibaca dari ?bagian=n. Tahap tanpa pembagian tampil utuh dalam satu halaman.
+const daftarBagian = computed(() => {
+  const layar = tahapAktif.value?.layar ?? [];
+  if (!layar.some((l) => l.bagian !== undefined)) return [];
+  const peta = new Map<number, Layar[]>();
+  for (const l of layar) {
+    const n = l.bagian ?? 1;
+    peta.set(n, [...(peta.get(n) ?? []), l]);
+  }
+  return [...peta]
+    .sort(([a], [b]) => a - b)
+    .map(([nomor, isi]) => ({ nomor, judul: isi.find((l) => l.judulBagian)?.judulBagian ?? "", layar: isi }));
+});
+const indeksBagian = computed(() => {
+  if (!daftarBagian.value.length) return -1;
+  const n = Number(route.query.bagian);
+  const i = daftarBagian.value.findIndex((b) => b.nomor === n);
+  return i === -1 ? 0 : i;
+});
+const bagianAktif = computed(() => (indeksBagian.value >= 0 ? daftarBagian.value[indeksBagian.value] : undefined));
+const bagianSebelumnya = computed(() => (indeksBagian.value > 0 ? daftarBagian.value[indeksBagian.value - 1] : undefined));
+const bagianBerikutnya = computed(() =>
+  indeksBagian.value >= 0 ? daftarBagian.value[indeksBagian.value + 1] : undefined,
+);
+/** Layar yang tampil di halaman: satu bagian, atau seluruh tahap bila tidak dibagi. */
+const layarTampil = computed(() => bagianAktif.value?.layar ?? tahapAktif.value?.layar ?? []);
+function bukaBagian(nomor: number) {
+  router.push({ name: "materi-kb", params: route.params, query: { ...route.query, bagian: String(nomor) } });
+}
+
 // Tombol cetak PDF muncul di akhir tahap terakhir setiap pertemuan (fitur cetak, 19 Des 2026).
 const cetakPertemuan = computed(() =>
   tahapAktif.value
@@ -74,11 +107,13 @@ const tahapLanjutan = computed(
   () => daftarTahap.value.find((t) => t.id === tahapTerakhir.value) ?? daftarTahap.value[0],
 );
 
-function buka(kb: number, tahap: string | null) {
+function buka(kb: number, tahap: string | null, bagian?: number) {
+  // ?bagian hanya berlaku di tahap yang sedang dibuka, jadi tidak ikut terbawa ke tahap lain.
+  const { bagian: _lama, ...query } = route.query;
   router.push({
     name: "materi-kb",
     params: { kb: String(kb), tahap: tahap ?? "" },
-    query: route.query,
+    query: bagian !== undefined ? { ...query, bagian: String(bagian) } : query,
   });
 }
 function bukaTahap(id: string | null) {
@@ -100,7 +135,9 @@ watch(
 
 // ---------- Posisi gulir per halaman (pengantar atau tahap) ----------
 // Tiap halaman mengingat posisi gulir terakhirnya; halaman yang belum pernah dibuka mulai dari atas.
-const kunciHalaman = computed(() => `${kbAktif.value}:${idTahapUrl.value || "pengantar"}`);
+const kunciHalaman = computed(
+  () => `${kbAktif.value}:${idTahapUrl.value || "pengantar"}${bagianAktif.value ? `:bagian-${bagianAktif.value.nomor}` : ""}`,
+);
 const kunciPosisi = (halaman: string) => `materi:posisi-gulir:${halaman}`;
 
 function bacaPosisi(halaman: string): number {
@@ -175,11 +212,11 @@ function kembaliKeAsal() {
   window.scrollTo({ top: asal.y, behavior: "smooth" });
   if (asal.elemen.isConnected) asal.elemen.focus({ preventScroll: true });
 }
-function tahapJangkar(jangkar: string): string | undefined {
+function tahapJangkar(jangkar: string): { tahap: string; bagian?: number } | undefined {
   for (const l of data.value.layar) {
     for (const b of l.blok) {
-      if (b.tipe === "rumus" && b.nomor && jangkarPersamaan(b.nomor) === jangkar) return idTahapLayar(l);
-      if ("id" in b && b.id === jangkar) return idTahapLayar(l);
+      const cocok = (b.tipe === "rumus" && b.nomor && jangkarPersamaan(b.nomor) === jangkar) || ("id" in b && b.id === jangkar);
+      if (cocok) return { tahap: idTahapLayar(l), bagian: l.bagian };
     }
   }
   return undefined;
@@ -210,10 +247,10 @@ function saatKlikTautan(e: MouseEvent) {
   const jangkar = a.dataset.jangkar!;
   asalTautan.value = { halaman: kunciHalaman.value, y: window.scrollY, jangkar, elemen: a };
   if (document.getElementById(jangkar)) return sorotJangkar(jangkar);
-  const tahap = tahapJangkar(jangkar);
-  if (!tahap) return;
+  const tujuanJangkar = tahapJangkar(jangkar);
+  if (!tujuanJangkar) return;
   jangkarTertunda = jangkar;
-  buka(kbAktif.value, tahap);
+  buka(kbAktif.value, tujuanJangkar.tahap, tujuanJangkar.bagian);
 }
 
 onMounted(() => {
@@ -347,18 +384,39 @@ const tujuan = computed(() =>
     <!-- ===================== Halaman satu tahap ===================== -->
     <main
       v-else
-      :key="`${data.id}:${tahapAktif.id}`"
+      :key="`${data.id}:${tahapAktif.id}:${bagianAktif?.nomor ?? 0}`"
       class="flex w-full flex-col gap-14 px-5 py-8 pb-32 sm:px-8 lg:px-12"
     >
+      <!-- Pilihan bagian untuk tahap yang dibagi menjadi beberapa halaman -->
+      <nav v-if="daftarBagian.length" aria-label="Bagian tahap ini" class="flex flex-col gap-2">
+        <span class="text-sm font-semibold text-ink-600">
+          {{ tahapAktif.label }} terdiri atas {{ daftarBagian.length }} bagian
+        </span>
+        <div class="grid gap-2 sm:grid-cols-2" :class="daftarBagian.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'">
+          <button
+            v-for="b in daftarBagian"
+            :key="b.nomor"
+            type="button"
+            class="tombol-retro flex flex-col items-start gap-0.5 rounded-lg px-4 py-2.5 text-left"
+            :class="b.nomor === bagianAktif?.nomor ? 'bg-pastel-mint' : 'tombol-retro-netral'"
+            :aria-current="b.nomor === bagianAktif?.nomor ? 'page' : undefined"
+            @click="bukaBagian(b.nomor)"
+          >
+            <span class="text-xs font-bold">Bagian {{ b.nomor }}</span>
+            <span v-if="b.judul" class="text-sm font-semibold">{{ b.judul }}</span>
+          </button>
+        </div>
+      </nav>
+
       <LayarSection
-        v-for="l in tahapAktif.layar"
+        v-for="l in layarTampil"
         :key="l.id"
         :layar="l"
         :kegiatan-id="data.id"
       />
 
       <section
-        v-if="cetakPertemuan !== undefined"
+        v-if="cetakPertemuan !== undefined && !bagianBerikutnya"
         class="flex flex-col gap-3 rounded-xl bg-brand-light p-5"
         aria-label="Cetak jawaban"
       >
@@ -388,6 +446,18 @@ const tujuan = computed(() =>
 
       <nav aria-label="Tahap sebelumnya dan berikutnya" class="grid grid-cols-2 gap-3">
         <button
+          v-if="bagianSebelumnya"
+          type="button"
+          class="tombol-brutal col-start-1 flex flex-col items-start gap-0.5 rounded-lg bg-brand px-5 py-3 text-left"
+          @click="bukaBagian(bagianSebelumnya.nomor)"
+        >
+          <span class="flex items-center gap-1 text-xs font-semibold">
+            <PhArrowLeft :size="14" weight="bold" /> Bagian {{ bagianSebelumnya.nomor }}
+          </span>
+          <span class="text-sm font-semibold">{{ bagianSebelumnya.judul || tahapAktif.label }}</span>
+        </button>
+        <button
+          v-else
           type="button"
           class="tombol-brutal col-start-1 flex flex-col items-start gap-0.5 rounded-lg bg-brand px-5 py-3 text-left"
           @click="bukaTahap(tahapSebelumnya?.id ?? null)"
@@ -401,7 +471,18 @@ const tujuan = computed(() =>
         </button>
 
         <button
-          v-if="tahapBerikutnya"
+          v-if="bagianBerikutnya"
+          type="button"
+          class="tombol-brutal col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-pastel-mint px-5 py-3 text-right"
+          @click="bukaBagian(bagianBerikutnya.nomor)"
+        >
+          <span class="flex items-center gap-1 text-xs font-semibold">
+            Bagian {{ bagianBerikutnya.nomor }} <PhArrowRight :size="14" weight="bold" />
+          </span>
+          <span class="text-sm font-semibold">{{ bagianBerikutnya.judul || tahapAktif.label }}</span>
+        </button>
+        <button
+          v-else-if="tahapBerikutnya"
           type="button"
           class="tombol-brutal col-start-2 flex flex-col items-end gap-0.5 rounded-lg bg-pastel-mint px-5 py-3 text-right"
           @click="bukaTahap(tahapBerikutnya.id)"
@@ -438,7 +519,7 @@ const tujuan = computed(() =>
     </main>
 
     <!-- Panel simulasi per tahap: simulasi + student e-worksheet yang dikerjakan bersamanya -->
-    <PanelSimulasi v-if="tahapAktif" :kegiatan="data" :layar="tahapAktif.layar" />
+    <PanelSimulasi v-if="tahapAktif" :kegiatan="data" :layar="layarTampil" />
 
     <div v-if="asalTautan" class="fixed bottom-5 left-1/2 z-40 -translate-x-1/2">
       <button

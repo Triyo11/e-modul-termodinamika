@@ -294,6 +294,8 @@
       "id": "l2-telusur",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
+      "judulBagian": "Suhu, Hukum Ke-Nol, dan sistem",
       "stem": [
         "S",
         "T"
@@ -390,6 +392,7 @@
       "id": "l2-setimbang",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
       "stem": [
         "S",
         "T"
@@ -543,6 +546,7 @@
       "id": "l2-sistem",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
       "stem": [
         "S",
         "M"
@@ -559,16 +563,10 @@
       "panduanGuru": {
         "kegiatan": [
           "Menunjuk contoh sistem: udara di dalam wadah tertutup sebagai sistem, dinding dan tutup wadah sebagai batas, udara mesin tetas atau air penangas sebagai lingkungan.",
-          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam wadah penanda sebelum dan sesudah bocor (soal (2) di {lkpd-1-19}).",
-          "Membahas contoh membagi sistem, lalu meminta murid menguji sendiri dengan simulasi dan mengelompokkan besaran ({lkpd-1-21}).",
-          "Meminta murid merumuskan aturan umum sifat intensif dan ekstensif ({lkpd-1-22})."
+          "Membahas tabel jenis sistem dan meminta murid menggolongkan Bumi ({lkpd-1-19}) serta udara di dalam wadah penanda sebelum dan sesudah bocor (soal (2) di {lkpd-1-19})."
         ],
         "pertanyaanPemantik": [
-          "Jika tutup wadah penanda bocor, apa yang dapat keluar-masuk melewati batas sistem?",
-          "Jika sebuah wadah gas disekat menjadi dua, besaran mana yang ikut terbagi?"
-        ],
-        "antisipasi": [
-          "Murid menganggap suhu ikut terbagi dua ketika sistem dibagi. Minta murid membayangkan termometer di setiap bagian setelah disekat."
+          "Jika tutup wadah penanda bocor, apa yang dapat keluar-masuk melewati batas sistem?"
         ]
       },
       "blok": [
@@ -639,7 +637,41 @@
               ]
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "l2-variabel",
+      "judul": "",
+      "tahap": "inkuiri",
+      "bagian": 2,
+      "judulBagian": "Variabel keadaan dan teori kinetik gas",
+      "stem": [
+        "S",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing murid menetapkan sistem dan lingkungan pada penanda suhu berbasis udara tertutup serta membedakan sifat intensif dan ekstensif.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Membahas contoh membagi sistem, lalu meminta murid menguji sendiri dengan simulasi dan mengelompokkan besaran ({lkpd-1-21}).",
+          "Meminta murid merumuskan aturan umum sifat intensif dan ekstensif ({lkpd-1-22})."
+        ],
+        "pertanyaanPemantik": [
+          "Jika sebuah wadah gas disekat menjadi dua, besaran mana yang ikut terbagi?"
+        ],
+        "antisipasi": [
+          "Murid menganggap suhu ikut terbagi dua ketika sistem dibagi. Minta murid membayangkan termometer di setiap bagian setelah disekat."
+        ]
+      },
+      "blok": [
         {
           "tipe": "teks",
           "subjudul": "Variabel keadaan",
@@ -821,6 +853,7 @@
       "id": "l2",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 2,
       "stem": [
         "S",
         "T"
@@ -994,6 +1027,8 @@
       "id": "l3",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 3,
+      "judulBagian": "Percobaan dan hukum-hukum gas",
       "stem": [
         "S",
         "T"
@@ -1013,8 +1048,7 @@
           "Berkeliling memeriksa bahwa setiap kelompok hanya mengubah satu besaran dan menahan besaran lain tetap.",
           "Meminta murid membandingkan data Percobaan C dengan dugaannya ({lkpd-1-6}).",
           "Merangkum keempat percobaan menjadi Hukum Boyle, Charles, Gay-Lussac, dan Avogadro (Persamaan 1.2–1.5). Tunjukkan kolom $p \\times V$, $V/T$, $p/T$, dan $V/N$ yang hampir tetap, lalu jelaskan setiap hukum dengan model partikel.",
-          "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti dan memeriksa apakah datanya mengikuti hukum gas ({lkpd-1-10}).",
-          "Memadukan ketiga hukum menjadi persamaan umum gas (Persamaan 1.6) dan hukum gas ideal (Persamaan 1.7 dan 1.8), menegaskan pemakaian kelvin dan tekanan mutlak, lalu membahas contoh soal perubahan tekanan dan volume pada 38 °C dan 41 °C sebagai bekal merancang penanda."
+          "Menampilkan grafik p terhadap 1/V, V terhadap T, dan p terhadap T dari data simulasi, lalu meminta murid mengumpulkan bukti dan memeriksa apakah datanya mengikuti hukum gas ({lkpd-1-10})."
         ],
         "pertanyaanPemantik": [
           "Mengapa hanya satu besaran yang boleh diubah dalam satu percobaan?"
@@ -1394,7 +1428,34 @@
               ]
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "l3-persamaan",
+      "judul": "",
+      "tahap": "inkuiri",
+      "bagian": 4,
+      "judulBagian": "Persamaan gas ideal dan gas nyata",
+      "stem": [
+        "S",
+        "T"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Membimbing pengendalian variabel dan pencatatan data simulasi.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Memadukan ketiga hukum menjadi persamaan umum gas (Persamaan 1.6) dan hukum gas ideal (Persamaan 1.7 dan 1.8), menegaskan pemakaian kelvin dan tekanan mutlak, lalu membahas contoh soal perubahan tekanan dan volume pada 38 °C dan 41 °C sebagai bekal merancang penanda."
+        ]
+      },
+      "blok": [
         {
           "tipe": "teks",
           "isi": "Untuk gas bermassa tetap, Hukum Boyle, Charles, dan Gay-Lussac dapat dipadukan menjadi satu persamaan yang disebut **persamaan umum gas**.",
@@ -1558,6 +1619,7 @@
       "id": "l3-nyata",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 4,
       "stem": [
         "S"
       ],
