@@ -180,7 +180,7 @@ function sebarPartikel() {
   resetPengukuran();
 }
 
-function ulangi() {
+function aturUlang() {
   jagaTetap.value = "tidak-ada";
   peringatan.value = "";
   jumlahPartikel.value = JUMLAH_PARTIKEL_MIN;
@@ -579,9 +579,9 @@ onBeforeUnmount(() => {
         <button
           type="button"
           class="flex-1 rounded-lg tombol-retro tombol-retro-kecil tombol-retro-netral px-3 py-2 font-medium"
-          @click="ulangi"
+          @click="aturUlang"
         >
-          Ulangi
+          Atur Ulang
         </button>
       </div>
     </div>
