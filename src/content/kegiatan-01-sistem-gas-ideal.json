@@ -233,7 +233,7 @@
     },
     {
       "id": "l4",
-      "judul": "Pertanyaan pemantik",
+      "judul": "",
       "tahap": "bertanya",
       "stem": [
         "S"
@@ -266,10 +266,6 @@
         ]
       },
       "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Gurumu akan mengajukan beberapa **pertanyaan pemantik** tentang penanda panas berlebih untuk mesin tetas Bu Sari. Jawablah dengan pengetahuanmu sekarang dan sertakan alasannya. Jawabanmu belum dinilai benar atau salah; kamu akan memeriksanya lagi di tahap Penyelidikan."
-        },
         {
           "tipe": "isian",
           "id": "pemantik-1-1",
