@@ -1876,10 +1876,10 @@
         },
         {
           "tipe": "tabel",
-          "judul": "Kriteria dan batasan lomba penanda panas berlebih",
+          "judul": "Kriteria lomba penanda panas berlebih",
           "mobile": "kartu",
           "kolom": [
-            "Butir",
+            "Kriteria",
             "Ketentuan"
           ],
           "baris": [
@@ -1898,11 +1898,19 @@
             [
               "Penentu pemenang lomba: tepat ukur",
               "Ketiga uji memenuhi kriteria wajib 1 dan 2, dan rata-rata suhu aktif terukur paling dekat dengan suhu aktif rancangan kelompok"
-            ],
-            [
-              "Kebebasan rancangan",
-              "Bentuk tanda, mekanisme, dan bahan bebas sesuai kreativitas kelompok; tidak dinilai dan tidak dilombakan"
-            ],
+            ]
+          ],
+          "sumber": "rancangan penulis"
+        },
+        {
+          "tipe": "tabel",
+          "judul": "Batasan rancangan penanda panas berlebih",
+          "mobile": "kartu",
+          "kolom": [
+            "Batasan",
+            "Ketentuan"
+          ],
+          "baris": [
             [
               "Batasan 1",
               "Bagian pengindera suhu harus memanfaatkan udara di dalam wadah tertutup; termometer digital, bimetal, atau termostat jadi tidak boleh dipakai sebagai pengindera"
@@ -1918,6 +1926,10 @@
             [
               "Batasan 4",
               "Dibuat dan diuji dalam waktu yang tersedia di kelas"
+            ],
+            [
+              "Kebebasan rancangan",
+              "Bentuk tanda, mekanisme, dan bahan bebas sesuai kreativitas kelompok; tidak dinilai dan tidak dilombakan"
             ]
           ],
           "sumber": "rancangan penulis"
