@@ -1870,117 +1870,65 @@
       },
       "blok": [
         {
-          "tipe": "teks",
-          "subjudul": "Ayo berkompetisi!",
-          "isi": ""
-        },
-        {
-          "tipe": "tabel",
-          "judul": "",
-          "mobile": "kartu",
-          "kolom": [
-            "Kriteria",
-            "Ketentuan"
-          ],
-          "baris": [
-            [
-              "Kriteria wajib 1",
-              "Penanda tidak aktif selama penangas ditahan pada 38 °C selama 3 menit"
-            ],
-            [
-              "Kriteria wajib 2",
-              "Penanda sudah aktif ketika penangas dinaikkan perlahan (sekitar 1 °C per menit) dan mencapai 41 °C"
-            ],
-            [
-              "Kriteria wajib 3",
-              "Tanda yang muncul jelas terlihat atau terdengar, dan penanda dapat dipakai ulang setelah didinginkan"
-            ]
-          ]
-        },
-        {
-          "tipe": "tabel",
-          "judul": "",
-          "mobile": "kartu",
-          "kolom": [
-            "Batasan",
-            "Ketentuan"
-          ],
-          "baris": [
-            [
-              "Batasan 1",
-              "Bagian pengindera suhu harus memanfaatkan udara di dalam wadah tertutup; termometer digital, bimetal, atau termostat jadi tidak boleh dipakai sebagai pengindera"
-            ],
-            [
-              "Batasan 2",
-              "Bagian yang diuji harus muat dicelupkan ke penangas lab dan tahan air"
-            ],
-            [
-              "Batasan 3",
-              "Memakai bahan dari daftar yang disediakan dan bahan bekas di sekitar rumah; jika memakai listrik, baterai paling tinggi 3 V"
-            ],
-            [
-              "Batasan 4",
-              "Dibuat dan diuji dalam waktu yang tersedia di kelas"
-            ]
-          ]
-        },
-        {
-          "tipe": "tabel",
-          "judul": "",
-          "mobile": "kartu",
-          "kolom": [
-            "Alat dan Bahan",
-            "Kegunaan"
-          ],
-          "baris": [
-            [
-              "Pembakar spiritus, kaki tiga, kasa kawat, gelas kimia besar",
-              "penangas untuk menguji penanda"
-            ],
-            [
-              "Termometer (2 per kelompok)",
-              "mengukur suhu penangas dan suhu kamar"
-            ],
-            [
-              "Botol kaca dan botol plastik berbagai ukuran, tutup atau sumbat",
-              "wadah udara"
-            ],
-            [
-              "Selang bening, sedotan, spuit, balon, plastisin, lem, selotip",
-              "penghubung, perapat, dan bagian bergerak"
-            ],
-            [
-              "Kabel, baterai 2 × AA dan tempatnya, buzzer, LED, resistor 100 Ω, garam dapur",
-              "tanda listrik (jika dipilih)"
-            ],
-            [
-              "Kardus, stik es krim, kawat, penggaris, gunting",
-              "rangka dan bagian mekanik"
-            ],
-            [
-              "Penjepit, sarung tangan, kacamata pelindung",
-              "keselamatan"
-            ]
-          ]
-        },
-        {
           "tipe": "tugas-rancangan",
           "id": "rancangan-1",
           "judul": "Penanda panas berlebih untuk mesin tetas",
           "masalah": "Rancang, buat, dan uji penanda panas berlebih untuk mesin tetas Bu Sari yang memanfaatkan udara di dalam wadah tertutup. Penanda harus tidak aktif pada 38 °C dan sudah aktif pada 41 °C. Bentuk dan bahannya bebas; yang dilombakan adalah ketepatan ukurnya.",
           "kriteria": [
+            "Kriteria wajib 1: penanda tidak aktif selama penangas ditahan pada 38 °C selama 3 menit, pada setiap uji (tiga kali uji)",
+            "Kriteria wajib 2: penanda sudah aktif ketika penangas dinaikkan perlahan (sekitar 1 °C per menit) dan mencapai 41 °C, pada setiap uji",
+            "Kriteria wajib 3: tanda yang muncul jelas terlihat atau terdengar, dan penanda dapat dipakai ulang setelah didinginkan",
             "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
             "Suhu aktif rancangan dan besar perubahan tekanan atau volume yang dimanfaatkan dihitung dengan suhu kelvin dan tekanan mutlak",
-            "Penanda tidak aktif pada 38 °C selama 3 menit dan sudah aktif ketika penangas mencapai 41 °C, pada tiga kali uji",
             "Suhu aktif terukur dibandingkan dengan suhu aktif rancangan, dan selisihnya dijelaskan",
             "Rancangan diperbaiki berdasarkan hasil uji"
           ],
           "batasan": [
-            "Pengindera suhu memanfaatkan udara di dalam wadah tertutup",
+            "Bagian pengindera suhu harus memanfaatkan udara di dalam wadah tertutup; termometer digital, bimetal, atau termostat jadi tidak boleh dipakai sebagai pengindera",
             "Tekanan udara luar dianggap 101 kPa; suhu saat wadah ditutup dicatat sendiri",
-            "Bagian yang diuji muat dicelupkan ke penangas lab dan tahan air",
-            "Bahan dari daftar yang disediakan dan bahan bekas; baterai paling tinggi 3 V"
+            "Bagian yang diuji harus muat dicelupkan ke penangas lab dan tahan air",
+            "Memakai bahan dari daftar yang disediakan dan bahan bekas di sekitar rumah; jika memakai listrik, baterai paling tinggi 3 V",
+            "Dibuat dan diuji dalam waktu yang tersedia di kelas"
           ],
+          "alatBahan": {
+            "tipe": "tabel",
+            "judul": "",
+            "mobile": "kartu",
+            "kolom": [
+              "Alat dan bahan",
+              "Kegunaan"
+            ],
+            "baris": [
+              [
+                "Pembakar spiritus, kaki tiga, kasa kawat, gelas kimia besar",
+                "penangas untuk menguji penanda"
+              ],
+              [
+                "Termometer (2 per kelompok)",
+                "mengukur suhu penangas dan suhu kamar"
+              ],
+              [
+                "Botol kaca dan botol plastik berbagai ukuran, tutup atau sumbat",
+                "wadah udara"
+              ],
+              [
+                "Selang bening, sedotan, spuit, balon, plastisin, lem, selotip",
+                "penghubung, perapat, dan bagian bergerak"
+              ],
+              [
+                "Kabel, baterai 2 × AA dan tempatnya, buzzer, LED, resistor 100 Ω, garam dapur",
+                "tanda listrik (jika dipilih)"
+              ],
+              [
+                "Kardus, stik es krim, kawat, penggaris, gunting",
+                "rangka dan bagian mekanik"
+              ],
+              [
+                "Penjepit, sarung tangan, kacamata pelindung",
+                "keselamatan"
+              ]
+            ]
+          },
           "peranKelompok": [
             {
               "peran": "Penjaga suhu",
