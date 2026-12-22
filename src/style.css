@@ -668,6 +668,10 @@ code {
 .kotak-worksheet-pita {
   padding-top: 2.25rem;
 }
+/* Tabel pengamatan simulasi: kotak tanpa label, jadi jarak atas sama dengan sisi lain. */
+.kotak-worksheet-polos {
+  padding-top: 1rem;
+}
 .kotak-worksheet-bk {
   --worksheet-garis: var(--color-pastel-mint);
   --worksheet-isi: #0e1611;

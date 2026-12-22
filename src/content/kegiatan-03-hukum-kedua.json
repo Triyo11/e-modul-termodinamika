@@ -702,9 +702,7 @@
             }
           ],
           "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "tautan-sumber",

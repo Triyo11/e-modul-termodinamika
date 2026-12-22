@@ -482,9 +482,7 @@
             }
           ],
           "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "teks",
@@ -771,9 +769,7 @@
             ]
           ],
           "jumlahBaris": 2,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "isian",
@@ -1096,9 +1092,7 @@
             }
           ],
           "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "tabel-isian",
@@ -1127,9 +1121,7 @@
             }
           ],
           "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "tabel-isian",
@@ -1158,9 +1150,7 @@
             }
           ],
           "jumlahBaris": 5,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "tabel-isian",
@@ -1195,9 +1185,7 @@
             }
           ],
           "jumlahBaris": 4,
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "isian",

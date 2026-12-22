@@ -58,6 +58,8 @@ const pita = computed<Pita[]>(() => {
   );
   return hasil.sort((a, b) => urutan.indexOf(a.jenis) - urutan.indexOf(b.jenis));
 });
+// Tabel pengamatan simulasi tidak diberi label apa pun.
+const tanpaLabel = computed(() => (props.blok as { tanpaLabel?: boolean }).tanpaLabel === true);
 const warnaKotak = computed(() => {
   if (pita.value.length !== 1) return undefined;
   const jenis = pita.value[0]!.jenis;
@@ -69,15 +71,15 @@ const warnaKotak = computed(() => {
   <!-- Blok worksheet dibungkus kotak-worksheet (style.css). Tanpa nomor worksheet, pembungkus memakai
        display: contents agar tata letak blok tidak berubah. -->
   <div
-    :class="nomorWorksheet ? ['kotak-worksheet flex flex-col gap-2', { 'kotak-worksheet-pita': pita.length }, warnaKotak] : 'contents'"
+    :class="nomorWorksheet ? ['kotak-worksheet flex flex-col gap-2', { 'kotak-worksheet-pita': pita.length, 'kotak-worksheet-polos': tanpaLabel }, warnaKotak] : 'contents'"
     :role="nomorWorksheet ? 'group' : undefined"
     :aria-label="nomorWorksheet ? `Student e-Worksheet ${nomorWorksheet}` : undefined"
   >
-    <div v-if="nomorWorksheet && pita.length" aria-hidden="true" class="label-worksheet label-pita-grup">
+    <div v-if="nomorWorksheet && pita.length && !tanpaLabel" aria-hidden="true" class="label-worksheet label-pita-grup">
       <span v-for="p in pita" :key="p.jenis" class="pita" :class="`pita-${p.jenis}`"><span>{{ p.teks }}</span></span>
       <small v-if="modeGuru" class="nomor-pita">{{ nomorWorksheet }}</small>
     </div>
-    <p v-else-if="nomorWorksheet" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
+    <p v-else-if="nomorWorksheet && !tanpaLabel" aria-hidden="true" class="label-worksheet rounded-full px-3 py-0.5 text-xs font-bold">
       Student e-Worksheet {{ nomorWorksheet }}
     </p>
     <PenandaIndikator v-if="!tanpaPenanda" :blok="blok" />

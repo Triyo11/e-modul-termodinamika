@@ -214,6 +214,8 @@ export interface BlokTabelIsian {
   /** Isi awal yang terkunci, per baris lalu per kolom (mis. nama proses di kolom pertama). */
   barisAwal?: string[][];
   indikatorVariabel?: string[];
+  /** Tabel pengamatan pada simulasi interaktif: tetap di kotak worksheet, tanpa label pita atau nomor (keputusan 22 Des 2026). */
+  tanpaLabel?: boolean;
 }
 
 export interface TautanSumber {
