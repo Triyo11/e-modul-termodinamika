@@ -701,7 +701,10 @@
               "hitung": "TC/TH"
             }
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "tautan-sumber",
@@ -1925,6 +1928,9 @@
             [
               "6"
             ]
+          ],
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {

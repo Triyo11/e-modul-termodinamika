@@ -481,7 +481,10 @@
               "hitung": "Tbesi-Tbata"
             }
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "teks",
@@ -1092,7 +1095,10 @@
               "hitung": "p*V"
             }
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "tabel-isian",
@@ -1120,7 +1126,10 @@
               "hitung": "V/T"
             }
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "tabel-isian",
@@ -1148,7 +1157,10 @@
               "hitung": "p/T"
             }
           ],
-          "jumlahBaris": 5
+          "jumlahBaris": 5,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "tabel-isian",
@@ -1182,7 +1194,10 @@
               "tipe": "teks"
             }
           ],
-          "jumlahBaris": 4
+          "jumlahBaris": 4,
+          "indikatorVariabel": [
+            "BK4"
+          ]
         },
         {
           "tipe": "isian",
@@ -2281,6 +2296,9 @@
             [
               "6"
             ]
+          ],
+          "indikatorVariabel": [
+            "BK4"
           ]
         },
         {
