@@ -101,7 +101,7 @@
   "layar": [
     {
       "id": "l1",
-      "judul": "Yuk Pahami Masalahnya!",
+      "judul": "",
       "tahap": "konstruktivisme",
       "stem": [
         "S"
@@ -136,12 +136,12 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Mesin tetas Bu Sari",
-          "isi": "Bayangkan Bu Sari, peternak ayam kampung di sebuah desa, menetaskan 60 butir telur dengan **mesin tetas sederhana**: kotak kayu, lampu pijar sebagai pemanas, dan termostat yang mematikan lampu ketika suhu cukup. Suatu malam termostatnya macet. Lampu terus menyala, dan esok paginya termometer di dalam kotak menunjukkan 43 °C. Sebagian besar telur gagal menetas. Bu Sari ingin punya **penanda sederhana yang memberi tahu ketika suhu mulai terlalu panas**, tanpa harus membeli alat elektronik yang mahal. (Cerita ini rekaan.)"
+          "subjudul": "Yuk Pahami Masalahnya!",
+          "isi": "Bu Sari adalah seorang peternak ayam di sebuah desa. Dia menggunakan mesin tetas telur sederhana seperti pada gambar. Cara kerjanya **termostat akan mematikan lampu** ketika **suhu mesin tetas mencapai titik tertentu**."
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb1-mesin-tetas.svg",
+          "src": "/media/kb1-mesin-tetas.jpeg",
           "alt": "Mesin tetas sederhana: kotak kayu bertutup kaca berisi lampu pijar pemanas, termostat, termometer, rak berisi delapan telur, wadah air untuk kelembapan, dan lubang ventilasi di kedua sisi.",
           "rasio": "520/330",
           "caption": "Mesin tetas telur sederhana.",
@@ -149,8 +149,20 @@
         },
         {
           "tipe": "teks",
-          "subjudul": "Tantangan untuk kelompokmu: lomba penanda panas berlebih",
-          "isi": "Kelompokmu ditantang merancang **penanda panas berlebih untuk mesin tetas** yang memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **tidak aktif pada 38 °C** dan **sudah aktif pada 41 °C**. Bentuk penandanya **bebas sesuai kreativitasmu**: bunyi buzzer, nyala lampu LED, gerakan mekanik, atau gagasan lain, dari bahan sederhana di sekitarmu. Kamu tidak perlu membeli bahan yang mahal. Yang dilombakan hanya satu: **penanda yang paling tepat ukur**."
+          "isi": "Suatu malam termostatnya macet. Jadinya lampu terus menyala dan besok paginya termometer di dalam kotak menunjukkan 43 °C. Akhirnya sebagian besar telur gagal menetas. Bantu bu Sari membuat **penanda suhu sederhana yang dapat memberi tanda ketika suhu mulai terlalu panas**, tanpa harus membeli alat elektronik yang mahal."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb1-mesin-tetas-rusak.jpeg",
+          "alt": "Mesin tetas yang rusak karena termostat macet.",
+          "rasio": "520/330",
+          "caption": "Mesin tetas yang rusak.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Spesifikasi Tantangan Rancangan",
+          "isi": "Penanda panas berlebih harus memanfaatkan **udara di dalam wadah tertutup**. Penanda harus **aktif hanya jika suhu menunjukkan 41 °C**. Bentuk alarm penandanya bebas sesuai kreativitasmu, seperti bunyi buzzer, lampu LED, gerakan mekanik, atau gagasan lain, dari bahan sederhana di sekitarmu."
         },
         {
           "tipe": "teks",
@@ -160,7 +172,7 @@
         {
           "tipe": "simulasi",
           "widget": "partikel-gas",
-          "judul": "Udara dalam wadah tertutup yang dipanaskan",
+          "judul": "Partikel udara dalam wadah tertutup",
           "sematkan": true,
           "instruksi": [
             "Pilih \"Volume\" di panel \"Jaga tetap\", lalu naikkan suhu perlahan. Amati angka tekanan.",
@@ -175,7 +187,7 @@
           "tipe": "isian",
           "id": "lkpd-1-16",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu dari simulasi. a) Apa yang terjadi pada tekanan ketika volume dijaga tetap dan suhu dinaikkan? b) Apa yang terjadi pada volume ketika tekanan dijaga tetap dan suhu dinaikkan? c) Apakah jumlah partikel berubah?",
+          "pertanyaan": "(1) Apa yang terjadi pada tekanan ketika volume dijaga tetap dan suhu dinaikkan? (2) Apa yang terjadi pada volume ketika tekanan dijaga tetap dan suhu dinaikkan? (3) Apakah jumlah partikel berubah?",
           "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
           "baris": 5,
           "indikatorVariabel": [
@@ -186,7 +198,7 @@
           "tipe": "isian",
           "id": "lkpd-1-1",
           "format": "teks-panjang",
-          "pertanyaan": "Apa dugaan awalmu: bagaimana udara di dalam wadah tertutup dapat dipakai untuk memberi tanda ketika suhu mesin tetas melewati batas aman?",
+          "pertanyaan": "Bagaimana udara di dalam wadah tertutup dapat dipakai untuk memberi tanda ketika suhu mesin tetas melewati batas aman?",
           "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap Pemaparan dan Peninjauan Konsep.",
           "baris": 4,
           "indikatorVariabel": [
