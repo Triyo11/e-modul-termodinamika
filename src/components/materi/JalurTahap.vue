@@ -188,9 +188,9 @@ const letakHiasan = computed(() =>
 }
 .simpul-sorot {
   color: var(--color-teks-gelap);
-  background: var(--color-pastel-pink);
+  background: var(--color-sandy-brown);
   border-color: var(--color-brand-dark);
-  box-shadow: 0 6px 0 0 #c0679a;
+  box-shadow: 0 6px 0 0 #e48d53;
   animation: denyut 2.2s ease-in-out infinite;
 }
 .simpul:hover {
