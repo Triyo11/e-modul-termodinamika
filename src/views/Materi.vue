@@ -392,7 +392,7 @@ const tujuan = computed(() =>
         <span class="text-sm font-semibold text-ink-600">
           {{ tahapAktif.label }} terdiri atas {{ daftarBagian.length }} bagian
         </span>
-        <div class="grid gap-2 sm:grid-cols-3">
+        <div class="grid gap-2 sm:grid-cols-2" :class="daftarBagian.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'">
           <button
             v-for="b in daftarBagian"
             :key="b.nomor"
