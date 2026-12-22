@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { renderTeksCampuran } from "@/lib/mathText";
+import { renderPertanyaan, renderTeksCampuran } from "@/lib/mathText";
 import { bacaJawaban } from "@/lib/cetak";
 import { barisDenganAwal, formatAngka, isiAwal, nilaiBaris, type BarisTabel } from "@/lib/tabelIsian";
 import type { Blok, KolomTabelIsian, LangkahRancangan } from "@/types/kegiatan";
@@ -11,6 +11,7 @@ import CetakDiagramPV from "./CetakDiagramPV.vue";
 const props = defineProps<{ blok: Blok; kegiatanId: string; nomor?: string; pita?: string }>();
 
 const html = (t?: string) => renderTeksCampuran(t ?? "");
+const htmlSoal = (t?: string) => renderPertanyaan(t ?? "");
 const kunci = (id: string) => `${props.kegiatanId}:${id}`;
 const kosong = (t: unknown) => typeof t !== "string" || !t.trim();
 
@@ -112,7 +113,7 @@ function jawabanLangkah(tugasId: string, l: LangkahRancangan) {
     <!-- Isian -->
     <template v-if="blok.tipe === 'isian'">
       <div class="ws-soal">
-        <template v-if="blok.soalLanjutan?.length">(1) </template><span v-html="html(blok.pertanyaan)"></span>
+        <template v-if="blok.soalLanjutan?.length">(1) </template><span v-html="htmlSoal(blok.pertanyaan)"></span>
       </div>
       <table v-if="blok.format === 'pilih-kelompok'" class="ws-tabel">
         <tbody>
@@ -126,7 +127,7 @@ function jawabanLangkah(tugasId: string, l: LangkahRancangan) {
         {{ kosong(teks) ? "(belum diisi)" : teks }}<template v-if="!kosong(teks) && blok.satuan">{{ " " + blok.satuan }}</template>
       </div>
       <div v-for="(soal, i) in blok.soalLanjutan ?? []" :key="soal.id" class="ws-butir">
-        <div class="ws-soal">({{ i + 2 }}) <span v-html="html(soal.pertanyaan)"></span></div>
+        <div class="ws-soal">({{ i + 2 }}) <span v-html="htmlSoal(soal.pertanyaan)"></span></div>
         <div class="ws-jawaban" :class="{ 'ws-kosong': kosong(jawabanLanjutan(soal.id)) }">
           {{ kosong(jawabanLanjutan(soal.id)) ? "(belum diisi)" : jawabanLanjutan(soal.id) }}
         </div>

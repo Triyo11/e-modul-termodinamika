@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, ref, type Ref } from "vue";
-import { renderTeksCampuran } from "@/lib/mathText";
+import { renderPertanyaan, renderTeksCampuran } from "@/lib/mathText";
 import { useJawabanTersimpan } from "@/lib/jawabanTersimpan";
 import type { BlokIsian } from "@/types/kegiatan";
 import SoalLanjutanIsian from "./SoalLanjutanIsian.vue";
 
 const props = defineProps<{ blok: BlokIsian; kegiatanId: string }>();
 
-const pertanyaanHtml = computed(() => renderTeksCampuran(props.blok.pertanyaan));
+const pertanyaanHtml = computed(() => renderPertanyaan(props.blok.pertanyaan));
 const petunjukHtml = computed(() => renderTeksCampuran(props.blok.petunjuk ?? ""));
 const kunciSimpan = `${props.kegiatanId}:${props.blok.id}`;
 // Satu kunci penyimpanan per blok; bentuk nilainya bergantung pada format.
@@ -50,9 +50,9 @@ function periksa() {
 
 <template>
   <div class="rounded-xl border border-ink-200 p-4">
-    <p class="font-medium text-ink-800">
+    <div class="font-medium text-ink-800">
       <span v-if="blok.soalLanjutan?.length" class="mr-1">(1)</span><span v-html="pertanyaanHtml"></span>
-    </p>
+    </div>
 
     <div v-if="blok.format === 'pilih-kelompok'" class="mt-3 flex flex-col gap-2">
       <div
