@@ -252,9 +252,7 @@ export interface BlokTugasRancangan {
   batasan: string[];
   /** Tabel alat dan bahan yang disediakan, tampil di dalam kotak tugas di bawah kriteria dan batasan. */
   alatBahan?: BlokTabel;
-  peranKelompok: { peran: string; tugas: string }[];
   langkah: LangkahRancangan[];
-  produk?: string;
   rubrik?: string;
   indikatorVariabel?: string[];
 }

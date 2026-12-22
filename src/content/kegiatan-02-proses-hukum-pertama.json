@@ -1319,24 +1319,6 @@
             ],
             "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
           },
-          "peranKelompok": [
-            {
-              "peran": "Penjaga suhu",
-              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca termometer, dan memindahkan wadah udara ke baskom pendingin"
-            },
-            {
-              "peran": "Perakit",
-              "tugas": "Menyusun sketsa berlabel, merakit pendorong, dan memastikan semua sambungan kedap"
-            },
-            {
-              "peran": "Penghitung dan pencatat",
-              "tugas": "Mengisi tabel hitung, mengukur tinggi angkat setiap percobaan, dan mengisi tabel uji"
-            },
-            {
-              "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun diagram p-V dan alasan pemilihan gagasan, dan menyajikan hasil kelompok"
-            }
-          ],
           "langkah": [
             {
               "id": "r2-1",
@@ -1371,7 +1353,6 @@
               "instruksi": "Buat pendorong sesuai rancangan dan pasang pada model pintu jembatan di meja uji. Mulai dari beban ringan. Panaskan wadah udara, catat suhu penangas, lalu ukur tinggi ujung pintu jembatan dengan mistar. Dinginkan wadah udara sampai pintu turun kembali, tambah beban, lalu ulangi. Isi Tabel uji. Apakah pintu selalu terangkat paling sedikit 5 cm? Jika hasilnya jauh dari hitungan, jelaskan penyebabnya dengan konsep gas ideal dan Hukum Pertama, lalu tuliskan perubahan yang kalian coba."
             }
           ],
-          "produk": "Perbandingan gagasan, sketsa berlabel, diagram p-V, tabel hitung, pendorong yang sudah diuji, dan hasil uji",
           "rubrik": "rubrik-2",
           "indikatorVariabel": [
             "BK2",

@@ -1929,24 +1929,6 @@
               ]
             ]
           },
-          "peranKelompok": [
-            {
-              "peran": "Penjaga suhu",
-              "tugas": "Mengatur pembakar spiritus, mengaduk penangas, membaca termometer, dan menjaga laju pemanasan"
-            },
-            {
-              "peran": "Perancang dan perakit",
-              "tugas": "Menyusun sketsa berlabel, merakit penanda, dan memastikan wadah udara kedap"
-            },
-            {
-              "peran": "Penghitung dan pencatat",
-              "tugas": "Mengisi tabel hitung, mencatat hasil setiap uji, dan menghitung selisih suhu aktif"
-            },
-            {
-              "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun alasan pemilihan gagasan, dan menyajikan hasil kelompok"
-            }
-          ],
           "langkah": [
             {
               "id": "r1-1",
@@ -1981,7 +1963,6 @@
               "instruksi": "Buat penanda sesuai rancangan. Catat suhu saat wadah ditutup. Tahan penangas pada 38 °C selama 3 menit, lalu naikkan perlahan sekitar 1 °C per menit sambil diaduk dan catat suhu saat penanda aktif. Ulangi tiga kali setelah penanda kembali ke keadaan awal, lalu isi Tabel uji. Apakah kriteria wajib terpenuhi? Jika tidak, tuliskan perubahan rancangan yang kalian coba."
             }
           ],
-          "produk": "Perbandingan gagasan, sketsa berlabel, tabel hitung, penanda yang sudah diuji, hasil uji, dan rancangan perbaikan",
           "rubrik": "rubrik-1",
           "indikatorVariabel": [
             "BK2",

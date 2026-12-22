@@ -36,21 +36,9 @@ defineProps<{ blok: BlokTugasRancangan; kegiatanId: string }>();
     </div>
 
     <div v-if="blok.alatBahan" class="flex flex-col gap-1">
-      <p class="text-sm font-semibold text-ink-800">{{ blok.alatBahan.judul || "Alat dan bahan yang disediakan" }}</p>
+      <p class="text-sm font-semibold text-ink-800">{{ blok.alatBahan.judul || "" }}</p>
       <TabelBlok :blok="{ ...blok.alatBahan, judul: '' }" :kegiatan-id="kegiatanId" />
     </div>
-
-    <div>
-      <p class="text-sm font-semibold text-ink-800">Peran dalam kelompok</p>
-      <dl class="mt-1 grid gap-2 sm:grid-cols-2">
-        <div v-for="p in blok.peranKelompok" :key="p.peran" class="rounded-lg border border-ink-200 bg-surface p-2.5">
-          <dt class="text-sm font-medium text-ink-800">{{ p.peran }}</dt>
-          <dd class="text-sm text-ink-600">{{ p.tugas }}</dd>
-        </div>
-      </dl>
-    </div>
-
-    <p v-if="blok.produk" class="text-sm text-ink-700"><span class="font-semibold">Produk:</span> {{ blok.produk }}</p>
 
     <div class="flex flex-col gap-4 rounded-lg border border-ink-200 bg-surface p-3">
       <LangkahRancangan

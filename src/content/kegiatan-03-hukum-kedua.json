@@ -1436,24 +1436,6 @@
             ],
             "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
           },
-          "peranKelompok": [
-            {
-              "peran": "Penjaga api dan keselamatan",
-              "tugas": "Menyalakan dan memadamkan api, menimbang bahan bakar sebelum dan sesudah pengujian, serta mencatat lama api menyala"
-            },
-            {
-              "peran": "Perancang dan perakit",
-              "tugas": "Menyusun sketsa berlabel, membuat ketel, pipa, dan lambung, serta memastikan sambungan kedap"
-            },
-            {
-              "peran": "Pengukur dan pencatat",
-              "tugas": "Mengukur waktu tempuh dan suhu air talang, mengisi tabel uji dan tabel hitung"
-            },
-            {
-              "peran": "Penelusur dan penyaji",
-              "tugas": "Memilih informasi dari hasil penelusuran, menyusun diagram aliran energi dan alasan pemilihan gagasan, dan menyajikan hasil kelompok"
-            }
-          ],
           "langkah": [
             {
               "id": "r3-1",
@@ -1488,7 +1470,6 @@
               "instruksi": "Buat kapal sesuai rancangan. Timbang bahan bakar sebelum api dinyalakan, ukur suhu air talang, lalu jalankan tiga percobaan di talang 2 m dan catat waktunya di Tabel uji. Catat lama api menyala selama seluruh pengujian, padamkan api, lalu timbang lagi bahan bakarnya dan isi Tabel hitung. Jika kapal tidak bergerak atau lambat, tuliskan penyebabnya menurut konsep mesin kalor dan perubahan yang kalian coba."
             }
           ],
-          "produk": "Perbandingan gagasan, sketsa berlabel, diagram aliran energi, kapal yang sudah diuji, tabel uji, dan tabel hitung",
           "rubrik": "rubrik-3",
           "indikatorVariabel": [
             "BK2",
