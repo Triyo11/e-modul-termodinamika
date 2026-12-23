@@ -38,3 +38,18 @@ export function labelBk(kode: string[]): string {
   const bk = kode.find((k) => k.startsWith("BK"));
   return (bk && labelPitaBk[bk]) || "Ayo bernalar!";
 }
+
+/**
+ * Label pita untuk tugas literasi informasi, menurut indikatornya (keputusan pengguna 23 Des 2026):
+ * LI1 "Ayo petakan!", LI2 "Ayo telusuri!", LI3 "Ayo padukan!", LI4 "Ayo selesaikan!".
+ */
+export const labelPitaLi: Record<string, string> = {
+  LI1: "Ayo petakan!",
+  LI2: "Ayo telusuri!",
+  LI3: "Ayo padukan!",
+  LI4: "Ayo selesaikan!",
+};
+export function labelLi(kode: string[]): string {
+  const li = kode.find((k) => k.startsWith("LI"));
+  return (li && labelPitaLi[li]) || "Ayo berliterasi!";
+}

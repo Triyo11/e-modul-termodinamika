@@ -733,7 +733,7 @@
         {
           "tipe": "penelusuran",
           "id": "telusur-3-1",
-          "judul": "Ayo berliterasi!",
+          "judul": "Ayo telusuri!",
           "pengantar": "Cari sendiri di internet suhu udara maksimum di daerahmu. Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
           "petunjuk": "Pikirkan lembaga mana yang mengukur suhu udara setiap hari. Catat juga tempat dan tanggal pengukurannya. Jika daerahmu tidak ditemukan, pakai stasiun pengamatan yang terdekat.",
           "contohKataKunci": "\"suhu maksimum\" Sleman",
@@ -1067,7 +1067,7 @@
         {
           "tipe": "penelusuran",
           "id": "telusur-3-2",
-          "judul": "Ayo berliterasi!",
+          "judul": "Ayo telusuri!",
           "pengantar": "Cari sendiri di internet cara kerja kapal otok-otok dan kalor pembakaran bahan bakar yang akan kalian pakai (misalnya lilin parafin atau minyak goreng). Tulis pertanyaanmu dan kata kuncinya, lalu nilai sumber yang kamu temukan dengan daftar periksa.",
           "petunjuk": "Pikirkan siapa yang paling tahu: laman fisika universitas, artikel ilmiah, atau penjual mainan? Kalor pembakaran biasanya ditulis dalam kJ/g atau MJ/kg. Catat sumbernya untuk dipakai di Tabel hitung.",
           "contohKataKunci": "\"kapal otok-otok\" cara kerja",

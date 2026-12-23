@@ -1,5 +1,5 @@
 import type { Blok, Kegiatan, Layar } from "@/types/kegiatan";
-import { kodeIndikatorBlok, labelBk } from "@/lib/indikator";
+import { kodeIndikatorBlok, labelBk, labelLi } from "@/lib/indikator";
 import { hitungNomorWorksheet } from "@/lib/worksheet";
 import { idTahapLayar, labelTahap } from "@/lib/tahap";
 
@@ -48,7 +48,7 @@ export function pitaBlok(blok: Blok): string | undefined {
   const urutan = ((blok as { indikatorVariabel?: string[] }).indikatorVariabel ?? kode).map((k) => k.slice(0, 2));
   const teks = [...new Set(urutan)]
     .filter((k) => k === "BK" || k === "LI")
-    .map((k) => (k === "BK" ? labelBk(kode) : "Ayo berliterasi!"));
+    .map((k) => (k === "BK" ? labelBk(kode) : labelLi(kode)));
   return teks.length ? teks.join(" · ") : undefined;
 }
 
