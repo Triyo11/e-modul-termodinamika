@@ -1899,7 +1899,7 @@
     },
     {
       "id": "l7",
-      "judul": "Penilaian KB 3",
+      "judul": "",
       "tahap": "penilaian-autentik",
       "stem": [
         "S",
@@ -1929,10 +1929,6 @@
         ]
       },
       "blok": [
-        {
-          "tipe": "teks",
-          "isi": "Kuis berumpan balik otomatis membantumu memeriksa pemahaman sendiri. Guru menilai student e-worksheet serta perancangan dan pengujian kapal otok-otok kelompokmu dengan rubrik dari tahap Perancangan Solusi."
-        },
         {
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
