@@ -2153,15 +2153,6 @@
       },
       "blok": [
         {
-          "tipe": "teks",
-          "isi": "Kumpulkan dulu data keenam kelompok. Setelah itu, setiap kelompok memaparkan penandanya, hasil ketiga uji, dan letak titik datanya pada grafik data kelas, lalu menerima umpan balik dari kelompok lain. Perbaiki rancanganmu bila perlu. Terakhir, tinjau lagi dugaan awalmu dan tulis kesimpulanmu."
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Data kelas",
-          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat rancangan yang berbeda, jadi data kelas menunjukkan **rancangan mana yang paling tepat ukur** dan apakah suhu aktif terukur cenderung lebih tinggi atau lebih rendah daripada rancangan."
-        },
-        {
           "tipe": "tabel-isian",
           "id": "data-1-kelas",
           "judul": "Tabel data kelas",
