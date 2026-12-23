@@ -195,7 +195,8 @@
     "21 Des 2026 (keputusan pengguna), versi 9.2: kalimat pembuka tentang peragaan burung minum di layar Penyelidikan (l2) dihapus karena peragaan itu sudah tidak dipakai; diganti kalimat pengantar netral.",
     "21 Des 2026 (keputusan pengguna), versi 9.1: konteks perubahan iklim dihapus untuk membatasi fokus materi. Dilepas: blok \"Cuaca yang makin panas\" (BMKG 2024 terpanas) di l1; blok neraca energi Bumi, simulasi efek rumah kaca, dan lkpd-3-10 di l2-batas; tautan Kemenkes cuaca panas; glosarium faktor emisi; empat referensi terkait. Pemantik-3-1 (c), refleksi-3 butir 3, TP 3.5, dan rangkuman 3.5 memakai suhu reservoir dingin pada siang terik tanpa menyebut perubahan iklim. Kuis-3-10 (LI4) diganti dari emisi CO2 AC menjadi biaya listrik AC. Penelusuran suhu udara maksimum (telusur-3-1, lkpd-3-23) dan kuis-3-9 tetap.",
     "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r3-5 (sajian), r3-7 (perbaikan), r3-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
-    "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\"."
+    "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\".",
+    "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', satu paragraf pengantar ringkas, empat animasi, lalu tiga isian). Teks 'Prinsip mesin kapal otok-otok', teks penjelasan per fase, dan tabel 'Satu siklus mesin kapal otok-otok' dihapus karena menjawab demo-3-1 lebih dulu."
   ],
   "pertemuan": [
     {
@@ -1158,7 +1159,7 @@
     },
     {
       "id": "l5",
-      "judul": "Demonstrasi alat dasar: siklus mesin otok-otok",
+      "judul": "",
       "tahap": "pemodelan",
       "stem": [
         "S",
@@ -1197,98 +1198,44 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Alat dasar",
-          "isi": "Kamu tentu sudah pernah melihat kapal otok-otok, tetapi apa yang terjadi di dalam ketel dan pipanya tidak terlihat. Gurumu akan menayangkan **animasi mesinnya per fase**. Animasi ini hanya menampilkan **ketel dan pipa**, tanpa badan kapal, karena bentuk kapalnya akan kamu rancang sendiri. Amati setiap fase, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Prinsip mesin kapal otok-otok",
-          "isi": "Mesin kapal otok-otok tidak memiliki bagian yang bergerak. Di dalamnya ada **ketel** kecil berisi air yang tersambung ke **pipa** yang ujungnya terendam di air. Mesin ini bekerja dalam siklus yang berulang beberapa kali setiap detik, seperti pada keempat animasi dan tabel berikut. Air keluar dari pipa sebagai semburan yang searah, tetapi terisap kembali dari segala arah, sehingga rata-rata gayanya mendorong kapal ke depan."
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Fase 1: dipanaskan",
-          "isi": "Api memanaskan ketel. Sebagian air di dalamnya menguap sehingga tekanan di dalam ketel naik. Pada fase ini mesin menyerap kalor $Q_H$ **dari reservoir panas**, yaitu nyala api."
+          "subjudul": "Demonstrasi konsep dasar",
+          "isi": "Sebuah ketel kecil berisi air disambungkan ke pipa yang ujungnya terendam air, lalu ketel dipanaskan dengan nyala lilin. Keempat animasi berikut menunjukkan siklus mesin itu, yaitu mesin kapal otok-otok. Amati setiap fase, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
         },
         {
           "tipe": "gambar",
           "src": "/media/kb3-otok-1-dipanaskan.svg",
           "alt": "Animasi fase dipanaskan: nyala lilin memanaskan ketel, air di ketel menguap dan bergelembung, tekanan naik, dan kalor Q_H masuk dari reservoir panas.",
           "rasio": "480/360",
+          "lebarMaks": 480,
           "caption": "Fase 1: dipanaskan. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
           "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Fase 2: mendorong",
-          "isi": "Uap bertekanan tinggi memuai dan mendorong kolom air di pipa sampai air menyembur keluar dari ujung pipa. Pada fase ini uap **melakukan usaha** $W$."
         },
         {
           "tipe": "gambar",
           "src": "/media/kb3-otok-2-mendorong.svg",
           "alt": "Animasi fase mendorong: uap memuai dan mendorong kolom air keluar dari ujung pipa; uap melakukan usaha W.",
           "rasio": "480/360",
-          "caption": "Fase 2: mendorong. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "lebarMaks": 480,
+          "caption": "Fase 2: mendorong.",
           "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Fase 3: mengembun",
-          "isi": "Uap sampai di bagian pipa yang terendam air di sekitar kapal. Bagian itu dingin, sehingga uap mengembun dan tekanan turun. Pada fase ini mesin membuang kalor $Q_C$ **ke reservoir dingin**."
         },
         {
           "tipe": "gambar",
           "src": "/media/kb3-otok-3-mengembun.svg",
           "alt": "Animasi fase mengembun: uap sampai di bagian pipa yang terendam air dingin lalu mengembun; kalor Q_C dibuang ke air di sekitar kapal dan tekanan turun.",
           "rasio": "480/360",
-          "caption": "Fase 3: mengembun. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "lebarMaks": 480,
+          "caption": "Fase 3: mengembun.",
           "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Fase 4: mengisap",
-          "isi": "Karena tekanan di dalam turun, air dari sekitar ujung pipa terisap masuk dari segala arah dan mengisi pipa lagi. **Zat kerja kembali ke keadaan awal**, lalu siklus berulang."
         },
         {
           "tipe": "gambar",
           "src": "/media/kb3-otok-4-mengisap.svg",
           "alt": "Animasi fase mengisap: air dari sekitar ujung pipa terisap masuk dari beberapa arah, kolom air naik lagi, dan siklus berulang.",
           "rasio": "480/360",
-          "caption": "Fase 4: mengisap. Animasi diperlambat; pada mesin sungguhan, satu siklus berlangsung jauh lebih singkat.",
+          "lebarMaks": 480,
+          "caption": "Fase 4: mengisap.",
           "sumber": "ilustrasi penulis"
-        },
-        {
-          "tipe": "tabel",
-          "judul": "Satu siklus mesin kapal otok-otok",
-          "mobile": "kartu",
-          "kolom": [
-            "Tahap",
-            "Yang terjadi",
-            "Kaitan dengan mesin kalor"
-          ],
-          "baris": [
-            [
-              "1. Dipanaskan",
-              "Api memanaskan ketel, sebagian air menguap, dan tekanan di dalam ketel naik.",
-              "Menyerap kalor $Q_H$ dari reservoir panas"
-            ],
-            [
-              "2. Mendorong",
-              "Uap memuai dan mendorong air keluar dari pipa.",
-              "Melakukan usaha $W$"
-            ],
-            [
-              "3. Mengembun",
-              "Uap sampai di bagian pipa yang dingin karena bersentuhan dengan air di luar, lalu mengembun; tekanan turun.",
-              "Membuang kalor $Q_C$ ke reservoir dingin"
-            ],
-            [
-              "4. Mengisap",
-              "Air dari luar terisap kembali ke pipa, dan siklus berulang.",
-              "Zat kerja kembali ke keadaan awal"
-            ]
-          ],
-          "sumber": "disusun dari Wikipedia (t.t.) dan University of Maryland Physics Lecture Demonstration Facility (t.t.)"
         },
         {
           "tipe": "isian",
