@@ -199,7 +199,8 @@
     "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', satu paragraf pengantar ringkas, empat animasi, lalu tiga isian). Teks 'Prinsip mesin kapal otok-otok', teks penjelasan per fase, dan tabel 'Satu siklus mesin kapal otok-otok' dihapus karena menjawab demo-3-1 lebih dulu.",
     "23 Des 2026 (keputusan pengguna): teks tahap Pemaparan dan Peninjauan Konsep KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, pengantar refleksi, petunjuk analisis data kelas diringkas).",
     "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 3 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!' (data energi bensin + kapal otok-otok), 'Spesifikasi Tantangan Rancangan' sebelum animasi, 'Mengamati fenomena' (animasi 4 tak dan 2 tak), pengamatan tanpa label (lkpd-3-1), dugaan awal BK1 (lkpd-3-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-3-3), kebutuhan informasi satu kolom (lkpd-3-4). Kalimat tentang nok dan poros nok dipindah ke panduan guru (sudah ada di sana).",
-    "23 Des 2026 (keputusan pengguna): tahap Pertanyaan Pemantik KB 3 disamakan dengan KB 1 (judul layar dikosongkan, teks pengantar dihapus)."
+    "23 Des 2026 (keputusan pengguna): tahap Pertanyaan Pemantik KB 3 disamakan dengan KB 1 (judul layar dikosongkan, teks pengantar dihapus).",
+    "23 Des 2026 (keputusan pengguna): Penyelidikan KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan) dan dibagi empat bagian berdasarkan tinggi halaman + panel simulasi: 1 l2 (arah aliran kalor, Hukum Kedua); 2 l2-mesin (mesin kalor, siklus Carnot, penelusuran suhu udara); 3 l2-pendingin (dipecah dari l2-mesin) + l2-batas; 4 l2-kapal."
   ],
   "pertemuan": [
     {
@@ -451,8 +452,10 @@
     },
     {
       "id": "l2",
-      "judul": "Arah aliran kalor dan Hukum Kedua",
+      "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
+      "judulBagian": "Arah aliran kalor dan Hukum Kedua",
       "stem": [
         "S",
         "T"
@@ -583,8 +586,10 @@
     },
     {
       "id": "l2-mesin",
-      "judul": "Mesin kalor dan siklus Carnot",
+      "judul": "",
       "tahap": "inkuiri",
+      "bagian": 2,
+      "judulBagian": "Mesin kalor dan siklus Carnot",
       "stem": [
         "S",
         "T"
@@ -604,8 +609,7 @@
           "Meminta murid menurunkan batas efisiensi dari rumusan Kelvin-Planck ({lkpd-3-7}).",
           "Mencontohkan widget siklus Carnot, lalu meminta murid mencatat data efisiensi untuk beberapa pasangan suhu.",
           "Meminta murid menelusuri sendiri suhu udara maksimum di daerahnya ({telusur-3-1}) dan menilai setiap sumber dengan daftar periksa penulis, tujuan, bukti, dan kebaruan.",
-          "Meminta murid memadukan suhu itu dengan data widget ({lkpd-3-23}). Suhu yang ditemukan dipakai lagi di tabel hitung rancangan.",
-          "Menjelaskan prinsip mesin pendingin dan pompa kalor serta koefisien performansinya (Persamaan 3.2 dan 3.3)."
+          "Meminta murid memadukan suhu itu dengan data widget ({lkpd-3-23}). Suhu yang ditemukan dipakai lagi di tabel hitung rancangan."
         ],
         "pertanyaanPemantik": [
           "Mengapa Q_C tidak mungkin nol?",
@@ -795,7 +799,30 @@
           "indikatorVariabel": [
             "LI3"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "l2-pendingin",
+      "judul": "",
+      "tahap": "inkuiri",
+      "bagian": 3,
+      "judulBagian": "Mesin pendingin, batas Carnot, dan entropi",
+      "stem": [
+        "S",
+        "T"
+      ],
+      "peranGuru": "Menjelaskan prinsip mesin pendingin dan pompa kalor serta koefisien performansinya.",
+      "indikatorTahap": {
+        "bk": [],
+        "li": []
+      },
+      "panduanGuru": {
+        "kegiatan": [
+          "Menjelaskan prinsip mesin pendingin dan pompa kalor serta koefisien performansinya (Persamaan 3.2 dan 3.3)."
+        ]
+      },
+      "blok": [
         {
           "tipe": "teks",
           "isi": "**Mesin pendingin** dan **pompa kalor** bekerja kebalikan dari mesin kalor: dengan bantuan usaha, keduanya memindahkan kalor dari tempat bersuhu rendah ke tempat bersuhu tinggi. Kinerjanya dinyatakan dengan **koefisien performansi**.",
@@ -844,8 +871,9 @@
     },
     {
       "id": "l2-batas",
-      "judul": "Batas Carnot, koefisien performansi, dan entropi",
+      "judul": "",
       "tahap": "inkuiri",
+      "bagian": 3,
       "stem": [
         "S",
         "T",
@@ -1051,8 +1079,10 @@
     },
     {
       "id": "l2-kapal",
-      "judul": "Energi pada kapal otok-otok",
+      "judul": "",
       "tahap": "inkuiri",
+      "bagian": 4,
+      "judulBagian": "Energi pada kapal otok-otok",
       "stem": [
         "S",
         "T",
