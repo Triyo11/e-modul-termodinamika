@@ -258,11 +258,11 @@
         {
           "tipe": "teks",
           "subjudul": "Yuk Pahami Masalahnya!",
-          "isi": "Hampir semua sepeda motor dan mobil di sekitarmu digerakkan oleh **mesin bensin**. Namun, hanya sekitar **12–30% energi bahan bakar** kendaraan bensin konvensional yang dipakai untuk menggerakkan kendaraan, bergantung pada cara berkendara. Sebagian besar sisanya hilang di mesin, **terutama sebagai panas** (U.S. Department of Energy & U.S. Environmental Protection Agency, t.t.). Data lain untuk mobil bensin mencatat bahwa kerugian panas lewat radiator dan gas buang mencapai sekitar 60–62% energi bahan bakar (U.S. Department of Energy, 2012)."
+          "isi": "Hampir semua sepeda motor dan mobil di sekitarmu digerakkan oleh **mesin bensin**. Namun, hanya sekitar **12–30% energi bahan bakar** kendaraan bensin konvensional yang dipakai untuk menggerakkan kendaraan, bergantung pada cara berkendara. Sebagian besar sisanya hilang di mesin, **terutama sebagai panas**."
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb3-energi-bensin.svg",
+          "src": "/media/kb3-energi-bensin.jpeg",
           "alt": "Mobil bensin dilihat dari samping. Panah oranye lebar dari tangki bensin masuk ke mesin. Dari mesin keluar panah hijau tipis ke arah jalan sebagai energi untuk menggerakkan mobil, serta panah merah yang jauh lebih banyak berupa panas yang keluar lewat radiator di depan, kap mesin, dan knalpot di belakang.",
           "rasio": "520/210",
           "caption": "Sebagian besar energi bensin terbuang sebagai panas.",
@@ -270,11 +270,11 @@
         },
         {
           "tipe": "teks",
-          "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi ada mesin kalor sederhana yang dapat kalian buat sendiri, yaitu **kapal otok-otok**. Mainan tradisional ini setiap tahun dijual di Pasar Sekaten (Adi, 2013) dan bergerak hanya dengan nyala api kecil yang memanaskan air di dalam ketelnya (Ramadhan, 2015). Bantu kelasmu mencari tahu **ke mana perginya energi dari nyala api** dengan merancang kapal otok-otok yang **bergerak secepat mungkin**."
+          "isi": "Terdapat mesin kalor sederhana yang dapat kalian buat sendiri, yaitu **kapal otok-otok**. Mainan tradisional ini bergerak hanya dengan nyala api kecil yang memanaskan air di dalam ketelnya. Bantu kelasmu mencari tahu **ke mana perginya energi dari nyala api** dengan merancang kapal otok-otok yang **bergerak secepat mungkin**."
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb3-energi-lilin.svg",
+          "src": "/media/kb3-energi-lilin.jpeg",
           "alt": "Nyala lilin kecil memanaskan ketel logam yang tersambung ke pipa berujung di air. Banyak panah panas merah menyebar dari api dan ketel ke udara dan ke air, sedangkan hanya satu panah hijau tipis yang menunjukkan energi gerak. Di atasnya ada tanda tanya.",
           "rasio": "520/330",
           "caption": "Ke mana perginya energi dari nyala api kecil?",
