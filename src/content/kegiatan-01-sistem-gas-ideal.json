@@ -1885,7 +1885,7 @@
             "Bagian pengindera suhu harus memanfaatkan udara di dalam wadah tertutup",
             "Tekanan udara luar dianggap 101 kPa dan dicatat suhu saat wadah ditutup",
             "Bagian yang diuji harus muat dicelupkan ke penangas lab dan tahan air",
-            "Memakai bahan dari daftar yang sudah disediakan dan barang bekas di sekitar rumah", 
+            "Memakai bahan dari daftar yang sudah disediakan dan barang bekas di sekitar rumah",
             "Boleh menggunakan baterai paling tinggi 3 V"
           ],
           "alatBahan": {
@@ -2132,13 +2132,11 @@
       "peranGuru": "Memfasilitasi presentasi keenam kelompok, memberi pertanyaan refleksi dan umpan balik.",
       "panduanGuru": {
         "kegiatan": [
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan penandanya, melaporkan hasil uji, dan menjelaskan konsep yang bekerja. Kelompok lain menganalisis paparan satu kelompok dan memberi umpan balik ({lkpd-1-33}).",
           "Mengumpulkan data keenam kelompok di papan tulis, lalu meminta setiap murid menyalinnya ke Tabel data kelas ({data-1-kelas}).",
-          "Memodelkan cara membaca grafik data kelas: titik yang memenuhi kriteria berada di antara garis 38 °C dan 41 °C, dan jarak titik terukur dari titik rancangan menunjukkan ketepatan ukur ({grafik-1-kelas}, {lkpd-1-34}). Bahas contoh pengolahan data: kriteria wajib harus terpenuhi pada setiap uji, bukan hanya pada rata-rata.",
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok) ({r1-5}). Setiap kelompok memperagakan penandanya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan konsep yang bekerja.",
-          "Meminta setiap kelompok menganalisis paparan satu kelompok lain dan memberi umpan balik ({lkpd-1-33}).",
-          "Memberi waktu kelompok memperbaiki rancangan, terutama bila kriteria wajib belum terpenuhi pada setiap uji, lalu menguji ulang jika waktu cukup ({r1-7}).",
-          "Memberi umpan balik tentang pengaruh tekanan udara luar pada penanda berbasis udara tertutup ({lkpd-1-15}), lalu meminta kelompok menjelaskan cara kerja penandanya dengan hukum gas dan Hukum Ke-Nol ({r1-6}).",
-          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan ({lkpd-1-11}) dan memakai informasi bersumber untuk menjawab masalah awal ({lkpd-1-31}).",
+          "Memodelkan cara membaca grafik data kelas: titik yang memenuhi kriteria berada di antara garis 38 °C dan 41 °C, dan jarak titik terukur dari titik rancangan menunjukkan ketepatan ukur ({grafik-1-kelas}, {lkpd-1-34}). Kriteria harus terpenuhi pada setiap uji, bukan hanya pada rata-rata.",
+          "Membimbing murid meninjau dugaan awalnya ({refleksi-1}), lalu menulis kesimpulan konsep ({lkpd-1-11}).",
+          "Meminta murid memakai informasi bersumber untuk menjawab masalah Bu Sari ({lkpd-1-31}).",
           "Menilai setiap kelompok dengan rubrik-1. Mengumumkan pemenang lomba, yaitu kelompok yang lolos ketiga uji dengan selisih suhu aktif terkecil, secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
@@ -2152,6 +2150,17 @@
         ]
       },
       "blok": [
+        {
+          "tipe": "isian",
+          "id": "lkpd-1-33",
+          "format": "teks-panjang",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Besaran apa yang dimanfaatkan dan bagaimana tandanya muncul? b) Seberapa tepat penandanya: apakah kriterianya terpenuhi pada ketiga uji, dan berapa selisih suhu aktif terukur terhadap rancangan? c) Apakah penjelasan konsepnya tepat? d) Tuliskan satu saran perbaikan.",
+          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
+          "baris": 8,
+          "indikatorVariabel": [
+            "BK3"
+          ]
+        },
         {
           "tipe": "tabel-isian",
           "id": "data-1-kelas",
@@ -2263,90 +2272,6 @@
           "baris": 6,
           "indikatorVariabel": [
             "BK4"
-          ]
-        },
-        {
-          "tipe": "contoh",
-          "judul": "Contoh pengolahan data: menilai hasil uji satu kelompok (data ilustratif)",
-          "soal": "Misalkan sebuah kelompok merancang penandanya aktif pada 40 °C. Pada uji 38 °C penanda tidak aktif. Saat penangas dinaikkan, penanda aktif pada 40,8 °C, 41,2 °C, dan 40,6 °C. Apakah rancangan ini memenuhi kriteria wajib, dan apa yang perlu diperbaiki?",
-          "langkah": [
-            "Rata-rata suhu aktif terukur: $(40{,}8 + 41{,}2 + 40{,}6)/3 \\approx 40{,}9$ °C. Selisih terhadap rancangan: $+0{,}9$ °C.",
-            "Kriteria wajib 1 terpenuhi karena penanda tidak aktif pada 38 °C.",
-            "Kriteria wajib 2 tidak terpenuhi pada uji kedua (41,2 °C), walaupun rata-ratanya di bawah 41 °C. Kriteria harus terpenuhi pada setiap uji, bukan hanya pada rata-rata.",
-            "Suhu aktif terukur selalu lebih tinggi daripada rancangan. Penyebab yang masuk akal: penangas terus dipanaskan sehingga udara di dalam wadah tertinggal dari suhu air (Hukum Ke-Nol), dan sebagian udara di selang atau bagian di atas air tidak ikut memanas.",
-            "Perbaikan yang dapat diuji: menurunkan suhu aktif rancangan sekitar 1 °C, memperkecil bagian udara yang tidak terendam, atau menurunkan laju pemanasan saat pengujian."
-          ],
-          "catatan": "Angka di contoh ini rekaan, bukan hasil uji. Data kelasmu yang menentukan apakah penanda cenderung terlambat atau terlalu cepat."
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-1",
-          "langkah": [
-            {
-              "id": "r1-5",
-              "tahap": "menyajikan",
-              "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, perhitungan perubahan tekanan atau volume, hasil ketiga uji, letak titik data kelompokmu pada grafik data kelas, dan penjelasan konsep yang bekerja (hukum gas dan kesetimbangan termal)."
-            }
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-33",
-          "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Besaran apa yang dimanfaatkan dan bagaimana tandanya muncul? b) Seberapa tepat penandanya: apakah kriteria wajib terpenuhi pada ketiga uji, dan berapa selisih suhu aktif terukur terhadap rancangan? c) Apakah penjelasan konsepnya tepat? d) Tuliskan satu saran perbaikan.",
-          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
-          "baris": 8,
-          "indikatorVariabel": [
-            "BK3"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-1",
-          "langkah": [
-            {
-              "id": "r1-7",
-              "tahap": "memperbaiki",
-              "format": "teks-panjang",
-              "instruksi": "Perhatikan umpan balik dari kelompok lain dan letak titik datamu pada grafik data kelas. Jika kriteria wajib belum terpenuhi pada setiap uji, tuliskan bagian rancangan yang kalian perbaiki, alasannya, dan hasil uji ulangnya. Jika sudah terpenuhi, tuliskan perbaikan yang dapat membuat penanda kalian lebih tepat ukur."
-            }
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-1-15",
-          "format": "angka",
-          "inputmode": "decimal",
-          "pertanyaan": "Sebuah alat peringatan memakai wadah kaku tertutup yang ditutup pada 27 °C dan 101 kPa. Alat memberi tanda ketika tekanan di dalam wadah melebihi tekanan udara luar sebesar 6,0 kPa. Misalkan di jalan pegunungan tekanan udara luar turun menjadi 95 kPa. Pada suhu berapa (dalam °C) alat itu sekarang memberi tanda?",
-          "petunjuk": "Tanda muncul ketika tekanan di dalam wadah sama dengan tekanan luar ditambah 6,0 kPa. Volume dan jumlah mol udara di dalam wadah tetap. Gunakan Persamaan 1.4.",
-          "satuan": "°C",
-          "jawabanRujukan": 27,
-          "toleransi": 1,
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-1",
-          "langkah": [
-            {
-              "id": "r1-6",
-              "tahap": "menganalisis-cara-kerja",
-              "format": "teks-panjang",
-              "instruksi": "Jelaskan cara kerja penanda kelompokmu dari saat dicelupkan ke penangas sampai tandanya muncul. Sebutkan besaran yang berubah pada setiap bagian alat dan hukum yang menjelaskannya. Gunakan kasus tekanan udara luar di atas untuk menjelaskan kapan penandamu tidak lagi tepat ukur."
-            }
-          ],
-          "indikatorVariabel": [
-            "BK3",
-            "LI4"
           ]
         },
         {
@@ -2936,7 +2861,8 @@
     "21 Des 2026 (permintaan pengguna): penjelasan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro ditambahkan di akhir layar l3 (Penyelidikan), setelah Percobaan A–D, beserta tabel ringkasan (Radjawane dkk., 2022, hlm. 177–181). Rumus Gay-Lussac dipindah dari l5; rumus Boyle, Charles, Avogadro di l6 dihapus (diganti rujukan). Penomoran baru: 1.1 Ek, 1.2 Boyle, 1.3 Charles, 1.4 Gay-Lussac, 1.5 Avogadro, 1.6 pV = nRT, 1.7 pV = NkT, 1.8 gabungan, 1.9 van der Waals.",
     "21 Des 2026 (permintaan pengguna): semua materi KB 1 dikumpulkan di tahap Penyelidikan (l3): empat hukum gas, persamaan umum gas (1.6), callout kelvin, callout tekanan mutlak, rumus perubahan tekanan dan volume (jangkar rumus-perubahan-tekanan-volume) dan contoh 38/41 °C, tautan sumber hukum gas. Perancangan Solusi (l5) langsung dibuka dengan pembagian kelompok; Pengolahan Data (l6) tanpa paragraf/rumus hukum gas; lkpd-1-29 menjadi memeriksa data terhadap hukum gas. Penomoran: 1.6 persamaan umum gas, 1.7 pV = nRT, 1.8 pV = NkT, 1.9 van der Waals.",
     "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-1-1 BK3, soal (2) strategi-1-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
-    "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 10.0: layar disusun menjadi konstruktivisme (l1), bertanya (l4, pertanyaan pemantik guru: pemantik-1-1 BK2, pemantik-1-2 LI1), inkuiri (l2-telusur, l2-setimbang, l2-sistem, l2, l3, l3-nyata), pemodelan (l6, demonstrasi alat dasar balon di mulut botol: demo-1-1 BK3, demo-1-2 BK2, demo-1-3 LI3), masyarakat belajar (l5), refleksi (l7), penilaian autentik (l8). Pertemuan 1 = konstruktivisme sampai pemodelan; pertemuan 2 = masyarakat belajar sampai penilaian autentik. Pindahan: grafik Percobaan A-C dan lkpd-1-10 (kini BK4, soal (2) lkpd-1-29) ke l3; Persamaan 1.7 dan 1.8 dari l4 ke l3; gas ideal-gas nyata dan tekanan uap jenuh ke l3-nyata; data kelas, grafik kelas, lkpd-1-34, contoh pengolahan, dan r1-5 ke refleksi. Baru: r1-7 memperbaiki (refleksi). Dihapus: tanya-1-1, tanya-1-2, strategi-1-1, strategi-1-2 (diganti pertanyaan pemantik dan demo-1-2), lkpd-1-14 (tumpang tindih dengan lkpd-1-31), lkpd-1-30 (isinya masuk petunjuk demo-1-3). Indikator disesuaikan dengan Tabel 2.12 proposal revisi 27: lkpd-1-32 BK2, lkpd-1-33 BK3, r1-5 LI4. Keputusan 19 Des \"tanpa alat peragaan\" digantikan keputusan 21 Des (guru memperagakan alat dasar pada tahap pemodelan)."
+    "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 10.0: layar disusun menjadi konstruktivisme (l1), bertanya (l4, pertanyaan pemantik guru: pemantik-1-1 BK2, pemantik-1-2 LI1), inkuiri (l2-telusur, l2-setimbang, l2-sistem, l2, l3, l3-nyata), pemodelan (l6, demonstrasi alat dasar balon di mulut botol: demo-1-1 BK3, demo-1-2 BK2, demo-1-3 LI3), masyarakat belajar (l5), refleksi (l7), penilaian autentik (l8). Pertemuan 1 = konstruktivisme sampai pemodelan; pertemuan 2 = masyarakat belajar sampai penilaian autentik. Pindahan: grafik Percobaan A-C dan lkpd-1-10 (kini BK4, soal (2) lkpd-1-29) ke l3; Persamaan 1.7 dan 1.8 dari l4 ke l3; gas ideal-gas nyata dan tekanan uap jenuh ke l3-nyata; data kelas, grafik kelas, lkpd-1-34, contoh pengolahan, dan r1-5 ke refleksi. Baru: r1-7 memperbaiki (refleksi). Dihapus: tanya-1-1, tanya-1-2, strategi-1-1, strategi-1-2 (diganti pertanyaan pemantik dan demo-1-2), lkpd-1-14 (tumpang tindih dengan lkpd-1-31), lkpd-1-30 (isinya masuk petunjuk demo-1-3). Indikator disesuaikan dengan Tabel 2.12 proposal revisi 27: lkpd-1-32 BK2, lkpd-1-33 BK3, r1-5 LI4. Keputusan 19 Des \"tanpa alat peragaan\" digantikan keputusan 21 Des (guru memperagakan alat dasar pada tahap pemodelan).",
+    "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan dengan urutan pemaparan (lkpd-1-33), olah data kelas (data-1-kelas, grafik-1-kelas, lkpd-1-34), peninjauan konsep (refleksi-1, lkpd-1-11), lalu menjawab masalah awal (lkpd-1-31). Dihapus: contoh pengolahan data, r1-5 (sajian), r1-7 (perbaikan), lkpd-1-15 (kasus tekanan udara luar), r1-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah."
   ],
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",

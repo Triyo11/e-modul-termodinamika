@@ -37,7 +37,7 @@ export const penjelasTahap: Record<string, string> = {
   bertanya: "Jawab pertanyaan pemantik dari gurumu beserta alasannya, lalu tulis pertanyaan lanjutan dan informasi yang perlu kamu cari.",
   "masyarakat-belajar": "Bersama kelompokmu, tetapkan masalah, bandingkan gagasan, lalu rancang, rakit, dan uji alatmu.",
   pemodelan: "Amati alat dasar yang diperagakan gurumu, jelaskan prinsip kerjanya, lalu usulkan cara mengembangkannya.",
-  refleksi: "Olah data kelas, paparkan alat rancanganmu, terima umpan balik, perbaiki rancangan bila perlu, lalu tinjau dugaan awalmu dan tulis kesimpulanmu.",
+  refleksi: "Paparkan alat rancanganmu dan beri umpan balik, olah data kelas, tinjau dugaan awalmu dan tulis kesimpulanmu, lalu jawab masalah di awal kegiatan.",
   "penilaian-autentik": "Kerjakan kuis dan kumpulkan hasil kerjamu untuk dinilai guru.",
 };
 
