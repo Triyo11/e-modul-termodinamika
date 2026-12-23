@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 110 520 210" role="img" aria-labelledby="t d">
+<title id="t">Sebagian besar energi bensin terbuang sebagai panas</title>
+<desc id="d">Mobil bensin dilihat dari samping. Panah oranye lebar dari tangki bensin masuk ke mesin. Dari mesin keluar panah hijau yang tipis ke arah roda, yaitu energi untuk menggerakkan mobil, serta panah merah yang jauh lebih lebar berupa panas yang keluar lewat radiator di depan dan lewat knalpot di belakang.</desc>
+<defs>
+  <linearGradient id="langit3" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1E2A44"/>
+    <stop offset="1" stop-color="#3B3355"/>
+  </linearGradient>
+  <marker id="ujungMerah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F87171"/></marker>
+  <marker id="ujungHijau" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#86EFAC"/></marker>
+</defs>
+<rect y="110" width="520" height="210" fill="url(#langit3)"/>
+<!-- jalan -->
+<rect x="0" y="262" width="520" height="68" fill="#2E2E33"/>
+<g stroke="#BDB8AF" stroke-width="4" stroke-dasharray="26 22"><line x1="0" y1="300" x2="520" y2="300"/></g>
+<!-- badan mobil -->
+<path d="M110,236 L120,200 Q130,182 152,180 L200,178 L232,146 Q240,138 254,138 L330,138 Q346,138 356,150 L384,180 L414,184 Q432,188 436,206 L438,236 Z" fill="#3B82F6" stroke="#101014" stroke-width="2"/>
+<path d="M244,150 L330,150 Q340,150 346,158 L364,180 L222,180 Z" fill="#93C5FD" stroke="#101014" stroke-width="1.5"/>
+<line x1="292" y1="150" x2="292" y2="180" stroke="#101014" stroke-width="2"/>
+<!-- roda -->
+<g fill="#101014" stroke="#BDB8AF" stroke-width="3"><circle cx="170" cy="240" r="24"/><circle cx="380" cy="240" r="24"/></g>
+<g fill="#5E5E5E"><circle cx="170" cy="240" r="9"/><circle cx="380" cy="240" r="9"/></g>
+<!-- radiator di depan (kanan) -->
+<rect x="426" y="192" width="10" height="30" fill="#BDB8AF" stroke="#101014"/>
+<!-- mesin -->
+<rect x="360" y="186" width="54" height="36" rx="4" fill="#5E5E5E" stroke="#FFF8EC" stroke-width="1.5"/>
+<g stroke="#FFF8EC" stroke-width="1.2" opacity="0.7"><line x1="370" y1="190" x2="370" y2="218"/><line x1="382" y1="190" x2="382" y2="218"/><line x1="394" y1="190" x2="394" y2="218"/><line x1="406" y1="190" x2="406" y2="218"/></g>
+<!-- tangki bensin dan knalpot (belakang, kiri) -->
+<rect x="196" y="212" width="46" height="20" rx="4" fill="#B45309" stroke="#101014" stroke-width="1.5"/>
+<rect x="96" y="238" width="30" height="7" rx="3" fill="#BDB8AF" stroke="#101014"/>
+<!-- panah energi bensin: tangki ke mesin -->
+<path d="M242,222 C290,222 320,206 356,204" stroke="#FDBA8C" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M352,190 L370,204 L352,218 Z" fill="#FDBA8C"/>
+<!-- panah energi gerak (tipis, hijau) ke roda depan -->
+<path d="M396,224 C404,262 430,276 488,276" stroke="#86EFAC" stroke-width="4" fill="none" marker-end="url(#ujungHijau)"/>
+<!-- panas lewat radiator (depan) -->
+<g fill="none" stroke="#F87171" stroke-width="7" stroke-linecap="round" marker-end="url(#ujungMerah)">
+  <path d="M446,196 q14,-10 26,0 t28,-4"/>
+  <path d="M446,214 q14,-10 26,0 t28,-4"/>
+</g>
+<!-- panas lewat knalpot (belakang) -->
+<g fill="none" stroke="#F87171" stroke-width="7" stroke-linecap="round" marker-end="url(#ujungMerah)">
+  <path d="M92,242 q-12,-10 -24,0 t-26,-4"/>
+</g>
+<g fill="#BDB8AF" opacity="0.35"><circle cx="40" cy="226" r="10"/><circle cx="24" cy="212" r="12"/><circle cx="12" cy="194" r="13"/></g>
+<!-- gelombang panas di atas kap mesin -->
+<g stroke="#F87171" stroke-width="3" fill="none" opacity="0.75">
+  <path d="M372,170 q6,-8 0,-16 t0,-16"/><path d="M390,172 q6,-8 0,-16 t0,-16"/><path d="M408,174 q6,-8 0,-16 t0,-16"/>
+</g>
+</svg>
