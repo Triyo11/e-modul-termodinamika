@@ -196,7 +196,8 @@
     "21 Des 2026 (keputusan pengguna), versi 9.1: konteks perubahan iklim dihapus untuk membatasi fokus materi. Dilepas: blok \"Cuaca yang makin panas\" (BMKG 2024 terpanas) di l1; blok neraca energi Bumi, simulasi efek rumah kaca, dan lkpd-3-10 di l2-batas; tautan Kemenkes cuaca panas; glosarium faktor emisi; empat referensi terkait. Pemantik-3-1 (c), refleksi-3 butir 3, TP 3.5, dan rangkuman 3.5 memakai suhu reservoir dingin pada siang terik tanpa menyebut perubahan iklim. Kuis-3-10 (LI4) diganti dari emisi CO2 AC menjadi biaya listrik AC. Penelusuran suhu udara maksimum (telusur-3-1, lkpd-3-23) dan kuis-3-9 tetap.",
     "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r3-5 (sajian), r3-7 (perbaikan), r3-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
     "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\".",
-    "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', satu paragraf pengantar ringkas, empat animasi, lalu tiga isian). Teks 'Prinsip mesin kapal otok-otok', teks penjelasan per fase, dan tabel 'Satu siklus mesin kapal otok-otok' dihapus karena menjawab demo-3-1 lebih dulu."
+    "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', satu paragraf pengantar ringkas, empat animasi, lalu tiga isian). Teks 'Prinsip mesin kapal otok-otok', teks penjelasan per fase, dan tabel 'Satu siklus mesin kapal otok-otok' dihapus karena menjawab demo-3-1 lebih dulu.",
+    "23 Des 2026 (keputusan pengguna): teks tahap Pemaparan dan Peninjauan Konsep KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, pengantar refleksi, petunjuk analisis data kelas diringkas)."
   ],
   "pertemuan": [
     {
@@ -1607,7 +1608,7 @@
     },
     {
       "id": "l6",
-      "judul": "Pemaparan kapal, data kelas, dan kesimpulan",
+      "judul": "",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -1657,7 +1658,7 @@
           "tipe": "tabel-isian",
           "id": "data-3-kelas",
           "judul": "Tabel data kelas",
-          "instruksi": "Isi data setiap kelompok dari tabel uji dan tabel hitungnya. Kolom abu-abu dihitung otomatis; suhu uap di ketel dianggap 100 °C.",
+          "instruksi": "Isi data setiap kelompok dari tabel uji dan tabel hitungnya. Kolom abu-abu dihitung otomatis (suhu uap di ketel 100 °C).",
           "kolom": [
             {
               "kunci": "kel",
@@ -1798,7 +1799,7 @@
           "id": "lkpd-3-24",
           "format": "teks-panjang",
           "pertanyaan": "Dari data kelas: a) Rancangan kelompok mana yang tercepat, dan keputusan rancangan apa yang membuatnya unggul? b) Apakah daya pemanas yang lebih besar selalu membuat kapal lebih cepat? c) Bandingkan energi gerak kapal dengan energi bahan bakar dan batas Carnot. Mengapa semua kapal bekerja jauh di bawah batas Carnot?",
-          "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan dengan kalor yang terbuang dari api ke udara, kalor yang terbuang dari pipa ke air, hambatan air, dan proses yang tidak reversibel.",
+          "petunjuk": "Kaitkan dengan kalor yang terbuang dari api ke udara, kalor yang terbuang dari pipa ke air, hambatan air, dan Hukum Kedua.",
           "baris": 6,
           "indikatorVariabel": [
             "BK4"
@@ -1808,7 +1809,7 @@
           "tipe": "refleksi",
           "id": "refleksi-3",
           "tinjauUlang": "lkpd-3-2",
-          "pengantar": "Ini dugaan awalmu tentang energi bensin yang terbuang sebagai panas.",
+          "pengantar": "Ini dugaan awalmu di awal kegiatan.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Jelaskan dengan rumusan Kelvin-Planck mengapa mesin bensin dan kapal otok-otok kelompokmu harus membuang kalor ke reservoir dingin, dan dengan rumusan Clausius mengapa mesin pendingin memerlukan usaha.",

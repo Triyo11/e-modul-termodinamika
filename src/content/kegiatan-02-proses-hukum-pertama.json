@@ -190,7 +190,8 @@
     "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 2 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!', 'Spesifikasi Tantangan Rancangan' sebelum simulasi, pengamatan simulasi tanpa label (lkpd-2-1), dugaan awal BK1 (lkpd-2-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-2-3), kebutuhan informasi satu kolom (lkpd-2-4). Teks 'Jembatan angkat sungguhan' diringkas menjadi satu kalimat di cerita; teks tantangan lomba dihapus (isinya pindah ke spesifikasi).",
     "23 Des 2026 (keputusan pengguna, pilihan A): masalah KB 2 diubah. Pintu jembatan kini diangkat dengan motor listrik, tetapi listrik kampung sering padam; warga ingin memanfaatkan panas tungku pengasapan ikan tanpa bergantung pada listrik. Ilustrasi kb2-jembatan-tali.svg diganti kb2-jembatan-listrik.svg; opsi pengecoh kuis-2-1 (b) disesuaikan.",
     "23 Des 2026 (keputusan pengguna): Penyelidikan KB 2 dibagi tiga bagian yang seimbang (diukur dengan tinggi halaman + panel simulasi): 1 l2; 2 l2-hukum1 + l2-proses (isobarik, isotermal); 3 l2-proses-lanjut (adiabatik, siklus, ringkasan, tinggi angkat). Layar l2-proses dipecah di 'Proses adiabatik'.",
-    "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 2 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', paragraf pengantar ringkas, kalimat pembuka demo-2-2 menyebut kriteria)."
+    "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 2 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', paragraf pengantar ringkas, kalimat pembuka demo-2-2 menyebut kriteria).",
+    "23 Des 2026 (keputusan pengguna): teks tahap Pemaparan dan Peninjauan Konsep KB 2 disamakan gayanya dengan KB 1 (judul layar dikosongkan, pengantar refleksi, petunjuk analisis data kelas diringkas)."
   ],
   "pertemuan": [
     {
@@ -1621,7 +1622,7 @@
     },
     {
       "id": "l6",
-      "judul": "Pemaparan pendorong, data kelas, dan kesimpulan",
+      "judul": "",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -1779,14 +1780,14 @@
           "sumbuY": "mu",
           "labelX": "kelompok",
           "labelY": "beban terberat terukur (kg)",
-          "instruksi": "Kelompok mana yang mengangkat beban paling berat? Apakah pemenangnya juga kelompok dengan wadah udara terbesar?"
+          "instruksi": "Kelompok mana yang mengangkat beban paling berat? Apakah kelompok itu juga memakai wadah udara terbesar?"
         },
         {
           "tipe": "isian",
           "id": "lkpd-2-25",
           "format": "teks-panjang",
           "pertanyaan": "Dari data kelas: a) Rancangan kelompok mana yang mengangkat beban paling berat, dan keputusan rancangan apa yang membuatnya unggul? b) Bagaimana pengaruh volume wadah udara dan suhu penangas terhadap beban terberat? c) Mengapa hasil ukur berbeda dari hitungan? d) Mengapa bagian kalor yang mengangkat beban kecil pada semua pendorong?",
-          "petunjuk": "Gunakan kalimat seperti \"makin besar ..., makin ... karena ...\". Kaitkan selisih dengan kebocoran, gesekan pengisap, udara di selang, tuas, atau suhu udara yang belum setimbang. Kaitkan bagian kalor yang kecil dengan Hukum Pertama dan usaha untuk mendorong udara luar.",
+          "petunjuk": "Kaitkan dengan kebocoran, gesekan pengisap, udara di selang yang tidak ikut memanas, dan Hukum Pertama.",
           "baris": 5,
           "indikatorVariabel": [
             "BK4"
@@ -1796,7 +1797,7 @@
           "tipe": "refleksi",
           "id": "refleksi-2",
           "tinjauUlang": "lkpd-2-2",
-          "pengantar": "Ini dugaan awalmu tentang sumber energi untuk mendorong dinding wadah dan mengangkat pintu jembatan.",
+          "pengantar": "Ini dugaan awalmu di awal kegiatan.",
           "pertanyaan": [
             "Bagian mana dari dugaan awalmu yang kini terbukti, dan bagian mana yang perlu diperbaiki?",
             "Gunakan Hukum Pertama untuk menjelaskan ke mana saja kalor dari penangas pergi pada pendorong kelompokmu. Mengapa hanya sebagian kecil yang menjadi usaha untuk mengangkat beban?"
@@ -1819,7 +1820,7 @@
           "tipe": "isian",
           "id": "lkpd-2-22",
           "format": "teks-panjang",
-          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah warga kampung di awal kegiatan. Jelaskan pendorong yang kamu sarankan untuk pintu jembatan sungguhan, proses yang dialami udara selama pintu diangkat dan diturunkan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
+          "pertanyaan": "Gunakan informasi yang sudah kamu kumpulkan untuk menjawab masalah warga kampung. Jelaskan pendorong yang kamu sarankan agar pintu jembatan tetap dapat diangkat saat listrik padam, proses yang dialami udara selama pintu diangkat dan diturunkan, serta ke mana kalor dari tungku pergi. Cantumkan sumber yang kamu pakai.",
           "baris": 5,
           "wajibSumber": true,
           "minSumber": 2,
