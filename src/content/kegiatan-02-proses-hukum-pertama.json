@@ -188,7 +188,8 @@
     "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r2-5 (sajian), r2-7 (perbaikan), r2-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
     "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\".",
     "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 2 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!', 'Spesifikasi Tantangan Rancangan' sebelum simulasi, pengamatan simulasi tanpa label (lkpd-2-1), dugaan awal BK1 (lkpd-2-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-2-3), kebutuhan informasi satu kolom (lkpd-2-4). Teks 'Jembatan angkat sungguhan' diringkas menjadi satu kalimat di cerita; teks tantangan lomba dihapus (isinya pindah ke spesifikasi).",
-    "23 Des 2026 (keputusan pengguna, pilihan A): masalah KB 2 diubah. Pintu jembatan kini diangkat dengan motor listrik, tetapi listrik kampung sering padam; warga ingin memanfaatkan panas tungku pengasapan ikan tanpa bergantung pada listrik. Ilustrasi kb2-jembatan-tali.svg diganti kb2-jembatan-listrik.svg; opsi pengecoh kuis-2-1 (b) disesuaikan."
+    "23 Des 2026 (keputusan pengguna, pilihan A): masalah KB 2 diubah. Pintu jembatan kini diangkat dengan motor listrik, tetapi listrik kampung sering padam; warga ingin memanfaatkan panas tungku pengasapan ikan tanpa bergantung pada listrik. Ilustrasi kb2-jembatan-tali.svg diganti kb2-jembatan-listrik.svg; opsi pengecoh kuis-2-1 (b) disesuaikan.",
+    "23 Des 2026 (keputusan pengguna): Penyelidikan KB 2 dibagi tiga bagian yang seimbang (diukur dengan tinggi halaman + panel simulasi): 1 l2; 2 l2-hukum1 + l2-proses (isobarik, isotermal); 3 l2-proses-lanjut (adiabatik, siklus, ringkasan, tinggi angkat). Layar l2-proses dipecah di 'Proses adiabatik'."
   ],
   "pertemuan": [
     {
@@ -413,6 +414,8 @@
       "id": "l2",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 1,
+      "judulBagian": "Diagram p-V dan jembatan angkat",
       "stem": [
         "S",
         "T"
@@ -590,6 +593,8 @@
       "id": "l2-hukum1",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 2,
+      "judulBagian": "Hukum Pertama dan usaha gas",
       "stem": [
         "S",
         "M"
@@ -741,6 +746,7 @@
       "id": "l2-proses",
       "judul": "",
       "tahap": "inkuiri",
+      "bagian": 2,
       "stem": [
         "S",
         "T",
@@ -759,18 +765,10 @@
       "panduanGuru": {
         "kegiatan": [
           "Mengerjakan contoh soal isobarik dan isotermal langkah demi langkah sebagai model, termasuk konversi L ke m³.",
-          "Meminta murid menghitung usaha isotermal sendiri ({lkpd-2-10}) dan memeriksanya dengan widget.",
-          "Menjelaskan proses adiabatik dan Hukum Pertama pada empat proses, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
-          "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan, lalu mengumpulkan informasi ({lkpd-2-16}) dan merumuskan pola umumnya ({lkpd-2-21}).",
-          "Membahas contoh soal pendorong spuit: beban menetapkan tekanan, udara memuai pada tekanan tetap, dan hanya sebagian kecil kalor yang mengangkat beban."
-        ],
-        "pertanyaanPemantik": [
-          "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?",
-          "Mengapa beban yang lebih berat membuat pengisap terangkat lebih rendah, padahal udaranya dipanaskan sampai suhu yang sama?"
+          "Meminta murid menghitung usaha isotermal sendiri ({lkpd-2-10}) dan memeriksanya dengan widget."
         ],
         "antisipasi": [
-          "Murid lupa mengubah liter ke m³. Ingatkan bahwa kPa × L = J.",
-          "Murid memakai tekanan terukur pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak, $p_0 + mg/A$."
+          "Murid lupa mengubah liter ke m³. Ingatkan bahwa kPa × L = J."
         ]
       },
       "blok": [
@@ -877,7 +875,45 @@
           ],
           "tampilkanLuas": true,
           "instruksi": "Pilih proses isobarik dan seret titik akhir ke 3 L. Bandingkan luasnya dengan hasil contoh soal isobarik (400 J). Lalu mulai lagi dari keadaan awal, pilih proses isotermal, dan seret titik akhir ke 2 L. Bandingkan luasnya dengan hasil hitunganmu."
-        },
+        }
+      ]
+    },
+    {
+      "id": "l2-proses-lanjut",
+      "judul": "",
+      "tahap": "inkuiri",
+      "bagian": 3,
+      "judulBagian": "Proses adiabatik, siklus, dan tinggi angkat",
+      "stem": [
+        "S",
+        "T",
+        "M"
+      ],
+      "indikatorTahap": {
+        "bk": [
+          "BK3",
+          "BK4"
+        ],
+        "li": [
+          "LI2"
+        ]
+      },
+      "peranGuru": "Mencontohkan perhitungan W = pΔV dan W = nRT ln(V2/V1), membimbing murid memeriksa hasilnya dengan widget diagram p-V, lalu menerapkannya pada pendorong spuit.",
+      "panduanGuru": {
+        "kegiatan": [
+          "Menjelaskan proses adiabatik dan Hukum Pertama pada empat proses, lalu meminta murid menurunkan bentuk Hukum Pertama untuk isokhorik dan adiabatik ({lkpd-2-12}).",
+          "Meminta murid mengisi ringkasan empat proses sebelum membuka tabel rujukan, lalu mengumpulkan informasi ({lkpd-2-16}) dan merumuskan pola umumnya ({lkpd-2-21}).",
+          "Membahas contoh soal pendorong spuit: beban menetapkan tekanan, udara memuai pada tekanan tetap, dan hanya sebagian kecil kalor yang mengangkat beban."
+        ],
+        "pertanyaanPemantik": [
+          "Mengapa usaha pada dua lintasan berbeda dapat berbeda walaupun keadaan awal dan akhirnya sama?",
+          "Mengapa beban yang lebih berat membuat pengisap terangkat lebih rendah, padahal udaranya dipanaskan sampai suhu yang sama?"
+        ],
+        "antisipasi": [
+          "Murid memakai tekanan terukur pada W = pΔV. Tegaskan bahwa usaha oleh udara memakai tekanan mutlak, $p_0 + mg/A$."
+        ]
+      },
+      "blok": [
         {
           "tipe": "teks",
           "isi": "Proses tanpa pertukaran kalor ($Q = 0$) disebut **proses adiabatik**; proses ini terjadi bila berlangsung sangat cepat atau di dalam sistem yang terisolasi dengan baik. Usaha oleh gas pada proses adiabatik sepenuhnya berasal dari penurunan energi dalamnya.",
