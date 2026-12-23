@@ -1168,7 +1168,8 @@
               "arti": "tinggi angkat pengisap",
               "satuan": "m"
             }
-          ]
+          ],
+          "id": "rumus-tinggi-angkat"
         },
         {
           "tipe": "contoh",
@@ -1276,7 +1277,7 @@
     },
     {
       "id": "l4",
-      "judul": "Merancang, membuat, dan menguji pendorong pintu jembatan",
+      "judul": "",
       "tahap": "masyarakat-belajar",
       "stem": [
         "S",
@@ -1375,7 +1376,7 @@
           "tipe": "tabel-isian",
           "id": "data-2-hitung",
           "judul": "Tabel hitung",
-          "instruksi": "Isi satu baris untuk setiap beban yang ingin kalian periksa. Volume udara diukur pada tekanan udara luar (101 kPa) sebelum beban dipasang. Kolom abu-abu dihitung otomatis dengan persamaan tinggi angkat pendorong spuit. Jika tinggi angkat kurang dari 5 cm, beban itu belum memenuhi kriteria wajib.",
+          "instruksi": "Isi satu baris untuk setiap beban yang ingin kalian periksa. Volume udara diukur pada tekanan udara luar (101 kPa) sebelum beban dipasang. Kolom lain dihitung otomatis dengan [rumus tinggi angkat pendorong spuit](#rumus-tinggi-angkat) dari tahap Penyelidikan. Jika tinggi angkat kurang dari 5 cm, beban itu belum memenuhi kriteria.",
           "kolom": [
             {
               "kunci": "V",
@@ -1484,7 +1485,7 @@
           "tipe": "tabel-isian",
           "id": "data-2-uji",
           "judul": "Tabel uji",
-          "instruksi": "Catat setiap percobaan, mulai dari beban teringan. Tinggi angkat menurut hitungan diambil dari Tabel hitung untuk beban yang sama. Biarkan baris kosong jika waktu habis. Beban terberat yang masih terangkat 5 cm adalah hasil lomba kelompokmu.",
+          "instruksi": "Catat hasil setiap percobaan, mulai dari beban teringan. Tinggi angkat menurut hitungan diambil dari Tabel hitung untuk beban yang sama.",
           "kolom": [
             {
               "kunci": "no",

@@ -1138,7 +1138,8 @@
               "arti": "energi gerak kapal bermassa M dengan kecepatan rata-rata v",
               "satuan": "J"
             }
-          ]
+          ],
+          "id": "rumus-energi-kapal"
         },
         {
           "tipe": "contoh",
@@ -1326,7 +1327,7 @@
     },
     {
       "id": "l4",
-      "judul": "Merancang, membuat, dan menguji kapal otok-otok",
+      "judul": "",
       "tahap": "masyarakat-belajar",
       "stem": [
         "S",
@@ -1438,7 +1439,7 @@
           "tipe": "tabel-isian",
           "id": "data-3-uji",
           "judul": "Tabel uji",
-          "instruksi": "Catat hasil setiap percobaan. Percobaan sah jika kapal menempuh 2 m dengan mesinnya sendiri tanpa disentuh.",
+          "instruksi": "Catat hasil setiap uji. Uji sah jika kapal menempuh 2 m dengan mesinnya sendiri tanpa disentuh.",
           "kolom": [
             {
               "kunci": "no",
@@ -1496,7 +1497,7 @@
           "tipe": "tabel-isian",
           "id": "data-3-hitung",
           "judul": "Tabel hitung",
-          "instruksi": "Baris pertama untuk kapal kelompokmu dengan suhu air talang yang kamu ukur. Baris kedua sama, tetapi suhu air diganti suhu udara maksimum di daerahmu hasil penelusuran. Waktu tempuh diambil dari rata-rata Tabel uji. Kalor pembakaran diambil dari hasil penelusuranmu. Kolom abu-abu dihitung otomatis; suhu uap di ketel dianggap 100 °C.",
+          "instruksi": "Isi baris pertama dengan data kapal kelompokmu dan suhu air talang yang kamu ukur. Baris kedua sama, tetapi suhu air diganti suhu udara maksimum di daerahmu hasil penelusuran. Waktu tempuh diambil dari rata-rata Tabel uji, dan kalor pembakaran dari hasil penelusuranmu. Kolom lain dihitung otomatis dengan [rumus energi kapal otok-otok](#rumus-energi-kapal) dari tahap Penyelidikan (suhu uap di ketel 373 K).",
           "kolom": [
             {
               "kunci": "ket",
