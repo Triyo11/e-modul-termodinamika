@@ -20,53 +20,28 @@
   "tujuanPembelajaran": [
     {
       "kode": "1.1",
-      "teks": "Menjelaskan kesetimbangan termal dan Hukum Ke-Nol sebagai dasar pengukuran suhu oleh penanda suhu berbasis udara tertutup",
+      "teks": "Menelaah fenomena udara tertutup pada mesin tetas telur untuk merumuskan masalah tentang pengaruh suhu terhadap tekanan dan volume udara",
       "kajianTeori": [
-        "4.a"
-      ]
-    },
-    {
-      "kode": "1.2",
-      "teks": "Mengklasifikasikan sistem terbuka, tertutup, dan terisolasi berdasarkan pertukaran massa dan energi pada benda nyata",
-      "kajianTeori": [
+        "4.a",
         "2.a",
         "Tabel 2.2"
       ]
     },
     {
-      "kode": "1.3",
-      "teks": "Membedakan sifat intensif dan ekstensif dari variabel keadaan sistem",
-      "kajianTeori": [
-        "2.b"
-      ]
-    },
-    {
-      "kode": "1.4",
-      "teks": "Membedakan sifat makroskopis dan mikroskopis gas ideal berdasarkan postulat teori kinetik",
-      "kajianTeori": [
-        "1.a"
-      ]
-    },
-    {
-      "kode": "1.5",
-      "teks": "Menyelidiki hubungan p, V, T, dan n melalui simulasi untuk merumuskan Hukum Boyle, Charles, Gay-Lussac, dan Avogadro",
-      "kajianTeori": [
-        "1.b"
-      ]
-    },
-    {
-      "kode": "1.6",
-      "teks": "Menerapkan persamaan pV = nRT untuk merancang, membuat, dan menguji penanda panas berlebih berbasis udara tertutup yang memenuhi kriteria dan batasan",
+      "kode": "1.2",
+      "teks": "Mengorganisasikan data hasil simulasi untuk merumuskan pola hubungan tekanan, volume, suhu, dan jumlah mol gas ideal",
       "kajianTeori": [
         "1.a",
         "1.b"
       ]
     },
     {
-      "kode": "1.7",
-      "teks": "Mengevaluasi batas berlakunya model gas ideal dengan membandingkannya dengan gas nyata",
+      "kode": "1.3",
+      "teks": "Menyeleksi informasi yang dibutuhkan untuk merancang penanda panas berlebih mesin tetas berbasis udara tertutup",
       "kajianTeori": [
+        "1.b",
         "1.c",
+        "2.b",
         "Tabel 2.1"
       ]
     }
@@ -2695,31 +2670,31 @@
     "tampilSetelah": "lkpd-1-31",
     "poin": [
       {
-        "tp": "1.1",
+        "topik": "Kesetimbangan termal",
         "teks": "Dua benda yang bersentuhan mencapai kesetimbangan termal ketika suhunya sama. Hukum Ke-Nol: jika A dan B masing-masing setimbang termal dengan C, maka A dan B setimbang termal. Termometer berperan sebagai benda C, dan baru menunjukkan suhu benda setelah keduanya setimbang termal. Penanda suhu berbasis udara tertutup baru menunjukkan suhu lingkungannya setelah udara di dalamnya setimbang termal, sehingga penanda cenderung tertinggal ketika suhu naik cepat."
       },
       {
-        "tp": "1.2",
+        "topik": "Jenis sistem",
         "teks": "Sistem terbuka mempertukarkan massa dan energi dengan lingkungan. Sistem tertutup hanya mempertukarkan energi. Sistem terisolasi tidak mempertukarkan keduanya dan hanya dapat didekati dalam praktik."
       },
       {
-        "tp": "1.3",
+        "topik": "Sifat intensif dan ekstensif",
         "teks": "Sifat intensif tidak bergantung pada banyaknya zat, misalnya tekanan, suhu, dan massa jenis. Sifat ekstensif sebanding dengan banyaknya zat, misalnya massa, volume, dan jumlah mol. Uji membagi sistem menjadi dua dapat dipakai untuk membedakan keduanya."
       },
       {
-        "tp": "1.4",
+        "topik": "Sifat makroskopis dan mikroskopis",
         "teks": "Sifat makroskopis gas (tekanan, volume, suhu, jumlah zat) dapat diukur langsung. Sifat mikroskopis berkaitan dengan gerak dan tumbukan molekul. Tekanan gas berasal dari tumbukan molekul pada dinding wadah. Energi kinetik rata-rata molekul sebanding dengan suhu mutlak (Persamaan 1.1)."
       },
       {
-        "tp": "1.5",
+        "topik": "Hukum-hukum gas",
         "teks": "Hukum Boyle: pada T dan n tetap, tekanan berbanding terbalik dengan volume. Hukum Charles: pada p dan n tetap, volume sebanding dengan suhu mutlak. Hukum Gay-Lussac: pada V dan n tetap, tekanan sebanding dengan suhu mutlak. Hukum Avogadro: pada p dan T tetap, volume sebanding dengan jumlah mol. Untuk gas bermassa tetap, nilai pV/T selalu tetap (Persamaan 1.6)."
       },
       {
-        "tp": "1.6",
+        "topik": "Persamaan gas ideal",
         "teks": "Persamaan pV = nRT (Persamaan 1.7) berlaku sama untuk semua gas yang berperilaku ideal. Tekanan dalam persamaan ini adalah tekanan mutlak, yaitu tekanan terukur ditambah tekanan udara luar, dan suhu selalu dinyatakan dalam kelvin. Udara yang memanas di dalam wadah tertutup mengalami kenaikan tekanan jika volumenya tetap (Persamaan 1.4) atau memuai jika tekanannya tetap. Untuk 500 mL udara yang ditutup pada 30 °C, perbedaan antara 38 °C dan 41 °C hanya sekitar 1 kPa atau 5 mL, sehingga penanda yang tepat ukur harus mengubah perubahan kecil itu menjadi tanda yang jelas."
       },
       {
-        "tp": "1.7",
+        "topik": "Batas model gas ideal",
         "teks": "Model gas ideal paling tepat pada tekanan rendah dan suhu jauh di atas titik cair. Di dekat titik cair, volume molekul dan gaya tarik antarmolekul tidak dapat diabaikan, sehingga dipakai persamaan van der Waals (Persamaan 1.9). Uap air di dalam wadah yang basah adalah contohnya: tekanannya naik jauh lebih cepat daripada ramalan model gas ideal."
       }
     ],

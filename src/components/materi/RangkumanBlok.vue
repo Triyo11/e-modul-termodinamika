@@ -65,8 +65,8 @@ const rumusKunci = rangkuman.rumusKunci.flatMap((nomor) => {
     <ul
       class="flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-ink-700"
     >
-      <li v-for="p in poin" :key="p.tp">
-        <span class="mr-1.5 font-semibold text-ink-800">{{ p.tp }}</span
+      <li v-for="p in poin" :key="p.topik">
+        <span class="mr-1.5 font-semibold text-ink-800">{{ p.topik }}:</span
         ><span v-html="p.teksHtml"></span>
       </li>
     </ul>

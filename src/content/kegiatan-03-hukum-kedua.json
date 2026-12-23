@@ -19,36 +19,25 @@
   "tujuanPembelajaran": [
     {
       "kode": "3.1",
-      "teks": "Membedakan proses reversibel dan ireversibel pada fenomena alam",
+      "teks": "Menilai kinerja mesin kalor dan mesin pendingin berdasarkan arah proses alami dan batas efisiensi menurut Hukum Kedua",
       "kajianTeori": [
         "4.c",
+        "4.d",
+        "5.a",
+        "5.b",
         "Tabel 2.4"
       ]
     },
     {
       "kode": "3.2",
-      "teks": "Menjelaskan arah proses alami menggunakan rumusan Kelvin-Planck, Clausius, dan konsep entropi",
-      "kajianTeori": [
-        "4.d"
-      ]
-    },
-    {
-      "kode": "3.3",
-      "teks": "Menganalisis aliran energi dan efisiensi mesin kalor, termasuk batas efisiensi siklus Carnot",
+      "teks": "Mengaitkan informasi dari berbagai sumber tentang cara kerja kapal otok-otok, kalor pembakaran bahan bakar, dan suhu udara untuk memperkirakan batas efisiensi mesinnya",
       "kajianTeori": [
         "5.a"
       ]
     },
     {
-      "kode": "3.4",
-      "teks": "Menganalisis prinsip kerja mesin pendingin dan pompa kalor menggunakan koefisien performansi",
-      "kajianTeori": [
-        "5.b"
-      ]
-    },
-    {
-      "kode": "3.5",
-      "teks": "Merancang, membuat, dan menguji kapal otok-otok sebagai mesin kalor sederhana, lalu memperkirakan daya pemanas, energi yang terbuang, dan batas efisiensi Carnot, serta menganalisis pengaruh suhu reservoir dingin terhadap efisiensi mesin",
+      "kode": "3.3",
+      "teks": "Memecahkan masalah perancangan kapal otok-otok sesuai kriteria dan batasan dengan informasi hasil penyelidikan dan penelusuran",
       "kajianTeori": [
         "5.a"
       ]
@@ -68,23 +57,23 @@
     "tampilSetelah": "lkpd-3-22",
     "poin": [
       {
-        "tp": "3.1",
+        "topik": "Proses reversibel dan ireversibel",
         "teks": "Semua proses alami bersifat ireversibel. Proses reversibel adalah proses ideal yang dapat dibalik tanpa meninggalkan perubahan pada sistem maupun lingkungan, dan hanya didekati oleh proses yang sangat lambat."
       },
       {
-        "tp": "3.2",
+        "topik": "Hukum Kedua Termodinamika",
         "teks": "Rumusan Clausius: kalor tidak mengalir secara spontan dari benda dingin ke benda panas. Rumusan Kelvin-Planck: tidak ada mesin siklus yang mengubah seluruh kalor dari satu reservoir menjadi usaha. Entropi total bertambah pada setiap proses spontan (ΔS = Q/T, Persamaan 3.6)."
       },
       {
-        "tp": "3.3",
+        "topik": "Mesin kalor",
         "teks": "Efisiensi mesin kalor e = W/Q_H = 1 − Q_C/Q_H (Persamaan 3.1) selalu kurang dari 1. Efisiensi Carnot e_C = 1 − T_C/T_H (Persamaan 3.4) adalah batas tertinggi di antara dua suhu."
       },
       {
-        "tp": "3.4",
+        "topik": "Mesin pendingin dan pompa kalor",
         "teks": "Mesin pendingin dinilai dengan K = Q_C/W (Persamaan 3.2) dan pompa kalor dengan K_P = Q_H/W (Persamaan 3.3). Koefisien performansi Carnot K_C = T_C/(T_H − T_C) (Persamaan 3.5) turun ketika selisih suhu makin besar."
       },
       {
-        "tp": "3.5",
+        "topik": "Penerapan mesin kalor",
         "teks": "Mesin bensin dan kapal otok-otok adalah mesin kalor: keduanya menyerap kalor dari sumber panas, membuang sebagian ke reservoir dingin, dan hanya sebagian kecil menjadi usaha. Itulah sebabnya hanya sekitar 12–30% energi bensin yang menggerakkan kendaraan. Pada kapal otok-otok, uap harus mengembun di bagian yang didinginkan air agar siklus berulang; energi gerak kapal hanya bagian yang sangat kecil dari energi bahan bakarnya, jauh di bawah batas Carnot. Makin tinggi suhu reservoir dingin, misalnya udara atau air pada siang yang terik, makin rendah efisiensi Carnot mesin yang membuang kalor ke lingkungan."
       }
     ],

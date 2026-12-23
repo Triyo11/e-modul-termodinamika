@@ -444,8 +444,8 @@ export interface Rangkuman {
   judul: string;
   /** id blok isian kesimpulan di tahap refleksi; rangkuman tampil tepat setelah blok ini. */
   tampilSetelah: string;
-  /** Satu poin per kode tujuan pembelajaran. */
-  poin: { tp: string; teks: string }[];
+  /** Satu poin per topik materi. */
+  poin: { topik: string; teks: string }[];
   literasiInformasi: string;
   /** Nomor blok rumus di berkas yang sama, mis. ["1.1", "1.2"]. */
   rumusKunci: string[];

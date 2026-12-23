@@ -20,39 +20,28 @@
   "tujuanPembelajaran": [
     {
       "kode": "2.1",
-      "teks": "Menafsirkan diagram p-V untuk menentukan keadaan, arah proses, dan usaha sebagai luas di bawah lintasan",
+      "teks": "Memberi argumentasi terhadap pernyataan tentang usaha, kalor, dan energi dalam pada proses isobarik, isokhorik, isotermal, dan adiabatik berdasarkan diagram p-V",
       "kajianTeori": [
-        "3.a"
+        "2.a",
+        "2.b",
+        "3.a",
+        "3.c",
+        "Tabel 2.3"
       ]
     },
     {
       "kode": "2.2",
-      "teks": "Menjelaskan energi dalam sebagai fungsi keadaan, serta kalor dan usaha sebagai besaran proses beserta konvensi tandanya",
+      "teks": "Menentukan usaha, kalor, dan perubahan energi dalam pada pendorong pintu jembatan angkat bertenaga udara panas berdasarkan Hukum Pertama (ΔU = Q − W)",
       "kajianTeori": [
-        "2.a",
-        "2.b"
-      ]
-    },
-    {
-      "kode": "2.3",
-      "teks": "Menerapkan Hukum Pertama (ΔU = Q − W) untuk merancang, membuat, dan menguji pendorong pintu jembatan angkat bertenaga udara panas, serta menganalisis kalor, usaha, dan energi dalam pada proses pengangkatan",
-      "kajianTeori": [
+        "3.b",
         "4.b"
       ]
     },
     {
-      "kode": "2.4",
-      "teks": "Menghitung usaha oleh gas pada proses bertekanan tetap dan proses isotermal",
+      "kode": "2.3",
+      "teks": "Mengumpulkan informasi tentang cara kerja jembatan angkat melalui penelusuran mandiri sebagai dasar perancangan pendorong pintu jembatan",
       "kajianTeori": [
-        "3.b"
-      ]
-    },
-    {
-      "kode": "2.5",
-      "teks": "Membandingkan proses isobarik, isokhorik, isotermal, dan adiabatik berdasarkan besaran tetap, bentuk lintasan, dan Hukum Pertama",
-      "kajianTeori": [
-        "3.c",
-        "Tabel 2.3"
+        "4.b"
       ]
     }
   ],
@@ -70,23 +59,23 @@
     "tampilSetelah": "lkpd-2-22",
     "poin": [
       {
-        "tp": "2.1",
+        "topik": "Diagram p-V",
         "teks": "Setiap titik pada diagram p-V mewakili satu keadaan setimbang, dan arah panah menunjukkan arah proses. Usaha oleh gas sama dengan luas daerah di bawah lintasan. Usaha bersih satu siklus sama dengan luas yang dikelilingi lintasan."
       },
       {
-        "tp": "2.2",
+        "topik": "Energi dalam, kalor, dan usaha",
         "teks": "Energi dalam adalah energi acak seluruh molekul sistem dan hanya bergantung pada keadaan. Energi dalam gas ideal monoatomik U = 3/2 nRT (Persamaan 2.1); untuk udara yang diatomik sekitar 5/2 nRT. Kalor dan usaha adalah cara energi berpindah dan bergantung pada lintasan. Q positif saat kalor masuk; W positif saat gas melakukan usaha."
       },
       {
-        "tp": "2.3",
+        "topik": "Hukum Pertama Termodinamika",
         "teks": "Hukum Pertama: ΔU = Q − W (Persamaan 2.2). Pada pendorong pintu jembatan, beban di atas pengisap menetapkan tekanan udara $p = p_0 + mg/A$. Ketika dipanaskan pada tekanan tetap, udara memuai dan mengangkat beban. Untuk udara, Q = 7/2 pΔV, sehingga hanya 2 dari 7 bagian kalor menjadi usaha oleh udara. Sebagian usaha itu mendorong udara luar, dan sisanya mengangkat beban. Beban yang makin berat memperkecil volume udara sebelum dipanaskan, sehingga tinggi angkatnya makin kecil; wadah udara yang lebih besar atau suhu yang lebih tinggi mengimbanginya."
       },
       {
-        "tp": "2.4",
+        "topik": "Usaha oleh gas",
         "teks": "Usaha pada tekanan tetap adalah W = pΔV (Persamaan 2.4). Usaha gas ideal pada suhu tetap adalah W = nRT ln(V₂/V₁) (Persamaan 2.5). Usaha positif saat gas memuai dan negatif saat gas dimampatkan."
       },
       {
-        "tp": "2.5",
+        "topik": "Empat proses termodinamika",
         "teks": "Isobarik berlangsung pada tekanan tetap. Isokhorik berlangsung pada volume tetap sehingga W = 0 dan Q = ΔU. Isotermal berlangsung pada suhu tetap sehingga ΔU = 0 dan Q = W. Adiabatik berlangsung tanpa pertukaran kalor sehingga W = −ΔU dan memenuhi pV^γ = konstan (Persamaan 2.6)."
       }
     ],
