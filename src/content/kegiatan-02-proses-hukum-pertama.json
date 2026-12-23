@@ -187,7 +187,8 @@
     "21 Des 2026 (keputusan pengguna), versi 9.0: tugas rancangan diganti dari pompa air bertenaga udara panas menjadi tenaga pendorong pintu jembatan angkat bertenaga udara panas, dengan spuit wajib sebagai pengangkat. Konteks: kampung nelayan (rekaan) dan Jembatan Kota Intan (fakta, GNFI 2024 dan 2026); Tower Bridge hanya di panduan guru karena sumbernya berbahasa Inggris. Lomba: beban terberat yang terangkat 5 cm (diukur pada ujung pintu jembatan). Model pintu jembatan dan beban disiapkan guru, tetapi e-modul hanya menyebut \"model pintu jembatan di meja uji\" atas permintaan pengguna. Batas suhu penangas 65 °C tidak dipakai lagi (tidak dipilih pengguna). Urutan sintaks baru: konstruktivisme (l1), bertanya (l3, pemantik-2-1 BK2, pemantik-2-2 LI1), inkuiri (l2, l2-hukum1, l2-proses berisi materi usaha dan empat proses dari l5 lama, teks adiabatik dari l3 lama, serta persamaan dan contoh soal tinggi angkat pendorong spuit), pemodelan (l5, demonstrasi botol-selang-spuit tegak: demo-2-1 BK3, demo-2-2 BK2, demo-2-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-2-25, r2-5, lkpd-2-18 BK3, r2-7 memperbaiki, r2-6, refleksi-2, lkpd-2-13, lkpd-2-22), penilaian autentik (l7). Dihapus: tanya-2-1, tanya-2-2, strategi-2-1, strategi-2-2, lembar spesifikasi kelompok tani, contoh dua tahap, tabel empat tahap pemompaan dan contoh 500 mL/30 cm, glosarium katup searah, rujukan Ingenium. Indikator: lkpd-2-24 BK2, r2-5 LI4. Contoh soal kunci: 500 mL, 30 → 60 °C, A = 5,7 cm², beban 2,0 kg → p ≈ 135,4 kPa, V1 ≈ 373 mL, ΔV ≈ 36,9 mL, h ≈ 6,5 cm, W ≈ 5,0 J, mgh ≈ 1,3 J, Q ≈ 17,5 J; beban terberat 5 cm ≈ 4,3 kg. Luas penampang 5,7 cm² dari diameter dalam spuit 50 mL BD 26,96 mm (claude/kb2-prototipe-mesin-spuit.md).",
     "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r2-5 (sajian), r2-7 (perbaikan), r2-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
     "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\".",
-    "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 2 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!', 'Spesifikasi Tantangan Rancangan' sebelum simulasi, pengamatan simulasi tanpa label (lkpd-2-1), dugaan awal BK1 (lkpd-2-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-2-3), kebutuhan informasi satu kolom (lkpd-2-4). Teks 'Jembatan angkat sungguhan' diringkas menjadi satu kalimat di cerita; teks tantangan lomba dihapus (isinya pindah ke spesifikasi)."
+    "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 2 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!', 'Spesifikasi Tantangan Rancangan' sebelum simulasi, pengamatan simulasi tanpa label (lkpd-2-1), dugaan awal BK1 (lkpd-2-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-2-3), kebutuhan informasi satu kolom (lkpd-2-4). Teks 'Jembatan angkat sungguhan' diringkas menjadi satu kalimat di cerita; teks tantangan lomba dihapus (isinya pindah ke spesifikasi).",
+    "23 Des 2026 (keputusan pengguna, pilihan A): masalah KB 2 diubah. Pintu jembatan kini diangkat dengan motor listrik, tetapi listrik kampung sering padam; warga ingin memanfaatkan panas tungku pengasapan ikan tanpa bergantung pada listrik. Ilustrasi kb2-jembatan-tali.svg diganti kb2-jembatan-listrik.svg; opsi pengecoh kuis-2-1 (b) disesuaikan."
   ],
   "pertemuan": [
     {
@@ -245,19 +246,19 @@
         {
           "tipe": "teks",
           "subjudul": "Yuk Pahami Masalahnya!",
-          "isi": "Di sebuah kampung nelayan, jembatan kayu menghubungkan dua tepi muara sungai. Setiap kali perahu nelayan hendak masuk atau keluar, **pintu jembatan harus diangkat** dengan tali yang ditarik beramai-ramai. Jembatan yang lantainya dapat diangkat seperti ini sudah lama dikenal, misalnya Jembatan Kota Intan di Jakarta yang dibangun pada 1628 (Good News From Indonesia, 2024, 2026)."
+          "isi": "Di sebuah kampung nelayan, jembatan kayu menghubungkan dua tepi muara sungai. Setiap kali perahu nelayan hendak masuk atau keluar, **pintu jembatan diangkat dengan motor listrik**. Jembatan yang lantainya dapat diangkat seperti ini sudah lama dikenal, misalnya Jembatan Kota Intan di Jakarta yang dibangun pada 1628 (Good News From Indonesia, 2024, 2026)."
         },
         {
           "tipe": "gambar",
-          "src": "/media/kb2-jembatan-tali.svg",
-          "alt": "Pintu jembatan kayu di muara sungai terangkat miring karena ditarik tali lewat katrol oleh tiga warga di tepi sungai, sementara perahu nelayan menunggu di bawah untuk lewat.",
+          "src": "/media/kb2-jembatan-listrik.svg",
+          "alt": "Pintu jembatan kayu di muara sungai terangkat miring karena talinya digulung motor listrik di tepi sungai. Motor mendapat listrik dari tiang listrik yang diberi tanda listrik padam, sementara perahu nelayan menunggu di bawah untuk lewat.",
           "rasio": "520/330",
-          "caption": "Pintu jembatan yang diangkat dengan tali.",
+          "caption": "Pintu jembatan yang diangkat dengan motor listrik.",
           "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "teks",
-          "isi": "Warga ingin pintu jembatan itu dapat diangkat **tanpa listrik**, cukup dengan **panas dari tungku pengasapan ikan** di dekat jembatan. Bantu warga kampung memanfaatkan **panas tungku untuk mengangkat pintu jembatan**."
+          "isi": "Masalahnya, **listrik di kampung itu sering padam**, padahal perahu nelayan tetap harus bisa lewat. Di dekat jembatan ada **tungku pengasapan ikan yang menyala setiap hari**. Bantu warga memanfaatkan **panas tungku untuk mengangkat pintu jembatan** tanpa bergantung pada listrik."
         },
         {
           "tipe": "gambar",
@@ -1827,7 +1828,7 @@
             },
             {
               "id": "b",
-              "teks": "Mengapa warga tidak memakai mesin listrik?"
+              "teks": "Mengapa listrik di kampung itu sering padam?"
             },
             {
               "id": "c",
