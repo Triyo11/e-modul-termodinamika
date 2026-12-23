@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { useRoute } from "vue-router";
-import { kodeIndikatorBlok } from "@/lib/indikator";
+import { kodeIndikatorBlok, labelBk } from "@/lib/indikator";
 import GambarBlok from "./GambarBlok.vue";
 import VideoBlok from "./VideoBlok.vue";
 import TeksBlok from "./TeksBlok.vue";
@@ -33,7 +33,8 @@ import type { Blok } from "@/types/kegiatan";
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
 const props = defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
 // Label pita menggantikan label "Student e-Worksheet x.y" menurut indikator yang dilatih:
-// berpikir kritis → "Ayo bernalar!" (mint), literasi informasi → "Ayo berliterasi!" (kuning).
+// berpikir kritis → label menurut indikatornya (labelPitaBk: BK1 "Ayo rumuskan!", BK2 "Ayo tanggapi!",
+// BK3 "Ayo bernalar!", BK4 "Ayo simpulkan!"; semuanya mint), literasi informasi → "Ayo berliterasi!" (kuning).
 // Tugas rancangan dan lanjutannya melatih beberapa indikator dalam satu alur, jadi diberi satu pita
 // netral "Ayo merancang!" (pink); rincian indikatornya ada di rubrik dan penanda mode guru.
 // Worksheet lain yang masih melatih keduanya mendapat dua pita berdampingan, sesuai urutan kodenya.
@@ -50,7 +51,7 @@ const pita = computed<Pita[]>(() => {
   for (const k of kodeIndikatorBlok(props.blok)) {
     const jenis = k.startsWith("BK") ? "bk" : k.startsWith("LI") ? "li" : null;
     if (!jenis || hasil.some((p) => p.jenis === jenis)) continue;
-    hasil.push({ jenis, teks: jenis === "bk" ? "Ayo bernalar!" : "Ayo berliterasi!" });
+    hasil.push({ jenis, teks: jenis === "bk" ? labelBk(kodeIndikatorBlok(props.blok)) : "Ayo berliterasi!" });
   }
   // Urutan pita mengikuti urutan kode di konten (indikatorVariabel), bukan urutan abjad.
   const urutan: string[] = ((props.blok as { indikatorVariabel?: string[] }).indikatorVariabel ?? []).map((k) =>

@@ -23,3 +23,18 @@ export function kodeIndikatorBlok(blok: unknown): string[] {
   for (const k of b.soalLanjutan ?? []) for (const x of k.indikatorVariabel ?? []) kode.add(x);
   return [...kode].sort();
 }
+
+/**
+ * Label pita untuk tugas berpikir kritis, menurut indikatornya (keputusan pengguna 23 Des 2026):
+ * BK1 "Ayo rumuskan!", BK2 "Ayo tanggapi!", BK3 "Ayo bernalar!", BK4 "Ayo simpulkan!".
+ */
+export const labelPitaBk: Record<string, string> = {
+  BK1: "Ayo rumuskan!",
+  BK2: "Ayo tanggapi!",
+  BK3: "Ayo bernalar!",
+  BK4: "Ayo simpulkan!",
+};
+export function labelBk(kode: string[]): string {
+  const bk = kode.find((k) => k.startsWith("BK"));
+  return (bk && labelPitaBk[bk]) || "Ayo bernalar!";
+}
