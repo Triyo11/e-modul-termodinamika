@@ -469,8 +469,8 @@
           "tipe": "video",
           "src": null,
           "youtube": "MnpvQvCTj90",
-          "mulai": 57,
-          "selesai": 76,
+          "mulai": 65,
+          "selesai": 79,
           "alt": "Demonstrasi fire syringe: piston pada tabung bening ditekan dengan cepat sehingga udara di dalamnya memanas dan serat kapas di dasar tabung menyala.",
           "caption": "Fire syringe: udara di dalam tabung dimampatkan dengan sangat cepat sehingga suhunya naik cukup tinggi untuk menyalakan serat kapas, tanpa api atau pemanas.",
           "sumber": "Arbor Scientific (2009), YouTube"
@@ -588,7 +588,7 @@
     },
     {
       "id": "l2-hukum1",
-      "judul": "Kalor, usaha, energi dalam, dan Hukum Pertama",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",
@@ -739,7 +739,7 @@
     },
     {
       "id": "l2-proses",
-      "judul": "Usaha dan empat proses termodinamika",
+      "judul": "",
       "tahap": "inkuiri",
       "stem": [
         "S",

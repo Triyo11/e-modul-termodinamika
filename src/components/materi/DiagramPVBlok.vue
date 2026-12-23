@@ -491,12 +491,12 @@ const fP = (p: number) => formatDesimal(p, 0);
           <dd class="font-medium text-ink-800">{{ formatDesimal(rasioSuhuJelajah, 2) }}</dd>
         </div>
       </dl>
-      <p class="text-xs text-ink-500">
+      <!-- <p class="text-xs text-ink-500">
         Seret titik akhir pada diagram atau gunakan penggeser. Daerah berarsir adalah luas di bawah lintasan, yang
         nilainya sama dengan usaha gas. Usaha negatif berarti gas dimampatkan. Perbandingan suhu dihitung dari
         T₂/T₁ = p₂V₂/(p₁V₁) untuk gas ideal bermassa tetap.<template v-if="adaAdiabatik">
           Lintasan adiabatik memakai γ = {{ formatDesimal(gamma, 2) }}.</template>
-      </p>
+      </p> -->
     </template>
 
     <!-- Kontrol & hasil rancang -->
