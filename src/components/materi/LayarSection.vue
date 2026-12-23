@@ -132,12 +132,29 @@ const kelompok = computed<Kelompok[]>(() => {
 // dipasangkan. Di layar lebar keduanya berdampingan dan letak medianya bergantian kanan-kiri;
 // di HP tetap bertumpuk sesuai urutan konten.
 const TIPE_MEDIA = new Set<Blok["tipe"]>(["gambar", "animasi", "video"]);
-type Baris = { blok: Blok } | { pasangan: Blok[]; mediaKiri: boolean };
+// Dua media atau lebih yang berurutan (mis. animasi per fase) ditampilkan berjajar sebagai galeri,
+// agar gambar tegak tidak terpotong dan urutannya terbaca sekaligus.
+type Baris = { blok: Blok } | { pasangan: Blok[]; mediaKiri: boolean } | { galeri: Blok[]; kolom: number };
+function rasioTegak(b: Blok): boolean {
+  const r = (b as { rasio?: string }).rasio?.split("/").map(Number);
+  return !!r && r.length === 2 && r[0]! < r[1]!;
+}
 function susunBaris(daftar: Blok[]): Baris[] {
   const hasil: Baris[] = [];
   let n = 0;
   for (let i = 0; i < daftar.length; i++) {
     const b = daftar[i]!;
+    const awalMedia = TIPE_MEDIA.has(b.tipe) ? i : i + 1;
+    let akhir = awalMedia;
+    while (akhir < daftar.length && TIPE_MEDIA.has(daftar[akhir]!.tipe)) akhir++;
+    if (akhir - awalMedia >= 2 && (b.tipe === "teks" || awalMedia === i)) {
+      if (awalMedia !== i) hasil.push({ blok: b });
+      const galeri = daftar.slice(awalMedia, akhir);
+      const tegak = galeri.every(rasioTegak);
+      hasil.push({ galeri, kolom: tegak ? Math.min(galeri.length, 4) : 2 });
+      i = akhir - 1;
+      continue;
+    }
     const berikut = daftar[i + 1];
     const pasang =
       berikut &&
@@ -195,6 +212,15 @@ const warna = computed(() => warnaTahap[props.layar.tahap ?? props.layar.peran ?
               class="min-w-0"
               :class="{ 'lg:order-first': r.mediaKiri && TIPE_MEDIA.has(b.tipe) }"
             >
+              <BlokRenderer :blok="b" :kegiatan-id="kegiatanId" />
+            </div>
+          </div>
+          <div
+            v-else-if="'galeri' in r"
+            class="grid gap-5"
+            :class="r.kolom === 4 ? 'grid-cols-2 lg:grid-cols-4' : r.kolom === 3 ? 'grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2'"
+          >
+            <div v-for="(b, m) in r.galeri" :key="m" class="min-w-0">
               <BlokRenderer :blok="b" :kegiatan-id="kegiatanId" />
             </div>
           </div>

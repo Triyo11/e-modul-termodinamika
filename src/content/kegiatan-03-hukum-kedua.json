@@ -197,7 +197,8 @@
     "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r3-5 (sajian), r3-7 (perbaikan), r3-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
     "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\".",
     "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', satu paragraf pengantar ringkas, empat animasi, lalu tiga isian). Teks 'Prinsip mesin kapal otok-otok', teks penjelasan per fase, dan tabel 'Satu siklus mesin kapal otok-otok' dihapus karena menjawab demo-3-1 lebih dulu.",
-    "23 Des 2026 (keputusan pengguna): teks tahap Pemaparan dan Peninjauan Konsep KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, pengantar refleksi, petunjuk analisis data kelas diringkas)."
+    "23 Des 2026 (keputusan pengguna): teks tahap Pemaparan dan Peninjauan Konsep KB 3 disamakan gayanya dengan KB 1 (judul layar dikosongkan, pengantar refleksi, petunjuk analisis data kelas diringkas).",
+    "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 3 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!' (data energi bensin + kapal otok-otok), 'Spesifikasi Tantangan Rancangan' sebelum animasi, 'Mengamati fenomena' (animasi 4 tak dan 2 tak), pengamatan tanpa label (lkpd-3-1), dugaan awal BK1 (lkpd-3-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-3-3), kebutuhan informasi satu kolom (lkpd-3-4). Kalimat tentang nok dan poros nok dipindah ke panduan guru (sudah ada di sana)."
   ],
   "pertemuan": [
     {
@@ -221,7 +222,7 @@
   "layar": [
     {
       "id": "l1",
-      "judul": "Ke mana perginya energi bensin?",
+      "judul": "",
       "tahap": "konstruktivisme",
       "stem": [
         "S"
@@ -238,11 +239,11 @@
       "panduanGuru": {
         "kegiatan": [
           "Menegaskan bahwa data energi kendaraan berasal dari situs resmi Departemen Energi AS (FuelEconomy.gov) dan diukur pada mobil bensin; prinsip mesinnya sama dengan mesin bensin sepeda motor.",
+          "Menyampaikan tantangan lomba: setiap kelompok merancang kapal otok-otok sendiri, lalu dilombakan menempuh talang air sepanjang 2 m secepat mungkin. Tidak menunjukkan kapal otok-otok jadi atau gambarnya, karena bentuk kapal dirancang murid sendiri. Prinsip mesinnya baru diperagakan dengan animasi di tahap pemodelan.",
           "Menayangkan keempat animasi mesin empat langkah satu per satu. Pada setiap langkah, minta murid menyebut posisi katup, arah gerak piston, dan apa yang terjadi pada gas. Tunjukkan bahwa katup dibuka oleh nok pada poros nok dan ditutup oleh pegas katup.",
           "Menayangkan kedua animasi mesin dua langkah dan meminta murid membandingkannya dengan mesin empat langkah: mesin dua langkah tidak memakai katup dan poros nok; lubang di dinding silinder dibuka-tutup oleh piston.",
-          "Meminta murid mencatat pengamatan ({lkpd-3-1}) dan dugaan awal (soal (2) di {lkpd-3-1}) tanpa langsung dikoreksi.",
-          "Menyampaikan tantangan lomba: setiap kelompok merancang kapal otok-otok sendiri, lalu dilombakan menempuh talang air sepanjang 2 m secepat mungkin. Tidak menunjukkan kapal otok-otok jadi atau gambarnya, karena bentuk kapal dirancang murid sendiri. Prinsip mesinnya baru diperagakan dengan animasi di tahap pemodelan.",
-          "Membimbing murid merumuskan pertanyaan masalah ({lkpd-3-3}) dan daftar informasi yang dibutuhkan ({lkpd-3-4})."
+          "Meminta murid mencatat pengamatan di {lkpd-3-1}, lalu menulis dugaan awal di {lkpd-3-2} tanpa mengoreksinya. Dugaan ini akan ditinjau ulang di tahap refleksi.",
+          "Membimbing murid mengubah rasa ingin tahu menjadi pertanyaan masalah yang menyebut variabel (soal (2) di {lkpd-3-2}), lalu mendaftar informasi yang dibutuhkan ({lkpd-3-4})."
         ],
         "pertanyaanPemantik": [
           "Pada langkah mana gas melakukan usaha pada piston?",
@@ -256,13 +257,22 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Energi bensin di kendaraan",
-          "isi": "Hanya sekitar **12–30% energi bahan bakar** kendaraan bensin konvensional yang dipakai untuk menggerakkan kendaraan, bergantung pada cara berkendara. Sebagian besar sisanya hilang di mesin, **terutama sebagai panas**. Bagian yang lebih kecil hilang karena gesekan mesin, kerja memompa udara masuk dan keluar mesin, serta pembakaran yang tidak sempurna (U.S. Department of Energy & U.S. Environmental Protection Agency, t.t.). Data lain untuk mobil bensin mencatat bahwa kerugian panas lewat radiator dan gas buang mencapai sekitar 60–62% energi bahan bakar (U.S. Department of Energy, 2012)."
+          "subjudul": "Yuk Pahami Masalahnya!",
+          "isi": "Hampir semua sepeda motor dan mobil di sekitarmu digerakkan oleh **mesin bensin**. Namun, hanya sekitar **12–30% energi bahan bakar** kendaraan bensin konvensional yang dipakai untuk menggerakkan kendaraan, bergantung pada cara berkendara. Sebagian besar sisanya hilang di mesin, **terutama sebagai panas** (U.S. Department of Energy & U.S. Environmental Protection Agency, t.t.). Data lain untuk mobil bensin mencatat bahwa kerugian panas lewat radiator dan gas buang mencapai sekitar 60–62% energi bahan bakar (U.S. Department of Energy, 2012)."
         },
         {
           "tipe": "teks",
-          "subjudul": "Cara kerja mesin bensin empat langkah",
-          "isi": "Kendaraan bensin, termasuk kebanyakan sepeda motor, memakai **mesin empat langkah**. Amati keempat animasi berikut. Perhatikan gerak piston, posisi katup, dan keadaan gas di dalam silinder. Katup tidak membuka sendiri: **nok** pada **poros nok** menekan katup hingga terbuka, lalu **pegas katup** menutupnya kembali. Poros nok diputar rantai dari poros engkol."
+          "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi ada mesin kalor sederhana yang dapat kalian buat sendiri, yaitu **kapal otok-otok**. Mainan tradisional ini setiap tahun dijual di Pasar Sekaten (Adi, 2013) dan bergerak hanya dengan nyala api kecil yang memanaskan air di dalam ketelnya (Ramadhan, 2015). Bantu kelasmu mencari tahu **ke mana perginya energi dari nyala api** dengan merancang kapal otok-otok yang **bergerak secepat mungkin**."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Spesifikasi Tantangan Rancangan",
+          "isi": "Kapal otok-otok harus bergerak hanya dengan **mesin kalor** yang memanaskan air di dalam ketel. Kapal harus dapat menempuh **talang air sepanjang 2 m secepat mungkin**. Bentuk kapal, bahan, dan sumber panasnya bebas sesuai kreativitasmu, dari bahan sederhana di sekitarmu."
+        },
+        {
+          "tipe": "teks",
+          "subjudul": "Mengamati fenomena",
+          "isi": "Sebelum merancang, amati dulu cara kerja mesin kalor yang paling sering kamu jumpai, yaitu mesin bensin. Kebanyakan sepeda motor memakai **mesin empat langkah**. Pada keempat animasi berikut, perhatikan gerak piston, posisi katup, dan keadaan gas di dalam silinder."
         },
         {
           "tipe": "gambar",
@@ -321,40 +331,40 @@
           "tipe": "isian",
           "id": "lkpd-3-1",
           "format": "teks-panjang",
-          "pertanyaan": "Catat pengamatanmu dari animasi. a) Pada langkah mana gas mendorong piston? b) Apa yang terjadi pada gas yang masih panas setelah langkah usaha? c) Apa perbedaan cara mesin dua langkah memasukkan dan membuang gas?",
-          "petunjuk": "Tuliskan yang kamu lihat dulu, belum penjelasannya.",
-          "soalLanjutan": [
-            {
-              "id": "lkpd-3-2",
-              "pertanyaan": "Apa dugaan awalmu: mengapa sebagian besar energi bensin terbuang sebagai panas? Mungkinkah ada mesin yang mengubah seluruh kalor dari pembakaran menjadi usaha?",
-              "petunjuk": "Tidak ada jawaban salah di tahap ini."
-            }
-          ],
+          "pertanyaan": "a) Pada langkah mana gas mendorong piston? b) Apa yang terjadi pada gas yang masih panas setelah langkah usaha? c) Apa perbedaan cara mesin dua langkah memasukkan dan membuang gas?",
+          "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
+          "baris": 5,
           "tanpaLabel": true
         },
         {
-          "tipe": "teks",
-          "subjudul": "Tantangan untuk kelompokmu: lomba kapal otok-otok",
-          "isi": "Mesin bensin terlalu rumit dan berbahaya untuk dibongkar di kelas, tetapi mesin kalor sederhana dapat kalian rancang sendiri. Salah satunya **kapal otok-otok**, mainan tradisional yang setiap tahun dijual di Pasar Sekaten (Adi, 2013) dan bergerak hanya dengan nyala api kecil yang memanaskan air di dalam ketelnya (Ramadhan, 2015). Kelompokmu ditantang **merancang dan membuat kapal otok-otok sendiri**. Bentuk kapal, bahan, dan sumber panasnya **bebas** sesuai kreativitasmu. Kapal dilombakan di **talang air sepanjang 2 m**, dan pemenangnya kapal yang **menempuh lintasan dengan waktu tercepat**."
-        },
-        {
           "tipe": "isian",
-          "id": "lkpd-3-3",
+          "id": "lkpd-3-2",
           "format": "teks-panjang",
-          "pertanyaan": "Rumuskan satu pertanyaan masalah tentang hubungan rancangan atau sumber panas kapal otok-otok dengan kecepatannya atau dengan energi yang terbuang.",
-          "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
+          "pertanyaan": "Mengapa sebagian besar energi bensin terbuang sebagai panas? Mungkinkah ada mesin yang mengubah seluruh kalor dari pembakaran menjadi usaha?",
+          "petunjuk": "Tidak ada jawaban salah di tahap ini. Dugaanmu akan ditinjau kembali di tahap Pemaparan dan Peninjauan Konsep.",
+          "baris": 4,
           "indikatorVariabel": [
             "BK1"
+          ],
+          "soalLanjutan": [
+            {
+              "id": "lkpd-3-3",
+              "pertanyaan": "Rumuskan satu pertanyaan yang dapat diselidiki dari fenomena di atas. Sebutkan besaran yang berubah dan besaran yang tetap.",
+              "petunjuk": "Contoh pola: \"Bagaimana pengaruh ... terhadap ... jika ... dijaga tetap?\"",
+              "baris": 3,
+              "indikatorVariabel": [
+                "BK1"
+              ]
+            }
           ]
         },
         {
           "tipe": "kebutuhan-informasi",
           "id": "lkpd-3-4",
           "pertanyaan": "Apa yang perlu kamu ketahui untuk menjawab pertanyaan masalah tadi?",
-          "petunjuk": "Tuliskan minimal tiga informasi beserta perkiraan sumbernya.",
+          "petunjuk": "Tuliskan minimal tiga informasi yang kamu butuhkan.",
           "kolom": [
-            "Informasi yang saya butuhkan",
-            "Perkiraan sumbernya"
+            "Informasi"
           ],
           "jumlahBaris": 3,
           "indikatorVariabel": [
