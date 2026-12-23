@@ -248,8 +248,24 @@
           "isi": "Di sebuah kampung nelayan, jembatan kayu menghubungkan dua tepi muara sungai. Setiap kali perahu nelayan hendak masuk atau keluar, **pintu jembatan harus diangkat** dengan tali yang ditarik beramai-ramai. Jembatan yang lantainya dapat diangkat seperti ini sudah lama dikenal, misalnya Jembatan Kota Intan di Jakarta yang dibangun pada 1628 (Good News From Indonesia, 2024, 2026)."
         },
         {
+          "tipe": "gambar",
+          "src": "/media/kb2-jembatan-tali.svg",
+          "alt": "Pintu jembatan kayu di muara sungai terangkat miring karena ditarik tali lewat katrol oleh tiga warga di tepi sungai, sementara perahu nelayan menunggu di bawah untuk lewat.",
+          "rasio": "520/330",
+          "caption": "Pintu jembatan yang diangkat dengan tali.",
+          "sumber": "ilustrasi penulis"
+        },
+        {
           "tipe": "teks",
           "isi": "Warga ingin pintu jembatan itu dapat diangkat **tanpa listrik**, cukup dengan **panas dari tungku pengasapan ikan** di dekat jembatan. Bantu warga kampung memanfaatkan **panas tungku untuk mengangkat pintu jembatan**."
+        },
+        {
+          "tipe": "gambar",
+          "src": "/media/kb2-tungku-pengasapan.svg",
+          "alt": "Tungku pengasapan ikan dari bata dengan api menyala dan ikan di rak atasnya, di dekat jembatan kayu yang pintunya tertutup. Panah bertanda tanya mengarah dari panas tungku ke pintu jembatan.",
+          "rasio": "520/330",
+          "caption": "Tungku pengasapan ikan di dekat jembatan.",
+          "sumber": "ilustrasi penulis"
         },
         {
           "tipe": "teks",

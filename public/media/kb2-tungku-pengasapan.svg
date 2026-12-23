@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" font-family="Atkinson Hyperlegible Next, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Tungku pengasapan ikan di dekat jembatan</title>
+<desc id="d">Di tepi sungai berdiri tungku pengasapan ikan dari bata. Api menyala di lubang bawah tungku, ikan-ikan berjajar di rak di atasnya, dan asap serta udara panas naik dari cerobong. Di sebelah kanan tampak jembatan kayu dengan pintu jembatan yang masih tertutup. Panah putus-putus dari tungku ke pintu jembatan bertanda tanya: dapatkah panas tungku dipakai untuk mengangkat pintu jembatan tanpa listrik?</desc>
+<defs>
+  <linearGradient id="langit2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1E2A44"/>
+    <stop offset="1" stop-color="#3B3355"/>
+  </linearGradient>
+</defs>
+<rect width="520" height="330" fill="url(#langit2)"/>
+<path d="M0,200 Q120,165 240,190 T520,180 V230 H0 Z" fill="#2A3B33"/>
+<!-- tanah tepi sungai dan air -->
+<rect x="0" y="225" width="300" height="105" fill="#6B5A45"/>
+<path d="M300,225 H520 V330 H280 Z" fill="#1D4E6E"/>
+<g stroke="#93C5FD" stroke-width="1.5" opacity="0.5" fill="none"><path d="M340,280 q12,-5 24,0 t24,0"/><path d="M430,305 q12,-5 24,0 t24,0"/></g>
+<!-- tungku bata -->
+<g stroke="#4A2A1A" stroke-width="1.2">
+  <rect x="50" y="120" width="170" height="110" fill="#9A4B2E"/>
+  <g fill="none">
+    <line x1="50" y1="142" x2="220" y2="142"/><line x1="50" y1="164" x2="220" y2="164"/><line x1="50" y1="186" x2="220" y2="186"/><line x1="50" y1="208" x2="220" y2="208"/>
+    <line x1="90" y1="120" x2="90" y2="142"/><line x1="140" y1="120" x2="140" y2="142"/><line x1="190" y1="120" x2="190" y2="142"/>
+    <line x1="70" y1="142" x2="70" y2="164"/><line x1="120" y1="142" x2="120" y2="164"/><line x1="170" y1="142" x2="170" y2="164"/>
+  </g>
+</g>
+<!-- lubang api -->
+<path d="M100,230 V196 a35,22 0 0 1 70,0 V230 Z" fill="#101014" stroke="#4A2A1A" stroke-width="1.5"/>
+<path d="M118,228 c-10,-14 -2,-26 8,-36 c2,12 14,14 8,36 z" fill="#FDBA8C"/>
+<path d="M136,228 c-8,-12 0,-22 8,-30 c2,10 12,12 6,30 z" fill="#FDBA8C"/>
+<path d="M124,228 c-4,-7 0,-14 4,-18 c0,7 6,9 2,18 z" fill="#FDE68A"/>
+<path d="M141,228 c-4,-6 0,-12 4,-16 c0,6 6,8 2,16 z" fill="#FDE68A"/>
+<!-- rak ikan di atas tungku -->
+<rect x="44" y="108" width="182" height="12" fill="#5E5E5E" stroke="#FFF8EC" stroke-width="1"/>
+<g fill="#BDB8AF" stroke="#101014" stroke-width="1">
+  <path d="M54,96 q14,-9 28,0 q-14,9 -28,0 z M82,96 l7,-5 v10 z"/>
+  <path d="M96,96 q14,-9 28,0 q-14,9 -28,0 z M124,96 l7,-5 v10 z"/>
+  <path d="M138,96 q14,-9 28,0 q-14,9 -28,0 z M166,96 l7,-5 v10 z"/>
+</g>
+<!-- cerobong dan asap -->
+<rect x="194" y="54" width="18" height="54" fill="#9A4B2E" stroke="#4A2A1A" stroke-width="1.2"/>
+<g fill="#BDB8AF" opacity="0.35">
+  <circle cx="204" cy="42" r="10"/><circle cx="214" cy="28" r="12"/><circle cx="228" cy="14" r="13"/>
+</g>
+<!-- gelombang panas -->
+<g stroke="#FDBA8C" stroke-width="2" fill="none" opacity="0.8">
+  <path d="M232,150 q6,-8 0,-16 t0,-16"/><path d="M244,156 q6,-8 0,-16 t0,-16"/>
+</g>
+<!-- jembatan kecil di kanan, pintu tertutup -->
+<g fill="#8A6A48" stroke="#4A3826" stroke-width="1.5">
+  <rect x="330" y="208" width="8" height="80"/><rect x="420" y="208" width="8" height="80"/><rect x="488" y="208" width="8" height="80"/>
+</g>
+<rect x="290" y="198" width="60" height="10" fill="#A07A50" stroke="#4A3826" stroke-width="1.5"/>
+<rect x="350" y="198" width="80" height="10" fill="#C8955F" stroke="#4A3826" stroke-width="1.5"/>
+<rect x="430" y="198" width="90" height="10" fill="#A07A50" stroke="#4A3826" stroke-width="1.5"/>
+<circle cx="350" cy="203" r="3.5" fill="#FFF8EC" stroke="#4A3826"/>
+<!-- panah pertanyaan dari tungku ke pintu jembatan -->
+<path d="M252,124 Q330,96 386,186" stroke="#FDE68A" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<path d="M386,190 l-9,-13 l13,1 z" fill="#FDE68A"/>
+<circle cx="318" cy="96" r="15" fill="#FDE68A"/>
+<text x="318" y="102" text-anchor="middle" font-size="18" font-weight="700" fill="#101014">?</text>
+</svg>
