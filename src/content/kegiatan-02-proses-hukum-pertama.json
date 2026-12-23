@@ -189,7 +189,8 @@
     "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\".",
     "23 Des 2026 (keputusan pengguna): tahap Pengenalan Masalah KB 2 disusun mengikuti gaya KB 1: 'Yuk Pahami Masalahnya!', 'Spesifikasi Tantangan Rancangan' sebelum simulasi, pengamatan simulasi tanpa label (lkpd-2-1), dugaan awal BK1 (lkpd-2-2) dengan rumusan masalah sebagai soal lanjutan (lkpd-2-3), kebutuhan informasi satu kolom (lkpd-2-4). Teks 'Jembatan angkat sungguhan' diringkas menjadi satu kalimat di cerita; teks tantangan lomba dihapus (isinya pindah ke spesifikasi).",
     "23 Des 2026 (keputusan pengguna, pilihan A): masalah KB 2 diubah. Pintu jembatan kini diangkat dengan motor listrik, tetapi listrik kampung sering padam; warga ingin memanfaatkan panas tungku pengasapan ikan tanpa bergantung pada listrik. Ilustrasi kb2-jembatan-tali.svg diganti kb2-jembatan-listrik.svg; opsi pengecoh kuis-2-1 (b) disesuaikan.",
-    "23 Des 2026 (keputusan pengguna): Penyelidikan KB 2 dibagi tiga bagian yang seimbang (diukur dengan tinggi halaman + panel simulasi): 1 l2; 2 l2-hukum1 + l2-proses (isobarik, isotermal); 3 l2-proses-lanjut (adiabatik, siklus, ringkasan, tinggi angkat). Layar l2-proses dipecah di 'Proses adiabatik'."
+    "23 Des 2026 (keputusan pengguna): Penyelidikan KB 2 dibagi tiga bagian yang seimbang (diukur dengan tinggi halaman + panel simulasi): 1 l2; 2 l2-hukum1 + l2-proses (isobarik, isotermal); 3 l2-proses-lanjut (adiabatik, siklus, ringkasan, tinggi angkat). Layar l2-proses dipecah di 'Proses adiabatik'.",
+    "23 Des 2026 (keputusan pengguna): teks tahap Demonstrasi Alat KB 2 disamakan gayanya dengan KB 1 (judul layar dikosongkan, subjudul 'Demonstrasi konsep dasar', paragraf pengantar ringkas, kalimat pembuka demo-2-2 menyebut kriteria)."
   ],
   "pertemuan": [
     {
@@ -1187,7 +1188,7 @@
     },
     {
       "id": "l5",
-      "judul": "Demonstrasi alat dasar: botol, selang, dan spuit",
+      "judul": "",
       "tahap": "pemodelan",
       "stem": [
         "S",
@@ -1227,8 +1228,8 @@
       "blok": [
         {
           "tipe": "teks",
-          "subjudul": "Alat dasar",
-          "isi": "Gurumu akan memperagakan **alat dasar**: botol kaca berisi udara disambungkan dengan selang ke spuit yang berdiri tegak, lalu botol direndam di air hangat dan setelah itu di air dingin. Alat ini **belum menjadi pendorong pintu jembatan** karena belum menopang beban dan tinggi naiknya belum diatur. Amati peragaannya, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
+          "subjudul": "Demonstrasi konsep dasar",
+          "isi": "Sebuah botol kaca berisi udara disambungkan dengan selang ke spuit yang berdiri tegak, lalu botol direndam di air hangat dan setelah itu di air dingin. Amati peragaannya, jelaskan prinsip kerjanya, lalu pikirkan bagian yang dapat kamu kembangkan."
         },
         {
           "tipe": "gambar",
@@ -1253,7 +1254,7 @@
           "tipe": "isian",
           "id": "demo-2-2",
           "format": "teks-panjang",
-          "pertanyaan": "Alat dasar ini belum dapat mengangkat pintu jembatan setinggi 5 cm sambil menopang beban. a) Bagian apa yang perlu ditambahkan atau diubah agar pengisap dapat mendorong pintu jembatan? b) Keputusan apa yang perlu diambil agar pintu tetap terangkat 5 cm walaupun bebannya berat, misalnya ukuran wadah udara, suhu penangas, atau ukuran spuit? Berikan alasan untuk setiap usulanmu.",
+          "pertanyaan": "Alat dasar ini belum memenuhi kriteria pendorong pintu jembatan, yaitu mengangkat ujung pintu jembatan setinggi 5 cm sambil menopang beban. a) Bagian apa yang perlu ditambahkan atau diubah agar pengisap dapat mendorong pintu jembatan? b) Keputusan apa yang perlu diambil agar pintu tetap terangkat 5 cm walaupun bebannya berat, misalnya ukuran wadah udara, suhu penangas, atau ukuran spuit? Berikan alasan untuk setiap usulanmu.",
           "petunjuk": "Usulanmu adalah gagasan awal. Pada pertemuan berikutnya, gagasan ini kamu bandingkan dengan gagasan teman sekelompok.",
           "baris": 7,
           "indikatorVariabel": [
