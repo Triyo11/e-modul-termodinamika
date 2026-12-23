@@ -25,7 +25,7 @@ const labelBk = [
 ];
 const labelLi = [
   { teks: labelPitaLi.LI1, guna: "menentukan informasi yang kamu perlukan" },
-  { teks: labelPitaLi.LI2, guna: "mencari dan memilih sumber" },
+  { teks: labelPitaLi.LI2, guna: "mencari sumber informasi" },
   { teks: labelPitaLi.LI3, guna: "menggabungkan informasi dari beberapa sumber" },
   { teks: labelPitaLi.LI4, guna: "memakai informasi untuk memecahkan masalah" },
 ];

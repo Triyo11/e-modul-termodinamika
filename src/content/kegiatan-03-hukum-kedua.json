@@ -2165,27 +2165,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-3-9",
-          "pertanyaan": "Kamu memerlukan suhu udara siang hari di daerahmu untuk menghitung efisiensi Carnot mesin yang membuang kalor ke udara. Sumber yang paling layak dipilih adalah ...",
+          "pertanyaan": "Kamu memerlukan suhu udara siang hari di daerahmu untuk menghitung efisiensi Carnot mesin yang membuang kalor ke udara. Cara penelusuran yang paling tepat adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Data suhu maksimum dari stasiun pengamatan BMKG yang mencantumkan tempat dan tanggal"
+              "teks": "Membuka laman BMKG, lalu mencari data suhu maksimum menurut tempat dan tanggal"
             },
             {
               "id": "b",
-              "teks": "Judul berita yang menyebut \"panas luar biasa\" tanpa angka"
+              "teks": "Mencari \"suhu udara Indonesia\", lalu memakai suhu rata-rata seluruh Indonesia"
             },
             {
               "id": "c",
-              "teks": "Unggahan teman yang menulis suhu terasa 45 °C"
+              "teks": "Mencari berita \"panas luar biasa\", lalu memakai angka pada judul yang teratas"
             },
             {
               "id": "d",
-              "teks": "Iklan kendaraan yang menyebut mesinnya tetap dingin di cuaca panas"
+              "teks": "Bertanya di media sosial tentang suhu yang terasa, lalu merata-ratakan jawabannya"
             }
           ],
           "kunci": "a",
-          "pembahasan": "Data BMKG berasal dari pengukuran dan menyebut tempat serta tanggalnya, sehingga dapat dipakai dalam hitungan. Sumber lain tidak memuat hasil pengukuran yang dapat diperiksa.",
+          "pembahasan": "Laman BMKG memuat hasil pengukuran yang menyebut tempat dan tanggalnya, sehingga suhunya sesuai dengan daerahmu dan dapat dipakai dalam hitungan. Rata-rata seluruh Indonesia tidak menunjukkan suhu siang hari di daerahmu, judul berita belum tentu menyebut tempat dan waktu pengukuran, dan suhu yang terasa bukan hasil pengukuran.",
           "indikatorVariabel": [
             "LI2"
           ]

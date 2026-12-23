@@ -6,7 +6,7 @@ export const namaIndikator: Record<string, string> = {
   BK3: "Melakukan deduksi",
   BK4: "Melakukan induksi",
   LI1: "Menganalisis kebutuhan informasi",
-  LI2: "Menelusuri dan memilih sumber informasi",
+  LI2: "Menelusuri sumber informasi",
   LI3: "Mengintegrasikan informasi dari berbagai sumber",
   LI4: "Menggunakan informasi untuk memecahkan masalah",
 };

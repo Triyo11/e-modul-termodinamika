@@ -2575,27 +2575,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-1-6",
-          "pertanyaan": "Rina mencari suhu yang tepat untuk menetaskan telur ayam dan menemukan empat halaman. Halaman yang paling layak ia pilih adalah ...",
+          "pertanyaan": "Rina memerlukan suhu yang tepat untuk menetaskan telur ayam. Ia mengetik \"suhu telur ayam\" di mesin pencari, tetapi hasilnya kebanyakan membahas suhu penyimpanan telur di kulkas. Langkah penelusuran berikutnya yang paling tepat adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Halaman toko daring mesin tetas yang menulis \"suhu terbaik, pasti menetas\""
+              "teks": "Membuka hasil teratas, karena mesin pencari mengurutkan hasil dari yang paling benar"
             },
             {
               "id": "b",
-              "teks": "Tulisan blog tanpa nama penulis dan tanpa rujukan"
+              "teks": "Memakai suhu penyimpanan itu, karena hasilnya sama-sama membahas suhu telur ayam"
             },
             {
               "id": "c",
-              "teks": "Jawaban terbanyak disukai di forum tanya-jawab"
+              "teks": "Menghapus kata \"suhu\" dari kata kuncinya agar hasil yang muncul lebih banyak"
             },
             {
               "id": "d",
-              "teks": "Artikel penelitian atau lembar penyuluhan universitas yang memuat data suhu, rujukan, dan tanggal"
+              "teks": "Mengganti kata kuncinya menjadi \"suhu penetasan telur ayam\" agar hasilnya lebih terarah"
             }
           ],
           "kunci": "d",
-          "pembahasan": "Artikel penelitian atau lembar penyuluhan lolos keempat pemeriksaan: penulis atau lembaganya jelas, tujuannya memberi informasi, isinya didukung data dan rujukan, dan tanggalnya tertulis. Tiga halaman lain tidak menunjukkan bukti yang dapat diperiksa.",
+          "pembahasan": "Hasil yang muncul belum sesuai kebutuhan karena kata kuncinya masih umum. Kata \"penetasan\" mengarahkan hasil ke suhu yang dicari Rina. Urutan hasil tidak menunjukkan kebenaran isi, suhu penyimpanan berbeda tujuannya dari suhu penetasan, dan menghapus kata \"suhu\" membuat hasil makin luas.",
           "indikatorVariabel": [
             "LI2"
           ]

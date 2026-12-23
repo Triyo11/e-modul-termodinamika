@@ -2098,27 +2098,27 @@
           "tipe": "kuis",
           "jenisPenilaian": "formatif",
           "id": "kuis-2-9",
-          "pertanyaan": "Kelompokmu mencari sumber tentang cara kerja jembatan angkat di Indonesia. Sumber yang paling layak dipilih adalah ...",
+          "pertanyaan": "Kelompokmu ingin mengetahui cara kerja penggerak jembatan angkat. Kata kunci yang paling tepat untuk menelusuri sumbernya adalah ...",
           "opsi": [
             {
               "id": "a",
-              "teks": "Iklan agen wisata yang menyebut jembatan itu paling indah"
+              "teks": "jembatan terkenal di Indonesia"
             },
             {
               "id": "b",
-              "teks": "Video jembatan tanpa keterangan pembuat dan tempat"
+              "teks": "sejarah pembangunan jembatan angkat"
             },
             {
               "id": "c",
-              "teks": "Halaman lembaga pelestarian cagar budaya atau artikel yang menyebut sumber datanya"
+              "teks": "cara kerja mesin penggerak jembatan angkat"
             },
             {
               "id": "d",
-              "teks": "Unggahan media sosial yang paling banyak dibagikan"
+              "teks": "cara kerja mesin penggerak"
             }
           ],
           "kunci": "c",
-          "pembahasan": "Halaman lembaga pelestarian cagar budaya dan artikel yang menyebut sumbernya memuat penulis dan bukti yang dapat diperiksa. Sumber lain tidak menyebut asal informasinya atau dibuat untuk menarik pengunjung.",
+          "pembahasan": "Kata kunci pada pilihan c memuat kedua hal yang dicari, yaitu cara kerja mesin penggerak dan jembatan angkat. Pilihan a terlalu luas, pilihan b mengarah ke sejarah pembangunannya, dan pilihan d tidak menyebut jembatan angkat sehingga hasilnya dapat membahas mesin apa saja.",
           "indikatorVariabel": [
             "LI2"
           ]
