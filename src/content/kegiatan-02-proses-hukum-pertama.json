@@ -1250,22 +1250,20 @@
           "tipe": "tugas-rancangan",
           "id": "rancangan-2",
           "judul": "Pendorong pintu jembatan bertenaga udara panas",
-          "masalah": "Rancang, buat, dan uji tenaga pendorong pintu jembatan yang digerakkan udara yang dipanaskan dan memakai spuit sebagai pengangkat. Ujung pintu jembatan harus terangkat paling sedikit 5 cm. Tambah beban sedikit demi sedikit untuk menemukan beban terberat yang masih terangkat 5 cm, lalu bandingkan dengan hitunganmu. Bentuk, mekanisme (misalnya tuas atau beberapa spuit), dan bahannya bebas; pemenang lomba adalah kelompok yang mengangkat beban terberat setinggi 5 cm.",
+          "masalah": "Rancanglah pendorong pintu jembatan yang digerakkan oleh udara yang dipanaskan dan memakai spuit sebagai pengangkat. Ujung pintu jembatan harus terangkat paling sedikit 5 cm dengan beban seberat mungkin. Bentuk, mekanisme, dan bahannya bebas sesuai kreativitas kalian.",
           "kriteria": [
-            "Kriteria wajib: ujung pintu jembatan terangkat paling sedikit 5 cm dalam satu kali pemanasan",
-            "Paling sedikit tiga gagasan diajukan dan dibandingkan sebelum satu gagasan dipilih",
-            "Tekanan udara, tinggi angkat, usaha, dan kalor dihitung dengan suhu kelvin dan tekanan mutlak sebelum pengujian",
-            "Tinggi angkat diukur dengan mistar pada setiap percobaan, dan beban setiap percobaan dicatat",
+            "Ujung pintu jembatan terangkat paling sedikit 5 cm dalam satu kali pemanasan",
+            "Beban ditambah sedikit demi sedikit sampai ditemukan beban terberat yang masih terangkat 5 cm",
+            "Tekanan udara, tinggi angkat, usaha, dan kalor dihitung dengan suhu kelvin dan tekanan mutlak",
             "Proses yang dialami udara digambarkan pada diagram p-V",
-            "Selisih hasil uji dan hitungan dijelaskan, termasuk mengapa hanya sebagian kecil kalor menjadi usaha mengangkat beban"
+            "Hasil uji dibandingkan dengan hasil hitungan lalu jelaskan jika ada selisihnya"
           ],
           "batasan": [
-            "Penggeraknya udara yang dipanaskan; tidak boleh didorong tangan, pegas, atau baterai",
-            "Spuit wajib dipakai sebagai pengangkat; jumlah dan ukurannya bebas",
+            "Penggeraknya harus udara yang dipanaskan dan pengangkatnya harus spuit",
+            "Udara dianggap gas ideal diatomik, sedangkan gesekan pengisap dan kebocoran diabaikan",
             "Wadah udara harus muat di penangas yang disediakan",
-            "Beban ditambah sedikit demi sedikit; sebelum percobaan berikutnya, wadah udara didinginkan sampai pintu jembatan turun kembali",
-            "Semua percobaan selesai dalam batas waktu yang diumumkan gurumu",
-            "Perhitungan dasar menganggap udara sebagai gas ideal diatomik ($U = \\tfrac{5}{2}nRT$) dan mengabaikan gesekan pengisap, kebocoran, serta udara di selang yang tidak ikut memanas"
+            "Sebelum percobaan berikutnya, wadah udara didinginkan sampai pintu jembatan turun kembali",
+            "Memakai bahan dari daftar yang sudah disediakan dan barang bekas di sekitar rumah"
           ],
           "alatBahan": {
             "tipe": "tabel",
@@ -1289,35 +1287,14 @@
                 "mengukur suhu penangas dan air pendingin"
               ],
               [
-                "Botol kaca dan botol plastik berbagai ukuran, sumbat atau tutup",
-                "wadah udara"
-              ],
-              [
-                "Spuit berbagai ukuran",
-                "pengangkat"
-              ],
-              [
-                "Selang akuarium dan sambungan",
-                "penghubung wadah udara dan spuit"
-              ],
-              [
-                "Lem tembak atau lem epoksi, plastisin, selotip",
-                "perapat sambungan"
-              ],
-              [
-                "Kayu, stik es krim, karton tebal, kawat, karet",
-                "dudukan spuit dan penghubung ke pintu jembatan"
-              ],
-              [
-                "Mistar dan gelas ukur",
-                "mengukur tinggi angkat dan volume wadah udara"
+                "Mistar",
+                "mengukur tinggi angkat"
               ],
               [
                 "Penjepit, sarung tangan, kacamata pelindung",
                 "keselamatan"
               ]
-            ],
-            "sumber": "rancangan penulis; kelompok boleh membawa bahan bekas lain"
+            ]
           },
           "langkah": [],
           "rubrik": "rubrik-2",
