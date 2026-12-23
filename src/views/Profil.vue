@@ -103,8 +103,11 @@ const daftarKb = [kb1, kb2, kb3].map((k) => ({
           <blockquote
             class="rounded-lg border-l-4 border-pastel-mint bg-ink-100 px-4 py-3 italic text-ink-900"
           >
-            "Murid mampu menganalisis konsep kalor dan termodinamika serta
-            penerapannya untuk mengidentifikasi fenomena perubahan iklim."
+            "Menganalisis hubungan gerak dan gaya serta pemanfaatannya untuk menjelaskan fenomena alam, desain, atau rekayasa struktur; 
+            membuat karya yang menunjukkan penerapan hukum fluida dalam kehidupan sehari-hari; menganalisis konsep kalor dan termodinamika 
+            serta penerapannya untuk mengidentifikasi fenomena perubahan iklim; menganalisis gejala gelombang dan penerapannya dalam kehidupan 
+            sehari-hari; mengevaluasi rangkaian listrik; menganalisis fenomena elektromagnetik; menganalisis teori dasar fisika modern 
+            dan pengaruhnya dalam perkembangan teknologi; serta menerapkan teori dasar digital dalam kehidupan sehari-hari."
           </blockquote>
         </div>
       </section>
