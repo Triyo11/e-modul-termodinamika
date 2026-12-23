@@ -184,7 +184,8 @@
     "19 Des 2026 (keputusan pengguna), versi 8.0: KB 2 dijadikan tugas PERANCANGAN. Konteks kebun kelompok tani tetap. Lomba: total air terbanyak ke tandon atas 30 cm dari paling banyak 5 proses pemompaan dalam batas waktu yang diumumkan guru (angka waktu dihitung pengguna dari waktu penangas mencapai 65 °C; belum ditulis di e-modul). Kriteria wajib: ≥ 20 mL per proses. Batasan: tinggi 30 cm sama, penangas ≤ 65 °C dan pendingin air keran, wadah udara muat di penangas yang disediakan, ≤ 5 proses dalam batas waktu, hanya air yang sampai di tandon dihitung. Mekanisme dan bahan bebas (spuit tidak wajib). Peragaan balon dan gambar/penjelasan pompa dua spuit dilepas (tidak memberi petunjuk desain); fenomena pembuka = simulasi partikel-gas tekanan tetap. Variasi tinggi penampung 10–60 cm dihapus. Langkah: r2-1 masalah, r2-2 bertukar pikiran, r2-3 merancang, r2-4 membuat & menguji, r2-5 menyajikan (l5), r2-6 memperbaiki (l6). Data kelas: volume wadah, jumlah proses, total air, rata-rata vs hitungan, bagian kalor; grafik air per proses vs volume wadah dan total air per kelompok. Hasil lomba tidak masuk nilai.",
     "20 Des 2026 (permintaan pengguna): penomoran soal di dalam satu kotak worksheet memakai (1), (2), (3); bagian di dalam satu soal memakai a), b), c).",
     "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-2-1 BK3, soal (2) strategi-2-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
-    "21 Des 2026 (keputusan pengguna), versi 9.0: tugas rancangan diganti dari pompa air bertenaga udara panas menjadi tenaga pendorong pintu jembatan angkat bertenaga udara panas, dengan spuit wajib sebagai pengangkat. Konteks: kampung nelayan (rekaan) dan Jembatan Kota Intan (fakta, GNFI 2024 dan 2026); Tower Bridge hanya di panduan guru karena sumbernya berbahasa Inggris. Lomba: beban terberat yang terangkat 5 cm (diukur pada ujung pintu jembatan). Model pintu jembatan dan beban disiapkan guru, tetapi e-modul hanya menyebut \"model pintu jembatan di meja uji\" atas permintaan pengguna. Batas suhu penangas 65 °C tidak dipakai lagi (tidak dipilih pengguna). Urutan sintaks baru: konstruktivisme (l1), bertanya (l3, pemantik-2-1 BK2, pemantik-2-2 LI1), inkuiri (l2, l2-hukum1, l2-proses berisi materi usaha dan empat proses dari l5 lama, teks adiabatik dari l3 lama, serta persamaan dan contoh soal tinggi angkat pendorong spuit), pemodelan (l5, demonstrasi botol-selang-spuit tegak: demo-2-1 BK3, demo-2-2 BK2, demo-2-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-2-25, r2-5, lkpd-2-18 BK3, r2-7 memperbaiki, r2-6, refleksi-2, lkpd-2-13, lkpd-2-22), penilaian autentik (l7). Dihapus: tanya-2-1, tanya-2-2, strategi-2-1, strategi-2-2, lembar spesifikasi kelompok tani, contoh dua tahap, tabel empat tahap pemompaan dan contoh 500 mL/30 cm, glosarium katup searah, rujukan Ingenium. Indikator: lkpd-2-24 BK2, r2-5 LI4. Contoh soal kunci: 500 mL, 30 → 60 °C, A = 5,7 cm², beban 2,0 kg → p ≈ 135,4 kPa, V1 ≈ 373 mL, ΔV ≈ 36,9 mL, h ≈ 6,5 cm, W ≈ 5,0 J, mgh ≈ 1,3 J, Q ≈ 17,5 J; beban terberat 5 cm ≈ 4,3 kg. Luas penampang 5,7 cm² dari diameter dalam spuit 50 mL BD 26,96 mm (claude/kb2-prototipe-mesin-spuit.md)."
+    "21 Des 2026 (keputusan pengguna), versi 9.0: tugas rancangan diganti dari pompa air bertenaga udara panas menjadi tenaga pendorong pintu jembatan angkat bertenaga udara panas, dengan spuit wajib sebagai pengangkat. Konteks: kampung nelayan (rekaan) dan Jembatan Kota Intan (fakta, GNFI 2024 dan 2026); Tower Bridge hanya di panduan guru karena sumbernya berbahasa Inggris. Lomba: beban terberat yang terangkat 5 cm (diukur pada ujung pintu jembatan). Model pintu jembatan dan beban disiapkan guru, tetapi e-modul hanya menyebut \"model pintu jembatan di meja uji\" atas permintaan pengguna. Batas suhu penangas 65 °C tidak dipakai lagi (tidak dipilih pengguna). Urutan sintaks baru: konstruktivisme (l1), bertanya (l3, pemantik-2-1 BK2, pemantik-2-2 LI1), inkuiri (l2, l2-hukum1, l2-proses berisi materi usaha dan empat proses dari l5 lama, teks adiabatik dari l3 lama, serta persamaan dan contoh soal tinggi angkat pendorong spuit), pemodelan (l5, demonstrasi botol-selang-spuit tegak: demo-2-1 BK3, demo-2-2 BK2, demo-2-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-2-25, r2-5, lkpd-2-18 BK3, r2-7 memperbaiki, r2-6, refleksi-2, lkpd-2-13, lkpd-2-22), penilaian autentik (l7). Dihapus: tanya-2-1, tanya-2-2, strategi-2-1, strategi-2-2, lembar spesifikasi kelompok tani, contoh dua tahap, tabel empat tahap pemompaan dan contoh 500 mL/30 cm, glosarium katup searah, rujukan Ingenium. Indikator: lkpd-2-24 BK2, r2-5 LI4. Contoh soal kunci: 500 mL, 30 → 60 °C, A = 5,7 cm², beban 2,0 kg → p ≈ 135,4 kPa, V1 ≈ 373 mL, ΔV ≈ 36,9 mL, h ≈ 6,5 cm, W ≈ 5,0 J, mgh ≈ 1,3 J, Q ≈ 17,5 J; beban terberat 5 cm ≈ 4,3 kg. Luas penampang 5,7 cm² dari diameter dalam spuit 50 mL BD 26,96 mm (claude/kb2-prototipe-mesin-spuit.md).",
+    "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r2-5 (sajian), r2-7 (perbaikan), r2-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah."
   ],
   "pertemuan": [
     {
@@ -1554,7 +1555,7 @@
     },
     {
       "id": "l6",
-      "judul": "Pemaparan pendorong, perbaikan rancangan, dan kesimpulan",
+      "judul": "Pemaparan pendorong, data kelas, dan kesimpulan",
       "tahap": "refleksi",
       "stem": [
         "S",
@@ -1574,11 +1575,10 @@
       "peranGuru": "Memfasilitasi presentasi dan umpan balik antarkelompok.",
       "panduanGuru": {
         "kegiatan": [
-          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-2-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok pemenang, dan bagian kalor yang mengangkat beban ({lkpd-2-25}).",
-          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok) ({r2-5}). Setiap kelompok memperagakan pendorongnya, menunjukkan titik datanya pada grafik kelas, dan menjelaskan proses yang dialami udara.",
-          "Meminta setiap kelompok menganalisis paparan satu kelompok lain dan memberi umpan balik ({lkpd-2-18}).",
-          "Memberi waktu kelompok memperbaiki rancangan, lalu menguji ulang jika waktu cukup ({r2-7}).",
-          "Meminta kelompok menjelaskan pengaruh keputusan rancangannya dengan Hukum Pertama dan diagram p-V ({r2-6}), membimbing murid meninjau dugaan awal ({refleksi-2}), lalu menulis kesimpulan ({lkpd-2-13}) serta memakai informasi bersumber untuk menjawab masalah awal ({lkpd-2-22}).",
+          "Memfasilitasi presentasi keenam kelompok secara singkat (sekitar 3 menit per kelompok). Setiap kelompok memperagakan pendorongnya, melaporkan hasil uji, dan menjelaskan proses yang dialami udara. Kelompok lain menganalisis paparan satu kelompok dan memberi umpan balik ({lkpd-2-18}).",
+          "Mengumpulkan data keenam kelompok di papan tulis, meminta murid menyalinnya ke Tabel data kelas ({data-2-kelas}), lalu membahas kedua grafik, keputusan rancangan kelompok pemenang, dan bagian kalor yang mengangkat beban ({grafik-2-kelas}, {grafik-2-usaha}, {lkpd-2-25}).",
+          "Membimbing murid meninjau dugaan awalnya ({refleksi-2}), lalu menulis kesimpulan konsep ({lkpd-2-13}).",
+          "Meminta murid memakai informasi bersumber untuk menjawab masalah warga kampung di awal kegiatan ({lkpd-2-22}).",
           "Menilai setiap kelompok dengan rubrik-2. Mengumumkan pemenang lomba (beban terberat yang terangkat 5 cm) secara terpisah dari nilai."
         ],
         "pertanyaanPemantik": [
@@ -1592,13 +1592,15 @@
       },
       "blok": [
         {
-          "tipe": "teks",
-          "isi": "Kumpulkan dulu data keenam kelompok. Setelah itu, setiap kelompok memaparkan pendorongnya, hasil uji, dan letak titik datanya pada grafik data kelas, lalu menerima umpan balik dari kelompok lain. Perbaiki rancanganmu bila perlu. Terakhir, tinjau lagi dugaan awalmu dan tulis kesimpulanmu."
-        },
-        {
-          "tipe": "teks",
-          "subjudul": "Data kelas",
-          "isi": "Salin data keenam kelompok dari papan tulis. Setiap kelompok membuat pendorong yang berbeda, sehingga data kelas menunjukkan **rancangan mana yang mengangkat beban paling berat** dan **seberapa dekat hasil ukur dengan hitungan**."
+          "tipe": "isian",
+          "id": "lkpd-2-18",
+          "format": "teks-panjang",
+          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Bagaimana cara kerja pendorongnya, berapa beban terberat yang terangkat 5 cm, dan seberapa dekat dengan hitungan? b) Keputusan rancangan apa yang membuat pendorongnya lebih unggul atau kalah dari pendorong kelompokmu? c) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? d) Tuliskan satu saran perbaikan.",
+          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
+          "baris": 8,
+          "indikatorVariabel": [
+            "BK3"
+          ]
         },
         {
           "tipe": "tabel-isian",
@@ -1724,63 +1726,6 @@
           "baris": 5,
           "indikatorVariabel": [
             "BK4"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-2",
-          "langkah": [
-            {
-              "id": "r2-5",
-              "tahap": "menyajikan",
-              "format": "unggah-atau-teks",
-              "instruksi": "Siapkan sajian kelompokmu. Muat perbandingan gagasan dan alasan memilih, sketsa berlabel, diagram p-V proses yang dialami udara, perhitungan lengkap, hasil tabel uji dan beban terberat, letak titik data kelompokmu pada grafik data kelas, dan penjelasan ke mana kalor dari penangas pergi."
-            }
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "isian",
-          "id": "lkpd-2-18",
-          "format": "teks-panjang",
-          "pertanyaan": "Analisis presentasi satu kelompok lain. a) Bagaimana cara kerja pendorongnya, berapa beban terberat yang terangkat 5 cm, dan seberapa dekat dengan hitungan? b) Keputusan rancangan apa yang membuat pendorongnya lebih unggul atau kalah dari pendorong kelompokmu? c) Apakah penjelasan konsepnya tepat: proses apa yang dialami udara, bagaimana lintasannya pada diagram p-V, dan ke mana kalor pergi? d) Tuliskan satu saran perbaikan.",
-          "petunjuk": "Tuliskan jawaban untuk keempat butir.",
-          "baris": 8,
-          "indikatorVariabel": [
-            "BK3"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-2",
-          "langkah": [
-            {
-              "id": "r2-7",
-              "tahap": "memperbaiki",
-              "format": "teks-panjang",
-              "instruksi": "Perhatikan umpan balik dari kelompok lain dan letak titik datamu pada grafik data kelas. Tuliskan bagian rancangan yang kalian perbaiki agar beban terberatnya bertambah atau lebih dekat dengan hitungan, alasannya, dan hasil uji ulangnya jika waktu cukup. Jika tidak ada yang perlu diperbaiki, jelaskan alasannya dengan data."
-            }
-          ],
-          "indikatorVariabel": [
-            "LI4"
-          ]
-        },
-        {
-          "tipe": "tugas-rancangan-lanjutan",
-          "tugas": "rancangan-2",
-          "langkah": [
-            {
-              "id": "r2-6",
-              "tahap": "menganalisis-cara-kerja",
-              "format": "teks-panjang",
-              "instruksi": "Pilih dua keputusan rancangan pendorong kelompokmu, misalnya volume wadah udara atau suhu penangas. Jelaskan dengan Hukum Pertama dan diagram p-V bagaimana setiap keputusan itu memengaruhi beban terberat yang terangkat 5 cm. Sertakan data uji atau perhitungan pendukungnya."
-            }
-          ],
-          "indikatorVariabel": [
-            "BK3",
-            "LI4"
           ]
         },
         {
