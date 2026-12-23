@@ -33,7 +33,7 @@ import type { Blok } from "@/types/kegiatan";
 // tanpaPenanda: label indikator tidak ditampilkan (dipakai di tahap Evaluasi Pemahaman/penilaian autentik).
 const props = defineProps<{ blok: Blok; kegiatanId: string; nomorWorksheet?: string; tanpaPenanda?: boolean; nomorSoal?: number }>();
 // Label pita menggantikan label "Student e-Worksheet x.y" menurut indikator yang dilatih:
-// berpikir kritis → label menurut indikatornya (labelPitaBk: BK1 "Ayo rumuskan!", BK2 "Ayo tanggapi!",
+// berpikir kritis → label menurut indikatornya (labelPitaBk: BK1 "Ayo rumuskan!", BK2 "Ayo beri alasan!",
 // BK3 "Ayo bernalar!", BK4 "Ayo simpulkan!"; semuanya mint), literasi informasi → label menurut indikatornya
 // (labelPitaLi: LI1 "Ayo petakan!", LI2 "Ayo telusuri!", LI3 "Ayo padukan!", LI4 "Ayo selesaikan!"; semuanya kuning).
 // Tugas rancangan dan lanjutannya melatih beberapa indikator dalam satu alur, jadi diberi satu pita

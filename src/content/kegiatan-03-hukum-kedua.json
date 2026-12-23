@@ -194,7 +194,8 @@
     "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 9.0: konstruktivisme (l1), bertanya (l3, pemantik-3-1 BK2, pemantik-3-2 LI1), inkuiri (l2; l2-mesin ditambah mesin pendingin dan Persamaan 3.2-3.3 dari l3 lama; l2-batas berisi batas Carnot, koefisien performansi, neraca energi Bumi, dan entropi dari l5 lama; l2-kapal berisi telusur-3-2, rumus energi kapal, dan contoh lilin dari l4 lama), pemodelan (l5, demonstrasi berupa empat animasi SVG per fase kb3-otok-1..4 tanpa badan kapal, atas pilihan pengguna, lalu prinsip mesin dan tabel satu siklus; demo-3-1 BK3, demo-3-2 BK2, demo-3-3 LI3), masyarakat belajar (l4), refleksi (l6: data kelas, grafik, lkpd-3-24, r3-5, lkpd-3-17 BK3, r3-7 memperbaiki, r3-6, refleksi-3, lkpd-3-13, lkpd-3-22), penilaian autentik (l7). Pertemuan 5 = konstruktivisme sampai pemodelan; pertemuan 6 = masyarakat belajar sampai penilaian autentik. Dihapus: tanya-3-1, tanya-3-2, strategi-3-1, strategi-3-2. Indikator: lkpd-3-16 BK2, r3-5 LI4. Kata kunci contoh telusur-3-2 diganti ke bahasa Indonesia.",
     "21 Des 2026 (keputusan pengguna), versi 9.2: kalimat pembuka tentang peragaan burung minum di layar Penyelidikan (l2) dihapus karena peragaan itu sudah tidak dipakai; diganti kalimat pengantar netral.",
     "21 Des 2026 (keputusan pengguna), versi 9.1: konteks perubahan iklim dihapus untuk membatasi fokus materi. Dilepas: blok \"Cuaca yang makin panas\" (BMKG 2024 terpanas) di l1; blok neraca energi Bumi, simulasi efek rumah kaca, dan lkpd-3-10 di l2-batas; tautan Kemenkes cuaca panas; glosarium faktor emisi; empat referensi terkait. Pemantik-3-1 (c), refleksi-3 butir 3, TP 3.5, dan rangkuman 3.5 memakai suhu reservoir dingin pada siang terik tanpa menyebut perubahan iklim. Kuis-3-10 (LI4) diganti dari emisi CO2 AC menjadi biaya listrik AC. Penelusuran suhu udara maksimum (telusur-3-1, lkpd-3-23) dan kuis-3-9 tetap.",
-    "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r3-5 (sajian), r3-7 (perbaikan), r3-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah."
+    "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan seperti KB 1 dengan urutan pemaparan, olah data kelas, peninjauan konsep, lalu menjawab masalah awal. Dihapus: dua teks pengantar, r3-5 (sajian), r3-7 (perbaikan), r3-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
+    "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\"."
   ],
   "pertemuan": [
     {
@@ -320,19 +321,14 @@
           "format": "teks-panjang",
           "pertanyaan": "Catat pengamatanmu dari animasi. a) Pada langkah mana gas mendorong piston? b) Apa yang terjadi pada gas yang masih panas setelah langkah usaha? c) Apa perbedaan cara mesin dua langkah memasukkan dan membuang gas?",
           "petunjuk": "Tuliskan yang kamu lihat dulu, belum penjelasannya.",
-          "indikatorVariabel": [
-            "BK1"
-          ],
           "soalLanjutan": [
             {
               "id": "lkpd-3-2",
               "pertanyaan": "Apa dugaan awalmu: mengapa sebagian besar energi bensin terbuang sebagai panas? Mungkinkah ada mesin yang mengubah seluruh kalor dari pembakaran menjadi usaha?",
-              "petunjuk": "Tidak ada jawaban salah di tahap ini.",
-              "indikatorVariabel": [
-                "BK1"
-              ]
+              "petunjuk": "Tidak ada jawaban salah di tahap ini."
             }
-          ]
+          ],
+          "tanpaLabel": true
         },
         {
           "tipe": "teks",
@@ -1003,7 +999,7 @@
           ],
           "jumlahBaris": 3,
           "indikatorVariabel": [
-            "BK4"
+            "BK3"
           ]
         },
         {
@@ -1494,9 +1490,7 @@
               "3"
             ]
           ],
-          "indikatorVariabel": [
-            "BK2"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "tabel-isian",
@@ -1815,9 +1809,7 @@
               "6"
             ]
           ],
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "grafik-data",

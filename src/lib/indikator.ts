@@ -26,11 +26,11 @@ export function kodeIndikatorBlok(blok: unknown): string[] {
 
 /**
  * Label pita untuk tugas berpikir kritis, menurut indikatornya (keputusan pengguna 23 Des 2026):
- * BK1 "Ayo rumuskan!", BK2 "Ayo tanggapi!", BK3 "Ayo bernalar!", BK4 "Ayo simpulkan!".
+ * BK1 "Ayo rumuskan!", BK2 "Ayo beri alasan!", BK3 "Ayo bernalar!", BK4 "Ayo simpulkan!".
  */
 export const labelPitaBk: Record<string, string> = {
   BK1: "Ayo rumuskan!",
-  BK2: "Ayo tanggapi!",
+  BK2: "Ayo beri alasan!",
   BK3: "Ayo bernalar!",
   BK4: "Ayo simpulkan!",
 };

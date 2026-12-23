@@ -190,9 +190,7 @@
           "pertanyaan": "a) Apa yang terjadi pada tekanan ketika volume dijaga tetap dan suhu dinaikkan? b) Apa yang terjadi pada volume ketika tekanan dijaga tetap dan suhu dinaikkan? c) Apakah jumlah partikel berubah?",
           "petunjuk": "Tuliskan dulu apa yang kamu lihat. Penyebabnya belum perlu dijelaskan sekarang.",
           "baris": 5,
-          "indikatorVariabel": [
-            "BK1"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "isian",
@@ -2038,9 +2036,7 @@
             }
           ],
           "jumlahBaris": 3,
-          "indikatorVariabel": [
-            "BK2"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "rubrik",
@@ -2226,9 +2222,7 @@
               "6"
             ]
           ],
-          "indikatorVariabel": [
-            "BK4"
-          ]
+          "tanpaLabel": true
         },
         {
           "tipe": "grafik-data",
@@ -2862,7 +2856,8 @@
     "21 Des 2026 (permintaan pengguna): semua materi KB 1 dikumpulkan di tahap Penyelidikan (l3): empat hukum gas, persamaan umum gas (1.6), callout kelvin, callout tekanan mutlak, rumus perubahan tekanan dan volume (jangkar rumus-perubahan-tekanan-volume) dan contoh 38/41 °C, tautan sumber hukum gas. Perancangan Solusi (l5) langsung dibuka dengan pembagian kelompok; Pengolahan Data (l6) tanpa paragraf/rumus hukum gas; lkpd-1-29 menjadi memeriksa data terhadap hukum gas. Penomoran: 1.6 persamaan umum gas, 1.7 pV = nRT, 1.8 pV = NkT, 1.9 van der Waals.",
     "21 Des 2026 (keputusan pengguna, opsi A + sebagian B setelah membandingkan Tabel 1 Maryani et al., 2024): tahap Bertanya ditambah strategi pemecahan masalah (strategi-1-1 BK3, soal (2) strategi-1-2 BK4 + BK2) yang disajikan singkat ke kelompok, mengikuti kegiatan Questioning artikel (strategi pemecahan masalah individu dan kelompok dipresentasikan; indikator argumen, deduksi, induksi). Setiap aspek rubrik penilaian autentik diberi label unsur STEM (field stem), mengikuti Authentic Assessment artikel (solusi dievaluasi berdasarkan unsur STEM).",
     "21 Des 2026 (keputusan pengguna, urutan sintaks baru), versi 10.0: layar disusun menjadi konstruktivisme (l1), bertanya (l4, pertanyaan pemantik guru: pemantik-1-1 BK2, pemantik-1-2 LI1), inkuiri (l2-telusur, l2-setimbang, l2-sistem, l2, l3, l3-nyata), pemodelan (l6, demonstrasi alat dasar balon di mulut botol: demo-1-1 BK3, demo-1-2 BK2, demo-1-3 LI3), masyarakat belajar (l5), refleksi (l7), penilaian autentik (l8). Pertemuan 1 = konstruktivisme sampai pemodelan; pertemuan 2 = masyarakat belajar sampai penilaian autentik. Pindahan: grafik Percobaan A-C dan lkpd-1-10 (kini BK4, soal (2) lkpd-1-29) ke l3; Persamaan 1.7 dan 1.8 dari l4 ke l3; gas ideal-gas nyata dan tekanan uap jenuh ke l3-nyata; data kelas, grafik kelas, lkpd-1-34, contoh pengolahan, dan r1-5 ke refleksi. Baru: r1-7 memperbaiki (refleksi). Dihapus: tanya-1-1, tanya-1-2, strategi-1-1, strategi-1-2 (diganti pertanyaan pemantik dan demo-1-2), lkpd-1-14 (tumpang tindih dengan lkpd-1-31), lkpd-1-30 (isinya masuk petunjuk demo-1-3). Indikator disesuaikan dengan Tabel 2.12 proposal revisi 27: lkpd-1-32 BK2, lkpd-1-33 BK3, r1-5 LI4. Keputusan 19 Des \"tanpa alat peragaan\" digantikan keputusan 21 Des (guru memperagakan alat dasar pada tahap pemodelan).",
-    "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan dengan urutan pemaparan (lkpd-1-33), olah data kelas (data-1-kelas, grafik-1-kelas, lkpd-1-34), peninjauan konsep (refleksi-1, lkpd-1-11), lalu menjawab masalah awal (lkpd-1-31). Dihapus: contoh pengolahan data, r1-5 (sajian), r1-7 (perbaikan), lkpd-1-15 (kasus tekanan udara luar), r1-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah."
+    "23 Des 2026 (keputusan pengguna): tahap 6 (Pemaparan dan Peninjauan Konsep) disederhanakan dengan urutan pemaparan (lkpd-1-33), olah data kelas (data-1-kelas, grafik-1-kelas, lkpd-1-34), peninjauan konsep (refleksi-1, lkpd-1-11), lalu menjawab masalah awal (lkpd-1-31). Dihapus: contoh pengolahan data, r1-5 (sajian), r1-7 (perbaikan), lkpd-1-15 (kasus tekanan udara luar), r1-6 (cara kerja). Kesimpulan konsep (BK) dan jawaban masalah awal (LI) tetap terpisah.",
+    "23 Des 2026 (keputusan pengguna): label disesuaikan dengan isi. Pengamatan/dugaan awal di tahap 1 (lkpd-1-16, lkpd-2-1 + lkpd-2-2 digabung, lkpd-3-1), tabel uji, dan tabel data kelas dibuat tanpa label (tanpaLabel, kode indikator dicabut); data-3-entropi menjadi BK3. Label BK2 menjadi \"Ayo beri alasan!\"."
   ],
   "referensi": [
     "Giancoli, D. C. (2014). Physics: Principles with applications (7th ed.). Pearson Education.",
