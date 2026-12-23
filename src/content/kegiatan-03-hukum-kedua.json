@@ -488,12 +488,13 @@
         {
           "tipe": "teks",
           "subjudul": "Proses yang terjadi dengan sendirinya",
-          "isi": "Sebelum membahas mesin kalor, kita mulai dari arah proses yang terjadi dengan sendirinya di alam."
+          "isi": "Sebelum membahas mesin kalor, kita mulai dari arah proses yang terjadi dengan sendirinya di alam. Tekan **\"Buka simulasi\"** di panel simulasi untuk mengamati **difusi** yaitu partikel biru dan merah akan bercampur dengan sendirinya. Amati juga grafik suhu kedua sisi wadah."
         },
         {
           "tipe": "simulasi",
           "widget": "difusi",
           "judul": "Arah aliran kalor dan Hukum Kedua",
+          "sematkan": true,
           "instruksi": [
             "Atur jumlah partikel biru di sisi kiri dan partikel merah di sisi kanan.",
             "Ketuk Angkat sekat.",
