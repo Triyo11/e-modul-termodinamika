@@ -61,6 +61,13 @@ const gambar = {
           belajar, <strong>Petunjuk</strong> untuk membaca petunjuk ini, <strong>Tentang</strong> untuk melihat informasi
           umum e-modul, dan <strong>Kuis</strong> untuk membuka pretest dan posttest.
         </p>
+        <p class="mt-3 leading-relaxed text-ink-700">
+          E-modul juga dapat dipasang di layar utama seperti aplikasi. Di Chrome, pilih menu titik tiga lalu
+          <strong>Tambahkan ke layar utama</strong> atau <strong>Instal aplikasi</strong>. Di Safari (iPhone), ketuk
+          tombol bagikan lalu <strong>Tambah ke Layar Utama</strong>. Buka e-modul sekali dengan internet dan biarkan
+          terbuka sekitar satu menit. Setelah itu, semua halaman dapat dibuka tanpa internet, kecuali video YouTube,
+          pretest dan posttest, serta pencarian Google.
+        </p>
         <div class="gambar-petunjuk" :style="{ maxWidth: `${gambar.menu.lebar}px` }">
           <GambarZoom :src="gambar.menu.src" :alt="gambar.menu.alt" caption="Gambar 1. Menu di halaman awal." :lebar-asli="gambar.menu.lebar" />
         </div>

@@ -10,8 +10,9 @@ export default defineConfig({
     vue(),
     tailwindcss(),
     // PWA (24 Des 2026): e-modul dapat dipasang di layar utama dan dibuka tanpa internet.
-    // Kerangka aplikasi (HTML, JS, CSS, huruf) disimpan saat pertama dibuka; gambar dan animasi
-    // disimpan saat pertama kali ditampilkan. Video YouTube dan Google Form tetap butuh internet.
+    // Seluruh kerangka aplikasi, gambar, dan animasi (±11 MB) diunduh di latar belakang saat e-modul
+    // pertama kali dibuka, sehingga semua halaman dapat dibuka tanpa internet (keputusan pengguna 24 Des).
+    // Video YouTube, Google Form, dan pencarian Google tetap butuh internet.
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
@@ -33,7 +34,15 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,woff2}', 'favicon.svg', 'pwa-192x192.png', 'media/logo-uny.png'],
+        globPatterns: [
+          '**/*.{js,css,html,woff2}',
+          'favicon.svg',
+          'pwa-192x192.png',
+          'peta-konsep.png',
+          'media/**/*.{svg,png,jpeg,jpg,webp}',
+          'anim/**/*.{svg,png,webp,json}',
+        ],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: '/index.html',
         cleanupOutdatedCaches: true,
         runtimeCaching: [
