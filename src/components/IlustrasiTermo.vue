@@ -66,16 +66,15 @@ const gigi = Array.from({ length: 8 }, (_, i) => i * 45);
     <!-- Label Q (kalor masuk) -->
     <g class="lompat" style="animation-delay: -1.05s">
       <g transform="rotate(-8 128 178)">
-        <rect x="114" y="166" width="28" height="24" rx="6" fill="var(--color-pastel-kuning)" stroke-width="2.5" />
-        <text x="121" y="184" fill="var(--color-teks-gelap)" stroke="none" font-weight="800" font-size="15">Q</text>
+        <!-- Tanpa kotak: label hanya hiasan, tidak boleh mirip tombol (keputusan pengguna 24 Des). -->
+        <text x="118" y="186" fill="var(--color-pastel-kuning)" stroke="none" font-weight="800" font-size="19" font-style="italic">Q</text>
       </g>
     </g>
 
     <!-- Stiker hukum I termodinamika -->
     <g class="lompat" style="animation-delay: -1.40s">
       <g transform="rotate(5 284 22)">
-        <rect x="226" y="6" width="118" height="30" rx="7" fill="var(--color-pastel-kuning)" stroke-width="2.5" />
-        <text x="237" y="27" fill="var(--color-teks-gelap)" stroke="none" font-weight="800" font-size="15">ΔU = Q − W</text>
+        <text x="232" y="28" fill="var(--color-pastel-kuning)" stroke="none" font-weight="800" font-size="17" font-style="italic">ΔU = Q − W</text>
       </g>
     </g>
 

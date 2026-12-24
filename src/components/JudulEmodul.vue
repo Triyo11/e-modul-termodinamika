@@ -2,6 +2,8 @@
 import IlustrasiTermo from "@/components/IlustrasiTermo.vue";
 
 // Judul e-modul (tanpa kotak pembungkus; langsung di atas latar bertitik).
+// 24 Des 2026: label, sorotan judul, dan chip dijadikan teks biasa (tanpa kotak, garis tepi, dan bayangan)
+// agar tidak tampak seperti tombol; bentuk kotak timbul hanya untuk tombol menu.
 // ringkas = versi kecil tanpa ilustrasi untuk halaman selain Beranda.
 // Slot bawaan tampil di dalam kartu, di bawah judul dan ilustrasi (dipakai untuk menu Beranda).
 withDefaults(defineProps<{ ringkas?: boolean }>(), { ringkas: false });
@@ -25,27 +27,24 @@ withDefaults(defineProps<{ ringkas?: boolean }>(), { ringkas: false });
             :class="ringkas ? 'w-12' : 'w-14 sm:w-24'"
           />
           <span
-            class="label rounded-md bg-pastel-pink px-2.5 py-0.5 font-bold uppercase tracking-widest"
-            :class="ringkas ? 'text-[11px]' : 'text-xs'"
+            class="font-bold uppercase tracking-[0.2em] text-pastel-pink"
+            :class="ringkas ? 'text-[11px]' : 'text-xs sm:text-sm'"
           >E-modul Interaktif</span>
         </span>
 
         <span class="flex flex-col leading-[0.95]">
           <span class="ukuran-judul font-judul font-extrabold tracking-tight text-ink-900">Fisika</span>
-          <span
-            class="ukuran-judul font-judul sorot -ml-1 mt-1 -rotate-1 self-start rounded-lg bg-pastel-lavender px-2 pb-1 font-extrabold tracking-tight"
-          >Termodinamika</span>
+          <span class="ukuran-judul font-judul font-extrabold tracking-tight text-pastel-lavender">Termodinamika</span>
         </span>
 
-        <span class="mt-1 flex flex-wrap gap-2">
-          <span
-            class="chip rounded-full bg-pastel-mint px-3 py-0.5 font-bold"
-            :class="ringkas ? 'text-xs' : 'text-sm'"
-          >Kelas XI</span>
-          <span
-            class="chip rounded-full bg-pastel-biru px-3 py-0.5 font-bold"
-            :class="ringkas ? 'text-xs' : 'text-sm'"
-          >Model STEM-CTL</span>
+        <!-- Keterangan kelas dan model berupa teks biasa (bukan chip) agar tidak mirip tombol menu. -->
+        <span
+          class="mt-1 flex flex-wrap items-center gap-x-2 font-semibold text-ink-600"
+          :class="ringkas ? 'text-xs' : 'text-sm sm:text-base'"
+        >
+          <span>Kelas XI</span>
+          <span aria-hidden="true" class="text-pastel-mint">•</span>
+          <span>Model STEM-CTL</span>
         </span>
       </h1>
 
@@ -100,13 +99,4 @@ withDefaults(defineProps<{ ringkas?: boolean }>(), { ringkas: false });
   }
 }
 
-.label,
-.sorot,
-.chip {
-  color: var(--color-teks-gelap);
-  border: 2.5px solid var(--color-brand-dark);
-}
-.sorot {
-  box-shadow: 4px 4px 0 0 var(--color-pastel-pink);
-}
 </style>
