@@ -41,8 +41,6 @@ const TEKANAN_MAX_GAUGE = 1000;
 const canvasRef = ref<HTMLCanvasElement | null>(null);
 const jumlahPartikel = ref(60);
 const suhu = ref(300);
-const suhuMasukan = ref("300");
-const suhuDiketik = ref(false);
 const berjalan = ref(true);
 const tumbukanPerDetik = ref(0);
 const tekanan = ref(0);
@@ -98,18 +96,14 @@ function aturTargetLebar(m: number) {
 }
 
 /** Menerapkan suhu dari isian: kelajuan semua partikel diskalakan ke suhu baru. */
-function terapkanSuhu() {
-  suhuDiketik.value = false;
-  const T = Number(String(suhuMasukan.value).replace(",", "."));
-  if (!Number.isFinite(T) || String(suhuMasukan.value).trim() === "") {
-    suhuMasukan.value = String(Math.round(suhu.value));
-    return;
-  }
-  const Tbaru = Math.min(SUHU_MAX, Math.max(SUHU_MIN, T));
+// Tombol naik/turun suhu menggantikan isian angka (keputusan pengguna 24 Des 2026), agar mudah diketuk di HP.
+const LANGKAH_SUHU = 50;
+function ubahSuhu(arah: 1 | -1) {
+  const Tbaru = Math.min(SUHU_MAX, Math.max(SUHU_MIN, Math.round(suhu.value) + arah * LANGKAH_SUHU));
+  if (Tbaru === suhu.value) return;
   skalakanSuhu(Tbaru);
   suhu.value = Tbaru;
   if (jagaTetap.value === "suhu") suhuTarget = Tbaru;
-  suhuMasukan.value = String(Math.round(Tbaru));
 }
 
 function formatMeter(m: number): string {
@@ -185,7 +179,6 @@ function aturUlang() {
   peringatan.value = "";
   jumlahPartikel.value = JUMLAH_PARTIKEL_MIN;
   suhu.value = SUHU_MIN;
-  suhuMasukan.value = String(SUHU_MIN);
   posisiDinding.value = targetDinding.value = xDariMeter(LEBAR_M_AWAL);
   sebarPartikel();
 }
@@ -424,11 +417,6 @@ watch(jagaTetap, (mode) => {
   if (mode === "tekanan") tekananTarget = tekananTeoritis(LEBAR - posisiDinding.value);
 });
 
-// Isian suhu mengikuti suhu gas (mis. saat dimampatkan), kecuali sedang diketik murid.
-watch(suhu, (T) => {
-  if (!suhuDiketik.value) suhuMasukan.value = String(Math.round(T));
-});
-
 watch(jumlahPartikel, (baru) => {
   const selisih = baru - partikel.length;
   if (selisih > 0) {
@@ -457,11 +445,11 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="flex flex-col gap-3">
-    <div class="flex flex-col gap-2 sm:flex-row">
+    <div class="flex flex-col gap-2">
       <canvas
         ref="canvasRef"
         :style="{ aspectRatio: `${LEBAR} / ${TINGGI}`, touchAction: 'pan-y' }"
-        class="min-w-0 flex-1 rounded-xl border border-ink-200"
+        class="w-full rounded-xl border border-ink-200"
         :class="!dindingTerkunci && (dekatPegangan || sedangMenyeret) ? 'cursor-ew-resize' : ''"
         aria-label="Wadah gas. Seret dinding kiri untuk mengubah lebar wadah."
         @pointerdown="tekanKanvas"
@@ -471,43 +459,46 @@ onBeforeUnmount(() => {
         @pointerleave="dekatPegangan = false"
       ></canvas>
 
-      <div
-        class="flex w-full shrink-0 flex-col items-center justify-center gap-0.5 self-center rounded-xl border border-ink-200 bg-surface p-2 sm:w-28 sm:self-auto sm:p-1.5"
-      >
-        <svg viewBox="0 0 200 120" class="w-24 sm:w-full">
-          <path d="M10,100 A90,90 0 0 1 190,100" fill="none" stroke="#4A5751" stroke-width="16" stroke-linecap="round" />
-          <g :style="{ transform: `rotate(${sudutJarum}deg)`, transformOrigin: '100px 100px' }">
-            <line x1="100" y1="100" x2="100" y2="26" :stroke="warnaJarum" stroke-width="6" stroke-linecap="round" />
-          </g>
-          <circle cx="100" cy="100" r="8" :fill="warnaJarum" />
-        </svg>
-        <span class="-mt-2 text-xs font-semibold" :style="{ color: warnaJarum }">{{ tekanan }} kPa</span>
-        <span class="text-[10px] text-ink-500">Tekanan</span>
+      <!-- Dua kolom: tekanan (kiri) dan pengatur suhu (kanan). Lebar wadah diatur dengan penggeser di bawah. -->
+      <div class="grid grid-cols-2 gap-2">
+        <div class="flex flex-col items-center justify-center rounded-xl border border-ink-200 bg-surface p-3">
+          <span class="text-sm font-semibold text-ink-600">Tekanan</span>
+          <svg viewBox="0 0 200 112" class="mt-1 w-full max-w-36" aria-hidden="true">
+            <path d="M10,100 A90,90 0 0 1 190,100" fill="none" stroke="#4A5751" stroke-width="16" stroke-linecap="round" />
+            <g :style="{ transform: `rotate(${sudutJarum}deg)`, transformOrigin: '100px 100px' }">
+              <line x1="100" y1="100" x2="100" y2="26" :stroke="warnaJarum" stroke-width="6" stroke-linecap="round" />
+            </g>
+            <circle cx="100" cy="100" r="8" :fill="warnaJarum" />
+          </svg>
+          <span class="mt-1 text-xl font-bold tabular-nums" :style="{ color: warnaJarum }" aria-live="polite">{{ tekanan }} kPa</span>
+        </div>
 
-        <div class="mt-1.5 flex w-full max-w-40 flex-col gap-1.5 border-t border-ink-100 pt-1.5 text-center sm:max-w-none">
-          <label class="flex flex-col items-center gap-0.5">
-            <span class="flex items-center gap-1">
-              <input
-                v-model="suhuMasukan"
-                type="number"
-                inputmode="decimal"
-                :min="SUHU_MIN"
-                :max="SUHU_MAX"
-                step="10"
-                aria-label="Suhu gas dalam kelvin"
-                class="w-16 rounded-md border border-ink-200 px-1.5 py-1 text-center text-xs font-semibold text-ink-800 outline-none focus:border-accent"
-                @focus="suhuDiketik = true"
-                @blur="terapkanSuhu"
-                @keydown.enter="($event.target as HTMLInputElement).blur()"
-              />
-              <span class="text-xs font-semibold text-ink-800">K</span>
-            </span>
-            <span class="text-[10px] text-ink-500">Suhu ({{ SUHU_MIN }}–{{ SUHU_MAX }} K)</span>
-          </label>
-          <div>
-            <span class="block text-xs font-semibold text-ink-800">{{ formatMeter(lebarMeter) }}</span>
-            <span class="text-[10px] text-ink-500">Lebar (V)</span>
+        <div class="flex flex-col items-center justify-center gap-2 rounded-xl border border-ink-200 bg-surface p-3">
+          <span class="text-sm font-semibold text-ink-600">Suhu</span>
+          <span class="text-xl font-bold tabular-nums text-ink-900" aria-live="polite">{{ Math.round(suhu) }} K</span>
+          <div class="grid w-full max-w-40 grid-cols-2 gap-2">
+            <button
+              type="button"
+              class="tombol-retro tombol-retro-kecil tombol-retro-netral flex flex-col items-center rounded-lg px-2 py-1.5 font-semibold disabled:opacity-40"
+              :disabled="Math.round(suhu) <= SUHU_MIN"
+              :aria-label="`Turunkan suhu ${LANGKAH_SUHU} K`"
+              @click="ubahSuhu(-1)"
+            >
+              <span class="text-lg leading-none" aria-hidden="true">−</span>
+              <span class="text-[11px]">Dinginkan</span>
+            </button>
+            <button
+              type="button"
+              class="tombol-retro tombol-retro-kecil flex flex-col items-center rounded-lg bg-brand px-2 py-1.5 font-semibold disabled:opacity-40"
+              :disabled="Math.round(suhu) >= SUHU_MAX"
+              :aria-label="`Naikkan suhu ${LANGKAH_SUHU} K`"
+              @click="ubahSuhu(1)"
+            >
+              <span class="text-lg leading-none" aria-hidden="true">+</span>
+              <span class="text-[11px]">Panaskan</span>
+            </button>
           </div>
+          <span class="text-[11px] text-ink-500">Sekali ketuk: {{ LANGKAH_SUHU }} K</span>
         </div>
       </div>
     </div>
@@ -530,7 +521,8 @@ onBeforeUnmount(() => {
       <label class="flex flex-col gap-1">
         <span class="flex justify-between text-ink-600">
           <span>Lebar wadah (mewakili volume)</span>
-          <span class="font-medium text-ink-800">{{ formatMeter(targetLebarMeter) }}</span>
+          <!-- Lebar sebenarnya (dinding bergerak bertahap), dulu ditampilkan di samping tekanan. -->
+          <span class="font-medium text-ink-800">{{ formatMeter(lebarMeter) }}</span>
         </span>
         <input
           v-model.number="targetLebarMeter"
