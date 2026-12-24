@@ -503,6 +503,36 @@ onBeforeUnmount(() => {
       </div>
     </div>
 
+    <!-- Jaga tetap dibuat menonjol (keputusan pengguna 24 Des 2026): kotak sendiri bertepi kuning di atas
+         penggeser, judul tebal, dan pilihan aktif berlatar kuning penuh dengan tanda centang. -->
+    <fieldset class="flex flex-col gap-2 rounded-xl border-2 border-pastel-kuning p-3">
+      <legend class="px-1.5 text-base font-bold text-pastel-kuning">Jaga tetap</legend>
+      <p class="-mt-1 text-xs text-ink-600">Pilih besaran yang dijaga tidak berubah selama percobaan.</p>
+      <div class="grid grid-cols-2 gap-2">
+        <label
+          v-for="p in pilihanJagaTetap"
+          :key="p.nilai"
+          class="flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border-2 px-2.5 py-2 text-sm font-semibold transition-colors focus-within:ring-2 focus-within:ring-pastel-kuning focus-within:ring-offset-2 focus-within:ring-offset-ink-50"
+          :class="
+            jagaTetap === p.nilai
+              ? 'border-pastel-kuning bg-pastel-kuning'
+              : 'border-ink-300 text-ink-800 hover:border-pastel-kuning'
+          "
+        >
+          <input v-model="jagaTetap" type="radio" :value="p.nilai" class="sr-only" />
+          <span
+            class="flex size-5 shrink-0 items-center justify-center rounded-full border-2"
+            :class="jagaTetap === p.nilai ? 'border-teks-gelap bg-teks-gelap text-pastel-kuning' : 'border-ink-400'"
+            aria-hidden="true"
+          >
+            <svg v-if="jagaTetap === p.nilai" viewBox="0 0 16 16" class="size-3"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </span>
+          {{ p.label }}
+        </label>
+      </div>
+      <p v-if="peringatan" class="rounded-lg bg-periksa/10 p-2 text-xs text-periksa">{{ peringatan }}</p>
+    </fieldset>
+
     <div class="flex flex-col gap-3 rounded-xl border border-ink-200 p-3 text-sm">
       <label class="flex flex-col gap-1">
         <span class="flex justify-between text-ink-600">
@@ -533,32 +563,7 @@ onBeforeUnmount(() => {
           :disabled="dindingTerkunci"
           class="disabled:opacity-40"
         />
-        <span class="text-xs text-ink-500">
-          Bisa juga dengan menyeret pegangan di dinding kiri wadah. Memampatkan gas memanaskannya, meregangkan
-          wadah mendinginkannya.
-        </span>
       </label>
-
-      <fieldset class="flex flex-col gap-1.5">
-        <legend class="mb-1 text-ink-600">Jaga tetap</legend>
-        <div class="grid grid-cols-2 gap-1.5">
-          <label
-            v-for="p in pilihanJagaTetap"
-            :key="p.nilai"
-            class="flex cursor-pointer items-center gap-1.5 rounded-lg border px-2 py-1.5 text-xs transition-colors"
-            :class="jagaTetap === p.nilai ? 'border-accent-1 bg-accent-1/10 text-accent-1' : 'border-ink-200 text-ink-700'"
-          >
-            <input v-model="jagaTetap" type="radio" :value="p.nilai" class="accent-accent-1" />
-            {{ p.label }}
-          </label>
-        </div>
-        <p v-if="peringatan" class="rounded-lg bg-periksa/10 p-2 text-xs text-periksa">{{ peringatan }}</p>
-      </fieldset>
-
-      <div class="flex items-center justify-between text-xs text-ink-500">
-        <span>Tumbukan dinding (dasar tekanan)</span>
-        <span class="font-medium text-ink-600">{{ tumbukanPerDetik }} /detik</span>
-      </div>
 
       <div class="flex gap-2">
         <button
