@@ -133,27 +133,20 @@ watch(
   { immediate: true },
 );
 
-// ---------- Posisi gulir per halaman (pengantar atau tahap) ----------
-// Tiap halaman mengingat posisi gulir terakhirnya; halaman yang belum pernah dibuka mulai dari atas.
+// ---------- Posisi gulir ----------
+// Setiap halaman (pengantar, tahap, atau bagian) selalu dibuka dari paling atas (keputusan pengguna 24 Des 2026;
+// sebelumnya posisi gulir terakhir dipulihkan). Pengecualian: tautan ke bagian lain langsung ke bagian itu, dan
+// tombol kembali ke soal asal mengembalikan posisi soal tersebut.
 const kunciHalaman = computed(
   () => `${kbAktif.value}:${idTahapUrl.value || "pengantar"}${bagianAktif.value ? `:bagian-${bagianAktif.value.nomor}` : ""}`,
 );
-const kunciPosisi = (halaman: string) => `materi:posisi-gulir:${halaman}`;
+// Posisi yang dituju saat kembali ke soal asal di halaman lain (lihat kembaliKeAsal).
+let posisiTertunda: number | null = null;
 
-function bacaPosisi(halaman: string): number {
-  try {
-    const y = Number(localStorage.getItem(kunciPosisi(halaman)));
-    return Number.isFinite(y) && y > 0 ? y : 0;
-  } catch {
-    return 0;
-  }
-}
-function simpanPosisi(halaman: string, y: number) {
-  try {
-    localStorage.setItem(kunciPosisi(halaman), String(Math.round(y)));
-  } catch {
-    /* abaikan */
-  }
+function keAtas() {
+  idPemulihan++;
+  sedangMemulihkan = false;
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
 }
 
 // Selama posisi dipulihkan, gulir dari browser (mis. halaman memendek saat konten berganti) tidak disimpan.
@@ -179,15 +172,6 @@ function pulihkanPosisi(target: number) {
   requestAnimationFrame(coba);
 }
 
-let menungguFrame = false;
-function saatGulir() {
-  if (menungguFrame || sedangMemulihkan) return;
-  menungguFrame = true;
-  requestAnimationFrame(() => {
-    menungguFrame = false;
-    if (!sedangMemulihkan) simpanPosisi(kunciHalaman.value, window.scrollY);
-  });
-}
 function hentikanPemulihan() {
   // Murid menggulir sendiri saat pemulihan berjalan: hormati guliran mereka.
   if (sedangMemulihkan) {
@@ -205,6 +189,7 @@ function kembaliKeAsal() {
   if (!asal) return;
   asalTautan.value = null;
   if (asal.halaman !== kunciHalaman.value) {
+    posisiTertunda = asal.y;
     router.back();
     return;
   }
@@ -255,14 +240,12 @@ function saatKlikTautan(e: MouseEvent) {
 
 onMounted(() => {
   document.addEventListener("click", saatKlikTautan);
-  window.addEventListener("scroll", saatGulir, { passive: true });
   window.addEventListener("wheel", hentikanPemulihan, { passive: true });
   window.addEventListener("touchstart", hentikanPemulihan, { passive: true });
 });
 onBeforeUnmount(() => {
   document.removeEventListener("click", saatKlikTautan);
   idPemulihan++;
-  window.removeEventListener("scroll", saatGulir);
   window.removeEventListener("wheel", hentikanPemulihan);
   window.removeEventListener("touchstart", hentikanPemulihan);
 });
@@ -288,9 +271,15 @@ watch(
       nextTick(() => sorotJangkar(j));
       return;
     }
-    const target = bacaPosisi(halaman);
-    sedangMemulihkan = true;
-    nextTick(() => pulihkanPosisi(target));
+    if (posisiTertunda !== null) {
+      const target = posisiTertunda;
+      posisiTertunda = null;
+      sedangMemulihkan = true;
+      nextTick(() => pulihkanPosisi(target));
+      return;
+    }
+    keAtas();
+    nextTick(keAtas);
   },
   { immediate: true },
 );

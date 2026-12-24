@@ -74,14 +74,11 @@ const routes = [
 const router = createRouter({
   history: createWebHistory(),
   routes,
-  scrollBehavior(to, _from, savedPosition) {
-    // Halaman KB memulihkan posisi gulirnya sendiri (lihat Materi.vue).
+  // Setiap halaman dibuka langsung dari paling atas, termasuk saat tombol kembali ditekan
+  // (keputusan pengguna 24 Des 2026). Halaman KB mengatur guliran sendiri (lihat Materi.vue).
+  scrollBehavior(to) {
     if (to.name === "materi-kb") return false;
-    if (savedPosition) {
-      return savedPosition;
-    } else {
-      return { top: 0, behavior: "smooth" };
-    }
+    return { top: 0, left: 0, behavior: "instant" };
   },
 });
 
